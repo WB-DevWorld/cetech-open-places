@@ -18,8 +18,6 @@ from shapely.geometry import Point
 from shapely.strtree import STRtree
 from rapidfuzz import fuzz
 
-GEONAMES_ADMIN1 = {"GH-AA": "01"}
-DR5HN_STATE = {"GH-AA": "AA"}
 
 # Same-place rules
 EXACT_KM = 2.5      # same normalised name within this distance -> same place
@@ -78,6 +76,26 @@ def latin(s):
 
 # ---------------------------------------------------------------- loaders
 
+def geom(g):
+    return wkb.loads(g) if isinstance(g, (bytes, bytearray)) else g
+
+
+def load_region_shapes(data):
+    """Land polygons of every region, keyed by ISO 3166-2 code."""
+    rows = pq.read_table(os.path.join(data, "ov_gh_division_area.parquet")).to_pylist()
+    return {r["region"]: geom(r["geometry"]) for r in rows if r["subtype"] == "region" and r["class"] == "land"}
+
+
+def region_of(lon, lat, shapes, max_km=1.0):
+    """The region a point lies in; a point just off the coast or a border goes to the nearest region."""
+    pt = Point(lon, lat)
+    for code, g in shapes.items():
+        if g.contains(pt):
+            return code
+    code, d = min(((c, g.distance(pt)) for c, g in shapes.items()), key=lambda x: x[1])
+    return code if d * 111 <= max_km else None
+
+
 def load_districts(data, region):
     rows = pq.read_table(os.path.join(data, "ov_gh_division_area.parquet")).to_pylist()
     divs = {r["id"]: r for r in pq.read_table(os.path.join(data, "ov_gh_division.parquet")).to_pylist()}
@@ -120,17 +138,16 @@ def load_overture(data, region):
     return out
 
 
-def load_geonames(data, region, region_geom):
+def load_geonames(data, region, shapes):
     out = []
-    buf = region_geom.buffer(0.01)
     with open(os.path.join(data, "geonames", "GH.txt"), encoding="utf-8") as f:
         for line in f:
             c = line.rstrip("\n").split("\t")
             if c[6] != "P":
                 continue
             lat, lon = float(c[4]), float(c[5])
-            # the region polygon decides, not GeoNames' admin code, which is dated for some places
-            if not buf.contains(Point(lon, lat)):
+            # the region polygon decides, not GeoNames' admin code, which still uses the old 10 regions for some places
+            if region_of(lon, lat, shapes) != region:
                 continue
             alts = {a for a in c[3].split(",") if a and latin(a) and not a.startswith("http")}
             out.append({"src": "geonames", "src_id": c[0], "name": c[1], "alts": alts | {c[2]},
@@ -142,7 +159,7 @@ def load_geonames(data, region, region_geom):
 def load_dr5hn(data, region):
     out = []
     for c in json.load(open(os.path.join(data, "dr5hn", "gh_cities.json"), encoding="utf-8")):
-        if c["state_code"] != DR5HN_STATE[region]:
+        if "GH-" + (c["state_code"] or "") != region:
             continue
         out.append({"src": "dr5hn", "src_id": str(c["id"]), "name": c["name"], "alts": {c.get("native") or c["name"]},
                     "kind": "town", "lat": float(c["latitude"]), "lon": float(c["longitude"]), "wikidata": c.get("wikiDataId")})
@@ -238,6 +255,164 @@ def finish(c, districts, tree):
             "merge_notes": " / ".join(c["notes"]), "_keys": c["keys"]}
 
 
+PLACE_ID = re.compile(r"\bGH-[A-Z]{2}-\d{5}\b")
+
+
+def find_district(text, districts):
+    """A district named in free text ('should be Ga East'), or ''."""
+    best = max(((fuzz.partial_ratio(norm(DISTRICT_WORDS.sub("", d["name"].lower())), norm(text)), d["name"]) for d in districts),
+               default=(0, ""))
+    return best[1] if best[0] >= 90 else ""
+
+
+def add_aliases(p, names):
+    have = {norm(p["name"])} | {norm(x) for x in p["aliases"].split(" | ") if x}
+    extra = [n.strip() for n in names if n and n.strip() and norm(n) not in have]
+    if extra:
+        p["aliases"] = " | ".join(sorted({*filter(None, p["aliases"].split(" | ")), *extra}, key=str.lower))
+
+
+MERGE_WORDS = ("merge with", "merge into", "same as", "part of", "inside", "within", "into", "with")
+
+
+def name_in_text(text, places, exclude):
+    """The place named right after 'merge with', 'part of', 'inside'... in free text; longest name wins."""
+    t = " " + norm(text) + " "
+    for w in MERGE_WORDS:
+        i = t.find(f" {w} ")
+        if i < 0:
+            continue
+        after = t[i + len(w) + 2:]
+        hits = [p for p in places if p["place_id"] != exclude and len(norm(p["name"])) > 3
+                and (" " + after).startswith(f" {norm(p['name'])} ")]
+        if hits:
+            return max(hits, key=lambda p: len(p["name"]))
+    return None
+
+
+def read_rows(folder_root, name):
+    """Rows of <root>/<any region>/<name>, so a decision follows a place that moved region."""
+    out = []
+    if folder_root and os.path.isdir(folder_root):
+        for r in sorted(os.listdir(folder_root)):
+            path = os.path.join(folder_root, r, name)
+            if os.path.exists(path):
+                out += list(csv.DictReader(open(path, encoding="utf-8")))
+    return out
+
+
+RESEARCH_STATUS = {"Supported": "supported"}
+
+
+def apply_staff(places, region, root, districts, reg, issued):
+    """Apply what people decided, on every run, so an answer is never lost when sources change.
+
+    <root>/<region>/decisions.csv  staff answers from the review sheet (import_review_sheet.py)
+    <root>/<region>/research.csv   documentary research: aliases, evidence and pin advice; it never
+                                   overrides a staff answer and never confirms a place by itself
+    <root>/<region>/additions.csv  places staff added
+    Returns a log of (place_id, name, result)."""
+    log = []
+    byid = {p["place_id"]: p for p in places}
+    for d in read_rows(root, "research.csv"):
+        p = byid.get(d["place_id"])
+        if not p:
+            continue
+        add_aliases(p, [d.get("proposed_name")] + (d.get("search_variants") or "").split("|"))
+        p["research"] = d.get("assessment", "")
+        p["evidence"] = d.get("evidence", "")
+        p["pin_check"] = d.get("pin_action", "")
+        if d.get("linked_id") and d["linked_id"] != p["place_id"]:
+            p["linked_id"] = d["linked_id"]
+        if p["status"] == "draft":
+            p["status"] = RESEARCH_STATUS.get(d.get("assessment"), "needs_check" if d.get("assessment") in
+                                              ("Check locally", "Outside region", "Redirect") else "draft")
+    for d in read_rows(root, "aliases.csv"):
+        if d["place_id"] in byid:
+            add_aliases(byid[d["place_id"]], [d["alias"]])
+            log.append((d["place_id"], byid[d["place_id"]]["name"], f"alias added: {d['alias']}"))
+    for d in read_rows(root, "decisions.csv"):
+        p = byid.get(d["place_id"])
+        if not p:
+            continue
+        choice = (d.get("staff_decision") or "").strip().lower()
+        notes = (d.get("staff_notes") or "").strip()
+        fix = (d.get("staff_name_fix") or "").strip()
+        p["staff_decision"], p["staff_name_fix"], p["staff_notes"] = choice, fix, notes
+        stamp = lambda: p.update(status="confirmed", confirmed_by=d.get("reviewed_by") or "CETECH staff",
+                                 confirmed_at=d.get("reviewed_at") or "")
+        if choice == "keep":
+            stamp(); log.append((p["place_id"], p["name"], "confirmed"))
+        elif choice == "rename" and fix:
+            if norm(fix) != norm(p["name"]):
+                old = p["name"]; p["name"] = fix; add_aliases(p, [old])
+                p["aliases"] = " | ".join(x for x in p["aliases"].split(" | ") if norm(x) != norm(fix))
+            stamp(); log.append((p["place_id"], p["name"], "renamed and confirmed"))
+        elif choice == "merge into another place":
+            ids = [i for i in PLACE_ID.findall(notes) if i != p["place_id"] and i in byid]
+            t = (byid[ids[0]] if ids else byid.get(p["linked_id"]) if p["linked_id"] in byid
+                 else name_in_text(notes, places, p["place_id"]))
+            if t:
+                add_aliases(t, [p["name"]] + p["aliases"].split(" | "))
+                p.update(status="merged", merged_into=t["place_id"], confirmed_by=d.get("reviewed_by") or "CETECH staff",
+                         confirmed_at=d.get("reviewed_at") or "")
+                log.append((p["place_id"], p["name"], f"merged into {t['place_id']} {t['name']}"))
+            else:
+                p["status"] = "needs_check"
+                log.append((p["place_id"], p["name"], "merge asked but the target is unclear: check by hand"))
+        elif choice == "wrong district":
+            nd = find_district(notes, districts)
+            if nd:
+                p["district"], p["district_check"] = nd, "set by staff"
+                stamp(); log.append((p["place_id"], p["name"], f"district set to {nd}"))
+            else:
+                p["status"] = "needs_check"
+                log.append((p["place_id"], p["name"], "wrong district, but no district of this region named: check by hand"))
+        elif choice == "not a real place":
+            p["status"] = "rejected"; log.append((p["place_id"], p["name"], "rejected (kept for history, hidden from checkout)"))
+        elif choice:
+            log.append((p["place_id"], p["name"], f"kept as {p['status']} (staff: {choice})"))
+        if choice in ("keep", "rename") and not p["place_id"].startswith(region + "-"):
+            # staff confirmed it under its first region, but the boundaries put it here
+            p["status"] = "needs_check"; p["district_check"] = "moved from " + p["place_id"][:5] + " by boundary"
+            log.append((p["place_id"], p["name"], "staff kept it, but it lies in " + region + ": check"))
+    # a merge into a place that was itself merged points to the final place
+    for p in places:
+        seen = set()
+        while p["status"] == "merged" and p["merged_into"] in byid and byid[p["merged_into"]]["status"] == "merged" \
+                and p["merged_into"] not in seen:
+            seen.add(p["merged_into"]); p["merged_into"] = byid[p["merged_into"]]["merged_into"]
+    add_path = os.path.join(root, region, "additions.csv")
+    if os.path.exists(add_path):
+        nxt = next_number(reg, region)
+        for d in csv.DictReader(open(add_path, encoding="utf-8")):
+            name = (d.get("name") or "").strip()
+            if not name:
+                continue
+            district = find_district(d.get("district") or "", districts) or ""
+            sid = norm(name) + "|" + norm(district)
+            pid = reg.get(("cetech", sid))
+            if not pid:
+                pid = f"{region}-{nxt:05d}"; nxt += 1; reg[("cetech", sid)] = pid
+            issued.add(pid)
+            lat, lon = d.get("lat") or "", d.get("lon") or ""
+            p = {k: "" for k in ("on_checklist", "merge_notes", "overture_id", "osm_id", "geonames_id", "dr5hn_id",
+                                 "wikidata", "population", "merged_into", "staff_name_fix", "research")}
+            p.update({"place_id": pid, "name": name, "aliases": "", "kind": d.get("kind") or "suburb",
+                      "district": district, "district_check": "" if district else "no district given", "region": region,
+                      "lat": lat, "lon": lon, "coord_source": d.get("coord_source") or ("cetech" if lat else ""),
+                      "sources": "cetech", "source_count": 1,
+                      "licences": "; ".join(filter(None, ["ODbL-1.0 (CETECH)", d.get("coord_licence")])),
+                      "status": d.get("status") or "confirmed", "linked_id": d.get("parent_id") or "",
+                      "confirmed_by": d.get("reviewed_by") or "CETECH staff", "confirmed_at": d.get("reviewed_at") or "",
+                      "pin_check": d.get("pin_action") or ("Pin needed" if not lat else "Check pin"),
+                      "evidence": d.get("evidence") or "", "staff_decision": "added", "staff_notes": d.get("staff_notes") or ""})
+            add_aliases(p, (d.get("aliases") or "").split("|"))
+            places.append(p)
+            log.append((pid, name, f"added by staff ({p['status']})"))
+    return log
+
+
 DISTRICT_WORDS = re.compile(r"\b(municipal|metropolitan|district|assembly)\b")
 
 
@@ -260,15 +435,41 @@ def district_match(n, districts):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", required=True)
-    ap.add_argument("--region", default="GH-AA")
+    ap.add_argument("--region", default="GH-AA", help="ISO 3166-2 code, or 'all' for every region")
     ap.add_argument("--checklist")
-    ap.add_argument("--registry", help="existing id registry CSV (keeps IDs stable between runs)")
+    ap.add_argument("--registry", nargs="*", default=[],
+                    help="existing id_registry.csv file(s) (keeps IDs stable between runs, across all regions)")
+    ap.add_argument("--decisions", help="folder with <region>/decisions.csv and <region>/additions.csv from staff review")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
 
-    districts, region_geom = load_districts(a.data, a.region)
+    shapes = load_region_shapes(a.data)
+    regions = sorted(shapes) if a.region == "all" else [a.region]
+    # One registry for the whole country: a place keeps its ID even if a later run puts it in
+    # another region (the prefix only says where the ID was first given).
+    reg = {}
+    for path in a.registry:
+        for row in csv.DictReader(open(path, encoding="utf-8")):
+            reg[(row["source"], row["source_id"])] = row["place_id"]
+    issued = set()
+    for region in regions:
+        build_region(a, region, shapes, os.path.join(a.out, region) if a.region == "all" else a.out, reg, issued)
+    os.makedirs(a.out, exist_ok=True)
+    with open(os.path.join(a.out, "id_registry.csv"), "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f); w.writerow(["source", "source_id", "place_id"])
+        for (src, sid), pid in sorted(reg.items(), key=lambda kv: (kv[1], kv[0])):
+            w.writerow([src, sid, pid])
+
+
+def next_number(reg, region):
+    nums = [int(v.rsplit("-", 1)[1]) for v in reg.values() if v.startswith(region + "-")]
+    return max(nums + [0]) + 1
+
+
+def build_region(a, region, shapes, outdir, reg, issued):
+    districts, _ = load_districts(a.data, region)
     tree = STRtree([d["geom"] for d in districts])
-    recs = load_overture(a.data, a.region) + load_geonames(a.data, a.region, region_geom) + load_dr5hn(a.data, a.region)
+    recs = load_overture(a.data, region) + load_geonames(a.data, region, shapes) + load_dr5hn(a.data, region)
     raw_counts = collections.Counter(r["src"] for r in recs)
     clusters, flags = merge(recs)
     places = [finish(c, districts, tree) for c in clusters]
@@ -276,21 +477,18 @@ def main():
         c["place"] = p
 
     # stable IDs: reuse an ID when any source ID was seen before; new places get the next number
-    reg = {}
-    if a.registry and os.path.exists(a.registry):
-        for row in csv.DictReader(open(a.registry, encoding="utf-8")):
-            reg[(row["source"], row["source_id"])] = row["place_id"]
-    used = set(reg.values())
-    nxt = max([int(v.rsplit("-", 1)[1]) for v in used] + [0]) + 1
+    nxt = next_number(reg, region)
     places.sort(key=lambda p: (p["district"] or "~", norm(p["name"])))
-    prefix = a.region + "-"
     for p in places:
         pid = None
         for col, src in (("overture_id", "overture"), ("geonames_id", "geonames"), ("dr5hn_id", "dr5hn")):
             for sid in filter(None, p[col].split(";")):
-                pid = pid or reg.get((src, sid))
+                cand = reg.get((src, sid))
+                if cand and cand not in issued:
+                    pid = pid or cand
         if not pid:
-            pid = f"{prefix}{nxt:05d}"; nxt += 1
+            pid = f"{region}-{nxt:05d}"; nxt += 1
+        issued.add(pid)
         p["place_id"] = pid
         for col, src in (("overture_id", "overture"), ("geonames_id", "geonames"), ("dr5hn_id", "dr5hn")):
             for sid in filter(None, p[col].split(";")):
@@ -298,7 +496,7 @@ def main():
 
     # checklist: names staff want confirmed; matched only by name inside the region
     checklist = []
-    if a.checklist:
+    if a.checklist and a.region != "all":
         dnames = {key(d["name"]): d["name"] for d in districts}
         for line in open(a.checklist, encoding="utf-8"):
             n = line.strip()
@@ -323,40 +521,45 @@ def main():
                               "matched_names": "; ".join(p["name"] for p in hits),
                               "district_match": dist_hit})
 
-    os.makedirs(a.out, exist_ok=True)
+    os.makedirs(outdir, exist_ok=True)
     cols = ["place_id", "name", "aliases", "kind", "district", "district_check", "region", "lat", "lon", "coord_source", "sources",
             "source_count", "on_checklist", "merge_notes", "overture_id", "osm_id", "geonames_id", "dr5hn_id",
-            "wikidata", "population", "licences", "status", "staff_decision", "staff_name_fix", "staff_notes"]
+            "wikidata", "population", "licences", "status", "merged_into", "linked_id", "confirmed_by", "confirmed_at",
+            "pin_check", "research", "evidence",
+            "staff_decision", "staff_name_fix", "staff_notes"]
     for p in places:
-        p["region"] = a.region
+        p["region"] = region
         p["on_checklist"] = "; ".join(p.pop("_on_checklist", []))
         p["status"] = "draft"
         p["staff_decision"] = p["staff_name_fix"] = p["staff_notes"] = ""
-    with open(os.path.join(a.out, "places.csv"), "w", newline="", encoding="utf-8") as f:
+        p["merged_into"] = p["confirmed_at"] = p["confirmed_by"] = ""
+        p["evidence"] = p["pin_check"] = p["linked_id"] = p["research"] = ""
+    if a.decisions:
+        log = apply_staff(places, region, a.decisions, districts, reg, issued)
+        if log:
+            with open(os.path.join(outdir, "staff_decisions_log.csv"), "w", newline="", encoding="utf-8") as f:
+                w = csv.writer(f); w.writerow(["place_id", "name", "result"]); w.writerows(log)
+    with open(os.path.join(outdir, "places.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, cols, extrasaction="ignore"); w.writeheader(); w.writerows(places)
-    with open(os.path.join(a.out, "id_registry.csv"), "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f); w.writerow(["source", "source_id", "place_id"])
-        for (s, sid), pid in sorted(reg.items(), key=lambda kv: (kv[1], kv[0])):
-            w.writerow([s, sid, pid])
-    with open(os.path.join(a.out, "districts.csv"), "w", newline="", encoding="utf-8") as f:
+    with open(os.path.join(outdir, "districts.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f); w.writerow(["name", "region", "overture_id", "osm_id", "wikidata", "place_count"])
         cnt = collections.Counter(p["district"] for p in places)
         for d in sorted(districts, key=lambda d: d["name"]):
-            w.writerow([d["name"], a.region, d["overture_id"], d["osm_id"], d["wikidata"] or "", cnt[d["name"]]])
-    with open(os.path.join(a.out, "possible_duplicates.csv"), "w", newline="", encoding="utf-8") as f:
+            w.writerow([d["name"], region, d["overture_id"], d["osm_id"], d["wikidata"] or "", cnt[d["name"]]])
+    with open(os.path.join(outdir, "possible_duplicates.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f); w.writerow(["place_id_a", "name_a", "district_a", "place_id_b", "name_b", "district_b", "km_apart"])
         for x, y, d in flags:
             w.writerow([x["place"]["place_id"], x["place"]["name"], x["place"]["district"], y["place"]["place_id"], y["place"]["name"], y["place"]["district"], round(d, 2)])
     if checklist:
-        with open(os.path.join(a.out, "checklist_check.csv"), "w", newline="", encoding="utf-8") as f:
+        with open(os.path.join(outdir, "checklist_check.csv"), "w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, list(checklist[0])); w.writeheader(); w.writerows(checklist)
-    stats = {"region": a.region, "raw_records": dict(raw_counts), "places": len(places),
+    stats = {"region": region, "raw_records": dict(raw_counts), "places": len(places),
              "by_kind": dict(collections.Counter(p["kind"] for p in places)),
              "by_source_count": dict(collections.Counter(p["source_count"] for p in places)),
              "possible_duplicates": len(flags), "fuzzy_merges": sum(1 for p in places if p["merge_notes"]),
              "no_district": sum(1 for p in places if not p["district"]),
              "checklist": dict(collections.Counter(c["match"] for c in checklist))}
-    json.dump(stats, open(os.path.join(a.out, "stats.json"), "w"), indent=2)
+    json.dump(stats, open(os.path.join(outdir, "stats.json"), "w"), indent=2)
     print(json.dumps(stats, indent=2))
 
 

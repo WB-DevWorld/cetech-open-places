@@ -1,0 +1,3 @@
+name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
+Dansoman Control Market,Ablekuma West,5.542,-0.265,Market and bus stop in Dansoman. Ask which entrance or side of the road.,CETECH staff,2026-12-21,landmark,Control|Dansoman Control|Control Market,Open Admin Data (GH0703_dansoman-control-market),CC-BY-4.0 (Open Admin Data point),GH-AA-00036,confirmed,Check pin,"Staff, CTR, OA"
+Taifa-Burkina,Ga East,,,"Area in Taifa near Taifa-Burkina Market. Confirmed from online records, local check pending.",CETECH staff,2026-12-21,neighbourhood,Taifa Burkina|Taifa-Burkina Market,,,GH-AA-00376,needs_check,Pin needed,"Staff, TA p. 4"

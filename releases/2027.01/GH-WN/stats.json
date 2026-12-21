@@ -1,0 +1,25 @@
+{
+  "region": "GH-WN",
+  "raw_records": {
+    "osm": 280,
+    "geonames": 871,
+    "dr5hn": 10
+  },
+  "places": 1021,
+  "by_kind": {
+    "town": 865,
+    "village": 118,
+    "suburb": 13,
+    "hamlet": 24,
+    "neighbourhood": 1
+  },
+  "by_source_count": {
+    "2": 110,
+    "1": 907,
+    "3": 4
+  },
+  "possible_duplicates": 17,
+  "fuzzy_merges": 30,
+  "no_district": 0,
+  "checklist": {}
+}

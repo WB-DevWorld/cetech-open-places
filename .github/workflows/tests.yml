@@ -1,0 +1,26 @@
+name: tests
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt pytest
+      - run: pytest -q
+      - name: Release files parse and IDs are unique
+        run: |
+          python - <<'PY'
+          import csv, glob, json
+          ids = []
+          for f in glob.glob("releases/2027.01/GH-*/places.csv"):
+              ids += [r["place_id"] for r in csv.DictReader(open(f, encoding="utf-8"))]
+          for f in glob.glob("releases/2027.01/GH-*/places.json"):
+              json.load(open(f, encoding="utf-8"))
+          assert len(ids) == len(set(ids)), "duplicate place_id"
+          print(len(ids), "places, all IDs unique")
+          PY

@@ -1,0 +1,103 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+GH-AH-02057,Agogoso,Atwima-Mponua District,GH-AH-02058,Agogoso,Atwima-Mponua District,2.61
+GH-AH-02057,Agogoso,Atwima-Mponua District,GH-AH-02301,Kwako-Kurukurom,Atwima-Mponua District,5.51
+GH-AH-04034,Bodomase,Sekyere Kumawu District,GH-AH-04035,Bodomasi,Sekyere Kumawu District,0.15
+GH-AH-03591,Obuasi,Obuasi Municipal District,GH-AH-03590,Obuase,Obuasi Municipal District,2.58
+GH-AH-03699,Offinso,Offinso Municipal District,GH-AH-03700,Old Offinso,Offinso Municipal District,3.1
+GH-AH-03272,Adiebeba,Kumasi Metropolitan District,GH-AH-03273,Adiembra,Kumasi Metropolitan District,2.2
+GH-AH-03538,Apitikoko,Obuasi Municipal District,GH-AH-03587,Nyameso,Obuasi Municipal District,3.71
+GH-AH-03538,Apitikoko,Obuasi Municipal District,GH-AH-03588,Nyamso,Obuasi Municipal District,2.54
+GH-AH-03803,Atimatim,Old Tafo Municipal District,GH-AH-00361,Atimatim,Afigya-Kwabre South District,2.93
+GH-AH-03544,Bidiem,Obuasi Municipal District,GH-AH-03545,Bidiem,Obuasi Municipal District,4.76
+GH-AH-03296,Danyame,Kumasi Metropolitan District,GH-AH-03297,Danyame,Kumasi Metropolitan District,2.78
+GH-AH-01891,Kaase,Asokwa Municipal District,GH-AH-03305,Kaase,Kumasi Metropolitan District,2.64
+GH-AH-03809,Tafo,Old Tafo Municipal District,GH-AH-03806,Old Tafo,Old Tafo Municipal District,0.41
+GH-AH-03342,Aboaso,Kwabre East Municipal District,GH-AH-03343,Aboaso,Kwabre East Municipal District,4.26
+GH-AH-01899,Abom,Atwima-Kwanwoma District,GH-AH-01491,Abom,Amansie West District,2.58
+GH-AH-00697,Aburaso,Ahafo-Ano South East District,GH-AH-00882,Eburaso,Ahafo-Ano South West District,4.74
+GH-AH-01903,Adumasa,Atwima-Kwanwoma District,GH-AH-01904,Adumasa,Atwima-Kwanwoma District,4.59
+GH-AH-00815,Afigya,Ahafo-Ano South West District,GH-AH-02518,Afigya,Atwima-Nwabiagya Municipal District,2.72
+GH-AH-01394,Afraso,Amansie South District,GH-AH-01395,Afraso,Amansie South District,3.24
+GH-AH-03357,Akyease,Kwabre East Municipal District,GH-AH-03124,Akyease,Ejisu Municipal District,4.46
+GH-AH-03363,Asonomaso,Kwabre East Municipal District,GH-AH-03388,Ntonso,Kwabre East Municipal District,2.62
+GH-AH-00365,Besease,Afigya-Kwabre South District,GH-AH-00335,Adubenso Besease,Afigya-Kwabre South District,3.38
+GH-AH-02554,Dabaa,Atwima-Nwabiagya Municipal District,GH-AH-02555,Dabaa,Atwima-Nwabiagya Municipal District,2.7
+GH-AH-02813,Dadiasi,Bekwai Municipal District,GH-AH-02814,Dadiasi,Bekwai Municipal District,5.62
+GH-AH-00203,Domeabra,Adansi South District,GH-AH-00204,Domeabra,Adansi South District,4.69
+GH-AH-02563,Esaase,Atwima-Nwabiagya Municipal District,GH-AH-02678,Esaso,Atwima-Nwabiagya North District,5.97
+GH-AH-00212,Hwediem,Adansi South District,GH-AH-00210,Fwidiem,Adansi South District,4.48
+GH-AH-01817,Kwabin,Asante-Akim South Municipal District,GH-AH-01818,Kwabin,Asante-Akim South Municipal District,2.84
+GH-AH-01602,Mantukwa,Amansie West District,GH-AH-01491,Abom,Amansie West District,3.25
+GH-AH-02368,Nkroma,Atwima-Mponua District,GH-AH-02369,Nkroma,Atwima-Mponua District,3.05
+GH-AH-03763,Nyinatase,Offinso North District,GH-AH-03764,Nyinatase,Offinso North District,3.3
+GH-AH-02901,Odumase,Bekwai Municipal District,GH-AH-02902,Odumase,Bekwai Municipal District,4.77
+GH-AH-01350,Patase,Amansie Central District,GH-AH-02776,Asanso-Patase,Bekwai Municipal District,5.42
+GH-AH-02010,Winsa,Atwima-Kwanwoma District,GH-AH-02011,Winsa,Atwima-Kwanwoma District,2.88
+GH-AH-00804,Abotanso,Ahafo-Ano South West District,GH-AH-00471,Abotanso,Ahafo-Ano North Municipal District,3.29
+GH-AH-03732,Bredane,Offinso North District,GH-AH-03733,Bredane,Offinso North District,2.85
+GH-AH-03740,Eserentiatia,Offinso North District,GH-AH-03741,Eserentiatia,Offinso North District,2.63
+GH-AH-00967,Nyinanufu,Ahafo-Ano South West District,GH-AH-00968,Nyinanufu,Ahafo-Ano South West District,2.73
+GH-AH-00332,Adiembra,Afigya-Kwabre South District,GH-AH-00333,Adiembra,Afigya-Kwabre South District,3.36
+GH-AH-00007,Aduposo,Adansi Asokwa District,GH-AH-00264,Opunikrom,Adansi South District,5.82
+GH-AH-02521,Ahunjo,Atwima-Nwabiagya Municipal District,GH-AH-02522,Ahunjo,Atwima-Nwabiagya Municipal District,5.41
+GH-AH-03027,Ajuafo,Bosomtwe District,GH-AH-03072,Krom Ajuafo,Bosomtwe District,4.85
+GH-AH-02648,Amanokurom,Atwima-Nwabiagya North District,GH-AH-02651,Amoakukrom,Atwima-Nwabiagya North District,3.45
+GH-AH-02106,Anyinamso,Atwima-Mponua District,GH-AH-02107,Anyinamso,Atwima-Mponua District,4.99
+GH-AH-03540,Apitiso Number One,Obuasi Municipal District,GH-AH-01199,Apitiso Number Two,Amansie Central District,2.96
+GH-AH-02776,Asanso-Patase,Bekwai Municipal District,GH-AH-02912,Patasi,Bekwai Municipal District,3.55
+GH-AH-01408,Asantikrom,Amansie South District,GH-AH-01460,Manhusa,Amansie South District,5.76
+GH-AH-03723,Asenpanie,Offinso North District,GH-AH-03724,Asenpanie,Offinso North District,4.99
+GH-AH-04026,Asunafo,Sekyere Kumawu District,GH-AH-01714,Asunafo,Asante-Akim North District,3.68
+GH-AH-00292,Ayebo,Afigya-Kwabre North District,GH-AH-04086,Ayebo,Sekyere South District,3.57
+GH-AH-00533,Bomkurom,Ahafo-Ano North Municipal District,GH-AH-00534,Bonkro,Ahafo-Ano North Municipal District,2.53
+GH-AH-04095,Bonkawkaw,Sekyere South District,GH-AH-04096,Bonkawkaw,Sekyere South District,5.48
+GH-AH-00536,Bredi,Ahafo-Ano North Municipal District,GH-AH-00537,Bredi,Ahafo-Ano North Municipal District,4.74
+GH-AH-02669,Bredi,Atwima-Nwabiagya North District,GH-AH-03645,Bredi,Offinso Municipal District,5.37
+GH-AH-00736,Bredi,Ahafo-Ano South East District,GH-AH-00737,Bredi,Ahafo-Ano South East District,3.68
+GH-AH-03552,Brofoyedru,Obuasi Municipal District,GH-AH-03553,Brofoyeduru,Obuasi Municipal District,5.02
+GH-AH-01235,Chuaso,Amansie Central District,GH-AH-01305,Kyuaso,Amansie Central District,4.86
+GH-AH-00546,Dianyamibechere,Ahafo-Ano North Municipal District,GH-AH-00638,Nyamibechere,Ahafo-Ano North Municipal District,5.52
+GH-AH-00546,Dianyamibechere,Ahafo-Ano North Municipal District,GH-AH-00640,Nyamibechere,Ahafo-Ano North Municipal District,5.38
+GH-AH-00873,Doma,Ahafo-Ano South West District,GH-AH-00552,Domaa Number One,Ahafo-Ano North Municipal District,4.72
+GH-AH-01556,Domi,Amansie West District,GH-AH-01557,Domi,Amansie West District,5.88
+GH-AH-03985,Domiabra,Sekyere East District,GH-AH-03231,Domiabra,Juaben Municipal District,5.22
+GH-AH-03985,Domiabra,Sekyere East District,GH-AH-03986,Domiabra,Sekyere East District,3.71
+GH-AH-03231,Domiabra,Juaben Municipal District,GH-AH-03986,Domiabra,Sekyere East District,3.68
+GH-AH-03654,Domiabra,Offinso Municipal District,GH-AH-03655,Domiabra,Offinso Municipal District,5.16
+GH-AH-01432,Edukroba,Amansie South District,GH-AH-01433,Edukroba,Amansie South District,3.95
+GH-AH-00387,Ehiaminchini,Afigya-Kwabre South District,GH-AH-00388,Ehiaminchini,Afigya-Kwabre South District,4.73
+GH-AH-01257,Esasi,Amansie Central District,GH-AH-01258,Esasi,Amansie Central District,5.83
+GH-AH-03659,Fahiakawchwi,Offinso Municipal District,GH-AH-00300,Fahiakawchwi,Afigya-Kwabre North District,3.21
+GH-AH-02973,Fwereso,Bosome Freho District,GH-AH-02974,Fwereso,Bosome Freho District,3.68
+GH-AH-04113,Koforidua,Sekyere South District,GH-AH-00307,Koforidua,Afigya-Kwabre North District,5.44
+GH-AH-02688,Kokoben,Atwima-Nwabiagya North District,GH-AH-02723,Tonto Kokoben,Atwima-Nwabiagya North District,3.6
+GH-AH-03576,Kwesi Ankromakrom,Obuasi Municipal District,GH-AH-03507,Kwesi Ankromakrom,Obuasi East Municipal District,5.9
+GH-AH-02333,Mantukwa,Atwima-Mponua District,GH-AH-02334,Mantukwa,Atwima-Mponua District,4.86
+GH-AH-00423,Mpeasem,Afigya-Kwabre South District,GH-AH-00424,Mpeasem,Afigya-Kwabre South District,3.08
+GH-AH-00423,Mpeasem,Afigya-Kwabre South District,GH-AH-04129,Mpeasem,Sekyere South District,4.72
+GH-AH-00424,Mpeasem,Afigya-Kwabre South District,GH-AH-04129,Mpeasem,Sekyere South District,3.39
+GH-AH-00430,Nibriba,Afigya-Kwabre South District,GH-AH-00431,Nibriba,Afigya-Kwabre South District,3.16
+GH-AH-00430,Nibriba,Afigya-Kwabre South District,GH-AH-00432,Nibriba,Afigya-Kwabre South District,5.47
+GH-AH-00431,Nibriba,Afigya-Kwabre South District,GH-AH-00432,Nibriba,Afigya-Kwabre South District,4.63
+GH-AH-00782,Nyamebekyere,Ahafo-Ano South East District,GH-AH-00783,Nyamebekyere,Ahafo-Ano South East District,5.73
+GH-AH-00782,Nyamebekyere,Ahafo-Ano South East District,GH-AH-00784,Nyamebekyere,Ahafo-Ano South East District,5.91
+GH-AH-02395,Nyamebekyere,Atwima-Mponua District,GH-AH-02403,Nyamibechere,Atwima-Mponua District,3.82
+GH-AH-02395,Nyamebekyere,Atwima-Mponua District,GH-AH-02406,Nyamibechere,Atwima-Mponua District,2.55
+GH-AH-01113,Nyamebekyere,Akrofuom District,GH-AH-01114,Nyamebekyere,Akrofuom District,4.34
+GH-AH-01114,Nyamebekyere,Akrofuom District,GH-AH-01115,Nyamebekyere,Akrofuom District,3.08
+GH-AH-00063,Nyamebekyere Number One,Adansi Asokwa District,GH-AH-00067,Nyamibechire,Adansi Asokwa District,4.97
+GH-AH-00317,Nyamibechere,Afigya-Kwabre North District,GH-AH-03693,Nyamibechere,Offinso Municipal District,5.92
+GH-AH-02403,Nyamibechere,Atwima-Mponua District,GH-AH-02405,Nyamibechere,Atwima-Mponua District,5.93
+GH-AH-02403,Nyamibechere,Atwima-Mponua District,GH-AH-02406,Nyamibechere,Atwima-Mponua District,5.5
+GH-AH-00639,Nyamibechere,Ahafo-Ano North Municipal District,GH-AH-00640,Nyamibechere,Ahafo-Ano North Municipal District,4.68
+GH-AH-02706,Nyamibechere,Atwima-Nwabiagya North District,GH-AH-02707,Nyamibechere,Atwima-Nwabiagya North District,4.46
+GH-AH-00785,Nyamibechere,Ahafo-Ano South East District,GH-AH-00786,Nyamibechere,Ahafo-Ano South East District,2.67
+GH-AH-02413,Nyinahintifi,Atwima-Mponua District,GH-AH-02414,Nyinahintifi,Atwima-Mponua District,3.5
+GH-AH-04052,Oboachi,Sekyere Kumawu District,GH-AH-01753,Oboawchi,Asante-Akim North District,5.82
+GH-AH-01635,Odumasi,Amansie West District,GH-AH-01636,Odumasi,Amansie West District,5.61
+GH-AH-01637,Odumasi,Amansie West District,GH-AH-01638,Odumasi,Amansie West District,4.26
+GH-AH-03701,Pewudia,Offinso Municipal District,GH-AH-02714,Pewudia,Atwima-Nwabiagya North District,5.94
+GH-AH-03701,Pewudia,Offinso Municipal District,GH-AH-02715,Pewudia,Atwima-Nwabiagya North District,3.7
+GH-AH-02714,Pewudia,Atwima-Nwabiagya North District,GH-AH-02715,Pewudia,Atwima-Nwabiagya North District,4.4
+GH-AH-03702,Pewuhuwisu,Offinso Municipal District,GH-AH-00321,Pewuhuwisu,Afigya-Kwabre North District,4.39
+GH-AH-02622,Tabiri,Atwima-Nwabiagya Municipal District,GH-AH-02623,Tabiri,Atwima-Nwabiagya Municipal District,3.77

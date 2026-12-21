@@ -1,0 +1,25 @@
+{
+  "region": "GH-AH",
+  "raw_records": {
+    "osm": 1526,
+    "geonames": 3496,
+    "dr5hn": 11
+  },
+  "places": 4151,
+  "by_kind": {
+    "town": 3420,
+    "village": 495,
+    "hamlet": 149,
+    "suburb": 74,
+    "neighbourhood": 13
+  },
+  "by_source_count": {
+    "2": 769,
+    "1": 3373,
+    "3": 9
+  },
+  "possible_duplicates": 102,
+  "fuzzy_merges": 165,
+  "no_district": 0,
+  "checklist": {}
+}

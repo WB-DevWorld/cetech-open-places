@@ -1,0 +1,24 @@
+{
+  "region": "GH-NE",
+  "raw_records": {
+    "osm": 352,
+    "geonames": 494,
+    "dr5hn": 7
+  },
+  "places": 638,
+  "by_kind": {
+    "town": 486,
+    "village": 74,
+    "hamlet": 73,
+    "suburb": 5
+  },
+  "by_source_count": {
+    "2": 197,
+    "1": 439,
+    "3": 2
+  },
+  "possible_duplicates": 15,
+  "fuzzy_merges": 19,
+  "no_district": 0,
+  "checklist": {}
+}

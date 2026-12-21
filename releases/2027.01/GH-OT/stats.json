@@ -1,0 +1,24 @@
+{
+  "region": "GH-OT",
+  "raw_records": {
+    "osm": 320,
+    "geonames": 117,
+    "dr5hn": 9
+  },
+  "places": 379,
+  "by_kind": {
+    "town": 134,
+    "hamlet": 90,
+    "village": 153,
+    "suburb": 2
+  },
+  "by_source_count": {
+    "1": 316,
+    "2": 61,
+    "3": 2
+  },
+  "possible_duplicates": 2,
+  "fuzzy_merges": 8,
+  "no_district": 2,
+  "checklist": {}
+}

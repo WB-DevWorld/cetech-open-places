@@ -1,0 +1,35 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+GH-EP-00749,Akim Oda,Birim Central Municipal District,GH-EP-00870,Oda,Birim South District,2.23
+GH-EP-00396,Akosombo,Asuogyaman District,GH-EP-00397,Akosombo,Asuogyaman District,3.36
+GH-EP-01697,Nankese,Suhum Municipal District,GH-EP-01696,Nankasi,Suhum Municipal District,0.12
+GH-EP-01176,Ahinase,Kwahu East District,GH-EP-01177,Ahinase,Kwahu East District,5.97
+GH-EP-00969,Ahinkwa,Fanteakwa South District,GH-EP-02077,Ahinkwa,Yilo-Krobo Municipal District,4.16
+GH-EP-02080,Akwapim,Yilo-Krobo Municipal District,GH-EP-02152,Suisi Akwapim,Yilo-Krobo Municipal District,1.31
+GH-EP-01275,Amate,Kwahu South District,GH-EP-00915,Amate,Fanteakwa North District,4.33
+GH-EP-00424,Atimpoku,Asuogyaman District,GH-EP-00425,Atimpoku,Asuogyaman District,2.9
+GH-EP-01765,Awawaso,Upper Manya Krobo District,GH-EP-01766,Aworworso,Upper Manya Krobo District,1.6
+GH-EP-01109,Demuso,Kwahu Afram Plains South District,GH-EP-01110,Demuso,Kwahu Afram Plains South District,3.25
+GH-EP-00932,Dominase,Fanteakwa North District,GH-EP-00956,Odawminasi,Fanteakwa North District,0.35
+GH-EP-01217,Hweehwee,Kwahu East District,GH-EP-01214,Fwefwe,Kwahu East District,2.67
+GH-EP-00660,Kofipare,Ayensuano District,GH-EP-02026,Kofi Pare,West Akim Municipal District,3.92
+GH-EP-01924,Kumikrom,Upper West Akim District,GH-EP-01925,Kumikrom,Upper West Akim District,2.53
+GH-EP-00196,Latebibio,Akuapim South District,GH-EP-00197,Latebibio,Akuapim South District,4.16
+GH-EP-01237,Nkwantanang,Kwahu East District,GH-EP-01238,Nkwantanang,Kwahu East District,4.34
+GH-EP-02134,Okwenya,Yilo-Krobo Municipal District,GH-EP-01487,Okwenya,Lower Manya Krobo Municipal District,4.32
+GH-EP-01849,Seseaman North,Upper Manya Krobo District,GH-EP-01850,Seseaman South,Upper Manya Krobo District,4.5
+GH-EP-01849,Seseaman North,Upper Manya Krobo District,GH-EP-01851,Sesiamang,Upper Manya Krobo District,2.52
+GH-EP-00590,Adiembra,Ayensuano District,GH-EP-00591,Adiembra,Ayensuano District,4.13
+GH-EP-01522,Aheriso,Nsawam Adoagyire Municipal District,GH-EP-01523,Aheriso,Nsawam Adoagyire Municipal District,2.61
+GH-EP-00389,Aimaso,Asuogyaman District,GH-EP-01440,Aimaso,Lower Manya Krobo Municipal District,3.87
+GH-EP-01359,Asuboni,Kwahu West Municipal District,GH-EP-01361,Asuboni Station,Kwahu West Municipal District,3.57
+GH-EP-00857,Beni,Birim South District,GH-EP-00072,Beni,Achiase District,2.61
+GH-EP-01780,Bukunaw,Upper Manya Krobo District,GH-EP-02095,Bukunaw,Yilo-Krobo Municipal District,4.38
+GH-EP-00648,Domiabra,Ayensuano District,GH-EP-00649,Domiabra Amanfro,Ayensuano District,5.83
+GH-EP-00651,Fanchuma,Ayensuano District,GH-EP-02018,Fanchuma,West Akim Municipal District,4.13
+GH-EP-00276,Kokraso,Akyemansa District,GH-EP-00277,Kokraso,Akyemansa District,2.61
+GH-EP-00497,Sedom,Asuogyaman District,GH-EP-00498,Sedom,Asuogyaman District,4.29
+GH-EP-00727,Sucherema,Ayensuano District,GH-EP-01970,Sucherema,Upper West Akim District,5.56
+GH-EP-01974,Sukunu,Upper West Akim District,GH-EP-01975,Sukunu,Upper West Akim District,4.0
+GH-EP-01975,Sukunu,Upper West Akim District,GH-EP-01976,Sukunu,Upper West Akim District,4.72
+GH-EP-01856,Sutapong,Upper Manya Krobo District,GH-EP-02153,Sutapong,Yilo-Krobo Municipal District,5.71
+GH-EP-00737,Wawasi,Ayensuano District,GH-EP-00738,Wawasi,Ayensuano District,3.03

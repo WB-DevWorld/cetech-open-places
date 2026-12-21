@@ -1,0 +1,25 @@
+{
+  "region": "GH-EP",
+  "raw_records": {
+    "osm": 1627,
+    "geonames": 942,
+    "dr5hn": 14
+  },
+  "places": 2184,
+  "by_kind": {
+    "town": 951,
+    "village": 900,
+    "hamlet": 312,
+    "neighbourhood": 16,
+    "suburb": 5
+  },
+  "by_source_count": {
+    "2": 327,
+    "1": 1843,
+    "3": 14
+  },
+  "possible_duplicates": 34,
+  "fuzzy_merges": 52,
+  "no_district": 0,
+  "checklist": {}
+}

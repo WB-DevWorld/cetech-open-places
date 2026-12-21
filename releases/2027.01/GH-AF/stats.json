@@ -1,0 +1,24 @@
+{
+  "region": "GH-AF",
+  "raw_records": {
+    "osm": 431,
+    "geonames": 727,
+    "dr5hn": 8
+  },
+  "places": 984,
+  "by_kind": {
+    "village": 150,
+    "town": 714,
+    "hamlet": 113,
+    "suburb": 7
+  },
+  "by_source_count": {
+    "1": 833,
+    "2": 149,
+    "3": 2
+  },
+  "possible_duplicates": 18,
+  "fuzzy_merges": 51,
+  "no_district": 0,
+  "checklist": {}
+}

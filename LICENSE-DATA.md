@@ -11,6 +11,7 @@ Attribution (please keep with any copy or product that uses the data):
 - GeoNames, geonames.org (CC BY 4.0)
 - dr5hn/countries-states-cities-database (ODbL 1.0)
 - Esri Community Maps contributors via Overture (CC BY 4.0), where listed
+- Open Admin Data (CC BY 4.0), for a few points of staff-added places
 - CETECH staff confirmations and corrections
 
 The code (pipeline/) is under the MIT licence in LICENSE.

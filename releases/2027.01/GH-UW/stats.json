@@ -1,0 +1,25 @@
+{
+  "region": "GH-UW",
+  "raw_records": {
+    "osm": 235,
+    "geonames": 850,
+    "dr5hn": 2
+  },
+  "places": 916,
+  "by_kind": {
+    "town": 843,
+    "hamlet": 9,
+    "village": 54,
+    "suburb": 9,
+    "neighbourhood": 1
+  },
+  "by_source_count": {
+    "1": 756,
+    "2": 158,
+    "3": 2
+  },
+  "possible_duplicates": 12,
+  "fuzzy_merges": 22,
+  "no_district": 0,
+  "checklist": {}
+}

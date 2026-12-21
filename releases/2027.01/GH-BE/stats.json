@@ -1,0 +1,24 @@
+{
+  "region": "GH-BE",
+  "raw_records": {
+    "osm": 390,
+    "geonames": 410,
+    "dr5hn": 14
+  },
+  "places": 679,
+  "by_kind": {
+    "town": 419,
+    "village": 184,
+    "hamlet": 67,
+    "suburb": 9
+  },
+  "by_source_count": {
+    "2": 121,
+    "1": 554,
+    "3": 4
+  },
+  "possible_duplicates": 10,
+  "fuzzy_merges": 25,
+  "no_district": 0,
+  "checklist": {}
+}

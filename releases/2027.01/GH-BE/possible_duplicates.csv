@@ -1,0 +1,11 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+GH-BE-00478,Abawdikro,Techiman Municipal District,GH-BE-00624,Abuodeikro,Techiman North District,3.2
+GH-BE-00633,Asoee,Techiman North District,GH-BE-00635,Asueyi,Techiman North District,5.66
+GH-BE-00514,Benkae,Techiman Municipal District,GH-BE-00515,Benkae,Techiman Municipal District,4.09
+GH-BE-00524,Bonkwae,Techiman Municipal District,GH-BE-00525,Bonkwae,Techiman Municipal District,3.57
+GH-BE-00462,Kofi Djan,Sene West District,GH-BE-00461,Kofe Djan,Sene West District,3.18
+GH-BE-00578,Mangoase,Techiman Municipal District,GH-BE-00579,Mangoase,Techiman Municipal District,2.6
+GH-BE-00190,Pamdu,Kintampo South District,GH-BE-00191,Pamdu,Kintampo South District,3.73
+GH-BE-00025,Duaboni,Atebubu-Amantin Municipal District,GH-BE-00026,Duaboni,Atebubu-Amantin Municipal District,2.96
+GH-BE-00662,Kyiridigya,Techiman North District,GH-BE-00663,Kyiridigya,Techiman North District,2.52
+GH-BE-00184,New Peniamisa,Kintampo South District,GH-BE-00192,Peniamisa,Kintampo South District,2.87
