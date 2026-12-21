@@ -1,0 +1,24 @@
+{
+  "region": "NG-BE",
+  "raw_records": {
+    "osm": 140,
+    "geonames": 7863,
+    "dr5hn": 32
+  },
+  "places": 7817,
+  "by_kind": {
+    "town": 7793,
+    "suburb": 1,
+    "village": 22,
+    "hamlet": 1
+  },
+  "by_source_count": {
+    "1": 7685,
+    "2": 128,
+    "3": 4
+  },
+  "possible_duplicates": 98,
+  "fuzzy_merges": 15,
+  "no_district": 1,
+  "checklist": {}
+}

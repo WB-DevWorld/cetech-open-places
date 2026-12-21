@@ -1,0 +1,25 @@
+{
+  "region": "NG-PL",
+  "raw_records": {
+    "osm": 194,
+    "geonames": 938,
+    "dr5hn": 26
+  },
+  "places": 966,
+  "by_kind": {
+    "town": 920,
+    "village": 35,
+    "suburb": 7,
+    "neighbourhood": 3,
+    "hamlet": 1
+  },
+  "by_source_count": {
+    "2": 143,
+    "1": 815,
+    "3": 8
+  },
+  "possible_duplicates": 37,
+  "fuzzy_merges": 2,
+  "no_district": 0,
+  "checklist": {}
+}

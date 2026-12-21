@@ -1,0 +1,52 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+CI-BS-00309,Buyo,Nawa,CI-BS-00310,Buyo,Nawa,2.9
+CI-BS-00799,Dogbo,San-Pédro,CI-BS-00801,Dogbo,San-Pédro,4.43
+CI-BS-00065,Fresco,Gbôklé,CI-BS-00066,Fresco,Gbôklé,3.06
+CI-BS-00883,Grand-Béréby,San-Pédro,CI-BS-00704,Bassa,San-Pédro,2.02
+CI-BS-00400,Guédéyo I,Nawa,CI-BS-00401,Guédéyo I,Nawa,2.51
+CI-BS-00356,Gbaléguhé,Nawa,CI-BS-00361,Gbisso,Nawa,4.04
+CI-BS-00236,Ahoutouagui,Nawa,CI-BS-00009,Ahoutouagui,Gbôklé,3.92
+CI-BS-00682,Baba,San-Pédro,CI-BS-00683,Baba,San-Pédro,3.65
+CI-BS-00267,Bakadou I,Nawa,CI-BS-00268,Bakadou I,Nawa,2.82
+CI-BS-00694,Bako,San-Pédro,CI-BS-00691,Baho Brousse,San-Pédro,2.66
+CI-BS-00014,Baléko,Gbôklé,CI-BS-00015,Baléko,Gbôklé,2.84
+CI-BS-00280,Belleville,Nawa,CI-BS-00281,Belleville,Nawa,3.57
+CI-BS-00324,Dapéoua,Nawa,CI-BS-00325,Dapeoua,Nawa,2.68
+CI-BS-00762,Déhié,San-Pédro,CI-BS-00763,Déhié,San-Pédro,5.03
+CI-BS-00770,Déwaké,San-Pédro,CI-BS-00771,Déwaké,San-Pédro,3.31
+CI-BS-00839,Gboro,San-Pédro,CI-BS-00840,Gboro,San-Pédro,4.84
+CI-BS-00371,Gnamangui,Nawa,CI-BS-00374,Gnanmangui,Nawa,5.23
+CI-BS-00084,Gnégrouboué,Gbôklé,CI-BS-00085,Gobroko,Gbôklé,2.66
+CI-BS-00084,Gnégrouboué,Gbôklé,CI-BS-00167,Niougrouboué,Gbôklé,3.96
+CI-BS-00885,Grand djoro,San-Pédro,CI-BS-00886,Grand-Djoro,San-Pédro,3.4
+CI-BS-00096,Grihiri,Gbôklé,CI-BS-00097,Grihiri,Gbôklé,3.5
+CI-BS-00094,Gréguibré,Gbôklé,CI-BS-00095,Gréguibré,Gbôklé,2.8
+CI-BS-00396,Guéagui,Nawa,CI-BS-00397,Guéagui,Nawa,4.8
+CI-BS-00913,Iboké,San-Pédro,CI-BS-01082,Palmci Iboke V1,San-Pédro,5.58
+CI-BS-00925,Iroutou,San-Pédro,CI-BS-00926,Iroutou,San-Pédro,2.73
+CI-BS-00428,Kipiri,Nawa,CI-BS-00429,Kipri,Nawa,4.52
+CI-BS-00947,Klana,San-Pédro,CI-BS-00948,Klana,San-Pédro,4.34
+CI-BS-00448,Koréahinou,Nawa,CI-BS-00439,Koléahinou Kiléli,Nawa,3.22
+CI-BS-00448,Koréahinou,Nawa,CI-BS-00449,Koréahinou,Nawa,5.25
+CI-BS-00964,Kpoté,San-Pédro,CI-BS-00827,Gaouri Blaou,San-Pédro,3.7
+CI-BS-00967,Krémoué,San-Pédro,CI-BS-00968,Krémouyé,San-Pédro,2.7
+CI-BS-00945,Kerayo,San-Pédro,CI-BS-00107,Kérayo,Gbôklé,2.65
+CI-BS-00488,Lazoua,Nawa,CI-BS-00487,Lazoa,Nawa,3.89
+CI-BS-00977,Magné,San-Pédro,CI-BS-00978,Magné,San-Pédro,4.15
+CI-BS-00979,Magnéry,San-Pédro,CI-BS-00980,Magnéry,San-Pédro,3.65
+CI-BS-01008,Nagnébao,San-Pédro,CI-BS-01009,Nagnébao,San-Pédro,3.89
+CI-BS-00541,Niapoyo,Nawa,CI-BS-00543,Niapuyo,Nawa,2.51
+CI-BS-01047,Niplou,San-Pédro,CI-BS-01048,Niplou,San-Pédro,3.37
+CI-BS-01020,Néka,San-Pédro,CI-BS-01021,Néka,San-Pédro,4.63
+CI-BS-01025,Nékaounié,San-Pédro,CI-BS-01026,Nékaounié,San-Pédro,5.15
+CI-BS-00563,Ourebabre,Nawa,CI-BS-00644,Yacolidabouo,Nawa,3.95
+CI-BS-01087,PATAKE,San-Pédro,CI-BS-01178,Tatou,San-Pédro,3.17
+CI-BS-00613,Tapeguhe,Nawa,CI-BS-00614,Tapéguhé,Nawa,5.66
+CI-BS-01191,Toulaké,San-Pédro,CI-BS-01192,Toulaké,San-Pédro,5.67
+CI-BS-00659,Ziéagui,Nawa,CI-BS-00660,Ziéagui,Nawa,2.52
+CI-BS-00673,Zroagui,Nawa,CI-BS-00674,Zroagui,Nawa,5.23
+CI-BS-00345,Étiennekro (liagui),Nawa,CI-BS-00491,Liagui,Nawa,3.95
+CI-BS-00708,Bédéoulé,San-Pédro,CI-BS-00709,Bédoulé,San-Pédro,4.57
+CI-BS-00461,Kouakouagui,Nawa,CI-BS-00462,Kouakouagui,Nawa,5.16
+CI-BS-01043,Niépa,San-Pédro,CI-BS-01044,Niépa,San-Pédro,4.49
+CI-BS-01176,Taté 1,San-Pédro,CI-BS-01177,Taté Un,San-Pédro,2.77

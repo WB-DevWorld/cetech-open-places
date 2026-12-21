@@ -1,0 +1,25 @@
+{
+  "region": "SN-TH",
+  "raw_records": {
+    "osm": 1062,
+    "geonames": 1393,
+    "dr5hn": 14
+  },
+  "places": 1869,
+  "by_kind": {
+    "town": 1367,
+    "village": 245,
+    "hamlet": 187,
+    "suburb": 50,
+    "neighbourhood": 20
+  },
+  "by_source_count": {
+    "2": 547,
+    "1": 1312,
+    "3": 10
+  },
+  "possible_duplicates": 28,
+  "fuzzy_merges": 114,
+  "no_district": 0,
+  "checklist": {}
+}

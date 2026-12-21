@@ -1,0 +1,24 @@
+{
+  "region": "BJ-KO",
+  "raw_records": {
+    "osm": 1171,
+    "geonames": 227,
+    "dr5hn": 2
+  },
+  "places": 1311,
+  "by_kind": {
+    "town": 224,
+    "village": 220,
+    "hamlet": 767,
+    "suburb": 100
+  },
+  "by_source_count": {
+    "2": 57,
+    "1": 1252,
+    "3": 2
+  },
+  "possible_duplicates": 37,
+  "fuzzy_merges": 25,
+  "no_district": 0,
+  "checklist": {}
+}

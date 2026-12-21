@@ -1,0 +1,27 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+TG-M-00302,Adidogomé,Golfe,TG-M-00301,Adido Gomé,Golfe,3.61
+TG-M-00662,Akodésséwa-Kpota,Lome Commune,TG-M-00702,Be-Kpota,Lome Commune,2.6
+TG-M-00794,Soviépé,Lome Commune,TG-M-00476,Soviépé,Golfe,4.03
+TG-M-00422,Klémé,Golfe,TG-M-00423,Klémé,Golfe,2.66
+TG-M-00526,Amédékové,Lacs,TG-M-00525,Amédé Kouévé,Lacs,4.13
+TG-M-00878,Boko,Vo,TG-M-00879,Boko,Vo,3.22
+TG-M-00897,Hahotoé,Vo,TG-M-00896,Hahatoé,Vo,2.55
+TG-M-00136,Hékpé,Ave,TG-M-00137,Hékpé,Ave,4.3
+TG-M-00938,Mome Hagou,Vo,TG-M-00939,Mome Hagou,Vo,2.76
+TG-M-00464,Sagbado,Golfe,TG-M-00465,Sagbado,Golfe,2.74
+TG-M-00210,Vodome,Ave,TG-M-00211,Vodomé,Ave,4.2
+TG-M-01109,Yoto kopé,Yoto,TG-M-01110,Yoto Kopé,Yoto,3.97
+TG-M-00982,Zooti,Vo,TG-M-00297,Zooti,Bas-Mono,3.68
+TG-M-00012,Afangbédji,Ave,TG-M-00310,Afangbédji,Golfe,3.45
+TG-M-01159,Agokpé,Zio,TG-M-01289,Djobédji Agokpo Tokpli,Zio,3.68
+TG-M-00354,Amousou,Golfe,TG-M-00355,Amousou,Golfe,3.9
+TG-M-01195,Atchanvé,Zio,TG-M-01198,Atchavé,Zio,5.61
+TG-M-00061,Atchavé,Ave,TG-M-00129,Gbafa Kopé,Ave,4.14
+TG-M-01213,Avalépo,Zio,TG-M-01214,Avalépo,Zio,2.68
+TG-M-00087,Bagbé,Ave,TG-M-00088,Bagbé,Ave,3.68
+TG-M-00097,Bodo,Ave,TG-M-00095,Bédo,Ave,3.71
+TG-M-00144,Kaédo,Ave,TG-M-00145,Kaédo,Ave,2.61
+TG-M-00443,Mésan,Golfe,TG-M-00444,Mésan,Golfe,5.93
+TG-M-01089,Rhonyo Kondji,Yoto,TG-M-01115,Zouvi,Yoto,5.86
+TG-M-01511,Tovégblé,Zio,TG-M-01512,Tovégblé,Zio,2.84
+TG-M-01563,Zogbé Kopé,Zio,TG-M-00228,Zogbé Kopé,Ave,5.75

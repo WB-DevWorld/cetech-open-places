@@ -1,0 +1,39 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-ON-00415,Aiyetoro,Ilaje,NG-ON-00575,Ugbo-Ayiku Junction,Ilaje,5.0
+NG-ON-00006,Ikare,Akoko North East,NG-ON-00007,Ikare-Akoko,Akoko North East,0.59
+NG-ON-00735,Ago Akuruaje,Irele,NG-ON-00764,Ago-Ruwase,Irele,3.53
+NG-ON-00843,Ago Bonema,Okitipupa,NG-ON-00844,Ago Bonema,Okitipupa,3.54
+NG-ON-00254,Ago-Gabriel,Idanre,NG-ON-00255,Ago-Gabriel,Idanre,4.58
+NG-ON-00770,Araromi Ayeka,Irele,NG-ON-00869,Ayeka,Okitipupa,4.01
+NG-ON-01079,Ereyi Market,Ondo West,NG-ON-01086,Ibagba,Ondo West,0.04
+NG-ON-00777,Gbeleju,Irele,NG-ON-00779,Gbeleju Oke,Irele,0.02
+NG-ON-00130,Ipensa,Akure South,NG-ON-00131,Ipinsa,Akure South,0.0
+NG-ON-00215,Koropengbene,Ese Odo,NG-ON-00216,Koropengbene,Ese Odo,3.55
+NG-ON-00527,Obe,Ilaje,NG-ON-00528,Obe-Adun,Ilaje,5.92
+NG-ON-00224,Ogidigba,Ese Odo,NG-ON-00225,Ogidigba,Ese Odo,4.22
+NG-ON-00821,Oke Odo,Odigbo,NG-ON-00794,Oke-Odo,Irele,2.54
+NG-ON-00800,Salawa,Irele,NG-ON-00801,Salawa,Irele,4.34
+NG-ON-00578,Upe,Ilaje,NG-ON-00245,Upe,Ese Odo,3.62
+NG-ON-00838,Agbere,Okitipupa,NG-ON-00851,Ago-Ilaje,Okitipupa,5.65
+NG-ON-00399,Ago-Ilaje,Ilaje,NG-ON-00401,Ago-Ilaje,Ilaje,4.24
+NG-ON-00744,Ago-Isobo,Irele,NG-ON-00745,Ago-Isobo,Irele,2.71
+NG-ON-00164,Ago-Isobo,Ese Odo,NG-ON-00165,Ago-Isobo,Ese Odo,4.44
+NG-ON-00164,Ago-Isobo,Ese Odo,NG-ON-00404,Ago-Isobo,Ilaje,4.89
+NG-ON-00164,Ago-Isobo,Ese Odo,NG-ON-00405,Ago-Isobo,Ilaje,5.49
+NG-ON-00164,Ago-Isobo,Ese Odo,NG-ON-00204,Igborowo,Ese Odo,5.6
+NG-ON-00165,Ago-Isobo,Ese Odo,NG-ON-00404,Ago-Isobo,Ilaje,5.24
+NG-ON-00165,Ago-Isobo,Ese Odo,NG-ON-00204,Igborowo,Ese Odo,4.11
+NG-ON-00404,Ago-Isobo,Ilaje,NG-ON-00405,Ago-Isobo,Ilaje,3.67
+NG-ON-00604,Aiyede,Ile Oluji/Okeigbo,NG-ON-00605,Aiyede,Ile Oluji/Okeigbo,5.17
+NG-ON-00111,Ajegunle,Akure South,NG-ON-00066,Ajegunle,Akure North,5.46
+NG-ON-00066,Ajegunle,Akure North,NG-ON-00067,Ajegunle,Akure North,3.97
+NG-ON-01058,Ajegunle,Ondo West,NG-ON-01061,Ajegunle,Ondo West,5.64
+NG-ON-01060,Ajegunle,Ondo West,NG-ON-01061,Ajegunle,Ondo West,4.51
+NG-ON-00617,Ajemofewa,Ile Oluji/Okeigbo,NG-ON-00618,Ajemofewa,Ile Oluji/Okeigbo,3.59
+NG-ON-00426,Araromi,Ilaje,NG-ON-00866,Araromi,Okitipupa,4.17
+NG-ON-01090,Igbokuta,Ondo West,NG-ON-01091,Igbokuta,Ondo West,3.86
+NG-ON-00477,Ilefifun,Ilaje,NG-ON-00478,Ilefifun,Ilaje,4.98
+NG-ON-00713,Orisumbare,Ile Oluji/Okeigbo,NG-ON-00714,Orisumbare,Ile Oluji/Okeigbo,5.88
+NG-ON-01268,Sajiyan,Ọ̀wọ̀,NG-ON-01269,Sajiyan,Ọ̀wọ̀,4.07
+NG-ON-01192,Sanusi,Ose,NG-ON-01270,Sanusi,Ọ̀wọ̀,2.57
+NG-ON-00725,Temidire,Ile Oluji/Okeigbo,NG-ON-00726,Temidire,Ile Oluji/Okeigbo,4.17

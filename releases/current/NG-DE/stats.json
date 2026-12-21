@@ -1,0 +1,25 @@
+{
+  "region": "NG-DE",
+  "raw_records": {
+    "osm": 753,
+    "geonames": 1589,
+    "dr5hn": 39
+  },
+  "places": 1676,
+  "by_kind": {
+    "town": 1539,
+    "suburb": 18,
+    "village": 114,
+    "hamlet": 4,
+    "neighbourhood": 1
+  },
+  "by_source_count": {
+    "2": 593,
+    "1": 1065,
+    "3": 18
+  },
+  "possible_duplicates": 66,
+  "fuzzy_merges": 26,
+  "no_district": 0,
+  "checklist": {}
+}

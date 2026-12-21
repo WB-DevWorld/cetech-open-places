@@ -1,0 +1,46 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-AK-00118,Afaha Ikot Ebak,Essien Udim,NG-AK-00146,Ikot Ebak,Essien Udim,2.29
+NG-AK-00994,Nto Edino,Obot Akara,NG-AK-00995,Nto Edino,Obot Akara,2.88
+NG-AK-00116,Adiasim,Essien Udim,NG-AK-00117,Adiasim,Essien Udim,3.16
+NG-AK-00819,Efiat,Mbo,NG-AK-00822,Etak Isip,Mbo,1.15
+NG-AK-00599,Egwanga,Ikot Abasi,NG-AK-00633,Opobo,Ikot Abasi,0.0
+NG-AK-00122,Ekpenyong Atai,Essien Udim,NG-AK-00123,Ekpenyong Atai,Essien Udim,3.47
+NG-AK-00127,Iba,Essien Udim,NG-AK-00206,Ukana Iba,Essien Udim,0.0
+NG-AK-00966,Ibong Uruk,Obot Akara,NG-AK-00967,Ibong Uruk,Obot Akara,3.13
+NG-AK-00825,Ibuot Ikot,Mbo,NG-AK-00826,Ibuot Ikot,Mbo,5.22
+NG-AK-00387,Ikot Inagha,Ibiono Ibom,NG-AK-00388,Ikot Inagha,Ibiono Ibom,2.74
+NG-AK-00165,Ikot Ntuen,Essien Udim,NG-AK-00166,Ikot Ntuen Ukana,Essien Udim,0.0
+NG-AK-00170,Ikot Okon,Essien Udim,NG-AK-00171,Ikot Okon,Essien Udim,4.57
+NG-AK-00178,Ikot Uko Eto,Essien Udim,NG-AK-00179,Ikot Uko Eto,Essien Udim,2.76
+NG-AK-00043,Midim,Abak,NG-AK-00044,Midim,Abak,2.97
+NG-AK-00044,Midim,Abak,NG-AK-00045,Midim Ikot Ifang,Abak,0.0
+NG-AK-00734,Mkpu,Ini,NG-AK-00741,Nkpu,Ini,0.03
+NG-AK-00579,Nquot,Ikono,NG-AK-00574,Nkwot Ikot Umo,Ikono,3.38
+NG-AK-00235,Nto Obo,Etim Ekpo,NG-AK-00236,Nto Obo,Etim Ekpo,3.15
+NG-AK-00235,Nto Obo,Etim Ekpo,NG-AK-00050,Nto Obo,Abak,5.29
+NG-AK-00236,Nto Obo,Etim Ekpo,NG-AK-00050,Nto Obo,Abak,4.4
+NG-AK-01149,Ntu,Oruk Anam,NG-AK-01161,Utu,Oruk Anam,0.0
+NG-AK-01150,Nung Ikot,Oruk Anam,NG-AK-01152,Nung Ikot,Oruk Anam,5.28
+NG-AK-01206,Oha Obu,Ukanafun,NG-AK-00242,Ohaobu,Etim Ekpo,2.56
+NG-AK-00245,Otomo,Etim Ekpo,NG-AK-00246,Otoro,Etim Ekpo,0.0
+NG-AK-01088,Oyuko,Oron,NG-AK-01265,Oyuko Ibighi,Urue Offong/Oruko,0.32
+NG-AK-00248,Uruk Ata,Etim Ekpo,NG-AK-00250,Uruk Ata,Etim Ekpo,4.83
+NG-AK-01214,Anakpa,Uruan,NG-AK-01215,Anakpa,Uruan,3.12
+NG-AK-01283,Ediene,Uyo,NG-AK-00006,Ediene,Abak,5.02
+NG-AK-00010,Ibiakpan,Abak,NG-AK-00011,Ibiakpan,Abak,2.82
+NG-AK-00971,Ikot Abia,Obot Akara,NG-AK-00134,Ikot Abia,Essien Udim,5.54
+NG-AK-00363,Ikot Antia,Ibiono Ibom,NG-AK-00364,Ikot Antia,Ibiono Ibom,4.05
+NG-AK-00155,Ikot Esien,Essien Udim,NG-AK-00019,Ikot Esien,Abak,5.58
+NG-AK-00867,Ikot Etefia,Mkpat Enin,NG-AK-00612,Ikot Etefia,Ikot Abasi,4.47
+NG-AK-00389,Ikot Inyang,Ibiono Ibom,NG-AK-00390,Ikot Inyang,Ibiono Ibom,4.7
+NG-AK-00403,Ikot Obo,Ibiono Ibom,NG-AK-00404,Ikot-Obo,Ibiono Ibom,3.09
+NG-AK-00403,Ikot Obo,Ibiono Ibom,NG-AK-00405,Ikot-Obom,Ibiono Ibom,3.26
+NG-AK-01235,Ita,Uruan,NG-AK-01236,Ita,Uruan,3.34
+NG-AK-00725,Mbente,Ini,NG-AK-00726,Mbente,Ini,2.68
+NG-AK-00557,Mbiabong,Ikono,NG-AK-00558,Mbiabong,Ikono,5.3
+NG-AK-00445,Mbiakpan,Ibiono Ibom,NG-AK-00446,Mbiakpan,Ibiono Ibom,4.59
+NG-AK-01239,Mbiaya,Uruan,NG-AK-01240,Mbiaya,Uruan,3.52
+NG-AK-00568,Ndiya-Nfia,Ikono,NG-AK-00569,Ndiya-Nfia,Ikono,4.97
+NG-AK-01198,Ndot,Ukanafun,NG-AK-01146,Ndot,Oruk Anam,4.04
+NG-AK-01151,Nung Ikot,Oruk Anam,NG-AK-01152,Nung Ikot,Oruk Anam,3.52
+NG-AK-00506,Udi,Ika,NG-AK-00507,Udi,Ika,2.94

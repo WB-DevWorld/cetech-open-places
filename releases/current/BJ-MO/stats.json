@@ -1,0 +1,25 @@
+{
+  "region": "BJ-MO",
+  "raw_records": {
+    "osm": 2462,
+    "geonames": 93,
+    "dr5hn": 2
+  },
+  "places": 2403,
+  "by_kind": {
+    "village": 235,
+    "hamlet": 1656,
+    "town": 102,
+    "neighbourhood": 341,
+    "suburb": 69
+  },
+  "by_source_count": {
+    "1": 2359,
+    "2": 43,
+    "3": 1
+  },
+  "possible_duplicates": 61,
+  "fuzzy_merges": 20,
+  "no_district": 0,
+  "checklist": {}
+}

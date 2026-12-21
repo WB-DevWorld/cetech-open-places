@@ -1,0 +1,85 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+BF-06-01344,Oupounou,Ziro,BF-06-01345,Oupounou,Ziro,2.98
+BF-06-00654,Soaw,Boulkiemdé,BF-06-00655,Soaw,Boulkiemdé,4.1
+BF-06-01015,Tita,Sanguié,BF-06-01016,Tita-Naponé,Sanguié,4.51
+BF-06-00050,Campemwnt d'éleveurs,Boulkiemdé,BF-06-00051,Campemwnt d'éleveurs,Boulkiemdé,4.26
+BF-06-00310,Q Godin,Boulkiemdé,BF-06-00311,Q Godin,Boulkiemdé,3.79
+BF-06-00348,Q Kankanghin,Boulkiemdé,BF-06-00349,Q Kankanghin,Boulkiemdé,2.72
+BF-06-00362,Q Komtenga,Boulkiemdé,BF-06-00363,Q-Komtenga,Boulkiemdé,3.31
+BF-06-00413,Q Natenga,Boulkiemdé,BF-06-00414,Q Natenga,Boulkiemdé,3.15
+BF-06-00444,Q Pousdouré,Boulkiemdé,BF-06-00445,Q Pousdouré,Boulkiemdé,2.58
+BF-06-00458,Q Sabtenga,Boulkiemdé,BF-06-00612,Sabtenga,Boulkiemdé,2.59
+BF-06-00461,Q Sanrouré,Boulkiemdé,BF-06-00486,Q Sinrouré,Boulkiemdé,2.68
+BF-06-00469,Q Sikomtenga,Boulkiemdé,BF-06-00470,Q Sikomtenga,Boulkiemdé,4.53
+BF-06-00492,Q Souka,Boulkiemdé,BF-06-00497,Q Souka,Boulkiemdé,2.57
+BF-06-00521,Q Tengsobyiri,Boulkiemdé,BF-06-00522,Q Tengsobyiri,Boulkiemdé,4.15
+BF-06-00535,Q Toebanka,Boulkiemdé,BF-06-00536,Q Toebanka,Boulkiemdé,3.96
+BF-06-00546,Q Wouessan,Boulkiemdé,BF-06-00547,Q Wouessan,Boulkiemdé,2.52
+BF-06-00554,Q Yaoghin,Boulkiemdé,BF-06-00555,Q Yaoghin,Boulkiemdé,2.79
+BF-06-00292,Q-Boussaka,Boulkiemdé,BF-06-00293,Q-Boussaka,Boulkiemdé,2.57
+BF-06-00422,Q-Nayiri,Boulkiemdé,BF-06-00423,Q-Nayiri,Boulkiemdé,4.25
+BF-06-00477,Q-Silmissin,Boulkiemdé,BF-06-00479,Q-Silmissin,Boulkiemdé,5.12
+BF-06-00960,Q-Sosso,Sanguié,BF-06-00961,Q-Sosso,Sanguié,4.72
+BF-06-00960,Q-Sosso,Sanguié,BF-06-00962,Q-Sosso,Sanguié,5.51
+BF-06-00491,Q-Sosso,Boulkiemdé,BF-06-00962,Q-Sosso,Sanguié,2.71
+BF-06-00491,Q-Sosso,Boulkiemdé,BF-06-00963,Q-Sosso,Sanguié,3.87
+BF-06-00961,Q-Sosso,Sanguié,BF-06-00962,Q-Sosso,Sanguié,5.62
+BF-06-00507,Q-Tanghin,Boulkiemdé,BF-06-00508,Q-Tanghin,Boulkiemdé,4.33
+BF-06-00507,Q-Tanghin,Boulkiemdé,BF-06-00509,Q-Tanghin,Boulkiemdé,3.54
+BF-06-00508,Q-Tanghin,Boulkiemdé,BF-06-00509,Q-Tanghin,Boulkiemdé,3.82
+BF-06-00532,Q-Tinkord-Baaka,Boulkiemdé,BF-06-00533,Q-Tinkord-Baaka,Boulkiemdé,4.43
+BF-06-00044,Bourkina,Boulkiemdé,BF-06-00045,Bourkina,Boulkiemdé,2.73
+BF-06-00004,Bagane,Boulkiemdé,BF-06-00005,Bagané,Boulkiemdé,4.06
+BF-06-00007,Balogho,Boulkiemdé,BF-06-00021,Belo,Boulkiemdé,2.82
+BF-06-00777,Bavila,Sanguié,BF-06-00778,Bavilè,Sanguié,2.94
+BF-06-00032,Bokin,Boulkiemdé,BF-06-00031,Boken,Boulkiemdé,3.57
+BF-06-00043,Boulsin,Boulkiemdé,BF-06-00042,Boulsen,Boulkiemdé,4.21
+BF-06-00791,Boutidie,Sanguié,BF-06-00789,Boulgyè,Sanguié,2.66
+BF-06-01261,Bwon,Ziro,BF-06-01262,Bwon,Ziro,3.75
+BF-06-00793,Byepou,Sanguié,BF-06-00993,Sapou,Sanguié,4.35
+BF-06-00055,Daboala,Boulkiemdé,BF-06-00063,Dobola,Boulkiemdé,3.92
+BF-06-01082,Dio,Sissili,BF-06-01083,Dio,Sissili,2.58
+BF-06-00810,Doudoulsi,Sanguié,BF-06-00811,Doudoulsi,Sanguié,2.77
+BF-06-00816,Evidié,Sanguié,BF-06-01012,Tiodié,Sanguié,4.85
+BF-06-00083,Gogozougou,Boulkiemdé,BF-06-00160,Koukousen,Boulkiemdé,5.21
+BF-06-00083,Gogozougou,Boulkiemdé,BF-06-00201,Nabmassa,Boulkiemdé,4.49
+BF-06-00091,Gourcy,Boulkiemdé,BF-06-00648,Silmissin,Boulkiemdé,5.25
+BF-06-01280,Guélou,Ziro,BF-06-01281,Guélou,Ziro,2.84
+BF-06-00835,Kanono,Sanguié,BF-06-00836,Kanono,Sanguié,4.11
+BF-06-01292,Kialiero,Ziro,BF-06-01293,Kialiéro,Ziro,3.79
+BF-06-00839,Kiekouyou,Sanguié,BF-06-00840,Kiékouyou,Sanguié,2.9
+BF-06-00842,Kiro,Sanguié,BF-06-00860,Kyoro,Sanguié,2.54
+BF-06-00137,Kolonkandé,Boulkiemdé,BF-06-00135,Kolokandé,Boulkiemdé,2.63
+BF-06-01303,Kotele,Ziro,BF-06-01304,Kotélé,Ziro,3.12
+BF-06-00160,Koukousen,Boulkiemdé,BF-06-00201,Nabmassa,Boulkiemdé,3.08
+BF-06-00161,Koulgoren,Boulkiemdé,BF-06-00162,Koulgoren,Boulkiemdé,4.84
+BF-06-01307,Kouli,Ziro,BF-06-01308,Kouli,Ziro,3.69
+BF-06-00168,Koupéla,Boulkiemdé,BF-06-00169,Koupéla,Boulkiemdé,3.2
+BF-06-01313,Latian,Ziro,BF-06-01314,Latian,Ziro,3.35
+BF-06-01320,Lou,Ziro,BF-06-01321,Lou,Ziro,3.4
+BF-06-00186,Mangoudougou,Boulkiemdé,BF-06-00201,Nabmassa,Boulkiemdé,5.73
+BF-06-00184,Manéga,Boulkiemdé,BF-06-00191,Ménéga,Boulkiemdé,2.79
+BF-06-01326,Naponabilipoka,Ziro,BF-06-01327,Naponabilipoka,Ziro,3.74
+BF-06-01331,Nesapo,Ziro,BF-06-01332,Nésapo,Ziro,2.76
+BF-06-00230,Nyandagen,Boulkiemdé,BF-06-00231,Nyandagen,Boulkiemdé,4.75
+BF-06-00233,Nyoko,Boulkiemdé,BF-06-00234,Nyoko,Boulkiemdé,4.46
+BF-06-00590,Rakalo,Boulkiemdé,BF-06-00591,Rakalo,Boulkiemdé,5.94
+BF-06-00596,Ramonkodogo,Boulkiemdé,BF-06-00597,Ramonkodogo,Boulkiemdé,4.24
+BF-06-00601,Rihalo,Boulkiemdé,BF-06-00602,Rihalo,Boulkiemdé,3.49
+BF-06-00996,Sebounado,Sanguié,BF-06-00997,Sébounado,Sanguié,3.87
+BF-06-00635,Segueden,Boulkiemdé,BF-06-00636,Séguéden,Boulkiemdé,3.49
+BF-06-00687,Temnaoré,Boulkiemdé,BF-06-00688,Temnore,Boulkiemdé,2.95
+BF-06-00717,Vili Itaore,Boulkiemdé,BF-06-00718,Vili Itaoré,Boulkiemdé,3.63
+BF-06-01426,Village,Ziro,BF-06-01427,Village,Ziro,3.08
+BF-06-01223,Vrou,Sissili,BF-06-01224,Vrou,Sissili,4.68
+BF-06-00743,Youlou,Boulkiemdé,BF-06-00744,Youlou,Boulkiemdé,3.72
+BF-06-01231,Zenin,Sissili,BF-06-01232,Zénin,Sissili,3.12
+BF-06-00755,Zerkoum,Boulkiemdé,BF-06-00756,Zerkoum,Boulkiemdé,3.22
+BF-06-00760,Zimidin,Boulkiemdé,BF-06-00759,Zimidem,Boulkiemdé,3.54
+BF-06-01431,village,Ziro,BF-06-01432,village,Ziro,3.24
+BF-06-01353,Poa,Ziro,BF-06-01354,Poa,Ziro,2.71
+BF-06-00587,Raboala,Boulkiemdé,BF-06-00588,Raboala,Boulkiemdé,2.79
+BF-06-00703,Toébaka,Boulkiemdé,BF-06-00706,Touébaka,Boulkiemdé,3.19
+BF-06-00709,Tye,Boulkiemdé,BF-06-00710,Tyé,Boulkiemdé,3.03
+BF-06-00742,Yilli,Boulkiemdé,BF-06-00740,Yéli,Boulkiemdé,3.17
+BF-06-00711,Vèlia,Boulkiemdé,BF-06-00712,Vélia,Boulkiemdé,4.13

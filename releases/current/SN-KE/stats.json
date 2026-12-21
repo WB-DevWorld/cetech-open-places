@@ -1,0 +1,23 @@
+{
+  "region": "SN-KE",
+  "raw_records": {
+    "osm": 222,
+    "geonames": 362,
+    "dr5hn": 4
+  },
+  "places": 479,
+  "by_kind": {
+    "village": 65,
+    "town": 379,
+    "hamlet": 35
+  },
+  "by_source_count": {
+    "1": 374,
+    "2": 104,
+    "3": 1
+  },
+  "possible_duplicates": 7,
+  "fuzzy_merges": 23,
+  "no_district": 0,
+  "checklist": {}
+}

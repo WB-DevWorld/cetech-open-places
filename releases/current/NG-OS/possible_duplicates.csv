@@ -1,0 +1,86 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-OS-01756,Ila Orangun,Ila,NG-OS-01755,Ila,Ila,5.18
+NG-OS-01740,Obaagun,Ifelodun,NG-OS-01739,Oba Agun,Ifelodun,4.21
+NG-OS-00824,Otan Ayegbaju,Boluwaduro,NG-OS-00823,Ota,Boluwaduro,1.44
+NG-OS-00001,Aba Oba,Aiyedade,NG-OS-00504,Odo-Oba,Aiyedire,3.07
+NG-OS-00084,Alagutan,Aiyedade,NG-OS-01992,Alaguntan,Isokan,2.96
+NG-OS-00441,Alaya,Aiyedire,NG-OS-00443,Alaya,Aiyedire,3.59
+NG-OS-02202,Eisun,Obokun,NG-OS-02214,Idoko,Obokun,0.09
+NG-OS-01157,Ilegun,Ejigbo,NG-OS-01158,Ilegun,Ejigbo,4.07
+NG-OS-01650,Moro,Ife South,NG-OS-01655,Ogbagba,Ife South,0.15
+NG-OS-01305,Abanla,Ife North,NG-OS-01497,Abanla,Ife South,3.09
+NG-OS-00874,Adiloju,Ede North,NG-OS-02477,Adiloju,Osogbo,3.55
+NG-OS-00875,Adodo,Ede North,NG-OS-00876,Adodo,Ede North,3.43
+NG-OS-00023,Agberi,Aiyedade,NG-OS-00024,Agberi,Aiyedade,5.03
+NG-OS-00919,Agodo,Ede South,NG-OS-00603,Agodo,Atakunmosa West,4.4
+NG-OS-02187,Ajebandele,Obokun,NG-OS-02188,Ajebandele,Obokun,4.05
+NG-OS-02440,Ajibodu,Orolu,NG-OS-02441,Ajibodu,Orolu,4.78
+NG-OS-01845,Akere,Irewole,NG-OS-00052,Akere,Aiyedade,3.92
+NG-OS-00057,Akindele,Aiyedade,NG-OS-00058,Akindele,Aiyedade,3.56
+NG-OS-00077,Alagbede,Aiyedade,NG-OS-00078,Alagbede,Aiyedade,4.54
+NG-OS-01205,Alagbede,Ife Central,NG-OS-00928,Alagbede,Ede South,5.7
+NG-OS-00079,Alagbede,Aiyedade,NG-OS-00080,Alagbede,Aiyedade,3.13
+NG-OS-00931,Alajue,Ede South,NG-OS-00619,Alajue,Atakunmosa West,4.64
+NG-OS-00931,Alajue,Ede South,NG-OS-00932,Alajue,Ede South,3.06
+NG-OS-00619,Alajue,Atakunmosa West,NG-OS-00932,Alajue,Ede South,3.45
+NG-OS-02387,Alapata,Olorunda,NG-OS-02388,Alapata,Olorunda,3.8
+NG-OS-00442,Alaya,Aiyedire,NG-OS-00443,Alaya,Aiyedire,5.32
+NG-OS-01857,Alusekere,Irewole,NG-OS-01858,Alusekere,Irewole,2.89
+NG-OS-00937,Aminiwon,Ede South,NG-OS-00626,Aminiwon,Atakunmosa West,5.33
+NG-OS-01208,Amosun,Ife Central,NG-OS-00938,Amosun,Ede South,4.66
+NG-OS-00939,Apena,Ede South,NG-OS-00940,Apena,Ede South,4.4
+NG-OS-01798,Araromi,Irepodun,NG-OS-01799,Araromi,Irepodun,5.28
+NG-OS-01072,Aro,Egbedore,NG-OS-01073,Aro,Egbedore,3.37
+NG-OS-00126,Aro,Aiyedade,NG-OS-00127,Aro,Aiyedade,3.93
+NG-OS-02103,Asipa,Iwo,NG-OS-02104,Asipa,Iwo,4.47
+NG-OS-00452,Bale,Aiyedire,NG-OS-00453,Bale,Aiyedire,3.85
+NG-OS-00150,Balogun,Aiyedade,NG-OS-00151,Balogun,Aiyedade,4.38
+NG-OS-00150,Balogun,Aiyedade,NG-OS-00152,Balogun,Aiyedade,5.71
+NG-OS-02392,Bara,Olorunda,NG-OS-01804,Bara,Irepodun,4.66
+NG-OS-00952,Bara,Ede South,NG-OS-00953,Bara,Ede South,5.67
+NG-OS-00657,Bara,Atakunmosa West,NG-OS-00953,Bara,Ede South,4.58
+NG-OS-00961,Egbeda,Ede South,NG-OS-00962,Egbeda,Ede South,4.14
+NG-OS-00180,Elekiri,Aiyedade,NG-OS-00181,Elekiri,Aiyedade,4.11
+NG-OS-00842,Elesin,Boripe,NG-OS-00843,Elesin,Boripe,2.63
+NG-OS-00466,Elewa,Aiyedire,NG-OS-00467,Elewa,Aiyedire,5.44
+NG-OS-00468,Foke,Aiyedire,NG-OS-00469,Foke,Aiyedire,3.62
+NG-OS-01398,Idiroko,Ife North,NG-OS-01399,Idiroko,Ife North,3.36
+NG-OS-01097,Imofo,Egbedore,NG-OS-01098,Imofo,Egbedore,5.11
+NG-OS-00717,Iseki,Atakunmosa West,NG-OS-00981,Iseki,Ede South,6.0
+NG-OS-00730,Iyere,Atakunmosa West,NG-OS-00731,Iyere,Atakunmosa West,4.76
+NG-OS-00482,Jagun,Aiyedire,NG-OS-00483,Jagun,Aiyedire,3.13
+NG-OS-00990,Kusi,Ede South,NG-OS-00991,Kusi,Ede South,4.65
+NG-OS-00738,Lala,Atakunmosa West,NG-OS-00739,Lala,Atakunmosa West,4.05
+NG-OS-00249,Logun,Aiyedade,NG-OS-00997,Logun,Ede South,3.74
+NG-OS-00264,Molaja,Aiyedade,NG-OS-00265,Molaja,Aiyedade,3.77
+NG-OS-02041,Mopa,Isokan,NG-OS-02042,Mopa,Isokan,2.83
+NG-OS-02045,Oba,Isokan,NG-OS-02046,Oba,Isokan,2.83
+NG-OS-01913,Odofin,Irewole,NG-OS-01915,Odofin,Irewole,5.18
+NG-OS-01915,Odofin,Irewole,NG-OS-01916,Odofin,Irewole,4.85
+NG-OS-01006,Odomu,Ede South,NG-OS-01008,Odomu,Ede South,4.03
+NG-OS-01007,Odomu,Ede South,NG-OS-01008,Odomu,Ede South,3.7
+NG-OS-02361,Ogede,Ola Oluwa,NG-OS-02362,Ogede,Ola Oluwa,5.78
+NG-OS-00897,Ojoro,Ede North,NG-OS-01012,Ojoro,Ede South,5.23
+NG-OS-00507,Oka,Aiyedire,NG-OS-00508,Oka,Aiyedire,3.99
+NG-OS-02397,Oke Ore,Olorunda,NG-OS-01820,Oke Ore,Irepodun,6.0
+NG-OS-01232,Oke-Opa,Ife Central,NG-OS-01233,Oke-Opa,Ife Central,4.32
+NG-OS-01451,Okiti,Ife North,NG-OS-01452,Okiti,Ife North,3.49
+NG-OS-00303,Oloba,Aiyedade,NG-OS-00509,Oloba,Aiyedire,5.0
+NG-OS-01921,Olode,Irewole,NG-OS-01922,Olode,Irewole,3.62
+NG-OS-00307,Olode,Aiyedade,NG-OS-00308,Olode,Aiyedade,2.83
+NG-OS-01922,Olode,Irewole,NG-OS-01923,Olode,Irewole,5.68
+NG-OS-01025,Olorunda,Ede South,NG-OS-01026,Olorunda,Ede South,4.18
+NG-OS-02154,Olosi,Iwo,NG-OS-02155,Olosi,Iwo,2.93
+NG-OS-00515,Olota,Aiyedire,NG-OS-00516,Olota,Aiyedire,3.49
+NG-OS-01934,Olota,Irewole,NG-OS-01935,Olota,Irewole,4.97
+NG-OS-01934,Olota,Irewole,NG-OS-00516,Olota,Aiyedire,5.79
+NG-OS-02156,Olota,Iwo,NG-OS-02157,Olota,Iwo,2.52
+NG-OS-00786,Oluawo,Atakunmosa West,NG-OS-02251,Oluawo,Obokun,5.78
+NG-OS-01029,Olukosi,Ede South,NG-OS-01030,Olukosi,Ede South,5.11
+NG-OS-02374,Omosan,Ola Oluwa,NG-OS-02375,Omosan,Ola Oluwa,4.28
+NG-OS-00360,Onilearo,Aiyedade,NG-OS-00361,Onilearo,Aiyedade,3.52
+NG-OS-00525,Onilu,Aiyedire,NG-OS-00526,Onilu,Aiyedire,4.43
+NG-OS-00867,Owode,Boripe,NG-OS-02478,Owode,Osogbo,4.62
+NG-OS-01481,Oyo,Ife North,NG-OS-01482,Oyo,Ife North,4.03
+NG-OS-00398,Sare,Aiyedade,NG-OS-00399,Sare,Aiyedade,4.7
+NG-OS-02476,Taiye,Orolu,NG-OS-01825,Taiye,Irepodun,5.1

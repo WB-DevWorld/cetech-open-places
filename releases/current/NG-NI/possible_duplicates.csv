@@ -1,0 +1,73 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-NI-01963,Inana,Mariga,NG-NI-02780,Inana,Rijau,3.11
+NG-NI-00382,Luma,Borgu,NG-NI-00384,Luma,Borgu,3.88
+NG-NI-00166,Agwarra,Agwara,NG-NI-00165,Agwara,Agwara,5.58
+NG-NI-01356,Bakogi Station,Katcha,NG-NI-01357,Bakoji,Katcha,0.0
+NG-NI-01927,Bari,Mariga,NG-NI-01928,Beri,Mariga,0.01
+NG-NI-00329,Bobe,Borgu,NG-NI-00454,Tungar Bube,Borgu,0.28
+NG-NI-01929,Bobi,Mariga,NG-NI-01930,Boki,Mariga,0.01
+NG-NI-00014,Bototi,Agaie,NG-NI-00047,Fowa,Agaie,0.0
+NG-NI-01367,Chadowagi,Katcha,NG-NI-01550,Tsadoyagi,Katcha,4.66
+NG-NI-00017,Chekpado,Agaie,NG-NI-00018,Chikwada,Agaie,0.0
+NG-NI-00630,Doko,Edati,NG-NI-00631,Doko,Edati,4.02
+NG-NI-01935,Durugu,Mariga,NG-NI-02003,Urudu,Mariga,0.02
+NG-NI-00031,Edotsu,Agaie,NG-NI-00127,Sanka,Agaie,1.33
+NG-NI-02027,Edun,Mashegu,NG-NI-01701,Edun,Lavun,4.2
+NG-NI-00345,Faku,Borgu,NG-NI-00346,Faku,Borgu,4.7
+NG-NI-01829,Faku,Magama,NG-NI-00346,Faku,Borgu,2.86
+NG-NI-00056,Gusoli,Agaie,NG-NI-00078,Kusoti,Agaie,2.73
+NG-NI-00061,Kadan,Agaie,NG-NI-00065,Kapagi,Agaie,0.0
+NG-NI-00362,Kagogi,Borgu,NG-NI-00363,Kagogi,Borgu,4.56
+NG-NI-03058,Kaswa,Shiroro,NG-NI-03063,Kawo,Shiroro,3.5
+NG-NI-00372,Kigbera,Borgu,NG-NI-00417,Swate,Borgu,0.0
+NG-NI-00073,Kuchikpa,Agaie,NG-NI-00074,Kuchikpa,Agaie,2.68
+NG-NI-00075,Kugi,Agaie,NG-NI-00074,Kuchikpa,Agaie,3.11
+NG-NI-00077,Kusoti,Agaie,NG-NI-00078,Kusoti,Agaie,2.73
+NG-NI-00086,Likali,Agaie,NG-NI-00087,Likali,Agaie,2.72
+NG-NI-00097,Maneara,Agaie,NG-NI-00098,Manfara,Agaie,0.04
+NG-NI-00109,Ndachi,Agaie,NG-NI-00104,Moma Ndachi,Agaie,5.97
+NG-NI-02489,Ndamaraki,Paikoro,NG-NI-02401,Dugba,Paikoro,3.33
+NG-NI-00393,New Dugga,Borgu,NG-NI-00398,Old Dugga,Borgu,3.01
+NG-NI-00395,New Shagunnu,Borgu,NG-NI-00415,Shagunnu,Borgu,0.0
+NG-NI-00396,New Tungan-Dangaje,Borgu,NG-NI-00435,Tungan-Dangaje,Borgu,2.61
+NG-NI-00397,New Yunmu,Borgu,NG-NI-00466,Yunu,Borgu,0.0
+NG-NI-00410,Sesoya,Borgu,NG-NI-00411,Sesoya,Borgu,4.56
+NG-NI-00412,Shafaci,Borgu,NG-NI-00414,Shafasiri,Borgu,0.0
+NG-NI-03142,Shakwata,Shiroro,NG-NI-03144,Shakwatu,Shiroro,2.86
+NG-NI-03143,Shakwatu,Shiroro,NG-NI-03144,Shakwatu,Shiroro,2.86
+NG-NI-00131,Shania,Agaie,NG-NI-00132,Shanla,Agaie,0.0
+NG-NI-00131,Shania,Agaie,NG-NI-00149,Twainia,Agaie,0.0
+NG-NI-03149,Shiroro,Shiroro,NG-NI-03150,Shiroro,Shiroro,4.36
+NG-NI-01549,Tsadovagi,Katcha,NG-NI-01550,Tsadoyagi,Katcha,4.66
+NG-NI-00563,Tudun Fulani,Bosso,NG-NI-00564,Tudun Fulani,Bosso,2.56
+NG-NI-00426,Tugan Teku,Borgu,NG-NI-00443,Tungan Kikwashi,Borgu,0.03
+NG-NI-02820,Uganda,Rijau,NG-NI-02810,Sindiri,Rijau,5.19
+NG-NI-00299,Ulakami,Agwara,NG-NI-00300,Ulakami,Agwara,2.51
+NG-NI-01915,Ushafa,Magama,NG-NI-01917,Ushafa,Magama,2.7
+NG-NI-02553,Yida,Paikoro,NG-NI-02554,Yida,Paikoro,2.95
+NG-NI-00159,Zaiki,Agaie,NG-NI-00162,Ziyiko,Agaie,0.0
+NG-NI-00879,Anfani,Gbako,NG-NI-00880,Anfani,Gbako,3.74
+NG-NI-00171,Auta,Agwara,NG-NI-00172,Auta,Agwara,3.77
+NG-NI-00902,Chekpanfu,Gbako,NG-NI-00903,Chekpanfu,Gbako,5.73
+NG-NI-00711,Emitswayan,Edati,NG-NI-00712,Emitswayan,Edati,4.21
+NG-NI-01403,Emiworogi,Katcha,NG-NI-01404,Emiworogi,Katcha,3.29
+NG-NI-00485,Epigi,Bosso,NG-NI-00487,Epigi,Bosso,3.5
+NG-NI-02912,Gidan Galadima,Shiroro,NG-NI-02913,Gidan Galadima,Shiroro,5.6
+NG-NI-02926,Gidan Kabro,Shiroro,NG-NI-02927,Gidan Kabro,Shiroro,4.61
+NG-NI-02121,Guzan,Mokwa,NG-NI-00749,Guzan,Edati,5.74
+NG-NI-03034,Gwassa,Shiroro,NG-NI-03035,Gwassa,Shiroro,4.75
+NG-NI-02292,Kabula,Munya,NG-NI-02293,Kabula,Munya,4.63
+NG-NI-02298,Kamache,Munya,NG-NI-02299,Kamache,Munya,4.15
+NG-NI-00216,Ketere-Kpan,Agwara,NG-NI-00217,Ketere-Kpan,Agwara,2.81
+NG-NI-00779,Kupafu,Edati,NG-NI-00312,Kupafu,Bida,3.78
+NG-NI-03114,Nabi,Shiroro,NG-NI-02327,Nabi,Munya,5.14
+NG-NI-00252,Ororo,Agwara,NG-NI-00253,Ororo,Agwara,3.79
+NG-NI-00255,Papiri Gajere,Agwara,NG-NI-00256,Papiri Gajere,Agwara,2.82
+NG-NI-01209,Sheshi,Gbako,NG-NI-01210,Sheshi,Gbako,2.7
+NG-NI-02527,Sheuda,Paikoro,NG-NI-02528,Sheuda,Paikoro,4.12
+NG-NI-03221,Tafa,Tafa,NG-NI-03222,Tafa,Tafa,2.89
+NG-NI-01551,Tsaduko,Katcha,NG-NI-01552,Tsaduko,Katcha,5.17
+NG-NI-00449,Tungan Numa,Borgu,NG-NI-00450,Tungan Numa,Borgu,5.27
+NG-NI-00152,Wuna,Agaie,NG-NI-00153,Wuna,Agaie,4.06
+NG-NI-02351,Zazaga,Munya,NG-NI-02352,Zazaga,Munya,4.89
+NG-NI-00469,Zogonji,Borgu,NG-NI-00470,Zogonji,Borgu,4.75

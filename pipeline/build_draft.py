@@ -82,7 +82,7 @@ def geom(g):
 
 def load_region_shapes(data):
     """Land polygons of every region, keyed by ISO 3166-2 code."""
-    rows = pq.read_table(os.path.join(data, "ov_gh_division_area.parquet")).to_pylist()
+    rows = pq.read_table(os.path.join(data, f"ov_{CC.lower()}_division_area.parquet")).to_pylist()
     return {r["region"]: geom(r["geometry"]) for r in rows if r["subtype"] == "region" and r["class"] == "land"}
 
 
@@ -97,8 +97,8 @@ def region_of(lon, lat, shapes, max_km=1.0):
 
 
 def load_districts(data, region):
-    rows = pq.read_table(os.path.join(data, "ov_gh_division_area.parquet")).to_pylist()
-    divs = {r["id"]: r for r in pq.read_table(os.path.join(data, "ov_gh_division.parquet")).to_pylist()}
+    rows = pq.read_table(os.path.join(data, f"ov_{CC.lower()}_division_area.parquet")).to_pylist()
+    divs = {r["id"]: r for r in pq.read_table(os.path.join(data, f"ov_{CC.lower()}_division.parquet")).to_pylist()}
     out = []
     for r in rows:
         if r["subtype"] == "county" and r["region"] == region and r["class"] == "land":
@@ -114,14 +114,14 @@ def load_districts(data, region):
 
 def load_overture(data, region):
     out = []
-    for r in pq.read_table(os.path.join(data, "ov_gh_division.parquet")).to_pylist():
+    for r in pq.read_table(os.path.join(data, f"ov_{CC.lower()}_division.parquet")).to_pylist():
         if r["region"] != region or r["subtype"] not in ("locality", "macrohood", "neighborhood", "microhood"):
             continue
         g = wkb.loads(r["geometry"]) if isinstance(r["geometry"], (bytes, bytearray)) else r["geometry"]
         p = g.representative_point()
         srcs = r["sources"] or []
         provider = "esri" if any(s["dataset"].startswith("Esri") for s in srcs) and not any(s["dataset"] == "OpenStreetMap" for s in srcs) else "osm"
-        osm_ids = [s["record_id"] for s in srcs if s["dataset"] == "OpenStreetMap"]
+        osm_ids = sorted({s["record_id"] for s in srcs if s["dataset"] == "OpenStreetMap"})
         names = r["names"] or {}
         alts = set()
         for lang, v in (names.get("common") or []):
@@ -140,7 +140,7 @@ def load_overture(data, region):
 
 def load_geonames(data, region, shapes):
     out = []
-    with open(os.path.join(data, "geonames", "GH.txt"), encoding="utf-8") as f:
+    with open(os.path.join(data, "geonames", f"{CC}.txt"), encoding="utf-8") as f:
         for line in f:
             c = line.rstrip("\n").split("\t")
             if c[6] != "P":
@@ -158,8 +158,8 @@ def load_geonames(data, region, shapes):
 
 def load_dr5hn(data, region):
     out = []
-    for c in json.load(open(os.path.join(data, "dr5hn", "gh_cities.json"), encoding="utf-8")):
-        if "GH-" + (c["state_code"] or "") != region:
+    for c in json.load(open(os.path.join(data, "dr5hn", f"{CC.lower()}_cities.json"), encoding="utf-8")):
+        if f"{CC}-" + (c["state_code"] or "") != region:
             continue
         out.append({"src": "dr5hn", "src_id": str(c["id"]), "name": c["name"], "alts": {c.get("native") or c["name"]},
                     "kind": "town", "lat": float(c["latitude"]), "lon": float(c["longitude"]), "wikidata": c.get("wikiDataId")})
@@ -224,7 +224,7 @@ def finish(c, districts, tree):
     # display name: the best-ranked source's spelling (OpenStreetMap first: local mappers).
     # Source counts are not used, because dr5hn copies many GeoNames spellings.
     name = sorted(names, key=lambda n: (min(SRC_RANK[x["src"]] for x in m if x["name"] == n), -names[n], n))[0]
-    aliases = sorted({n for x in m for n in all_names(x)} - {name}, key=str.lower)
+    aliases = sorted({n for x in m for n in all_names(x)} - {name}, key=lambda x: (x.lower(), x))
     aliases = [a for a in aliases if norm(a) != norm(name)]
     coord = sorted(m, key=lambda x: SRC_RANK[x["src"]])[0]
     kind = sorted((x["kind"] for x in m), key=lambda k: KIND_RANK.get(k, 9))[0]
@@ -235,7 +235,9 @@ def finish(c, districts, tree):
         if districts[idx]["geom"].contains(pt):
             district = districts[idx]["name"]
             break
-    if not district:
+    if not district and not districts:
+        district_how = "no district boundaries in open data for this region"
+    elif not district:
         idx = tree.nearest(pt)
         d_km = districts[idx]["geom"].distance(pt) * 111
         if d_km <= 3:
@@ -243,7 +245,7 @@ def finish(c, districts, tree):
         else:
             district_how = "outside all district boundaries"
     ids = {s: ";".join(sorted(x["src_id"] for x in m if x["src"] == s)) for s in SRC_RANK}
-    osm = ";".join(sorted({x.get("osm_id") for x in m if x.get("osm_id")}))
+    osm = ";".join(sorted({i for x in m for i in (x.get("osm_id") or "").split(";") if i}))
     wd = ";".join(sorted({x.get("wikidata") for x in m if x.get("wikidata")}))
     pop = max((x.get("population") or 0 for x in m), default=0) or ""
     return {"name": name, "aliases": " | ".join(aliases), "kind": kind, "district": district, "district_check": "" if district_how == "inside" else district_how,
@@ -255,7 +257,7 @@ def finish(c, districts, tree):
             "merge_notes": " / ".join(c["notes"]), "_keys": c["keys"]}
 
 
-PLACE_ID = re.compile(r"\bGH-[A-Z]{2}-\d{5}\b")
+PLACE_ID = re.compile(r"\b[A-Z]{2}-[A-Z0-9]{1,3}-\d{5}\b")
 
 
 def find_district(text, districts):
@@ -269,7 +271,7 @@ def add_aliases(p, names):
     have = {norm(p["name"])} | {norm(x) for x in p["aliases"].split(" | ") if x}
     extra = [n.strip() for n in names if n and n.strip() and norm(n) not in have]
     if extra:
-        p["aliases"] = " | ".join(sorted({*filter(None, p["aliases"].split(" | ")), *extra}, key=str.lower))
+        p["aliases"] = " | ".join(sorted({*filter(None, p["aliases"].split(" | ")), *extra}, key=lambda x: (x.lower(), x)))
 
 
 MERGE_WORDS = ("merge with", "merge into", "same as", "part of", "inside", "within", "into", "with")
@@ -302,6 +304,7 @@ def read_rows(folder_root, name):
 
 
 RESEARCH_STATUS = {"Supported": "supported"}
+CC = "GH"   # country being built; set from --country
 
 
 def apply_staff(places, region, root, districts, reg, issued):
@@ -409,7 +412,7 @@ def apply_staff(places, region, root, districts, reg, issued):
                       "evidence": d.get("evidence") or "", "staff_decision": "added", "staff_notes": d.get("staff_notes") or ""})
             add_aliases(p, (d.get("aliases") or "").split("|"))
             places.append(p)
-            log.append((pid, name, f"added by staff ({p['status']})"))
+            log.append((pid, name, f"added ({p['status']}, by {p['confirmed_by']})"))
     return log
 
 
@@ -435,6 +438,7 @@ def district_match(n, districts):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", required=True)
+    ap.add_argument("--country", default="GH", help="ISO 3166-1 alpha-2 code, e.g. GH, NG, CI")
     ap.add_argument("--region", default="GH-AA", help="ISO 3166-2 code, or 'all' for every region")
     ap.add_argument("--checklist")
     ap.add_argument("--registry", nargs="*", default=[],
@@ -442,6 +446,8 @@ def main():
     ap.add_argument("--decisions", help="folder with <region>/decisions.csv and <region>/additions.csv from staff review")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
+    global CC
+    CC = a.country.upper()
 
     shapes = load_region_shapes(a.data)
     regions = sorted(shapes) if a.region == "all" else [a.region]
@@ -455,7 +461,7 @@ def main():
     for region in regions:
         build_region(a, region, shapes, os.path.join(a.out, region) if a.region == "all" else a.out, reg, issued)
     os.makedirs(a.out, exist_ok=True)
-    with open(os.path.join(a.out, "id_registry.csv"), "w", newline="", encoding="utf-8") as f:
+    with open(os.path.join(a.out, f"id_registry_{CC}.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f); w.writerow(["source", "source_id", "place_id"])
         for (src, sid), pid in sorted(reg.items(), key=lambda kv: (kv[1], kv[0])):
             w.writerow([src, sid, pid])

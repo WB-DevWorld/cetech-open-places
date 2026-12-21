@@ -1,0 +1,97 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-KT-00107,Ajiwa,Batagarawa,NG-KT-00108,Ajiwa,Batagarawa,4.93
+NG-KT-00909,Bareruwa,Ingawa,NG-KT-00910,Bareruwa,Ingawa,5.1
+NG-KT-01339,Borindawa,Malumfashi,NG-KT-01338,Borin Dawa,Malumfashi,5.2
+NG-KT-01300,Bumbum,Mai'Adua,NG-KT-01299,Bumbam,Mai'Adua,0.49
+NG-KT-00675,Dabawa,Dutsin Ma,NG-KT-00676,Dabawa,Dutsin Ma,4.01
+NG-KT-00310,Dallaje,Bindawa,NG-KT-00311,Dallaje,Bindawa,2.57
+NG-KT-01630,Damari,Sabuwa,NG-KT-01631,Damari,Sabuwa,2.73
+NG-KT-00401,Dan Ali,Dan Musa,NG-KT-00402,Dan Ali,Dan Musa,4.04
+NG-KT-00642,Dan Aunai,Dutsi,NG-KT-00643,Dan Aunai,Dutsi,3.35
+NG-KT-00407,Dan Musa A,Dan Musa,NG-KT-00405,Dan Musa,Dan Musa,3.75
+NG-KT-00121,Dandagoro,Batagarawa,NG-KT-00120,Dan Dagoro,Batagarawa,4.49
+NG-KT-01548,Dangani,Musawa,NG-KT-01546,Dan Gani,Musawa,3.89
+NG-KT-00190,Dankum,Baure,NG-KT-00191,Dankum,Baure,3.05
+NG-KT-00405,Dan Musa,Dan Musa,NG-KT-00406,Dan Musa,Dan Musa,5.69
+NG-KT-00467,Dansoda,Dandume,NG-KT-00501,Ungwan Dan Soda,Dandume,5.94
+NG-KT-00915,Daunaka,Ingawa,NG-KT-00916,Daunaka,Ingawa,2.57
+NG-KT-00681,Dutsin Ma,Dutsin Ma,NG-KT-00682,Dutsin Wai,Dutsin Ma,0.46
+NG-KT-00749,Faskari,Faskari,NG-KT-00750,Faskari,Faskari,3.35
+NG-KT-00859,Funtua,Funtua,NG-KT-00860,Funtua,Funtua,5.7
+NG-KT-01634,Gamji,Sabuwa,NG-KT-01635,Gamji,Sabuwa,4.69
+NG-KT-00371,Ganuwa,Charanchi,NG-KT-00372,Ganuwa,Charanchi,3.56
+NG-KT-00321,Giremawa,Bindawa,NG-KT-00322,Giremawa,Bindawa,2.61
+NG-KT-00866,Goya,Funtua,NG-KT-00867,Goya,Funtua,2.82
+NG-KT-00038,Jargaba,Bakori,NG-KT-00039,Jargaba,Bakori,3.1
+NG-KT-00327,Jibawa,Bindawa,NG-KT-00328,Jibawa,Bindawa,3.1
+NG-KT-01555,Jikamshi,Musawa,NG-KT-01511,Jikamshi,Matazu,4.53
+NG-KT-00041,Kabomo,Bakori,NG-KT-00042,Kabomo,Bakori,2.76
+NG-KT-01234,Kafin Soli,Kankia,NG-KT-01235,Kafin-Soli,Kankia,2.66
+NG-KT-01016,Kafur,Kafur,NG-KT-01017,Kafur,Kafur,3.41
+NG-KT-00329,Kamri,Bindawa,NG-KT-00330,Kamri,Bindawa,2.66
+NG-KT-01361,Karfi,Malumfashi,NG-KT-01362,Karfi,Malumfashi,5.91
+NG-KT-01156,Ketare,Kankara,NG-KT-01157,Ketare,Kankara,5.11
+NG-KT-00928,Kurfeji,Ingawa,NG-KT-00929,Kurfeji,Ingawa,3.9
+NG-KT-01022,Kuringafa,Kafur,NG-KT-01023,Kuringafa,Kafur,4.52
+NG-KT-01442,Kwatta,Mani,NG-KT-01443,Kwatta,Mani,4.5
+NG-KT-01164,Mabai,Kankara,NG-KT-01165,Mabai,Kankara,4.6
+NG-KT-01447,Magami,Mani,NG-KT-01448,Magami,Mani,4.14
+NG-KT-00786,Mairua,Faskari,NG-KT-00762,Kamanji,Faskari,3.61
+NG-KT-00932,Manomawa,Ingawa,NG-KT-00933,Manomawa,Ingawa,2.58
+NG-KT-01492,Mashi,Mashi,NG-KT-01493,Mashi,Mashi,3.01
+NG-KT-00874,Maska,Funtua,NG-KT-00875,Maska,Funtua,4.29
+NG-KT-01516,Matazu,Matazu,NG-KT-01517,Matazu,Matazu,3.01
+NG-KT-01456,Muduru,Mani,NG-KT-01446,Maduru,Mani,2.72
+NG-KT-01456,Muduru,Mani,NG-KT-01457,Muduru,Mani,2.78
+NG-KT-01563,Musawa,Musawa,NG-KT-01564,Musawa,Musawa,3.56
+NG-KT-01563,Musawa,Musawa,NG-KT-01565,Musawa,Musawa,2.81
+NG-KT-00384,Radda,Charanchi,NG-KT-00385,Radda,Charanchi,4.11
+NG-KT-01390,Ruwan Sanyi,Malumfashi,NG-KT-01391,Ruwan Sanyi,Malumfashi,3.52
+NG-KT-01774,Sandamu,Sandamu,NG-KT-01775,Sandamu,Sandamu,3.37
+NG-KT-01525,Sayaya,Matazu,NG-KT-01526,Sayaya,Matazu,4.5
+NG-KT-00710,Shema,Dutsin Ma,NG-KT-00711,Shema,Dutsin Ma,4.58
+NG-KT-00807,Tafoki,Faskari,NG-KT-00808,Tafoki,Faskari,5.34
+NG-KT-00346,Tama,Bindawa,NG-KT-00347,Tama,Bindawa,4.91
+NG-KT-00572,Tandama,Danja,NG-KT-00573,Tandama,Danja,4.65
+NG-KT-01623,Tsagero,Rimi,NG-KT-01466,Tsagero,Mani,4.47
+NG-KT-00391,Tsakatsa,Charanchi,NG-KT-00392,Tsakatsa,Charanchi,3.18
+NG-KT-00080,Tsiga,Bakori,NG-KT-00081,Tsiga,Bakori,3.15
+NG-KT-01417,Yaba,Malumfashi,NG-KT-01418,Yaba,Malumfashi,5.93
+NG-KT-00353,Yangora,Bindawa,NG-KT-00354,Yangora,Bindawa,4.27
+NG-KT-00295,Yanmaulu,Baure,NG-KT-00290,Yan Maulu,Baure,3.71
+NG-KT-01208,Yargoje,Kankara,NG-KT-01209,Yargoje,Kankara,3.02
+NG-KT-01210,Yartsamiya,Kankara,NG-KT-01211,Yartsamiya,Kankara,4.59
+NG-KT-01213,Zango,Kankara,NG-KT-01214,Zango,Kankara,3.01
+NG-KT-01626,Angwan-Dangado,Sabuwa,NG-KT-01664,Tungan Audu,Sabuwa,0.0
+NG-KT-00173,Bindi,Baure,NG-KT-00188,Danduku,Baure,0.0
+NG-KT-00186,Dancale Kufani,Baure,NG-KT-00282,Unguwar Danchalei,Baure,0.0
+NG-KT-01789,Diché,Zango,NG-KT-01790,Dishe,Zango,0.0
+NG-KT-01789,Diché,Zango,NG-KT-01791,Dishi,Zango,0.0
+NG-KT-00196,Dole,Baure,NG-KT-00247,Maimakwami,Baure,4.71
+NG-KT-00200,Faski,Baure,NG-KT-00248,Maimazari,Baure,1.59
+NG-KT-01093,Gidan Maikasuwa,Kaita,NG-KT-01100,Maikasuwa,Kaita,0.0
+NG-KT-01801,Gomba,Zango,NG-KT-01802,Gwamba,Zango,0.0
+NG-KT-00207,Gourjia,Baure,NG-KT-00256,Taramnawa,Baure,0.0
+NG-KT-01311,Jerdedi,Mai'Adua,NG-KT-01312,Jerdeia,Mai'Adua,0.0
+NG-KT-00220,Kagara,Baure,NG-KT-00221,Kaggera,Baure,0.0
+NG-KT-01806,Kaikiawa,Zango,NG-KT-01817,Kyaukyawa,Zango,0.0
+NG-KT-01810,Kauri,Zango,NG-KT-01813,Kaweri,Zango,0.0
+NG-KT-00226,Kawari,Baure,NG-KT-00261,Tsamia,Baure,0.0
+NG-KT-01814,Koma,Zango,NG-KT-01815,Komo,Zango,0.0
+NG-KT-01814,Koma,Zango,NG-KT-01828,Roma,Zango,0.0
+NG-KT-01446,Maduru,Mani,NG-KT-01457,Muduru,Mani,0.14
+NG-KT-01320,Maiaduwa,Mai'Adua,NG-KT-01316,Mai'adua,Mai'Adua,4.19
+NG-KT-00246,Maikiliya,Baure,NG-KT-00252,May Kilia,Baure,0.0
+NG-KT-01323,Makerawa,Mai'Adua,NG-KT-01324,Makerowa,Mai'Adua,0.0
+NG-KT-00257,Tinkim,Baure,NG-KT-00258,Tinkim,Baure,5.1
+NG-KT-00272,Ungua Kaura,Baure,NG-KT-00286,Ungwar Kaura,Baure,0.0
+NG-KT-00283,Unguwar Delu,Baure,NG-KT-00203,Gamaji,Baure,3.24
+NG-KT-00942,Yakassa,Ingawa,NG-KT-00943,Yakassa,Ingawa,4.01
+NG-KT-01075,Yan Daura,Kafur,NG-KT-01076,Yan Durai,Kafur,0.51
+NG-KT-00747,Fankama,Faskari,NG-KT-00748,Fankama,Faskari,5.43
+NG-KT-01434,Gajema,Mani,NG-KT-01435,Gajema,Mani,3.17
+NG-KT-01017,Kafur,Kafur,NG-KT-01018,Kafur,Kafur,3.27
+NG-KT-00480,Kwatangiri,Dandume,NG-KT-00870,Kwatangiri,Funtua,3.34
+NG-KT-01564,Musawa,Musawa,NG-KT-01565,Musawa,Musawa,2.75
+NG-KT-01731,Ummadau,Safana,NG-KT-01732,Ummadau,Safana,3.38
+NG-KT-00516,Ungwan Liman,Dandume,NG-KT-00517,Ungwan Liman,Dandume,4.32

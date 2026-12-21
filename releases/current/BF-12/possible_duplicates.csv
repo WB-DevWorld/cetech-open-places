@@ -1,0 +1,309 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+BF-12-00531,Campement d'éleveurs,Soum,BF-12-00532,Campement d'éleveurs,Soum,3.07
+BF-12-00531,Campement d'éleveurs,Soum,BF-12-00061,Campement d'éleveurs,Oudalan,4.92
+BF-12-00532,Campement d'éleveurs,Soum,BF-12-00533,Campement d'éleveurs,Soum,4.96
+BF-12-00532,Campement d'éleveurs,Soum,BF-12-00061,Campement d'éleveurs,Oudalan,5.33
+BF-12-00533,Campement d'éleveurs,Soum,BF-12-00061,Campement d'éleveurs,Oudalan,4.16
+BF-12-00058,Campement d'éleveurs,Oudalan,BF-12-00059,Campement d'éleveurs,Oudalan,4.96
+BF-12-00058,Campement d'éleveurs,Oudalan,BF-12-00060,Campement d'éleveurs,Oudalan,3.7
+BF-12-00058,Campement d'éleveurs,Oudalan,BF-12-00092,Campement d'éleveurs,Oudalan,4.7
+BF-12-00059,Campement d'éleveurs,Oudalan,BF-12-00060,Campement d'éleveurs,Oudalan,5.01
+BF-12-00062,Campement d'éleveurs,Oudalan,BF-12-00063,Campement d'éleveurs,Oudalan,4.36
+BF-12-00062,Campement d'éleveurs,Oudalan,BF-12-00064,Campement d'éleveurs,Oudalan,5.5
+BF-12-00534,Campement d'éleveurs,Soum,BF-12-00064,Campement d'éleveurs,Oudalan,5.55
+BF-12-00063,Campement d'éleveurs,Oudalan,BF-12-00064,Campement d'éleveurs,Oudalan,3.91
+BF-12-00063,Campement d'éleveurs,Oudalan,BF-12-00092,Campement d'éleveurs,Oudalan,5.56
+BF-12-00063,Campement d'éleveurs,Oudalan,BF-12-00093,Campement d'éleveurs,Oudalan,5.16
+BF-12-00064,Campement d'éleveurs,Oudalan,BF-12-00093,Campement d'éleveurs,Oudalan,5.28
+BF-12-00064,Campement d'éleveurs,Oudalan,BF-12-00094,Campement d'éleveurs,Oudalan,5.69
+BF-12-00065,Campement d'éleveurs,Oudalan,BF-12-00090,Campement d'éleveurs,Oudalan,4.06
+BF-12-00065,Campement d'éleveurs,Oudalan,BF-12-00091,Campement d'éleveurs,Oudalan,5.42
+BF-12-00065,Campement d'éleveurs,Oudalan,BF-12-00099,Campement d'éleveurs,Oudalan,5.62
+BF-12-00066,Campement d'éleveurs,Oudalan,BF-12-00067,Campement d'éleveurs,Oudalan,5.95
+BF-12-00066,Campement d'éleveurs,Oudalan,BF-12-00068,Campement d'éleveurs,Oudalan,3.03
+BF-12-00066,Campement d'éleveurs,Oudalan,BF-12-00069,Campement d'éleveurs,Oudalan,3.41
+BF-12-00067,Campement d'éleveurs,Oudalan,BF-12-00068,Campement d'éleveurs,Oudalan,3.17
+BF-12-00067,Campement d'éleveurs,Oudalan,BF-12-00069,Campement d'éleveurs,Oudalan,5.68
+BF-12-00067,Campement d'éleveurs,Oudalan,BF-12-00079,Campement d'éleveurs,Oudalan,2.98
+BF-12-00068,Campement d'éleveurs,Oudalan,BF-12-00069,Campement d'éleveurs,Oudalan,2.84
+BF-12-00069,Campement d'éleveurs,Oudalan,BF-12-00070,Campement d'éleveurs,Oudalan,5.49
+BF-12-00069,Campement d'éleveurs,Oudalan,BF-12-00160,Campement d'éleveurs,Oudalan,3.75
+BF-12-00070,Campement d'éleveurs,Oudalan,BF-12-00071,Campement d'éleveurs,Oudalan,4.25
+BF-12-00070,Campement d'éleveurs,Oudalan,BF-12-00158,Campement d'éleveurs,Oudalan,4.21
+BF-12-00070,Campement d'éleveurs,Oudalan,BF-12-00159,Campement d'éleveurs,Oudalan,3.1
+BF-12-00070,Campement d'éleveurs,Oudalan,BF-12-00160,Campement d'éleveurs,Oudalan,3.59
+BF-12-00070,Campement d'éleveurs,Oudalan,BF-12-00161,Campement d'éleveurs,Oudalan,5.9
+BF-12-00070,Campement d'éleveurs,Oudalan,BF-12-00162,Campement d'éleveurs,Oudalan,5.86
+BF-12-00071,Campement d'éleveurs,Oudalan,BF-12-00075,Campement d'éleveurs,Oudalan,5.09
+BF-12-00071,Campement d'éleveurs,Oudalan,BF-12-00076,Campement d'éleveurs,Oudalan,4.23
+BF-12-00071,Campement d'éleveurs,Oudalan,BF-12-00158,Campement d'éleveurs,Oudalan,5.31
+BF-12-00072,Campement d'éleveurs,Oudalan,BF-12-00073,Campement d'éleveurs,Oudalan,2.65
+BF-12-00072,Campement d'éleveurs,Oudalan,BF-12-00074,Campement d'éleveurs,Oudalan,4.57
+BF-12-00072,Campement d'éleveurs,Oudalan,BF-12-00124,Campement d'éleveurs,Oudalan,3.73
+BF-12-00073,Campement d'éleveurs,Oudalan,BF-12-00074,Campement d'éleveurs,Oudalan,2.89
+BF-12-00073,Campement d'éleveurs,Oudalan,BF-12-00075,Campement d'éleveurs,Oudalan,5.3
+BF-12-00074,Campement d'éleveurs,Oudalan,BF-12-00075,Campement d'éleveurs,Oudalan,2.62
+BF-12-00074,Campement d'éleveurs,Oudalan,BF-12-00076,Campement d'éleveurs,Oudalan,5.34
+BF-12-00074,Campement d'éleveurs,Oudalan,BF-12-00077,Campement d'éleveurs,Oudalan,4.36
+BF-12-00075,Campement d'éleveurs,Oudalan,BF-12-00076,Campement d'éleveurs,Oudalan,2.95
+BF-12-00075,Campement d'éleveurs,Oudalan,BF-12-00077,Campement d'éleveurs,Oudalan,4.51
+BF-12-00076,Campement d'éleveurs,Oudalan,BF-12-00077,Campement d'éleveurs,Oudalan,4.81
+BF-12-00077,Campement d'éleveurs,Oudalan,BF-12-00078,Campement d'éleveurs,Oudalan,4.25
+BF-12-00077,Campement d'éleveurs,Oudalan,BF-12-00081,Campement d'éleveurs,Oudalan,2.72
+BF-12-00078,Campement d'éleveurs,Oudalan,BF-12-00081,Campement d'éleveurs,Oudalan,4.6
+BF-12-00078,Campement d'éleveurs,Oudalan,BF-12-00082,Campement d'éleveurs,Oudalan,3.39
+BF-12-00078,Campement d'éleveurs,Oudalan,BF-12-00117,Campement d'éleveurs,Oudalan,5.42
+BF-12-00078,Campement d'éleveurs,Oudalan,BF-12-00119,Campement d'éleveurs,Oudalan,5.11
+BF-12-00535,Campement d'éleveurs,Soum,BF-12-00080,Campement d'éleveurs,Oudalan,4.25
+BF-12-00535,Campement d'éleveurs,Soum,BF-12-00083,Campement d'éleveurs,Oudalan,5.82
+BF-12-00535,Campement d'éleveurs,Soum,BF-12-00087,Campement d'éleveurs,Oudalan,5.19
+BF-12-00080,Campement d'éleveurs,Oudalan,BF-12-00081,Campement d'éleveurs,Oudalan,3.95
+BF-12-00080,Campement d'éleveurs,Oudalan,BF-12-00083,Campement d'éleveurs,Oudalan,2.9
+BF-12-00080,Campement d'éleveurs,Oudalan,BF-12-00087,Campement d'éleveurs,Oudalan,4.38
+BF-12-00081,Campement d'éleveurs,Oudalan,BF-12-00082,Campement d'éleveurs,Oudalan,5.53
+BF-12-00081,Campement d'éleveurs,Oudalan,BF-12-00083,Campement d'éleveurs,Oudalan,5.69
+BF-12-00082,Campement d'éleveurs,Oudalan,BF-12-00102,Campement d'éleveurs,Oudalan,3.81
+BF-12-00082,Campement d'éleveurs,Oudalan,BF-12-00117,Campement d'éleveurs,Oudalan,3.83
+BF-12-00083,Campement d'éleveurs,Oudalan,BF-12-00085,Campement d'éleveurs,Oudalan,4.63
+BF-12-00083,Campement d'éleveurs,Oudalan,BF-12-00086,Campement d'éleveurs,Oudalan,3.22
+BF-12-00083,Campement d'éleveurs,Oudalan,BF-12-00087,Campement d'éleveurs,Oudalan,2.54
+BF-12-00084,Campement d'éleveurs,Oudalan,BF-12-00085,Campement d'éleveurs,Oudalan,3.29
+BF-12-00084,Campement d'éleveurs,Oudalan,BF-12-00086,Campement d'éleveurs,Oudalan,5.96
+BF-12-00084,Campement d'éleveurs,Oudalan,BF-12-00089,Campement d'éleveurs,Oudalan,5.04
+BF-12-00084,Campement d'éleveurs,Oudalan,BF-12-00099,Campement d'éleveurs,Oudalan,5.99
+BF-12-00084,Campement d'éleveurs,Oudalan,BF-12-00102,Campement d'éleveurs,Oudalan,5.08
+BF-12-00085,Campement d'éleveurs,Oudalan,BF-12-00086,Campement d'éleveurs,Oudalan,2.68
+BF-12-00085,Campement d'éleveurs,Oudalan,BF-12-00087,Campement d'éleveurs,Oudalan,5.46
+BF-12-00085,Campement d'éleveurs,Oudalan,BF-12-00537,Campement d'éleveurs,Soum,4.95
+BF-12-00085,Campement d'éleveurs,Oudalan,BF-12-00089,Campement d'éleveurs,Oudalan,4.56
+BF-12-00086,Campement d'éleveurs,Oudalan,BF-12-00087,Campement d'éleveurs,Oudalan,2.95
+BF-12-00086,Campement d'éleveurs,Oudalan,BF-12-00088,Campement d'éleveurs,Oudalan,3.82
+BF-12-00086,Campement d'éleveurs,Oudalan,BF-12-00536,Campement d'éleveurs,Soum,5.76
+BF-12-00086,Campement d'éleveurs,Oudalan,BF-12-00537,Campement d'éleveurs,Soum,5.02
+BF-12-00086,Campement d'éleveurs,Oudalan,BF-12-00089,Campement d'éleveurs,Oudalan,5.94
+BF-12-00087,Campement d'éleveurs,Oudalan,BF-12-00088,Campement d'éleveurs,Oudalan,4.01
+BF-12-00088,Campement d'éleveurs,Oudalan,BF-12-00536,Campement d'éleveurs,Soum,2.67
+BF-12-00088,Campement d'éleveurs,Oudalan,BF-12-00537,Campement d'éleveurs,Soum,4.8
+BF-12-00536,Campement d'éleveurs,Soum,BF-12-00537,Campement d'éleveurs,Soum,3.9
+BF-12-00537,Campement d'éleveurs,Soum,BF-12-00089,Campement d'éleveurs,Oudalan,2.63
+BF-12-00090,Campement d'éleveurs,Oudalan,BF-12-00091,Campement d'éleveurs,Oudalan,2.72
+BF-12-00090,Campement d'éleveurs,Oudalan,BF-12-00097,Campement d'éleveurs,Oudalan,4.97
+BF-12-00090,Campement d'éleveurs,Oudalan,BF-12-00098,Campement d'éleveurs,Oudalan,3.38
+BF-12-00090,Campement d'éleveurs,Oudalan,BF-12-00099,Campement d'éleveurs,Oudalan,2.68
+BF-12-00091,Campement d'éleveurs,Oudalan,BF-12-00094,Campement d'éleveurs,Oudalan,4.6
+BF-12-00091,Campement d'éleveurs,Oudalan,BF-12-00096,Campement d'éleveurs,Oudalan,5.09
+BF-12-00091,Campement d'éleveurs,Oudalan,BF-12-00097,Campement d'éleveurs,Oudalan,2.63
+BF-12-00091,Campement d'éleveurs,Oudalan,BF-12-00098,Campement d'éleveurs,Oudalan,3.09
+BF-12-00091,Campement d'éleveurs,Oudalan,BF-12-00099,Campement d'éleveurs,Oudalan,5.13
+BF-12-00091,Campement d'éleveurs,Oudalan,BF-12-00100,Campement d'éleveurs,Oudalan,5.95
+BF-12-00092,Campement d'éleveurs,Oudalan,BF-12-00093,Campement d'éleveurs,Oudalan,4.18
+BF-12-00092,Campement d'éleveurs,Oudalan,BF-12-00095,Campement d'éleveurs,Oudalan,5.45
+BF-12-00093,Campement d'éleveurs,Oudalan,BF-12-00094,Campement d'éleveurs,Oudalan,3.18
+BF-12-00093,Campement d'éleveurs,Oudalan,BF-12-00095,Campement d'éleveurs,Oudalan,3.02
+BF-12-00094,Campement d'éleveurs,Oudalan,BF-12-00095,Campement d'éleveurs,Oudalan,3.39
+BF-12-00094,Campement d'éleveurs,Oudalan,BF-12-00096,Campement d'éleveurs,Oudalan,4.68
+BF-12-00094,Campement d'éleveurs,Oudalan,BF-12-00097,Campement d'éleveurs,Oudalan,3.51
+BF-12-00095,Campement d'éleveurs,Oudalan,BF-12-00096,Campement d'éleveurs,Oudalan,4.77
+BF-12-00095,Campement d'éleveurs,Oudalan,BF-12-00097,Campement d'éleveurs,Oudalan,5.37
+BF-12-00096,Campement d'éleveurs,Oudalan,BF-12-00097,Campement d'éleveurs,Oudalan,2.51
+BF-12-00096,Campement d'éleveurs,Oudalan,BF-12-00098,Campement d'éleveurs,Oudalan,4.32
+BF-12-00096,Campement d'éleveurs,Oudalan,BF-12-00100,Campement d'éleveurs,Oudalan,2.65
+BF-12-00096,Campement d'éleveurs,Oudalan,BF-12-00101,Campement d'éleveurs,Oudalan,5.46
+BF-12-00096,Campement d'éleveurs,Oudalan,BF-12-00104,Campement d'éleveurs,Oudalan,5.92
+BF-12-00097,Campement d'éleveurs,Oudalan,BF-12-00098,Campement d'éleveurs,Oudalan,3.14
+BF-12-00097,Campement d'éleveurs,Oudalan,BF-12-00100,Campement d'éleveurs,Oudalan,4.07
+BF-12-00098,Campement d'éleveurs,Oudalan,BF-12-00099,Campement d'éleveurs,Oudalan,4.09
+BF-12-00098,Campement d'éleveurs,Oudalan,BF-12-00100,Campement d'éleveurs,Oudalan,3.69
+BF-12-00098,Campement d'éleveurs,Oudalan,BF-12-00101,Campement d'éleveurs,Oudalan,3.83
+BF-12-00100,Campement d'éleveurs,Oudalan,BF-12-00101,Campement d'éleveurs,Oudalan,2.95
+BF-12-00100,Campement d'éleveurs,Oudalan,BF-12-00104,Campement d'éleveurs,Oudalan,4.31
+BF-12-00101,Campement d'éleveurs,Oudalan,BF-12-00102,Campement d'éleveurs,Oudalan,5.09
+BF-12-00101,Campement d'éleveurs,Oudalan,BF-12-00104,Campement d'éleveurs,Oudalan,5.31
+BF-12-00102,Campement d'éleveurs,Oudalan,BF-12-00117,Campement d'éleveurs,Oudalan,3.99
+BF-12-00103,Campement d'éleveurs,Oudalan,BF-12-00104,Campement d'éleveurs,Oudalan,4.59
+BF-12-00103,Campement d'éleveurs,Oudalan,BF-12-00115,Campement d'éleveurs,Oudalan,4.54
+BF-12-00104,Campement d'éleveurs,Oudalan,BF-12-00115,Campement d'éleveurs,Oudalan,5.0
+BF-12-00104,Campement d'éleveurs,Oudalan,BF-12-00116,Campement d'éleveurs,Oudalan,5.42
+BF-12-00105,Campement d'éleveurs,Oudalan,BF-12-00106,Campement d'éleveurs,Oudalan,2.66
+BF-12-00108,Campement d'éleveurs,Oudalan,BF-12-00111,Campement d'éleveurs,Oudalan,2.52
+BF-12-00108,Campement d'éleveurs,Oudalan,BF-12-00112,Campement d'éleveurs,Oudalan,2.96
+BF-12-00109,Campement d'éleveurs,Oudalan,BF-12-00110,Campement d'éleveurs,Oudalan,2.76
+BF-12-00111,Campement d'éleveurs,Oudalan,BF-12-00112,Campement d'éleveurs,Oudalan,4.05
+BF-12-00112,Campement d'éleveurs,Oudalan,BF-12-00113,Campement d'éleveurs,Oudalan,3.92
+BF-12-00114,Campement d'éleveurs,Oudalan,BF-12-00115,Campement d'éleveurs,Oudalan,3.31
+BF-12-00114,Campement d'éleveurs,Oudalan,BF-12-00116,Campement d'éleveurs,Oudalan,3.53
+BF-12-00114,Campement d'éleveurs,Oudalan,BF-12-00118,Campement d'éleveurs,Oudalan,4.32
+BF-12-00114,Campement d'éleveurs,Oudalan,BF-12-00121,Campement d'éleveurs,Oudalan,3.82
+BF-12-00115,Campement d'éleveurs,Oudalan,BF-12-00116,Campement d'éleveurs,Oudalan,4.37
+BF-12-00116,Campement d'éleveurs,Oudalan,BF-12-00118,Campement d'éleveurs,Oudalan,3.32
+BF-12-00116,Campement d'éleveurs,Oudalan,BF-12-00121,Campement d'éleveurs,Oudalan,5.59
+BF-12-00117,Campement d'éleveurs,Oudalan,BF-12-00119,Campement d'éleveurs,Oudalan,4.57
+BF-12-00118,Campement d'éleveurs,Oudalan,BF-12-00119,Campement d'éleveurs,Oudalan,5.11
+BF-12-00118,Campement d'éleveurs,Oudalan,BF-12-00120,Campement d'éleveurs,Oudalan,4.49
+BF-12-00118,Campement d'éleveurs,Oudalan,BF-12-00121,Campement d'éleveurs,Oudalan,3.48
+BF-12-00118,Campement d'éleveurs,Oudalan,BF-12-00122,Campement d'éleveurs,Oudalan,5.64
+BF-12-00119,Campement d'éleveurs,Oudalan,BF-12-00120,Campement d'éleveurs,Oudalan,5.48
+BF-12-00120,Campement d'éleveurs,Oudalan,BF-12-00121,Campement d'éleveurs,Oudalan,5.41
+BF-12-00120,Campement d'éleveurs,Oudalan,BF-12-00122,Campement d'éleveurs,Oudalan,4.93
+BF-12-00120,Campement d'éleveurs,Oudalan,BF-12-00123,Campement d'éleveurs,Oudalan,3.82
+BF-12-00120,Campement d'éleveurs,Oudalan,BF-12-00125,Campement d'éleveurs,Oudalan,5.8
+BF-12-00121,Campement d'éleveurs,Oudalan,BF-12-00122,Campement d'éleveurs,Oudalan,3.02
+BF-12-00122,Campement d'éleveurs,Oudalan,BF-12-00123,Campement d'éleveurs,Oudalan,3.79
+BF-12-00122,Campement d'éleveurs,Oudalan,BF-12-00126,Campement d'éleveurs,Oudalan,4.64
+BF-12-00123,Campement d'éleveurs,Oudalan,BF-12-00125,Campement d'éleveurs,Oudalan,3.1
+BF-12-00123,Campement d'éleveurs,Oudalan,BF-12-00126,Campement d'éleveurs,Oudalan,3.84
+BF-12-00123,Campement d'éleveurs,Oudalan,BF-12-00127,Campement d'éleveurs,Oudalan,4.3
+BF-12-00124,Campement d'éleveurs,Oudalan,BF-12-00131,Campement d'éleveurs,Oudalan,3.26
+BF-12-00124,Campement d'éleveurs,Oudalan,BF-12-00157,Campement d'éleveurs,Oudalan,4.29
+BF-12-00125,Campement d'éleveurs,Oudalan,BF-12-00126,Campement d'éleveurs,Oudalan,4.96
+BF-12-00125,Campement d'éleveurs,Oudalan,BF-12-00127,Campement d'éleveurs,Oudalan,3.48
+BF-12-00125,Campement d'éleveurs,Oudalan,BF-12-00130,Campement d'éleveurs,Oudalan,3.49
+BF-12-00126,Campement d'éleveurs,Oudalan,BF-12-00127,Campement d'éleveurs,Oudalan,2.67
+BF-12-00126,Campement d'éleveurs,Oudalan,BF-12-00128,Campement d'éleveurs,Oudalan,2.73
+BF-12-00126,Campement d'éleveurs,Oudalan,BF-12-00129,Campement d'éleveurs,Oudalan,5.33
+BF-12-00127,Campement d'éleveurs,Oudalan,BF-12-00128,Campement d'éleveurs,Oudalan,3.59
+BF-12-00127,Campement d'éleveurs,Oudalan,BF-12-00129,Campement d'éleveurs,Oudalan,4.63
+BF-12-00127,Campement d'éleveurs,Oudalan,BF-12-00130,Campement d'éleveurs,Oudalan,4.16
+BF-12-00128,Campement d'éleveurs,Oudalan,BF-12-00129,Campement d'éleveurs,Oudalan,3.01
+BF-12-00129,Campement d'éleveurs,Oudalan,BF-12-00132,Campement d'éleveurs,Oudalan,5.75
+BF-12-00129,Campement d'éleveurs,Oudalan,BF-12-00134,Campement d'éleveurs,Oudalan,3.82
+BF-12-00130,Campement d'éleveurs,Oudalan,BF-12-00131,Campement d'éleveurs,Oudalan,5.3
+BF-12-00131,Campement d'éleveurs,Oudalan,BF-12-00157,Campement d'éleveurs,Oudalan,2.63
+BF-12-00132,Campement d'éleveurs,Oudalan,BF-12-00133,Campement d'éleveurs,Oudalan,2.64
+BF-12-00132,Campement d'éleveurs,Oudalan,BF-12-00134,Campement d'éleveurs,Oudalan,3.85
+BF-12-00133,Campement d'éleveurs,Oudalan,BF-12-00134,Campement d'éleveurs,Oudalan,4.2
+BF-12-00133,Campement d'éleveurs,Oudalan,BF-12-00138,Campement d'éleveurs,Oudalan,4.61
+BF-12-00135,Campement d'éleveurs,Oudalan,BF-12-00136,Campement d'éleveurs,Oudalan,5.68
+BF-12-00135,Campement d'éleveurs,Oudalan,BF-12-00139,Campement d'éleveurs,Oudalan,4.59
+BF-12-00136,Campement d'éleveurs,Oudalan,BF-12-00137,Campement d'éleveurs,Oudalan,4.88
+BF-12-00136,Campement d'éleveurs,Oudalan,BF-12-00139,Campement d'éleveurs,Oudalan,3.27
+BF-12-00136,Campement d'éleveurs,Oudalan,BF-12-00146,Campement d'éleveurs,Oudalan,3.61
+BF-12-00137,Campement d'éleveurs,Oudalan,BF-12-00138,Campement d'éleveurs,Oudalan,2.91
+BF-12-00137,Campement d'éleveurs,Oudalan,BF-12-00139,Campement d'éleveurs,Oudalan,4.66
+BF-12-00137,Campement d'éleveurs,Oudalan,BF-12-00141,Campement d'éleveurs,Oudalan,5.81
+BF-12-00137,Campement d'éleveurs,Oudalan,BF-12-00145,Campement d'éleveurs,Oudalan,4.18
+BF-12-00137,Campement d'éleveurs,Oudalan,BF-12-00146,Campement d'éleveurs,Oudalan,5.11
+BF-12-00138,Campement d'éleveurs,Oudalan,BF-12-00139,Campement d'éleveurs,Oudalan,4.68
+BF-12-00138,Campement d'éleveurs,Oudalan,BF-12-00141,Campement d'éleveurs,Oudalan,4.73
+BF-12-00138,Campement d'éleveurs,Oudalan,BF-12-00145,Campement d'éleveurs,Oudalan,5.22
+BF-12-00140,Campement d'éleveurs,Oudalan,BF-12-00141,Campement d'éleveurs,Oudalan,4.72
+BF-12-00140,Campement d'éleveurs,Oudalan,BF-12-00142,Campement d'éleveurs,Oudalan,2.67
+BF-12-00140,Campement d'éleveurs,Oudalan,BF-12-00143,Campement d'éleveurs,Oudalan,5.1
+BF-12-00140,Campement d'éleveurs,Oudalan,BF-12-00149,Campement d'éleveurs,Oudalan,5.79
+BF-12-00141,Campement d'éleveurs,Oudalan,BF-12-00142,Campement d'éleveurs,Oudalan,4.59
+BF-12-00141,Campement d'éleveurs,Oudalan,BF-12-00144,Campement d'éleveurs,Oudalan,5.05
+BF-12-00141,Campement d'éleveurs,Oudalan,BF-12-00145,Campement d'éleveurs,Oudalan,3.67
+BF-12-00142,Campement d'éleveurs,Oudalan,BF-12-00143,Campement d'éleveurs,Oudalan,2.71
+BF-12-00142,Campement d'éleveurs,Oudalan,BF-12-00144,Campement d'éleveurs,Oudalan,5.27
+BF-12-00143,Campement d'éleveurs,Oudalan,BF-12-00144,Campement d'éleveurs,Oudalan,5.47
+BF-12-00144,Campement d'éleveurs,Oudalan,BF-12-00145,Campement d'éleveurs,Oudalan,2.52
+BF-12-00144,Campement d'éleveurs,Oudalan,BF-12-00147,Campement d'éleveurs,Oudalan,4.22
+BF-12-00144,Campement d'éleveurs,Oudalan,BF-12-00166,Campement d'éleveurs,Oudalan,5.07
+BF-12-00145,Campement d'éleveurs,Oudalan,BF-12-00147,Campement d'éleveurs,Oudalan,4.9
+BF-12-00147,Campement d'éleveurs,Oudalan,BF-12-00166,Campement d'éleveurs,Oudalan,4.53
+BF-12-00147,Campement d'éleveurs,Oudalan,BF-12-00169,Campement d'éleveurs,Oudalan,5.98
+BF-12-00147,Campement d'éleveurs,Oudalan,BF-12-00174,Campement d'éleveurs,Oudalan,4.23
+BF-12-00148,Campement d'éleveurs,Oudalan,BF-12-00149,Campement d'éleveurs,Oudalan,2.94
+BF-12-00149,Campement d'éleveurs,Oudalan,BF-12-00150,Campement d'éleveurs,Oudalan,3.44
+BF-12-00150,Campement d'éleveurs,Oudalan,BF-12-00156,Campement d'éleveurs,Oudalan,5.46
+BF-12-00151,Campement d'éleveurs,Oudalan,BF-12-00152,Campement d'éleveurs,Oudalan,4.07
+BF-12-00151,Campement d'éleveurs,Oudalan,BF-12-00153,Campement d'éleveurs,Oudalan,3.9
+BF-12-00152,Campement d'éleveurs,Oudalan,BF-12-00153,Campement d'éleveurs,Oudalan,2.7
+BF-12-00152,Campement d'éleveurs,Oudalan,BF-12-00154,Campement d'éleveurs,Oudalan,5.55
+BF-12-00152,Campement d'éleveurs,Oudalan,BF-12-00155,Campement d'éleveurs,Oudalan,5.74
+BF-12-00152,Campement d'éleveurs,Oudalan,BF-12-00162,Campement d'éleveurs,Oudalan,5.87
+BF-12-00152,Campement d'éleveurs,Oudalan,BF-12-00163,Campement d'éleveurs,Oudalan,5.42
+BF-12-00153,Campement d'éleveurs,Oudalan,BF-12-00154,Campement d'éleveurs,Oudalan,3.43
+BF-12-00153,Campement d'éleveurs,Oudalan,BF-12-00162,Campement d'éleveurs,Oudalan,5.13
+BF-12-00153,Campement d'éleveurs,Oudalan,BF-12-00163,Campement d'éleveurs,Oudalan,5.99
+BF-12-00153,Campement d'éleveurs,Oudalan,BF-12-00164,Campement d'éleveurs,Oudalan,5.12
+BF-12-00154,Campement d'éleveurs,Oudalan,BF-12-00159,Campement d'éleveurs,Oudalan,5.81
+BF-12-00154,Campement d'éleveurs,Oudalan,BF-12-00161,Campement d'éleveurs,Oudalan,3.19
+BF-12-00154,Campement d'éleveurs,Oudalan,BF-12-00162,Campement d'éleveurs,Oudalan,3.2
+BF-12-00154,Campement d'éleveurs,Oudalan,BF-12-00163,Campement d'éleveurs,Oudalan,5.48
+BF-12-00154,Campement d'éleveurs,Oudalan,BF-12-00164,Campement d'éleveurs,Oudalan,3.83
+BF-12-00155,Campement d'éleveurs,Oudalan,BF-12-00156,Campement d'éleveurs,Oudalan,4.22
+BF-12-00156,Campement d'éleveurs,Oudalan,BF-12-00157,Campement d'éleveurs,Oudalan,3.73
+BF-12-00158,Campement d'éleveurs,Oudalan,BF-12-00159,Campement d'éleveurs,Oudalan,2.73
+BF-12-00158,Campement d'éleveurs,Oudalan,BF-12-00160,Campement d'éleveurs,Oudalan,5.7
+BF-12-00158,Campement d'éleveurs,Oudalan,BF-12-00162,Campement d'éleveurs,Oudalan,4.28
+BF-12-00158,Campement d'éleveurs,Oudalan,BF-12-00163,Campement d'éleveurs,Oudalan,2.58
+BF-12-00159,Campement d'éleveurs,Oudalan,BF-12-00160,Campement d'éleveurs,Oudalan,3.03
+BF-12-00159,Campement d'éleveurs,Oudalan,BF-12-00161,Campement d'éleveurs,Oudalan,3.67
+BF-12-00159,Campement d'éleveurs,Oudalan,BF-12-00162,Campement d'éleveurs,Oudalan,2.8
+BF-12-00159,Campement d'éleveurs,Oudalan,BF-12-00163,Campement d'éleveurs,Oudalan,3.31
+BF-12-00160,Campement d'éleveurs,Oudalan,BF-12-00161,Campement d'éleveurs,Oudalan,2.85
+BF-12-00160,Campement d'éleveurs,Oudalan,BF-12-00162,Campement d'éleveurs,Oudalan,4.28
+BF-12-00161,Campement d'éleveurs,Oudalan,BF-12-00162,Campement d'éleveurs,Oudalan,2.61
+BF-12-00161,Campement d'éleveurs,Oudalan,BF-12-00163,Campement d'éleveurs,Oudalan,5.25
+BF-12-00162,Campement d'éleveurs,Oudalan,BF-12-00163,Campement d'éleveurs,Oudalan,2.73
+BF-12-00165,Campement d'éleveurs,Oudalan,BF-12-00166,Campement d'éleveurs,Oudalan,3.71
+BF-12-00165,Campement d'éleveurs,Oudalan,BF-12-00167,Campement d'éleveurs,Oudalan,3.4
+BF-12-00165,Campement d'éleveurs,Oudalan,BF-12-00169,Campement d'éleveurs,Oudalan,5.48
+BF-12-00166,Campement d'éleveurs,Oudalan,BF-12-00167,Campement d'éleveurs,Oudalan,4.84
+BF-12-00166,Campement d'éleveurs,Oudalan,BF-12-00168,Campement d'éleveurs,Oudalan,5.76
+BF-12-00166,Campement d'éleveurs,Oudalan,BF-12-00169,Campement d'éleveurs,Oudalan,3.3
+BF-12-00167,Campement d'éleveurs,Oudalan,BF-12-00168,Campement d'éleveurs,Oudalan,4.21
+BF-12-00167,Campement d'éleveurs,Oudalan,BF-12-00169,Campement d'éleveurs,Oudalan,4.19
+BF-12-00168,Campement d'éleveurs,Oudalan,BF-12-00169,Campement d'éleveurs,Oudalan,2.64
+BF-12-00168,Campement d'éleveurs,Oudalan,BF-12-00171,Campement d'éleveurs,Oudalan,3.61
+BF-12-00168,Campement d'éleveurs,Oudalan,BF-12-00176,Campement d'éleveurs,Oudalan,3.28
+BF-12-00169,Campement d'éleveurs,Oudalan,BF-12-00171,Campement d'éleveurs,Oudalan,3.85
+BF-12-00169,Campement d'éleveurs,Oudalan,BF-12-00176,Campement d'éleveurs,Oudalan,5.22
+BF-12-00170,Campement d'éleveurs,Oudalan,BF-12-00171,Campement d'éleveurs,Oudalan,3.48
+BF-12-00170,Campement d'éleveurs,Oudalan,BF-12-00172,Campement d'éleveurs,Oudalan,2.81
+BF-12-00170,Campement d'éleveurs,Oudalan,BF-12-00173,Campement d'éleveurs,Oudalan,3.48
+BF-12-00170,Campement d'éleveurs,Oudalan,BF-12-00174,Campement d'éleveurs,Oudalan,3.95
+BF-12-00170,Campement d'éleveurs,Oudalan,BF-12-00175,Campement d'éleveurs,Oudalan,3.33
+BF-12-00170,Campement d'éleveurs,Oudalan,BF-12-00176,Campement d'éleveurs,Oudalan,5.71
+BF-12-00171,Campement d'éleveurs,Oudalan,BF-12-00172,Campement d'éleveurs,Oudalan,5.75
+BF-12-00171,Campement d'éleveurs,Oudalan,BF-12-00174,Campement d'éleveurs,Oudalan,5.71
+BF-12-00171,Campement d'éleveurs,Oudalan,BF-12-00175,Campement d'éleveurs,Oudalan,3.83
+BF-12-00171,Campement d'éleveurs,Oudalan,BF-12-00176,Campement d'éleveurs,Oudalan,2.87
+BF-12-00172,Campement d'éleveurs,Oudalan,BF-12-00173,Campement d'éleveurs,Oudalan,2.73
+BF-12-00172,Campement d'éleveurs,Oudalan,BF-12-00175,Campement d'éleveurs,Oudalan,3.24
+BF-12-00173,Campement d'éleveurs,Oudalan,BF-12-00174,Campement d'éleveurs,Oudalan,4.69
+BF-12-00173,Campement d'éleveurs,Oudalan,BF-12-00175,Campement d'éleveurs,Oudalan,5.69
+BF-12-00175,Campement d'éleveurs,Oudalan,BF-12-00176,Campement d'éleveurs,Oudalan,4.12
+BF-12-01332,Aoura,Yagha,BF-12-01333,Aoura,Yagha,3.45
+BF-12-00978,Balel,Séno,BF-12-00979,Balèl,Séno,3.1
+BF-12-00465,Bamguel Kobi,Soum,BF-12-00466,Bamguel Kobi,Soum,4.23
+BF-12-00031,Beldiabe,Oudalan,BF-12-00032,Beldiabé,Oudalan,3.68
+BF-12-01004,Bellare,Séno,BF-12-01005,Bellare,Séno,4.05
+BF-12-00496,Binguel Dafedji,Soum,BF-12-00498,Binguèl Dafédji,Soum,2.63
+BF-12-00497,Binguel Dafedji,Soum,BF-12-00498,Binguèl Dafédji,Soum,5.57
+BF-12-00043,Bossey,Oudalan,BF-12-00044,Bossey-Barabe,Oudalan,3.2
+BF-12-00515,Boukouma,Soum,BF-12-00516,Boukouma,Soum,5.1
+BF-12-01023,Boulougnidi,Séno,BF-12-01178,Oudyoumoudi,Séno,1.71
+BF-12-01381,Bwatamtonga,Yagha,BF-12-01382,Bwatamtonga,Yagha,3.45
+BF-12-01033,Bwoni,Séno,BF-12-01034,Bwoni,Séno,2.92
+BF-12-01036,Dagaridye,Séno,BF-12-01037,Dagaridyé,Séno,3.33
+BF-12-00194,Deberelink,Oudalan,BF-12-00195,Deberelink,Oudalan,4.36
+BF-12-01053,Diolloa,Séno,BF-12-01054,Diolloa,Séno,2.59
+BF-12-00568,Diolo,Soum,BF-12-00569,Diolo,Soum,2.82
+BF-12-00222,Feto Nouri,Oudalan,BF-12-00223,Féto Nouri,Oudalan,2.98
+BF-12-01074,Fono,Séno,BF-12-01075,Fono,Séno,3.6
+BF-12-00232,Gangani,Oudalan,BF-12-00233,Gangani,Oudalan,4.29
+BF-12-00618,Ganiangue,Soum,BF-12-00932,Tondiata,Soum,0.78
+BF-12-01089,Gomo,Séno,BF-12-01090,Gomo,Séno,3.21
+BF-12-00245,Gountoure,Oudalan,BF-12-00294,Lao,Oudalan,0.37
+BF-12-00674,Intara,Soum,BF-12-00734,Liki,Soum,3.76
+BF-12-00689,Kelbo,Soum,BF-12-00690,Kelbo Foulbes,Soum,1.44
+BF-12-01475,Komanti,Yagha,BF-12-01476,Komanti,Yagha,4.67
+BF-12-01475,Komanti,Yagha,BF-12-01532,Ouro Boule,Yagha,0.41
+BF-12-01476,Komanti,Yagha,BF-12-01532,Ouro Boule,Yagha,5.04
+BF-12-00296,Leletan,Oudalan,BF-12-00297,Leletan,Oudalan,4.27
+BF-12-01501,Louroudye,Yagha,BF-12-01502,Louroudyè,Yagha,2.52
+BF-12-01172,Ndyarendel,Séno,BF-12-01173,Ndyarèndèl,Séno,2.59
+BF-12-00311,Ngoungam,Oudalan,BF-12-00312,Ngoungam,Oudalan,5.87
+BF-12-01175,Niagassi,Séno,BF-12-01179,Ouhiangossi,Séno,2.25
+BF-12-01223,Ouro Sibiri,Séno,BF-12-01224,Ouro Sibiri,Séno,3.61
+BF-12-01232,Peoukoy,Séno,BF-12-01233,Peoukoye,Séno,2.42
+BF-12-00829,Petel Koulere,Soum,BF-12-00830,Petel Koulere,Soum,2.59
+BF-12-01558,Silba,Yagha,BF-12-01559,Silba,Yagha,4.96
+BF-12-01586,Tantiabongou,Yagha,BF-12-01591,Tiabongou,Yagha,1.64
+BF-12-01611,Tyouti,Yagha,BF-12-01612,Tyouti,Yagha,4.08
+BF-12-01314,Wamde Gaigou,Séno,BF-12-01315,Wamde Gaigou,Séno,4.32
+BF-12-01615,Wanndo Aoura,Yagha,BF-12-01616,Wanndo Aoura,Yagha,3.5
+BF-12-01318,Watyouol,Séno,BF-12-01319,Watyouol,Séno,5.6
+BF-12-00615,Gamtiki,Soum,BF-12-00616,Gamtiki,Soum,2.89

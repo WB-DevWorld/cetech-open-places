@@ -1,0 +1,86 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-OG-00177,Abeokuta,Abeokuta South,NG-OG-00178,Abeokuta,Abeokuta South,3.25
+NG-OG-00289,Ikoga,Ado Odo/Ota,NG-OG-00288,Ikawga-Zebe,Ado Odo/Ota,0.21
+NG-OG-01062,Ipokia,Ipokia,NG-OG-01064,Ipokia,Ipokia,4.39
+NG-OG-01429,Mowe,Obafemi Owode,NG-OG-01430,Mowe,Obafemi Owode,4.05
+NG-OG-00604,Ogbere,Ijebu East,NG-OG-00562,Alakuko,Ijebu East,0.46
+NG-OG-00604,Ogbere,Ijebu East,NG-OG-00606,Oko-Eko,Ijebu East,4.35
+NG-OG-02340,Abule Awba,Yewa North,NG-OG-02548,Komi Oba,Yewa North,0.0
+NG-OG-02341,Abule Egba,Yewa North,NG-OG-02361,Aganga,Yewa North,0.15
+NG-OG-02342,Abule Idi,Yewa North,NG-OG-02471,Idi,Yewa North,0.37
+NG-OG-00202,Ado Odo,Ado Odo/Ota,NG-OG-00203,Ado-Odo,Ado Odo/Ota,5.12
+NG-OG-00208,Agbonyedo,Ado Odo/Ota,NG-OG-00209,Agbonyedo,Ado Odo/Ota,3.31
+NG-OG-02656,Ajibabi,Yewa South,NG-OG-02718,Olokuta,Yewa South,3.18
+NG-OG-02380,Ajibode,Yewa North,NG-OG-02383,Akerun Ajibode,Yewa North,0.0
+NG-OG-02384,Akerun Fade,Yewa North,NG-OG-02449,Fade,Yewa North,0.0
+NG-OG-00223,Akete,Ado Odo/Ota,NG-OG-00355,Owoye,Ado Odo/Ota,0.09
+NG-OG-00562,Alakuko,Ijebu East,NG-OG-00606,Oko-Eko,Ijebu East,3.88
+NG-OG-00963,Anagoji,Ipokia,NG-OG-00964,Anagunji,Ipokia,0.12
+NG-OG-02405,Araromi Owode,Yewa North,NG-OG-02614,Owode,Yewa North,0.0
+NG-OG-00033,Arikola,Abeokuta North,NG-OG-01731,Arikola,Odeda,3.67
+NG-OG-01233,Ategu,Obafemi Owode,NG-OG-01540,Paipai,Obafemi Owode,0.0
+NG-OG-02417,Awbele,Yewa North,NG-OG-02565,Obelle,Yewa North,0.45
+NG-OG-00973,Awdan Iyasi,Ipokia,NG-OG-01084,Iyesi,Ipokia,0.21
+NG-OG-02418,Awdaw Refurefu,Yewa North,NG-OG-02624,Refurefu Egbebi,Yewa North,0.56
+NG-OG-02180,Ayila,Ogun Waterside,NG-OG-02181,Ayila,Ogun Waterside,2.9
+NG-OG-00245,Banimgbe,Ado Odo/Ota,NG-OG-00975,Banimgbe,Ipokia,3.0
+NG-OG-00977,Bode Ase,Ipokia,NG-OG-01019,Idosa-Bode Ase,Ipokia,3.01
+NG-OG-00978,Dologu,Ipokia,NG-OG-01014,Idomogu,Ipokia,0.76
+NG-OG-02434,Ebute Igbawraw,Yewa North,NG-OG-02435,Ebute Igboro,Yewa North,0.0
+NG-OG-02683,Gboga,Yewa South,NG-OG-02461,Gboga,Yewa North,5.26
+NG-OG-02462,Gbokote,Yewa North,NG-OG-02621,Pokoto,Yewa North,0.0
+NG-OG-02464,Ibeku,Yewa North,NG-OG-02465,Ibeku Alase,Yewa North,0.0
+NG-OG-02475,Igan,Yewa North,NG-OG-02476,Igan Alade,Yewa North,0.61
+NG-OG-01039,Iiashe,Ipokia,NG-OG-01047,Ilashe,Ipokia,0.0
+NG-OG-02489,Ijado,Yewa North,NG-OG-02490,Ijado Agbo,Yewa North,0.0
+NG-OG-02494,Ijale,Yewa North,NG-OG-02495,Ijale Ketu,Yewa North,0.02
+NG-OG-01328,Ijemo,Obafemi Owode,NG-OG-01331,Ijemo,Obafemi Owode,5.36
+NG-OG-00861,Ikene,Ikenne,NG-OG-00862,Ikenne,Ikenne,4.35
+NG-OG-02504,Ile Igbawraw,Yewa North,NG-OG-02505,Ile Igboro,Yewa North,0.0
+NG-OG-02509,Ilewo,Yewa North,NG-OG-02523,Isaga Abiodun,Yewa North,0.0
+NG-OG-02514,Imoto,Yewa North,NG-OG-02515,Imoto I,Yewa North,1.84
+NG-OG-02514,Imoto,Yewa North,NG-OG-02517,Imoto II,Yewa North,0.0
+NG-OG-02514,Imoto,Yewa North,NG-OG-02516,Imoto Igboiyewa,Yewa North,0.0
+NG-OG-02514,Imoto,Yewa North,NG-OG-02518,Imoto Odan,Yewa North,1.84
+NG-OG-02520,Imule,Yewa North,NG-OG-02521,Imule Amos,Yewa North,0.0
+NG-OG-01073,Ita Okere,Ipokia,NG-OG-01103,Okere,Ipokia,0.01
+NG-OG-02553,Lashilaw,Yewa North,NG-OG-02554,Lashilo,Yewa North,0.0
+NG-OG-02559,Mawshaw,Yewa North,NG-OG-02561,Mosan,Yewa North,0.0
+NG-OG-01968,Odeda,Odeda,NG-OG-01969,Odeda,Odeda,2.61
+NG-OG-00337,Okoran,Ado Odo/Ota,NG-OG-00332,Okanran,Ado Odo/Ota,4.05
+NG-OG-02053,Oshiele,Odeda,NG-OG-02054,Osiele,Odeda,5.66
+NG-OG-02645,Yema Mata,Yewa North,NG-OG-02646,Yewa Mata,Yewa North,0.15
+NG-OG-00988,Gbodo,Ipokia,NG-OG-00989,Gbodo,Ipokia,4.72
+NG-OG-02345,Abule-Ohori,Yewa North,NG-OG-02346,Abule-Ohori,Yewa North,5.03
+NG-OG-01176,Ake,Obafemi Owode,NG-OG-01177,Ake,Obafemi Owode,4.88
+NG-OG-00182,Akingbala,Abeokuta South,NG-OG-01661,Akingbala,Odeda,3.84
+NG-OG-01666,Akinola,Odeda,NG-OG-01668,Akinola,Odeda,2.82
+NG-OG-00654,Amula,Ijebu North,NG-OG-00655,Amula,Ijebu North,4.33
+NG-OG-01711,Apena,Odeda,NG-OG-01206,Apena,Obafemi Owode,5.61
+NG-OG-01713,Apena,Odeda,NG-OG-01714,Apena,Odeda,4.89
+NG-OG-01735,Aro,Odeda,NG-OG-00185,Aro,Abeokuta South,3.97
+NG-OG-01227,Asode,Obafemi Owode,NG-OG-01228,Asode,Obafemi Owode,5.66
+NG-OG-00043,Awela,Abeokuta North,NG-OG-02419,Awela,Yewa North,3.95
+NG-OG-01772,Bale,Odeda,NG-OG-01773,Bale,Odeda,5.94
+NG-OG-01245,Balogun,Obafemi Owode,NG-OG-01246,Balogun,Obafemi Owode,5.64
+NG-OG-01281,Erinle,Obafemi Owode,NG-OG-01282,Erinle,Obafemi Owode,2.82
+NG-OG-01820,Erunwon,Odeda,NG-OG-01823,Erunwon,Odeda,4.02
+NG-OG-01821,Erunwon,Odeda,NG-OG-01823,Erunwon,Odeda,4.19
+NG-OG-01292,Gbagura,Obafemi Owode,NG-OG-01293,Gbagura,Obafemi Owode,5.02
+NG-OG-01842,Ibadan,Odeda,NG-OG-01843,Ibadan,Odeda,5.9
+NG-OG-00075,Idiya,Abeokuta North,NG-OG-00077,Idiya,Abeokuta North,5.37
+NG-OG-00085,Ijaiye,Abeokuta North,NG-OG-00087,Ijaiye,Abeokuta North,4.51
+NG-OG-01324,Ijaiye,Obafemi Owode,NG-OG-01325,Ijaiye,Obafemi Owode,4.64
+NG-OG-02510,Ilogun,Yewa North,NG-OG-00099,Ilogun,Abeokuta North,5.28
+NG-OG-01356,Itoku,Obafemi Owode,NG-OG-01359,Itoku,Obafemi Owode,3.59
+NG-OG-00421,Jagun,Ewekoro,NG-OG-00110,Jagun,Abeokuta North,5.07
+NG-OG-02540,Kajola,Yewa North,NG-OG-02541,Kajola-Letosha,Yewa North,4.73
+NG-OG-01910,Kebo,Odeda,NG-OG-01375,Kebo,Obafemi Owode,4.74
+NG-OG-01393,Lakehinde,Obafemi Owode,NG-OG-01926,Lakehinde,Odeda,3.39
+NG-OG-02556,Masifa-Apesi,Yewa North,NG-OG-02557,Masifa-Ogundele,Yewa North,2.56
+NG-OG-01432,Oba,Obafemi Owode,NG-OG-01436,Oba,Obafemi Owode,3.75
+NG-OG-01434,Oba,Obafemi Owode,NG-OG-01435,Oba,Obafemi Owode,5.81
+NG-OG-01971,Odo,Odeda,NG-OG-01442,Odo,Obafemi Owode,4.87
+NG-OG-02057,Otere,Odeda,NG-OG-02058,Otere,Odeda,3.37
+NG-OG-02064,Papa,Odeda,NG-OG-02065,Papa,Odeda,3.76
+NG-OG-01583,Wasimi,Obafemi Owode,NG-OG-01584,Wasimi,Obafemi Owode,3.3

@@ -1,0 +1,40 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+CI-SM-00649,Gadouan,Marahoué,CI-SM-00171,Gadouan,Haut-Sassandra,2.5
+CI-SM-00193,Gogoguhé,Haut-Sassandra,CI-SM-00195,Goguguhé,Haut-Sassandra,0.19
+CI-SM-00913,Yanantinfla,Marahoué,CI-SM-00912,Yanantifla,Marahoué,3.18
+CI-SM-00864,Sinfla,Marahoué,CI-SM-00865,Sinfla,Marahoué,4.84
+CI-SM-00496,Aka-N'Guessankro,Marahoué,CI-SM-00497,Aka Nguessankro,Marahoué,4.93
+CI-SM-00532,Baziafla,Marahoué,CI-SM-00533,Baziafla,Marahoué,3.74
+CI-SM-00550,Bibikoréfla,Marahoué,CI-SM-00551,Bibikoréfla,Marahoué,2.81
+CI-SM-00555,Bintifla,Marahoué,CI-SM-00833,Parabenefla,Marahoué,3.38
+CI-SM-00070,Bitapia,Haut-Sassandra,CI-SM-00433,Yaokro,Haut-Sassandra,3.61
+CI-SM-00565,Bognonzra,Marahoué,CI-SM-00600,Broniozra,Marahoué,3.41
+CI-SM-00573,Boizra,Marahoué,CI-SM-00841,Pouezra,Marahoué,5.89
+CI-SM-00089,Borotapia,Haut-Sassandra,CI-SM-00090,Borotapia,Haut-Sassandra,3.7
+CI-SM-00581,Bouafla,Marahoué,CI-SM-00583,Bouafla II,Marahoué,3.95
+CI-SM-00585,Bouata,Marahoué,CI-SM-00586,Bouata,Marahoué,4.96
+CI-SM-00098,Bribouo,Haut-Sassandra,CI-SM-00284,Kramoua,Haut-Sassandra,1.64
+CI-SM-00038,Bébouo,Haut-Sassandra,CI-SM-00039,Bébouo-Sibouo,Haut-Sassandra,2.23
+CI-SM-00545,Bérita,Marahoué,CI-SM-00539,Béirita,Marahoué,2.74
+CI-SM-00061,Bézibouo,Haut-Sassandra,CI-SM-00062,Bézibouo,Haut-Sassandra,5.73
+CI-SM-00607,Danangoro,Marahoué,CI-SM-00943,Zoola,Marahoué,0.49
+CI-SM-00138,Diassa,Haut-Sassandra,CI-SM-00139,Diassa,Haut-Sassandra,4.06
+CI-SM-00144,Digbapia,Haut-Sassandra,CI-SM-00145,Digbapia I,Haut-Sassandra,3.52
+CI-SM-00666,Gohounfla,Marahoué,CI-SM-00667,Gohounfla,Marahoué,5.7
+CI-SM-00202,Gorodi,Haut-Sassandra,CI-SM-00203,Gorodi,Haut-Sassandra,2.56
+CI-SM-00681,Gouenfla,Marahoué,CI-SM-00682,Gouenfla,Marahoué,4.86
+CI-SM-00689,Gouzanfla,Marahoué,CI-SM-00690,Gouzanfla,Marahoué,3.94
+CI-SM-00266,Korebouo 1,Haut-Sassandra,CI-SM-00265,Korébouo,Haut-Sassandra,3.47
+CI-SM-00278,Koukolaguha,Haut-Sassandra,CI-SM-00279,Koukolaguha,Haut-Sassandra,4.63
+CI-SM-00291,Krizabahio,Haut-Sassandra,CI-SM-00255,Kissahio,Haut-Sassandra,2.51
+CI-SM-00250,Kétro,Haut-Sassandra,CI-SM-00251,Kétro Bassam,Haut-Sassandra,2.84
+CI-SM-00314,Luehouan 1,Haut-Sassandra,CI-SM-00313,Luéhouan,Haut-Sassandra,4.56
+CI-SM-00335,Namané,Haut-Sassandra,CI-SM-00336,Namane,Haut-Sassandra,4.43
+CI-SM-00839,Pohizra,Marahoué,CI-SM-00840,Pohizra,Marahoué,3.1
+CI-SM-00869,Suéfla,Marahoué,CI-SM-00870,Suéfla,Marahoué,3.46
+CI-SM-00390,Séifla,Haut-Sassandra,CI-SM-00391,Séila,Haut-Sassandra,2.85
+CI-SM-00874,Tenkodogo,Marahoué,CI-SM-00884,Tinkodogo,Marahoué,3.67
+CI-SM-00454,Zakogbeu,Haut-Sassandra,CI-SM-00455,Zakogbeu Carrefour,Haut-Sassandra,1.46
+CI-SM-00454,Zakogbeu,Haut-Sassandra,CI-SM-00488,Zoupangbeu,Haut-Sassandra,5.81
+CI-SM-00169,Gaboua,Haut-Sassandra,CI-SM-00170,Gaboua,Haut-Sassandra,2.56
+CI-SM-00899,Tuéifla,Marahoué,CI-SM-00900,Tuéifla,Marahoué,4.53

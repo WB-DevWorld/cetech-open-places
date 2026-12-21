@@ -1,0 +1,23 @@
+{
+  "region": "NG-KE",
+  "raw_records": {
+    "osm": 1919,
+    "geonames": 2153,
+    "dr5hn": 31
+  },
+  "places": 2374,
+  "by_kind": {
+    "town": 2310,
+    "village": 54,
+    "neighbourhood": 10
+  },
+  "by_source_count": {
+    "2": 1652,
+    "1": 706,
+    "3": 16
+  },
+  "possible_duplicates": 72,
+  "fuzzy_merges": 5,
+  "no_district": 0,
+  "checklist": {}
+}

@@ -1,0 +1,23 @@
+{
+  "region": "NG-EB",
+  "raw_records": {
+    "osm": 187,
+    "geonames": 611,
+    "dr5hn": 18
+  },
+  "places": 647,
+  "by_kind": {
+    "town": 620,
+    "village": 26,
+    "hamlet": 1
+  },
+  "by_source_count": {
+    "3": 6,
+    "1": 492,
+    "2": 149
+  },
+  "possible_duplicates": 40,
+  "fuzzy_merges": 4,
+  "no_district": 0,
+  "checklist": {}
+}

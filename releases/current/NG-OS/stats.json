@@ -1,0 +1,22 @@
+{
+  "region": "NG-OS",
+  "raw_records": {
+    "osm": 154,
+    "geonames": 2475,
+    "dr5hn": 47
+  },
+  "places": 2478,
+  "by_kind": {
+    "town": 2469,
+    "village": 9
+  },
+  "by_source_count": {
+    "2": 125,
+    "1": 2338,
+    "3": 15
+  },
+  "possible_duplicates": 85,
+  "fuzzy_merges": 6,
+  "no_district": 0,
+  "checklist": {}
+}

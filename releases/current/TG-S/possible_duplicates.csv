@@ -1,0 +1,49 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+TG-S-00702,Korbongou,Tone,TG-S-00703,Korbongou,Tone,2.72
+TG-S-00006,Kourientre,Cinkassé,TG-S-00714,Kourientré,Tone,5.06
+TG-S-00006,Kourientre,Cinkassé,TG-S-00007,Kourientré,Cinkassé,3.76
+TG-S-00749,Naloate,Tone,TG-S-00112,Naloaté,Kpendjal,3.65
+TG-S-00587,Nassiete,Tandjouare,TG-S-00588,Nassiété,Tandjouare,4.2
+TG-S-00132,Nayéga,Kpendjal,TG-S-00133,Nayéga,Kpendjal,3.03
+TG-S-00139,Ogaro,Kpendjal,TG-S-00141,Ogaro,Kpendjal,5.4
+TG-S-00445,Sadori,Oti,TG-S-00446,Sadori,Oti,4.65
+TG-S-00158,Sassiega,Kpendjal,TG-S-00159,Sassiéga,Kpendjal,4.3
+TG-S-00796,Tangbaré,Tone,TG-S-00797,Tangbaré,Tone,2.71
+TG-S-00804,Tantoga,Tone,TG-S-00805,Tantoga,Tone,3.44
+TG-S-00819,Toutougou,Tone,TG-S-00820,Toutougou,Tone,2.57
+TG-S-00822,Wangbane,Tone,TG-S-00823,Wangbane,Tone,5.8
+TG-S-00825,Warkambou,Tone,TG-S-00826,Warkambou,Tone,3.09
+TG-S-00009,kpong,Cinkassé,TG-S-00720,Kpong,Tone,5.64
+TG-S-00770,Pana,Tone,TG-S-00771,Pana,Tone,2.78
+TG-S-00038,Djaboni,Kpendjal,TG-S-00039,Djaboni,Kpendjal,2.6
+TG-S-00043,Djapiengou,Kpendjal,TG-S-00044,Djapiengou,Kpendjal,5.56
+TG-S-00047,Djenkoukouri,Kpendjal,TG-S-00048,Djenkoukouri,Kpendjal,3.64
+TG-S-00259,Djé Wogou,Oti,TG-S-00260,Djé Wogou,Oti,4.09
+TG-S-00259,Djé Wogou,Oti,TG-S-00261,Djé Wogou,Oti,4.13
+TG-S-00260,Djé Wogou,Oti,TG-S-00261,Djé Wogou,Oti,2.6
+TG-S-00260,Djé Wogou,Oti,TG-S-00262,Djé Wogou,Oti,3.71
+TG-S-00261,Djé Wogou,Oti,TG-S-00262,Djé Wogou,Oti,2.6
+TG-S-00052,Donga,Kpendjal,TG-S-00053,Donga,Kpendjal,2.6
+TG-S-00285,Goné,Oti,TG-S-00286,Goné,Oti,2.6
+TG-S-00680,Gouandjoga,Tone,TG-S-00681,Gouandjoga,Tone,2.6
+TG-S-00302,Kankangbé,Oti,TG-S-00303,Kankangbé,Oti,4.09
+TG-S-00302,Kankangbé,Oti,TG-S-00304,Kankangbé,Oti,4.13
+TG-S-00302,Kankangbé,Oti,TG-S-00305,Kankangbé,Oti,5.56
+TG-S-00303,Kankangbé,Oti,TG-S-00304,Kankangbé,Oti,2.6
+TG-S-00303,Kankangbé,Oti,TG-S-00305,Kankangbé,Oti,5.2
+TG-S-00303,Kankangbé,Oti,TG-S-00306,Kankangbé,Oti,3.71
+TG-S-00304,Kankangbé,Oti,TG-S-00305,Kankangbé,Oti,2.6
+TG-S-00304,Kankangbé,Oti,TG-S-00306,Kankangbé,Oti,2.6
+TG-S-00305,Kankangbé,Oti,TG-S-00306,Kankangbé,Oti,3.65
+TG-S-00334,Kountouri,Oti,TG-S-00335,Kountouri,Oti,5.85
+TG-S-00712,Kourdjoaga,Tone,TG-S-00713,Kourdjoaga,Tone,2.6
+TG-S-00714,Kourientré,Tone,TG-S-00007,Kourientré,Cinkassé,5.46
+TG-S-00723,Louanga,Tone,TG-S-00724,Louanga,Tone,3.71
+TG-S-00565,Matougou,Tandjouare,TG-S-00566,Matougou,Tandjouare,2.6
+TG-S-00370,Nafouli,Oti,TG-S-00371,Nafouli,Oti,2.6
+TG-S-00387,Naloba,Oti,TG-S-00388,Naloba,Oti,2.6
+TG-S-00396,Namouté,Oti,TG-S-00397,Namouté,Oti,4.09
+TG-S-00140,Ogaro,Kpendjal,TG-S-00141,Ogaro,Kpendjal,2.6
+TG-S-00435,Ponio,Oti,TG-S-00436,Ponio,Oti,4.13
+TG-S-00180,Tantangou,Kpendjal,TG-S-00181,Tantangou,Kpendjal,2.6
+TG-S-00202,Yagou,Kpendjal,TG-S-00505,Yagou,Oti,4.13

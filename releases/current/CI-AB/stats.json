@@ -1,0 +1,25 @@
+{
+  "region": "CI-AB",
+  "raw_records": {
+    "osm": 550,
+    "geonames": 470,
+    "dr5hn": 4
+  },
+  "places": 802,
+  "by_kind": {
+    "neighbourhood": 264,
+    "suburb": 40,
+    "town": 472,
+    "village": 22,
+    "hamlet": 4
+  },
+  "by_source_count": {
+    "1": 648,
+    "2": 151,
+    "3": 3
+  },
+  "possible_duplicates": 21,
+  "fuzzy_merges": 22,
+  "no_district": 802,
+  "checklist": {}
+}

@@ -1,0 +1,78 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-SO-00649,Asara,Gwadabawa,NG-SO-00650,Asura,Gwadabawa,2.5
+NG-SO-00090,Bagarawa,Bodinga,NG-SO-00091,Bagarawa,Bodinga,3.09
+NG-SO-00259,Dukamaje,Gada,NG-SO-00260,Dukamaji,Gada,4.44
+NG-SO-01851,Dundaye,Wamako,NG-SO-01844,Dandaye,Wamako,5.07
+NG-SO-02058,Fakka,Yabo,NG-SO-02057,Faka,Yabo,1.59
+NG-SO-00704,Gigane,Gwadabawa,NG-SO-00705,Gigani,Gwadabawa,3.66
+NG-SO-00712,Huchi,Gwadabawa,NG-SO-00791,Wuchi,Gwadabawa,4.25
+NG-SO-00952,Isa,Isa,NG-SO-00953,Isa,Isa,5.28
+NG-SO-01897,Kalambaina,Wamako,NG-SO-01898,Kalambayna,Wamako,1.65
+NG-SO-01692,Kalanjeni,Tangaza,NG-SO-01691,Kalanieni,Tangaza,1.53
+NG-SO-01902,Kaura,Wamako,NG-SO-01907,Kaura Kimba,Wamako,5.4
+NG-SO-00481,Kojiyo,Goronyo,NG-SO-00482,Kojo,Goronyo,3.29
+NG-SO-01222,Maikujera,Rabah,NG-SO-01223,Maikujera,Rabah,3.75
+NG-SO-01300,Makuwana,Sabon Birni,NG-SO-01301,Makuwana,Sabon Birni,2.91
+NG-SO-01608,Romo Sarki,Tambuwal,NG-SO-01609,Romo Sarki,Tambuwal,5.12
+NG-SO-01506,Sokoto,Sokoto South,NG-SO-01941,Sokoto,Wamako,2.88
+NG-SO-01624,Tambawal,Tambuwal,NG-SO-01625,Tambuwal,Tambuwal,2.85
+NG-SO-01242,Tsamiya,Rabah,NG-SO-01241,Tsamia,Rabah,3.15
+NG-SO-01948,Wamako,Wamako,NG-SO-01949,Wamako,Wamako,5.92
+NG-SO-02038,Adegata,Yabo,NG-SO-01328,Adegata,Shagari,5.1
+NG-SO-01641,Alia,Tangaza,NG-SO-01642,Alya Fulani,Tangaza,5.21
+NG-SO-00799,Ambarura,Illela,NG-SO-00242,Ambarura,Gada,2.76
+NG-SO-00648,Angwan Tudu,Gwadabawa,NG-SO-00770,Tugan Tudu,Gwadabawa,0.53
+NG-SO-00935,Bergaja,Isa,NG-SO-00936,Bergaja,Isa,2.75
+NG-SO-01653,Bijimi,Tangaza,NG-SO-01654,Bijimi,Tangaza,3.0
+NG-SO-01776,Boka,Tureta,NG-SO-01777,Bwaka Hamadawa,Tureta,0.98
+NG-SO-00410,Boyekai,Goronyo,NG-SO-00483,Kpoyeke,Goronyo,0.2
+NG-SO-00165,Bunge,Dange-Shuni,NG-SO-00174,Dole,Dange-Shuni,2.0
+NG-SO-00666,Chancha,Gwadabawa,NG-SO-00667,Chancha,Gwadabawa,3.97
+NG-SO-01072,Dabage,Kware,NG-SO-01073,Dabage,Kware,4.5
+NG-SO-00167,Dabagi,Dange-Shuni,NG-SO-00166,Dabage,Dange-Shuni,1.71
+NG-SO-00819,Dantule,Illela,NG-SO-00820,Dantule,Illela,2.53
+NG-SO-00016,Daraye,Binji,NG-SO-00017,Daraye,Binji,2.65
+NG-SO-00419,Dawakawa,Goronyo,NG-SO-00420,Dawakawa,Goronyo,4.05
+NG-SO-00425,Duban Sarkin Pawa,Goronyo,NG-SO-00454,Gidan Sarkin Pawa,Goronyo,0.05
+NG-SO-00826,Dumaji,Illela,NG-SO-00827,Dumaji,Illela,2.73
+NG-SO-01346,Foro,Shagari,NG-SO-01366,Horo Birni,Shagari,1.75
+NG-SO-00940,Fragelu,Isa,NG-SO-00941,Fragelu,Isa,4.79
+NG-SO-01427,Fulani,Silame,NG-SO-01428,Fulani,Silame,2.98
+NG-SO-01081,Gandu,Kware,NG-SO-01082,Gandu,Kware,3.49
+NG-SO-01982,Gawasu,Wurno,NG-SO-01983,Gawasu,Wurno,2.85
+NG-SO-00832,Gidan Ajia,Illela,NG-SO-00833,Gidan Ajia,Illela,3.89
+NG-SO-01351,Gidan Barke,Shagari,NG-SO-01413,Tungabarke,Shagari,0.03
+NG-SO-01354,Gidan Dorowa,Shagari,NG-SO-01412,Tunga Dorowa,Shagari,0.05
+NG-SO-01106,Gidan Makera,Kware,NG-SO-01107,Gidan Makera,Kware,5.48
+NG-SO-00316,Gilbadi,Gada,NG-SO-00317,Gilbedi,Gada,3.91
+NG-SO-01675,Gingu,Tangaza,NG-SO-01676,Gingu,Tangaza,2.89
+NG-SO-00708,Gulumbawa,Gwadabawa,NG-SO-00709,Gulumbawa,Gwadabawa,5.6
+NG-SO-01363,Gwarka Ido,Shagari,NG-SO-01397,Rugar Buda,Shagari,0.7
+NG-SO-01121,Habewu,Kware,NG-SO-01122,Habewu,Kware,3.25
+NG-SO-00579,Jimojimi-Basansagawa,Gudu,NG-SO-00562,Djima-Djimi Gaya,Gudu,0.81
+NG-SO-00057,Kabawa,Binji,NG-SO-00058,Kabawa,Binji,2.87
+NG-SO-00957,Kalikaderu,Isa,NG-SO-00958,Kalikaderu,Isa,2.6
+NG-SO-00586,Katsura,Gudu,NG-SO-00587,Katsura,Gudu,2.64
+NG-SO-01376,Kaura,Shagari,NG-SO-01377,Kaura,Shagari,3.02
+NG-SO-01907,Kaura Kimba,Wamako,NG-SO-01904,Kaura,Wamako,2.01
+NG-SO-01696,Kaurawa,Tangaza,NG-SO-01697,Kaurawo Manu,Tangaza,0.42
+NG-SO-01700,Kolo,Tangaza,NG-SO-01734,Sabon Gari,Tangaza,0.31
+NG-SO-00595,Kotohari,Gudu,NG-SO-00596,Kuafuri,Gudu,0.05
+NG-SO-01217,Kursa,Rabah,NG-SO-01218,Kursa,Rabah,2.62
+NG-SO-00211,Madukka,Dange-Shuni,NG-SO-00212,Madukka,Dange-Shuni,5.29
+NG-SO-00738,Makina,Gwadabawa,NG-SO-00739,Makina,Gwadabawa,3.76
+NG-SO-02014,Masama,Wurno,NG-SO-02015,Masama,Wurno,3.24
+NG-SO-00133,Matau,Bodinga,NG-SO-00134,Matua,Bodinga,3.27
+NG-SO-01724,Nukuru,Tangaza,NG-SO-01725,Nukuru,Tangaza,3.15
+NG-SO-00611,Rafin Kubu,Gudu,NG-SO-00622,Tapkin Kwato,Gudu,0.02
+NG-SO-01152,Rinji Kori,Kware,NG-SO-01930,Runji,Wamako,3.9
+NG-SO-01396,Rugan Gamau,Shagari,NG-SO-01400,Rugga Cumo,Shagari,0.53
+NG-SO-02018,Sabon Gari,Wurno,NG-SO-02019,Sabon-Gari,Wurno,5.24
+NG-SO-01310,Sabon Sara,Sabon Birni,NG-SO-01311,Sabon Sara,Sabon Birni,4.62
+NG-SO-00614,Saikinta,Gudu,NG-SO-00615,Saikinta,Gudu,3.4
+NG-SO-01746,Shanyasu,Tangaza,NG-SO-01747,Shanyasu,Tangaza,5.0
+NG-SO-00620,Tapkin Fuss,Gudu,NG-SO-00621,Tapkin Fuss,Gudu,3.59
+NG-SO-00391,Tudun Kulul,Gada,NG-SO-00393,Tudun Pulut,Gada,0.36
+NG-SO-00787,Tunkarra,Gwadabawa,NG-SO-00788,Tunkwura,Gwadabawa,1.21
+NG-SO-01770,Wayage,Tangaza,NG-SO-01771,Wayage,Tangaza,2.7
+NG-SO-00198,Illela,Dange-Shuni,NG-SO-00199,Illela,Dange-Shuni,3.48

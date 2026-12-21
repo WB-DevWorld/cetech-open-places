@@ -1,0 +1,22 @@
+{
+  "region": "NG-AB",
+  "raw_records": {
+    "osm": 93,
+    "geonames": 677,
+    "dr5hn": 21
+  },
+  "places": 698,
+  "by_kind": {
+    "town": 690,
+    "village": 8
+  },
+  "by_source_count": {
+    "1": 613,
+    "3": 4,
+    "2": 81
+  },
+  "possible_duplicates": 21,
+  "fuzzy_merges": 1,
+  "no_district": 1,
+  "checklist": {}
+}

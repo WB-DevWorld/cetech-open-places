@@ -1,0 +1,23 @@
+{
+  "region": "NG-ED",
+  "raw_records": {
+    "osm": 391,
+    "geonames": 1033,
+    "dr5hn": 27
+  },
+  "places": 1082,
+  "by_kind": {
+    "town": 1030,
+    "village": 51,
+    "suburb": 1
+  },
+  "by_source_count": {
+    "2": 325,
+    "1": 748,
+    "3": 9
+  },
+  "possible_duplicates": 22,
+  "fuzzy_merges": 8,
+  "no_district": 0,
+  "checklist": {}
+}

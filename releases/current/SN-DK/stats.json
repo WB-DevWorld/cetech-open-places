@@ -1,0 +1,25 @@
+{
+  "region": "SN-DK",
+  "raw_records": {
+    "osm": 314,
+    "geonames": 250,
+    "dr5hn": 12
+  },
+  "places": 442,
+  "by_kind": {
+    "suburb": 148,
+    "neighbourhood": 105,
+    "town": 171,
+    "village": 16,
+    "hamlet": 2
+  },
+  "by_source_count": {
+    "1": 369,
+    "2": 67,
+    "3": 6
+  },
+  "possible_duplicates": 8,
+  "fuzzy_merges": 38,
+  "no_district": 0,
+  "checklist": {}
+}

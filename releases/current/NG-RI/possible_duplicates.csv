@@ -1,0 +1,54 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-RI-00179,Abonnema,Akuku Toru,NG-RI-00180,Abonnema,Akuku Toru,2.76
+NG-RI-00980,Akabuka,Ogba/Egbema/Ndoni,NG-RI-01070,Uwaji,Ogba/Egbema/Ndoni,2.72
+NG-RI-00494,Degema,Degema,NG-RI-00021,Degema Hulk,Abua/Odual,2.0
+NG-RI-00986,Ebocha,Ogba/Egbema/Ndoni,NG-RI-00987,Ebocha,Ogba/Egbema/Ndoni,3.82
+NG-RI-00795,Isiokpo,Ikwerre,NG-RI-00796,Isiokpo,Ikwerre,3.02
+NG-RI-01074,Ogu,Ogu Bolo,NG-RI-01080,Oyu,Ogu Bolo,0.83
+NG-RI-01193,Port Harcourt,Port-Harcourt,NG-RI-00594,Port Harcourt,Degema,2.87
+NG-RI-00907,Choba,Obio/Akpor,NG-RI-00794,Isioba,Ikwerre,3.69
+NG-RI-01138,Afam,Oyigbo,NG-RI-01139,Afam,Oyigbo,3.01
+NG-RI-00088,Ala-Ahoada,Ahoada East,NG-RI-00109,Ogbo,Ahoada East,2.93
+NG-RI-01120,Asarama,Opobo/Nkoro,NG-RI-01121,Asarama,Opobo/Nkoro,3.79
+NG-RI-00424,Baluba,Bonny,NG-RI-00426,Boloba,Bonny,0.01
+NG-RI-00842,Beri,Khana,NG-RI-00879,Nyobe Beeri,Khana,4.84
+NG-RI-01171,Diobu,Port-Harcourt,NG-RI-01172,Dobu,Port-Harcourt,2.25
+NG-RI-00025,Egbama,Abua/Odual,NG-RI-00026,Egbema,Abua/Odual,0.0
+NG-RI-00026,Egbema,Abua/Odual,NG-RI-00054,Ogbema,Abua/Odual,0.0
+NG-RI-00026,Egbema,Abua/Odual,NG-RI-00057,Ogboma,Abua/Odual,5.91
+NG-RI-00510,Elem Ifoko,Degema,NG-RI-00528,Ifoko,Degema,0.39
+NG-RI-00510,Elem Ifoko,Degema,NG-RI-00511,Elem-Ifoko,Degema,2.63
+NG-RI-00031,Emago,Abua/Odual,NG-RI-00048,Kugbo,Abua/Odual,0.0
+NG-RI-00998,Erema,Ogba/Egbema/Ndoni,NG-RI-00999,Erema,Ogba/Egbema/Ndoni,4.02
+NG-RI-00227,Erisekiri,Akuku Toru,NG-RI-00228,Erisekiri,Akuku Toru,4.66
+NG-RI-00528,Ifoko,Degema,NG-RI-00511,Elem-Ifoko,Degema,2.81
+NG-RI-01004,Ikiri,Ogba/Egbema/Ndoni,NG-RI-01005,Ikiri,Ogba/Egbema/Ndoni,3.99
+NG-RI-00798,Isokpo Water Side,Ikwerre,NG-RI-00797,Isiokpo,Ikwerre,2.9
+NG-RI-00798,Isokpo Water Side,Ikwerre,NG-RI-00667,Nsokpo,Emuoha,4.96
+NG-RI-00920,Iwofe,Obio/Akpor,NG-RI-00931,Obukuru,Obio/Akpor,3.76
+NG-RI-00920,Iwofe,Obio/Akpor,NG-RI-00973,Wafe,Obio/Akpor,2.66
+NG-RI-00103,Ochigba,Ahoada East,NG-RI-00102,Ochiba,Ahoada East,3.26
+NG-RI-00155,Ogbedi,Ahoada West,NG-RI-00156,Ogbedi,Ahoada West,3.34
+NG-RI-00054,Ogbema,Abua/Odual,NG-RI-00057,Ogboma,Abua/Odual,5.92
+NG-RI-00935,Oginigba,Obio/Akpor,NG-RI-00936,Oginigba,Obio/Akpor,4.89
+NG-RI-00570,Okikiri,Degema,NG-RI-00572,Okoka,Degema,4.8
+NG-RI-00061,Okobor,Abua/Odual,NG-RI-00062,Okobor,Abua/Odual,3.99
+NG-RI-00681,Okpabo,Emuoha,NG-RI-00682,Okpabo,Emuoha,2.52
+NG-RI-00165,Onitu,Ahoada West,NG-RI-00167,Ositu,Ahoada West,0.99
+NG-RI-00693,Orugborkiri,Emuoha,NG-RI-00685,Ola-Rumuodogo,Emuoha,5.17
+NG-RI-00944,Rumu-Okoro-Odomey,Obio/Akpor,NG-RI-00962,Rumuokoro,Obio/Akpor,1.1
+NG-RI-00956,Rumunduru,Obio/Akpor,NG-RI-00957,Rumuodara,Obio/Akpor,1.87
+NG-RI-00464,Tobinkubo,Bonny,NG-RI-00465,Tumbikoko,Bonny,0.01
+NG-RI-00464,Tobinkubo,Bonny,NG-RI-00466,Tumbikuku,Bonny,0.02
+NG-RI-00677,Ogbakiri,Emuoha,NG-RI-00680,Ogbokiri,Emuoha,0.01
+NG-RI-00493,Dariama,Degema,NG-RI-00599,Singiokolo,Degema,5.97
+NG-RI-00546,Kelema,Degema,NG-RI-00580,Omoma,Degema,4.01
+NG-RI-00931,Obukuru,Obio/Akpor,NG-RI-00973,Wafe,Obio/Akpor,3.41
+NG-RI-00731,Odagba,Etche,NG-RI-00732,Odagba,Etche,4.16
+NG-RI-00808,Omo Dema,Ikwerre,NG-RI-00810,Omodema,Ikwerre,5.46
+NG-RI-00813,Omueke,Ikwerre,NG-RI-00820,Rumu-Eket,Ikwerre,5.52
+NG-RI-00943,Rumu-Eme,Obio/Akpor,NG-RI-01195,Rumueme,Port-Harcourt,3.25
+NG-RI-00943,Rumu-Eme,Obio/Akpor,NG-RI-00951,Rumueme,Obio/Akpor,3.14
+NG-RI-00700,Rumuafo,Emuoha,NG-RI-00703,Rumuehua,Emuoha,4.6
+NG-RI-01195,Rumueme,Port-Harcourt,NG-RI-00951,Rumueme,Obio/Akpor,3.19
+NG-RI-01067,Utu,Ogba/Egbema/Ndoni,NG-RI-01068,Utu,Ogba/Egbema/Ndoni,5.5

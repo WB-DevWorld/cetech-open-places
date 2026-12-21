@@ -16,7 +16,7 @@ PREFIX = re.compile(r"^\s*([A-Za-z]+)\s*(?:[:\-\u2013]|$)")
 
 
 def reviewer(notes, staff, default):
-    """'Benjamin: ...' or 'Emmanuel - ...' names who answered; small typos are matched to --staff names."""
+    """'Name: ...' or 'Name - ...' names who answered; small typos are matched to --staff names."""
     m = PREFIX.match(notes or "")
     if m and staff:
         hit = process.extractOne(m.group(1), staff, scorer=fuzz.ratio)
@@ -55,7 +55,7 @@ def main():
     ap.add_argument("--date", default=datetime.date.today().isoformat())
     ap.add_argument("--private-names", action="store_true",
                     help="keep reviewers' names out of the output (for the public repo): 'CETECH staff', name prefix removed from notes")
-    ap.add_argument("--staff", default="", help="comma-separated reviewer names that may start a note, e.g. Benjamin,Emmanuel")
+    ap.add_argument("--staff", default="", help="comma-separated reviewer names that may start a note, e.g. Name1,Name2")
     a = ap.parse_args()
     folder = os.path.join(a.out, a.region)
     os.makedirs(folder, exist_ok=True)

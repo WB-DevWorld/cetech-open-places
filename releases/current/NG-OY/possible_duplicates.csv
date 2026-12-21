@@ -1,0 +1,127 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-OY-01794,Adio Station,Ido,NG-OY-01959,Omin Adio,Ido,0.61
+NG-OY-03966,Ago-Amodu,Saki East,NG-OY-03977,Sepeteri,Saki East,4.11
+NG-OY-04032,Aho,Surulere,NG-OY-04033,Aho,Surulere,4.93
+NG-OY-03251,Ajinopa,Ori Ire,NG-OY-03252,Ajinopa,Ori Ire,5.64
+NG-OY-00978,Ajombadi,Atiba,NG-OY-03253,Ajombadi,Ori Ire,3.84
+NG-OY-00978,Ajombadi,Atiba,NG-OY-00979,Ajombadi,Atiba,5.58
+NG-OY-02972,Akanran,Ona Ara,NG-OY-01162,Akanran,Egbeda,4.46
+NG-OY-00090,Akoda,Afijio,NG-OY-00092,Akoda,Afijio,3.46
+NG-OY-00645,Asipa,Akinyele,NG-OY-00646,Asipa,Akinyele,4.26
+NG-OY-01646,Asunawra,Ibarapa North,NG-OY-01647,Asunora,Ibarapa North,0.51
+NG-OY-03858,Egbeda,Oyo West,NG-OY-03859,Egbeda,Oyo West,3.06
+NG-OY-01223,Ikumapayi,Egbeda,NG-OY-01224,Ikumapayi,Egbeda,4.13
+NG-OY-02133,Ilero,Kajola,NG-OY-02134,Ilero,Kajola,2.65
+NG-OY-00271,Ilora,Afijio,NG-OY-00272,Ilora,Afijio,5.54
+NG-OY-01119,Irawaw,Atisbo,NG-OY-01120,Irawo Owode,Atisbo,3.89
+NG-OY-04167,Iresa Du,Surulere,NG-OY-04168,Iressa (2),Surulere,5.5
+NG-OY-00780,Laleye,Akinyele,NG-OY-00781,Laleye,Akinyele,2.55
+NG-OY-03772,Odo Oba,Oyo East,NG-OY-03773,Odo-Oba,Oyo East,5.85
+NG-OY-02864,Odo Ona,Oluyole,NG-OY-02865,Odo-Ona,Oluyole,4.89
+NG-OY-01928,Ogunleye,Ido,NG-OY-01929,Ogunleye,Ido,5.48
+NG-OY-00829,Ogunsina,Akinyele,NG-OY-02341,Ogunsina,Lagelu,5.4
+NG-OY-01263,Olode,Egbeda,NG-OY-01264,Olode,Egbeda,3.67
+NG-OY-02353,Olodo,Lagelu,NG-OY-01266,Olodo,Egbeda,4.21
+NG-OY-03639,Olowo,Ori Ire,NG-OY-03641,Olowo,Ori Ire,4.47
+NG-OY-03703,Pekan,Ori Ire,NG-OY-03503,Ipekun,Ori Ire,5.12
+NG-OY-01093,Taiwo,Atiba,NG-OY-01094,Taiwo,Atiba,3.32
+NG-OY-01778,Abese,Ido,NG-OY-00525,Abese,Akinyele,5.96
+NG-OY-03796,Abipa,Oyo West,NG-OY-03797,Abipa,Oyo West,4.81
+NG-OY-00543,Adeogun,Akinyele,NG-OY-00544,Adeogun,Akinyele,5.29
+NG-OY-01435,Adeyemi,Ibarapa East,NG-OY-01436,Adeyemi,Ibarapa East,4.74
+NG-OY-02960,Afolabi,Ona Ara,NG-OY-02736,Afolabi,Oluyole,5.54
+NG-OY-01438,Afoyasoro,Ibarapa East,NG-OY-01439,Afoyasoro,Ibarapa East,5.28
+NG-OY-03177,Ago Fulani,Orelope,NG-OY-03178,Ago Fulani,Orelope,3.71
+NG-OY-03221,Ago Fulani,Ori Ire,NG-OY-03223,Ago-Fulani,Ori Ire,5.98
+NG-OY-02589,Ago-Fulani,Olorunsogo,NG-OY-02593,Ago-Fulani,Olorunsogo,5.4
+NG-OY-02590,Ago-Fulani,Olorunsogo,NG-OY-02594,Ago-Fulani,Olorunsogo,4.56
+NG-OY-03222,Ago-Fulani,Ori Ire,NG-OY-02594,Ago-Fulani,Olorunsogo,4.99
+NG-OY-02592,Ago-Fulani,Olorunsogo,NG-OY-02593,Ago-Fulani,Olorunsogo,5.64
+NG-OY-03231,Aiyegun,Ori Ire,NG-OY-03232,Aiyegun,Ori Ire,3.9
+NG-OY-02464,Aiyegun,Ogo Oluwa,NG-OY-02465,Aiyegun,Ogo Oluwa,4.66
+NG-OY-03815,Ajambata,Oyo West,NG-OY-03816,Ajambata,Oyo West,5.07
+NG-OY-02185,Ajipa,Lagelu,NG-OY-02186,Ajipa,Lagelu,5.73
+NG-OY-03253,Ajombadi,Ori Ire,NG-OY-00979,Ajombadi,Atiba,3.97
+NG-OY-00083,Akinola,Afijio,NG-OY-00084,Akinola,Afijio,5.02
+NG-OY-00085,Akinpelu,Afijio,NG-OY-00086,Akinpelu,Afijio,3.38
+NG-OY-00585,Akinyele,Akinyele,NG-OY-00586,Akinyele,Akinyele,4.29
+NG-OY-02986,Alagba,Ona Ara,NG-OY-02988,Alagba,Ona Ara,4.3
+NG-OY-03823,Alagba,Oyo West,NG-OY-03824,Alagba,Oyo West,4.82
+NG-OY-00987,Alakasu,Atiba,NG-OY-03285,Alakasu,Ori Ire,4.6
+NG-OY-02439,Alapa,Ogbomosho South,NG-OY-04054,Alapa,Surulere,3.47
+NG-OY-01458,Alapa,Ibarapa East,NG-OY-01459,Alapa,Ibarapa East,4.82
+NG-OY-00605,Alapata,Akinyele,NG-OY-02207,Alapata,Lagelu,5.02
+NG-OY-02477,Alausa,Ogo Oluwa,NG-OY-03305,Alausa,Ori Ire,2.9
+NG-OY-04067,Araro,Surulere,NG-OY-04068,Araro,Surulere,4.07
+NG-OY-03331,Araromi,Ori Ire,NG-OY-03332,Araromi,Ori Ire,2.9
+NG-OY-04348,Araromi,Ìsẹ́yìn,NG-OY-01470,Araromi,Ibarapa East,5.78
+NG-OY-02489,Arowomole,Ogo Oluwa,NG-OY-02490,Arowomole,Ogo Oluwa,4.5
+NG-OY-03346,Arowosaiye,Ori Ire,NG-OY-03347,Arowosaiye,Ori Ire,5.77
+NG-OY-01113,Asaju,Atisbo,NG-OY-01114,Asaju,Atisbo,4.34
+NG-OY-00143,Asipa,Afijio,NG-OY-00144,Asipa,Afijio,4.53
+NG-OY-02228,Aworinde,Lagelu,NG-OY-02229,Aworinde,Lagelu,5.02
+NG-OY-03365,Baba-Agba,Ori Ire,NG-OY-03366,Baba-Agba,Ori Ire,5.34
+NG-OY-01487,Bale,Ibarapa East,NG-OY-01488,Bale,Ibarapa East,4.42
+NG-OY-02235,Balogun,Lagelu,NG-OY-02237,Balogun,Lagelu,4.7
+NG-OY-00165,Balogun,Afijio,NG-OY-00170,Balogun,Afijio,4.48
+NG-OY-00166,Balogun,Afijio,NG-OY-00169,Balogun,Afijio,5.25
+NG-OY-04097,Bara,Surulere,NG-OY-04098,Bara,Surulere,5.28
+NG-OY-00175,Bashorun,Afijio,NG-OY-03851,Bashorun,Oyo West,5.81
+NG-OY-03385,Budo-Ogbo,Ori Ire,NG-OY-03386,Budo-Ogbo,Ori Ire,5.52
+NG-OY-03034,Dejo,Ona Ara,NG-OY-03035,Dejo,Ona Ara,5.55
+NG-OY-00189,Dijo,Afijio,NG-OY-00190,Dijo,Afijio,5.14
+NG-OY-01201,Egbeda,Egbeda,NG-OY-01202,Egbeda,Egbeda,3.81
+NG-OY-03861,Ekefa,Oyo West,NG-OY-00198,Ekefa,Afijio,4.34
+NG-OY-03402,Elega,Ori Ire,NG-OY-03403,Elega,Ori Ire,3.95
+NG-OY-03863,Elega,Oyo West,NG-OY-03864,Elega,Oyo West,4.4
+NG-OY-03866,Eleja,Oyo West,NG-OY-03867,Eleja,Oyo West,3.79
+NG-OY-04370,Elekule,Ìsẹ́yìn,NG-OY-04371,Elekule,Ìsẹ́yìn,5.39
+NG-OY-03428,Elesun,Ori Ire,NG-OY-03429,Elesun,Ori Ire,4.02
+NG-OY-01218,Idi-Araba,Egbeda,NG-OY-02271,Idi-Araba,Lagelu,4.77
+NG-OY-02273,Idiogun,Lagelu,NG-OY-02274,Idiogun,Lagelu,3.36
+NG-OY-03073,Idiosan,Ona Ara,NG-OY-02825,Idiosan,Oluyole,5.79
+NG-OY-00252,Idiroko,Afijio,NG-OY-00253,Idiroko,Afijio,4.67
+NG-OY-00254,Idiroko,Afijio,NG-OY-00255,Idiroko,Afijio,4.77
+NG-OY-01375,Idise,Ibarapa Central,NG-OY-01376,Idise,Ibarapa Central,3.87
+NG-OY-03888,Igbonla,Oyo West,NG-OY-03889,Igbonla,Oyo West,5.52
+NG-OY-03893,Iyabeji,Oyo West,NG-OY-03894,Iyabeji,Oyo West,5.55
+NG-OY-00293,Jabata,Afijio,NG-OY-00294,Jabata,Afijio,3.38
+NG-OY-03764,Jagun,Oyo East,NG-OY-00296,Jagun,Afijio,2.85
+NG-OY-01044,Koso,Atiba,NG-OY-01045,Koso,Atiba,4.04
+NG-OY-02852,Mekun,Oluyole,NG-OY-01921,Mekun,Ido,4.51
+NG-OY-00797,Mogaji,Akinyele,NG-OY-00798,Mogaji,Akinyele,4.52
+NG-OY-02319,Mojibere,Lagelu,NG-OY-02320,Mojibere,Lagelu,5.54
+NG-OY-02321,Molafe,Lagelu,NG-OY-02322,Molafe,Lagelu,2.6
+NG-OY-00803,Morola,Akinyele,NG-OY-00804,Morola,Akinyele,4.8
+NG-OY-00345,Motoku,Afijio,NG-OY-00346,Motoku,Afijio,2.88
+NG-OY-00811,Obe,Akinyele,NG-OY-02327,Obe,Lagelu,5.68
+NG-OY-03113,Ogidi,Ona Ara,NG-OY-03114,Ogidi,Ona Ara,5.94
+NG-OY-02337,Ogo,Lagelu,NG-OY-02338,Ogo,Lagelu,4.26
+NG-OY-00360,Ogogo,Afijio,NG-OY-00361,Ogogo,Afijio,5.12
+NG-OY-04206,Ogojo,Surulere,NG-OY-02425,Ogojo,Ogbomosho North,4.3
+NG-OY-02870,Ogundepo,Oluyole,NG-OY-03118,Ogundepo,Ona Ara,2.66
+NG-OY-02872,Ogunremi,Oluyole,NG-OY-02873,Ogunremi,Oluyole,3.59
+NG-OY-02347,Oloba,Lagelu,NG-OY-02349,Oloba,Lagelu,3.96
+NG-OY-01264,Olode,Egbeda,NG-OY-01265,Olode,Egbeda,4.21
+NG-OY-04229,Olode,Surulere,NG-OY-04231,Olode,Surulere,4.51
+NG-OY-00401,Olode,Afijio,NG-OY-00402,Olode,Afijio,5.25
+NG-OY-02354,Olodo,Lagelu,NG-OY-00857,Olodo,Akinyele,3.49
+NG-OY-01942,Olokiti,Ido,NG-OY-01943,Olokiti,Ido,3.85
+NG-OY-00416,Olori,Afijio,NG-OY-00417,Olori,Afijio,3.67
+NG-OY-04251,Oloso,Surulere,NG-OY-04252,Oloso,Surulere,4.33
+NG-OY-00872,Olosun,Akinyele,NG-OY-00873,Olosun,Akinyele,3.73
+NG-OY-01074,Oloya,Atiba,NG-OY-03931,Oloya,Oyo West,3.26
+NG-OY-01951,Oloyo,Ido,NG-OY-01952,Oloyo,Ido,4.58
+NG-OY-02562,Olugusi,Ogo Oluwa,NG-OY-02563,Olugusi,Ogo Oluwa,4.62
+NG-OY-02700,Olupo,Olorunsogo,NG-OY-02701,Olupo,Olorunsogo,4.6
+NG-OY-01562,Onibembe,Ibarapa East,NG-OY-01563,Onibembe,Ibarapa East,5.97
+NG-OY-03940,Oniluru,Oyo West,NG-OY-00457,Oniluru,Afijio,5.63
+NG-OY-03787,Onisa,Oyo East,NG-OY-00460,Onisa,Afijio,5.45
+NG-OY-00459,Onisa,Afijio,NG-OY-00460,Onisa,Afijio,4.83
+NG-OY-01570,Opo-Ogede,Ibarapa East,NG-OY-01571,Opo-Ogede,Ibarapa East,4.45
+NG-OY-00470,Otun,Afijio,NG-OY-00471,Otun,Afijio,4.24
+NG-OY-02451,Owolake,Ogbomosho South,NG-OY-03696,Owolake,Ori Ire,4.13
+NG-OY-01403,Oyebode,Ibarapa Central,NG-OY-01404,Oyebode,Ibarapa Central,3.04
+NG-OY-03167,Sangode,Ona Ara,NG-OY-03168,Sangode,Ona Ara,4.59
+NG-OY-00500,Taiwo,Afijio,NG-OY-00501,Taiwo,Afijio,2.94
+NG-OY-04300,Temidire,Surulere,NG-OY-04301,Temidire,Surulere,5.12

@@ -17,9 +17,9 @@ jobs:
           python - <<'PY'
           import csv, glob, json
           ids = []
-          for f in glob.glob("releases/2027.01/GH-*/places.csv"):
+          for f in glob.glob("releases/current/*/places.csv"):
               ids += [r["place_id"] for r in csv.DictReader(open(f, encoding="utf-8"))]
-          for f in glob.glob("releases/2027.01/GH-*/places.json"):
+          for f in glob.glob("releases/current/*/places.json"):
               json.load(open(f, encoding="utf-8"))
           assert len(ids) == len(set(ids)), "duplicate place_id"
           print(len(ids), "places, all IDs unique")

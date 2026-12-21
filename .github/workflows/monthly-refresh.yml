@@ -1,0 +1,62 @@
+name: monthly refresh
+# Rebuilds every country from the newest open sources, re-applies staff decisions,
+# tests the result and opens a pull request. It merges on its own only when
+# release_gate.py finds no risky change; otherwise the PR waits for a person.
+on:
+  schedule:
+    - cron: "0 6 25 * *"     # 25th of each month, after Overture's monthly release
+  workflow_dispatch:
+    inputs:
+      countries:
+        description: "Countries to rebuild (space separated)"
+        default: "GH NG CI TG BJ BF SN"
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt pytest
+      - name: Find the newest Overture release
+        id: ov
+        run: |
+          REL=$(curl -s "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/?list-type=2&prefix=release/&delimiter=/" \
+                | grep -o '<Prefix>release/[^<]*' | sed 's|<Prefix>release/||; s|/$||' | sort | tail -1)
+          echo "release=$REL" >> "$GITHUB_OUTPUT"
+          echo "version=$(date -u +%Y.%m)" >> "$GITHUB_OUTPUT"
+      - name: Rebuild
+        id: build
+        run: |
+          set +e
+          pipeline/refresh.sh "${{ steps.ov.outputs.version }}" "${{ steps.ov.outputs.release }}" ${{ github.event.inputs.countries }} | tee gate.txt
+          echo "gate=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
+      - run: pytest -q
+      - name: Open the pull request, and merge it if the gate passed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet; then echo "No changes."; exit 0; fi
+          BR="refresh/${{ steps.ov.outputs.version }}-${{ github.run_id }}"
+          git config user.name "cetech-open-places bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$BR"
+          git add -A releases
+          git commit -m "Monthly refresh ${{ steps.ov.outputs.version }} (Overture ${{ steps.ov.outputs.release }})"
+          git push origin "$BR"
+          {
+            echo "Automatic rebuild from Overture ${{ steps.ov.outputs.release }}, GeoNames and dr5hn."
+            echo; echo '```'; cat gate.txt | tail -20; echo '```'
+            echo; cat releases/current/RELEASE-*.md
+          } > body.md
+          gh pr create --title "Monthly refresh ${{ steps.ov.outputs.version }}" --body-file body.md --base main --head "$BR"
+          if [ "${{ steps.build.outputs.gate }}" = "0" ]; then
+            gh pr merge "$BR" --squash --delete-branch
+          else
+            echo "Gate did not pass: the PR waits for review."
+          fi

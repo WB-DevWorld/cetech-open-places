@@ -1,0 +1,51 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+CI-MG-00640,Boyapleu I,Tonkpi,CI-MG-00562,Bauhiéleu,Tonkpi,5.84
+CI-MG-00640,Boyapleu I,Tonkpi,CI-MG-01207,Tieupleu,Tonkpi,3.59
+CI-MG-01225,Trodapleu,Tonkpi,CI-MG-01226,Trodapleu,Tonkpi,3.23
+CI-MG-00259,Beon gohouo,Guémon,CI-MG-00260,Béon-Gohouo,Guémon,3.24
+CI-MG-00642,Brizéreu,Tonkpi,CI-MG-01000,Klatouo,Tonkpi,3.76
+CI-MG-00642,Brizéreu,Tonkpi,CI-MG-00643,Brizreu,Tonkpi,5.36
+CI-MG-00646,Dakouépleu,Tonkpi,CI-MG-01054,Lékpépleu,Tonkpi,5.65
+CI-MG-00672,Dinégouiné,Tonkpi,CI-MG-01019,Koulinlé,Tonkpi,4.83
+CI-MG-00730,Dropleu,Tonkpi,CI-MG-00731,Dropleu,Tonkpi,3.12
+CI-MG-00034,Dédjean,Cavally,CI-MG-00035,Dédjean,Cavally,2.6
+CI-MG-00739,Fieupleu,Tonkpi,CI-MG-00740,Fieupleu,Tonkpi,3.08
+CI-MG-00742,Flampleu,Tonkpi,CI-MG-01012,Kouépleu,Tonkpi,0.49
+CI-MG-00906,GOUETIDIE,Tonkpi,CI-MG-00907,Gouétidié,Tonkpi,2.64
+CI-MG-00322,Gan,Guémon,CI-MG-00323,Gan,Guémon,4.27
+CI-MG-00768,Ganleu,Tonkpi,CI-MG-00827,Gbonleu,Tonkpi,4.71
+CI-MG-00802,Gbatongouen,Tonkpi,CI-MG-00904,Gouénégouen,Tonkpi,4.76
+CI-MG-00813,Gbèpleu,Tonkpi,CI-MG-01114,Nionlé Gouépleu,Tonkpi,2.6
+CI-MG-00817,Gbétontigouiné,Tonkpi,CI-MG-01215,Tontigouiné,Tonkpi,3.7
+CI-MG-00343,Gohouo,Guémon,CI-MG-00345,Gohouo zagnan,Guémon,5.49
+CI-MG-00864,Gohoutouo,Tonkpi,CI-MG-00077,Gohoutouo,Cavally,4.43
+CI-MG-00871,Gontépleu,Tonkpi,CI-MG-00872,Gontepleu,Tonkpi,2.67
+CI-MG-00891,Gouanto,Tonkpi,CI-MG-00892,Gouantouo,Tonkpi,4.3
+CI-MG-00889,Gouané,Tonkpi,CI-MG-00890,Gouané,Tonkpi,3.2
+CI-MG-00917,Goulaleu,Tonkpi,CI-MG-01033,Kpanleu,Tonkpi,1.67
+CI-MG-00080,Gouléako,Cavally,CI-MG-00081,Gouléako Dioula,Cavally,0.61
+CI-MG-00922,Gouréné,Tonkpi,CI-MG-00923,Gouréné,Tonkpi,4.13
+CI-MG-00098,Guiamolé,Cavally,CI-MG-00048,Diollé,Cavally,3.15
+CI-MG-00373,Guinglo Ville,Guémon,CI-MG-00391,Kenkolo,Guémon,2.51
+CI-MG-00371,Guinglo-Sropan,Guémon,CI-MG-00368,Guiglo,Guémon,5.92
+CI-MG-00096,Guézon,Cavally,CI-MG-00097,Guézon,Cavally,4.47
+CI-MG-01000,Klatouo,Tonkpi,CI-MG-00643,Brizreu,Tonkpi,2.94
+CI-MG-01009,Kouayaguiépleu,Tonkpi,CI-MG-01010,Kouayaguiépleu,Tonkpi,2.64
+CI-MG-01016,Kouitongouiné II,Tonkpi,CI-MG-01015,Kouitongouiné I,Tonkpi,2.79
+CI-MG-00409,Koulaéoué,Guémon,CI-MG-00408,Koulae Oué,Guémon,4.38
+CI-MG-01013,Kouépleu,Tonkpi,CI-MG-01014,Kouépleu,Tonkpi,2.64
+CI-MG-01024,Koyazagui,Tonkpi,CI-MG-01031,Kpangouiné,Tonkpi,2.94
+CI-MG-01041,Kprogouele,Tonkpi,CI-MG-01042,Kprogouélé,Tonkpi,2.96
+CI-MG-00436,Oulaï Yaopleu,Guémon,CI-MG-01239,Vampleu,Tonkpi,2.95
+CI-MG-00145,Oulaï-Taibly,Cavally,CI-MG-00147,Oulaitaibli,Cavally,2.87
+CI-MG-01133,Pépleu 2,Tonkpi,CI-MG-01135,Pepleu II,Tonkpi,4.73
+CI-MG-00470,Sehazon,Guémon,CI-MG-00465,Séably,Guémon,4.61
+CI-MG-01186,Souampleu,Tonkpi,CI-MG-01262,Yeleu,Tonkpi,4.14
+CI-MG-00186,Tahibli,Cavally,CI-MG-00187,Tahibli,Cavally,4.13
+CI-MG-01320,Zonlé I,Tonkpi,CI-MG-01321,Zonlé II,Tonkpi,5.64
+CI-MG-01294,Zérégouiné,Tonkpi,CI-MG-01295,Zérégouiné,Tonkpi,2.58
+CI-MG-00945,Gueupleu,Tonkpi,CI-MG-00763,Gangouen,Tonkpi,2.64
+CI-MG-01079,Mamizo,Tonkpi,CI-MG-01080,Mamizo,Tonkpi,3.54
+CI-MG-01115,Nionlé Kpampleu,Tonkpi,CI-MG-01120,Nyooulé,Tonkpi,2.87
+CI-MG-01172,Sion,Tonkpi,CI-MG-01173,Sion,Tonkpi,3.09
+CI-MG-00245,Baibli,Guémon,CI-MG-00246,Baibli,Guémon,2.93

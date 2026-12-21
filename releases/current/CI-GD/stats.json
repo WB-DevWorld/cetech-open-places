@@ -1,0 +1,25 @@
+{
+  "region": "CI-GD",
+  "raw_records": {
+    "osm": 630,
+    "geonames": 709,
+    "dr5hn": 7
+  },
+  "places": 914,
+  "by_kind": {
+    "village": 137,
+    "town": 670,
+    "hamlet": 49,
+    "suburb": 41,
+    "neighbourhood": 17
+  },
+  "by_source_count": {
+    "1": 531,
+    "2": 378,
+    "3": 5
+  },
+  "possible_duplicates": 15,
+  "fuzzy_merges": 33,
+  "no_district": 0,
+  "checklist": {}
+}

@@ -1,0 +1,41 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-EB-00097,Afikpo,Afikpo North,NG-EB-00098,Afikpo,Afikpo North,3.27
+NG-EB-00229,Nguzu Edda,Edda,NG-EB-00228,Ngusu,Edda,1.38
+NG-EB-00358,Onuebonyi Echara,Ikwo,NG-EB-00359,Onuebonyi Echara,Ikwo,2.8
+NG-EB-00192,Achara,Edda,NG-EB-00193,Achara,Edda,5.23
+NG-EB-00391,Afikpo Road,Ivo,NG-EB-00392,Afikpo Road Station,Ivo,0.27
+NG-EB-00435,Amaguanyim,Izzi,NG-EB-00433,Amagu-Anyim,Izzi,3.81
+NG-EB-00209,Ekeje,Edda,NG-EB-00212,Ezi,Edda,2.75
+NG-EB-00023,Eketube,Abakaliki,NG-EB-00024,Eketube,Abakaliki,3.58
+NG-EB-00307,Enyibichiri,Ikwo,NG-EB-00308,Enyibichiri,Ikwo,3.92
+NG-EB-00030,Ezzo Abia,Abakaliki,NG-EB-00246,Ezzo-Abia,Ezza North,2.81
+NG-EB-00598,Idembia Izi,Ohaukwu,NG-EB-00597,Idembia,Ohaukwu,4.29
+NG-EB-00598,Idembia Izi,Ohaukwu,NG-EB-00599,Idembia-Izi,Ohaukwu,2.64
+NG-EB-00496,Ndibinaofia,Izzi,NG-EB-00497,Ndibiofa,Izzi,0.0
+NG-EB-00499,Ndingele,Izzi,NG-EB-00500,Ndingele,Izzi,3.3
+NG-EB-00509,Ndowa,Izzi,NG-EB-00510,Ndowu,Izzi,0.0
+NG-EB-00530,Oforekpe,Izzi,NG-EB-00531,Oforekpe,Izzi,2.7
+NG-EB-00082,Okum,Abakaliki,NG-EB-00077,Okom,Abakaliki,4.93
+NG-EB-00550,Ominiyi,Izzi,NG-EB-00551,Ominyi,Izzi,3.76
+NG-EB-00561,Ubeagu Ndikuda,Izzi,NG-EB-00562,Ubeagu-Ndikuda,Izzi,4.36
+NG-EB-00237,Ufu Esioni,Edda,NG-EB-00238,Ufueseni,Edda,0.0
+NG-EB-00578,Umuka,Ohaozara,NG-EB-00579,Umuka,Ohaozara,3.09
+NG-EB-00578,Umuka,Ohaozara,NG-EB-00580,Umunuka,Ohaozara,5.37
+NG-EB-00008,Akpe,Abakaliki,NG-EB-00009,Akpe,Abakaliki,4.09
+NG-EB-00130,Alibaruhu,Ebonyi,NG-EB-00430,Alibaruhu,Izzi,4.23
+NG-EB-00013,Amagu,Abakaliki,NG-EB-00014,Amagu,Abakaliki,5.51
+NG-EB-00433,Amagu-Anyim,Izzi,NG-EB-00434,Amagu-Anyim,Izzi,3.43
+NG-EB-00567,Amechi,Ohaozara,NG-EB-00568,Amechi,Ohaozara,3.65
+NG-EB-00026,Enyigba,Abakaliki,NG-EB-00027,Enyigba,Abakaliki,4.46
+NG-EB-00597,Idembia,Ohaukwu,NG-EB-00599,Idembia-Izi,Ohaukwu,3.56
+NG-EB-00606,Izzi,Ohaukwu,NG-EB-00608,Izzi,Ohaukwu,4.03
+NG-EB-00157,Ndi Ogodo,Ebonyi,NG-EB-00162,Ndiogodo,Ebonyi,5.69
+NG-EB-00326,Ndiagu Amagu,Ikwo,NG-EB-00327,Ndiagu-Amagu,Ikwo,5.59
+NG-EB-00492,Ndiakparata,Izzi,NG-EB-00493,Ndiakparata,Izzi,4.03
+NG-EB-00049,Ndiechi-Igbagu,Abakaliki,NG-EB-00050,Ndiechi-Igbagu,Abakaliki,5.25
+NG-EB-00162,Ndiogodo,Ebonyi,NG-EB-00163,Ndiogodo,Ebonyi,6.0
+NG-EB-00169,Nwofe,Ebonyi,NG-EB-00521,Nwofe,Izzi,5.96
+NG-EB-00642,Ogo Ubi,Onicha,NG-EB-00116,Ogo Ubi,Afikpo North,4.8
+NG-EB-00617,Okpoduma,Ohaukwu,NG-EB-00181,Okpoduma,Ebonyi,3.92
+NG-EB-00089,Onyikwa,Abakaliki,NG-EB-00090,Onyikwa,Abakaliki,4.45
+NG-EB-00579,Umuka,Ohaozara,NG-EB-00580,Umunuka,Ohaozara,5.58

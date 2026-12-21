@@ -1,0 +1,23 @@
+{
+  "region": "NG-TA",
+  "raw_records": {
+    "osm": 242,
+    "geonames": 3235,
+    "dr5hn": 21
+  },
+  "places": 3259,
+  "by_kind": {
+    "town": 3237,
+    "village": 21,
+    "hamlet": 1
+  },
+  "by_source_count": {
+    "1": 3042,
+    "2": 207,
+    "3": 10
+  },
+  "possible_duplicates": 40,
+  "fuzzy_merges": 4,
+  "no_district": 0,
+  "checklist": {}
+}

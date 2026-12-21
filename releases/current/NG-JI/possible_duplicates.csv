@@ -1,0 +1,62 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-JI-00739,Arbus,Kaugama,NG-JI-00740,Arbus,Kaugama,2.61
+NG-JI-00961,Arki,Malam Maduri,NG-JI-00962,Arki,Malam Maduri,3.45
+NG-JI-00741,Askandu,Kaugama,NG-JI-00742,Askandu,Kaugama,3.85
+NG-JI-00668,Aujara,Jahun,NG-JI-00669,Aujara,Jahun,2.88
+NG-JI-00004,Auyo,Auyo,NG-JI-00005,Auyo,Auyo,3.48
+NG-JI-00773,Baauzini,Kazaure,NG-JI-00774,Ba’auzini,Kazaure,4.86
+NG-JI-00566,Basirka,Gwaram,NG-JI-00567,Basirka,Gwaram,4.39
+NG-JI-00785,Dandi,Kazaure,NG-JI-00786,Dandi,Kazaure,4.55
+NG-JI-01137,Danladi,Sule Tankakar,NG-JI-01133,Dan Ladi,Sule Tankakar,3.2
+NG-JI-01139,Danzomo,Sule Tankakar,NG-JI-01162,Zomo,Sule Tankakar,4.57
+NG-JI-00354,Dundubus,Dutse,NG-JI-00353,Dundubis,Dutse,2.66
+NG-JI-00883,Fake,Kiyawa,NG-JI-00884,Fake,Kiyawa,3.7
+NG-JI-00676,Gangawa,Jahun,NG-JI-00677,Gangawa,Jahun,4.2
+NG-JI-00435,Garki,Garki,NG-JI-00436,Garki,Garki,2.65
+NG-JI-00083,Garu,Babura,NG-JI-00084,Garu,Babura,5.8
+NG-JI-00968,Garun Gabas,Malam Maduri,NG-JI-00969,Garun Gabbas,Malam Maduri,5.35
+NG-JI-00680,Gunka,Jahun,NG-JI-00681,Gunka,Jahun,5.29
+NG-JI-01213,Gwarta,Yankwashi,NG-JI-01214,Gwarta,Yankwashi,2.92
+NG-JI-00446,Gwarzo,Garki,NG-JI-00447,Gwarzo,Garki,2.76
+NG-JI-00637,Gwiwa,Gwiwa,NG-JI-00638,Gwiwa,Gwiwa,5.47
+NG-JI-00751,Hadin,Kaugama,NG-JI-00752,Hadin,Kaugama,4.71
+NG-JI-00453,Jirima,Garki,NG-JI-00454,Jirima,Garki,4.99
+NG-JI-00692,Kale,Jahun,NG-JI-00693,Kale,Jahun,4.29
+NG-JI-00122,Kanya,Babura,NG-JI-00123,Kanya Babba,Babura,3.12
+NG-JI-00226,Karanga,Biriniwa,NG-JI-00227,Karanga,Biriniwa,4.05
+NG-JI-00461,Kargo,Garki,NG-JI-00462,Kargo,Garki,3.7
+NG-JI-00365,Karnaya,Dutse,NG-JI-00366,Karnaya,Dutse,3.07
+NG-JI-00468,Kore,Garki,NG-JI-00469,Kore,Garki,2.64
+NG-JI-00332,Kukuma,Buji,NG-JI-00333,Kukuma,Buji,5.12
+NG-JI-00901,Kwanda,Kiyawa,NG-JI-00902,Kwanda,Kiyawa,3.48
+NG-JI-00137,Kyambo,Babura,NG-JI-00113,Kaffin Rabo,Babura,5.14
+NG-JI-00336,Madabe,Buji,NG-JI-00337,Madabe,Buji,3.15
+NG-JI-00389,Madaka,Gagarawa,NG-JI-00390,Madaka,Gagarawa,3.48
+NG-JI-00393,Maikilili,Gagarawa,NG-JI-00394,Maikilili,Gagarawa,3.76
+NG-JI-00976,Malam Madori,Malam Maduri,NG-JI-00978,Malam-Maduri,Malam Maduri,4.17
+NG-JI-00493,Rafin Marke,Garki,NG-JI-00494,Rafin Marke,Garki,3.22
+NG-JI-01229,Ringim,Yankwashi,NG-JI-01230,Ringim,Yankwashi,4.0
+NG-JI-00819,Sabaru,Kazaure,NG-JI-00820,Sabaru,Kazaure,3.59
+NG-JI-01188,Sabon Gari,Taura,NG-JI-01189,Sabon Gari,Taura,3.96
+NG-JI-01008,Sabon Gari,Miga,NG-JI-01009,Sabongari,Miga,4.35
+NG-JI-01067,Sankara,Ringim,NG-JI-01068,Sankara,Ringim,5.06
+NG-JI-00609,Sara,Gwaram,NG-JI-00610,Sara,Gwaram,5.96
+NG-JI-01154,Sule Tankarkar,Sule Tankakar,NG-JI-01155,Sule Tankarkar,Sule Tankakar,2.71
+NG-JI-00168,Takwasa,Babura,NG-JI-00169,Takwasa,Babura,5.02
+NG-JI-01190,Taura,Taura,NG-JI-01191,Taura,Taura,2.88
+NG-JI-00613,Tsangarwa,Gwaram,NG-JI-00614,Tsangarwa,Gwaram,2.87
+NG-JI-00770,Yalo,Kaugama,NG-JI-00771,Yalo,Kaugama,4.68
+NG-JI-01083,Yandutse,Ringim,NG-JI-01082,Yan Dutse,Ringim,3.74
+NG-JI-01123,Zugai,Roni,NG-JI-01124,Zugai,Roni,4.8
+NG-JI-01087,Baragumi,Roni,NG-JI-01088,Baragumi,Roni,2.77
+NG-JI-00044,Batale,Babura,NG-JI-00045,Batali,Babura,0.0
+NG-JI-00472,Kurgunguma,Garki,NG-JI-00473,Kurgungun,Garki,0.0
+NG-JI-01006,Miga,Miga,NG-JI-01007,Miga,Miga,3.93
+NG-JI-01107,Nanumawa,Roni,NG-JI-01110,Ruruma,Roni,0.0
+NG-JI-00495,Rego,Garki,NG-JI-00512,Unguwar Rago,Garki,0.0
+NG-JI-00495,Rego,Garki,NG-JI-00513,Ungwan Rago,Garki,0.0
+NG-JI-00495,Rego,Garki,NG-JI-00516,Zakoki,Garki,0.0
+NG-JI-01239,Yankwashi,Yankwashi,NG-JI-00846,Yankwashi,Kazaure,4.01
+NG-JI-00314,Dankoshi,Buji,NG-JI-00315,Dankoshi,Buji,2.52
+NG-JI-00117,Kakizago,Babura,NG-JI-00118,Kakizago,Babura,4.26
+NG-JI-00695,Magama,Jahun,NG-JI-00696,Magama,Jahun,4.07

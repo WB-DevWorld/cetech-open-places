@@ -1,0 +1,23 @@
+{
+  "region": "SN-SE",
+  "raw_records": {
+    "osm": 476,
+    "geonames": 523,
+    "dr5hn": 2
+  },
+  "places": 775,
+  "by_kind": {
+    "town": 553,
+    "village": 114,
+    "hamlet": 108
+  },
+  "by_source_count": {
+    "2": 219,
+    "1": 555,
+    "3": 1
+  },
+  "possible_duplicates": 9,
+  "fuzzy_merges": 36,
+  "no_district": 0,
+  "checklist": {}
+}

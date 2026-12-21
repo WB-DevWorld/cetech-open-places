@@ -1,0 +1,25 @@
+{
+  "region": "BJ-DO",
+  "raw_records": {
+    "osm": 1359,
+    "geonames": 492,
+    "dr5hn": 3
+  },
+  "places": 1672,
+  "by_kind": {
+    "hamlet": 931,
+    "neighbourhood": 72,
+    "town": 490,
+    "village": 143,
+    "suburb": 36
+  },
+  "by_source_count": {
+    "1": 1536,
+    "2": 134,
+    "3": 2
+  },
+  "possible_duplicates": 22,
+  "fuzzy_merges": 53,
+  "no_district": 0,
+  "checklist": {}
+}

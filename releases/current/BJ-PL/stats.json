@@ -1,0 +1,25 @@
+{
+  "region": "BJ-PL",
+  "raw_records": {
+    "osm": 323,
+    "geonames": 65,
+    "dr5hn": 3
+  },
+  "places": 365,
+  "by_kind": {
+    "town": 70,
+    "suburb": 24,
+    "village": 195,
+    "hamlet": 73,
+    "neighbourhood": 3
+  },
+  "by_source_count": {
+    "2": 18,
+    "1": 344,
+    "3": 3
+  },
+  "possible_duplicates": 3,
+  "fuzzy_merges": 3,
+  "no_district": 0,
+  "checklist": {}
+}

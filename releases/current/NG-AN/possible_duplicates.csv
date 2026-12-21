@@ -1,0 +1,24 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-AN-00030,Igbariam,Anambra East,NG-AN-00029,Igbamam,Anambra East,0.01
+NG-AN-00315,Nawfija,Orumba South,NG-AN-00320,Orumba South,Orumba South,5.14
+NG-AN-00088,Neni,Anaocha,NG-AN-00089,Neni,Anaocha,2.56
+NG-AN-00041,Nsugbe,Anambra East,NG-AN-00042,Nsugbe,Anambra East,4.78
+NG-AN-00160,Obosi,Idemili North,NG-AN-00175,Obosi,Idemili South,3.42
+NG-AN-00176,Ojoto,Idemili South,NG-AN-00177,Ojoto,Idemili South,4.38
+NG-AN-00150,Orifite,Ekwusigo,NG-AN-00151,Orifite,Ekwusigo,4.74
+NG-AN-00238,Ukpor,Nnewi South,NG-AN-00204,Ukpor,Ihiala,3.95
+NG-AN-00332,Umudioka,Oyi,NG-AN-00140,Umudioka,Dunukofia,2.54
+NG-AN-00179,Umuoji,Idemili South,NG-AN-00166,Umuoji,Idemili North,4.84
+NG-AN-00158,Nkpor,Idemili North,NG-AN-00159,Nkpor,Idemili North,3.02
+NG-AN-00004,Aguluezechuku,Aguata,NG-AN-00005,Aguluezechukwu,Aguata,2.69
+NG-AN-00083,Ichida,Anaocha,NG-AN-00084,Ichida,Anaocha,3.66
+NG-AN-00083,Ichida,Anaocha,NG-AN-00085,Ichuda,Anaocha,3.13
+NG-AN-00266,Ogbakuma,Ogbaru,NG-AN-00268,Ogbekuma,Ogbaru,3.83
+NG-AN-00329,Ogbunike,Oyi,NG-AN-00162,Ogbunike,Idemili North,4.71
+NG-AN-00133,Umuelem,Ayamelum,NG-AN-00134,Umuelum,Ayamelum,0.01
+NG-AN-00002,Aguata,Aguata,NG-AN-00003,Aguata,Aguata,3.75
+NG-AN-00143,Ekwusigo,Ekwusigo,NG-AN-00144,Ekwusigo,Ekwusigo,2.54
+NG-AN-00084,Ichida,Anaocha,NG-AN-00085,Ichuda,Anaocha,4.73
+NG-AN-00147,Ihembosi,Ekwusigo,NG-AN-00148,Ihembosi,Ekwusigo,4.65
+NG-AN-00032,Ikenga-Umuleri,Anambra East,NG-AN-00040,Nneyi-Umuleri,Anambra East,3.61
+NG-AN-00034,Nando,Anambra East,NG-AN-00035,Nando,Anambra East,4.15

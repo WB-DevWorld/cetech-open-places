@@ -1,0 +1,25 @@
+{
+  "region": "BJ-BO",
+  "raw_records": {
+    "osm": 1508,
+    "geonames": 808,
+    "dr5hn": 5
+  },
+  "places": 2122,
+  "by_kind": {
+    "hamlet": 811,
+    "town": 815,
+    "village": 413,
+    "neighbourhood": 75,
+    "suburb": 8
+  },
+  "by_source_count": {
+    "1": 1955,
+    "2": 162,
+    "3": 5
+  },
+  "possible_duplicates": 32,
+  "fuzzy_merges": 45,
+  "no_district": 0,
+  "checklist": {}
+}

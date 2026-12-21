@@ -1,0 +1,24 @@
+{
+  "region": "SN-KA",
+  "raw_records": {
+    "osm": 674,
+    "geonames": 762,
+    "dr5hn": 2
+  },
+  "places": 1125,
+  "by_kind": {
+    "town": 792,
+    "hamlet": 143,
+    "village": 188,
+    "neighbourhood": 2
+  },
+  "by_source_count": {
+    "1": 815,
+    "2": 308,
+    "3": 2
+  },
+  "possible_duplicates": 9,
+  "fuzzy_merges": 64,
+  "no_district": 0,
+  "checklist": {}
+}

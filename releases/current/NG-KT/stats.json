@@ -1,0 +1,23 @@
+{
+  "region": "NG-KT",
+  "raw_records": {
+    "osm": 632,
+    "geonames": 1506,
+    "dr5hn": 40
+  },
+  "places": 1843,
+  "by_kind": {
+    "town": 1806,
+    "village": 36,
+    "neighbourhood": 1
+  },
+  "by_source_count": {
+    "1": 1539,
+    "2": 294,
+    "3": 10
+  },
+  "possible_duplicates": 96,
+  "fuzzy_merges": 13,
+  "no_district": 0,
+  "checklist": {}
+}

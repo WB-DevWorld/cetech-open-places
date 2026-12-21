@@ -1,0 +1,23 @@
+{
+  "region": "NG-AK",
+  "raw_records": {
+    "osm": 358,
+    "geonames": 1311,
+    "dr5hn": 32
+  },
+  "places": 1334,
+  "by_kind": {
+    "town": 1310,
+    "village": 19,
+    "hamlet": 5
+  },
+  "by_source_count": {
+    "3": 8,
+    "2": 310,
+    "1": 1016
+  },
+  "possible_duplicates": 45,
+  "fuzzy_merges": 16,
+  "no_district": 2,
+  "checklist": {}
+}

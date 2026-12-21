@@ -1,0 +1,24 @@
+{
+  "region": "BJ-LI",
+  "raw_records": {
+    "osm": 97,
+    "geonames": 32,
+    "dr5hn": 1
+  },
+  "places": 103,
+  "by_kind": {
+    "town": 30,
+    "suburb": 25,
+    "neighbourhood": 47,
+    "village": 1
+  },
+  "by_source_count": {
+    "1": 89,
+    "2": 13,
+    "3": 1
+  },
+  "possible_duplicates": 0,
+  "fuzzy_merges": 4,
+  "no_district": 0,
+  "checklist": {}
+}

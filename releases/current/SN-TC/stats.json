@@ -1,0 +1,25 @@
+{
+  "region": "SN-TC",
+  "raw_records": {
+    "osm": 1168,
+    "geonames": 1048,
+    "dr5hn": 3
+  },
+  "places": 1795,
+  "by_kind": {
+    "town": 1090,
+    "hamlet": 296,
+    "village": 404,
+    "suburb": 4,
+    "neighbourhood": 1
+  },
+  "by_source_count": {
+    "2": 410,
+    "1": 1383,
+    "3": 2
+  },
+  "possible_duplicates": 23,
+  "fuzzy_merges": 100,
+  "no_district": 0,
+  "checklist": {}
+}

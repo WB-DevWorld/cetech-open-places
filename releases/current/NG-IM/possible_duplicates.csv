@@ -1,0 +1,17 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-IM-00172,Akabo,Mbaitoli,NG-IM-00111,Akabo,Ikeduru,3.51
+NG-IM-00463,Amafor,Owerri West,NG-IM-00477,Obogwe,Owerri West,3.76
+NG-IM-00322,Ilile,Ohaji/Egbema,NG-IM-00323,Ilile,Ohaji/Egbema,3.18
+NG-IM-00326,Mgbara,Ohaji/Egbema,NG-IM-00327,Mgbara,Ohaji/Egbema,3.55
+NG-IM-00331,Nkorohia,Ohaji/Egbema,NG-IM-00332,Nkorohia,Ohaji/Egbema,5.25
+NG-IM-00338,Obokofia,Ohaji/Egbema,NG-IM-00339,Obokofia,Ohaji/Egbema,4.76
+NG-IM-00350,Omo Akpo,Ohaji/Egbema,NG-IM-00362,Umuakpu,Ohaji/Egbema,0.05
+NG-IM-00300,Onwakiko,Oguta,NG-IM-00301,Onwakiko,Oguta,2.56
+NG-IM-00031,Oparanadim,Ahiazu-Mbaise,NG-IM-00032,Oparanadim,Ahiazu-Mbaise,4.28
+NG-IM-00126,Umuaghadi Inyishi,Ikeduru,NG-IM-00127,Umuaghadi-Inyishi,Ikeduru,2.82
+NG-IM-00113,Amakohia,Ikeduru,NG-IM-00114,Amakohia,Ikeduru,5.61
+NG-IM-00283,Egbu,Oguta,NG-IM-00284,Egbu,Oguta,3.48
+NG-IM-00038,Nzerem,Ehime Mbano,NG-IM-00039,Nzerem,Ehime Mbano,2.89
+NG-IM-00042,Umu Eze,Ehime Mbano,NG-IM-00043,Umu-Eze,Ehime Mbano,3.67
+NG-IM-00044,Umu Ezeala,Ehime Mbano,NG-IM-00045,Umu Ezeala,Ehime Mbano,5.28
+NG-IM-00049,Umu Opara,Ehime Mbano,NG-IM-00050,Umu Opara,Ehime Mbano,5.74

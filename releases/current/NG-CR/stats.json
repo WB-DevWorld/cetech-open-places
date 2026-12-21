@@ -1,0 +1,24 @@
+{
+  "region": "NG-CR",
+  "raw_records": {
+    "osm": 362,
+    "geonames": 1055,
+    "dr5hn": 23
+  },
+  "places": 1128,
+  "by_kind": {
+    "town": 1064,
+    "village": 58,
+    "neighbourhood": 4,
+    "hamlet": 2
+  },
+  "by_source_count": {
+    "2": 288,
+    "1": 838,
+    "3": 2
+  },
+  "possible_duplicates": 52,
+  "fuzzy_merges": 6,
+  "no_district": 0,
+  "checklist": {}
+}

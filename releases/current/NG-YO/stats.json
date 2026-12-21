@@ -1,0 +1,23 @@
+{
+  "region": "NG-YO",
+  "raw_records": {
+    "osm": 409,
+    "geonames": 969,
+    "dr5hn": 26
+  },
+  "places": 1147,
+  "by_kind": {
+    "town": 1131,
+    "village": 14,
+    "hamlet": 2
+  },
+  "by_source_count": {
+    "2": 219,
+    "1": 915,
+    "3": 13
+  },
+  "possible_duplicates": 31,
+  "fuzzy_merges": 4,
+  "no_district": 0,
+  "checklist": {}
+}

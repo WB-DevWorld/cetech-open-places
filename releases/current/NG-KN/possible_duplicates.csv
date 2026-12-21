@@ -1,0 +1,116 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-KN-03033,Achika,Wudil,NG-KN-00110,Acika,Albasu,5.37
+NG-KN-00001,Ajingi,Ajingi,NG-KN-00002,Ajingi,Ajingi,4.96
+NG-KN-01601,Baawa,Kiru,NG-KN-01602,Ba’awa,Kiru,4.94
+NG-KN-00269,Badume,Bichi,NG-KN-00270,Badume Cikin Gari,Bichi,5.12
+NG-KN-00201,Bebeji,Bebeji,NG-KN-00202,Bebeji,Bebeji,2.51
+NG-KN-00274,Bichi,Bichi,NG-KN-00355,Zango Bichi,Bichi,5.09
+NG-KN-00367,Bunkure,Bunkure,NG-KN-00413,Zangon Baure,Bunkure,3.16
+NG-KN-00367,Bunkure,Bunkure,NG-KN-00368,Bunkure,Bunkure,3.8
+NG-KN-01900,Burji,Madobi,NG-KN-01901,Burji,Madobi,2.86
+NG-KN-00443,Dambatta West,Dambatta,NG-KN-00444,Dambatta West,Dambatta,3.36
+NG-KN-00154,Dangada,Bagwai,NG-KN-00155,Dangada Kofa Fada,Bagwai,3.99
+NG-KN-01561,Durba,Kibiya,NG-KN-01562,Durba,Kibiya,3.37
+NG-KN-02567,Durbunde,Takai,NG-KN-02568,Durbunde,Takai,2.8
+NG-KN-00855,Fagge,Fagge,NG-KN-00856,Fagge,Fagge,3.23
+NG-KN-00906,Gabasawa,Gabasawa,NG-KN-00907,Gabasawa,Gabasawa,5.95
+NG-KN-00156,Gadanya,Bagwai,NG-KN-00157,Gadanya,Bagwai,2.52
+NG-KN-01415,Gammo,Kabo,NG-KN-01416,Gammo,Kabo,2.7
+NG-KN-02470,Gani,Sumaila,NG-KN-02471,Gani,Sumaila,2.81
+NG-KN-00218,Gargai,Bebeji,NG-KN-00219,Gargai,Bebeji,2.72
+NG-KN-02980,Garin Dau,Warawa,NG-KN-02981,Garindau,Warawa,3.08
+NG-KN-01062,Garun Malam,Garum Mallam,NG-KN-01060,Garum Mallam,Garum Mallam,5.06
+NG-KN-01187,Gezawa,Gezawa,NG-KN-01188,Gezawa,Gezawa,3.07
+NG-KN-01418,Godiya,Kabo,NG-KN-01419,Godiya,Kabo,3.24
+NG-KN-02697,Gozarki,Tsanyawa,NG-KN-00161,Gozarki,Bagwai,5.13
+NG-KN-00382,Gurjiya,Bunkure,NG-KN-00383,Gurjiya Cikin Gari,Bunkure,2.09
+NG-KN-01288,Gwale,Gwale,NG-KN-01289,Gwale,Gwale,2.56
+NG-KN-00221,Gwarmai,Bebeji,NG-KN-00222,Gwarmai Cikin Gari,Bebeji,4.83
+NG-KN-01337,Gwarzo,Gwarzo,NG-KN-01338,Gwarzo,Gwarzo,5.64
+NG-KN-02320,Jajaye,Rogo,NG-KN-02329,Kofar Fada,Rogo,2.2
+NG-KN-01426,Kabo,Kabo,NG-KN-01427,Kabo,Kabo,5.16
+NG-KN-02582,Kachako,Takai,NG-KN-02583,Kachako,Takai,2.95
+NG-KN-01348,Kara,Gwarzo,NG-KN-01349,Kara,Gwarzo,3.32
+NG-KN-02270,Karofin Yashi,Rimin Gado,NG-KN-02269,Karofi Yashi,Rimin Gado,2.96
+NG-KN-03060,Kausani,Wudil,NG-KN-03061,Kausani,Wudil,3.42
+NG-KN-01580,Kibiya 1,Kibiya,NG-KN-01579,Kibiya,Kibiya,4.95
+NG-KN-03094,Wudil,Wudil,NG-KN-03095,Wudil,Wudil,5.59
+NG-KN-00488,Kore,Dambatta,NG-KN-00489,Kore Gari,Dambatta,2.68
+NG-KN-01745,Kumbotso,Kumbotso,NG-KN-01746,Kumbotso,Kumbotso,3.9
+NG-KN-00392,Kumurya,Bunkure,NG-KN-00412,Zango,Bunkure,4.33
+NG-KN-01357,Kutama,Gwarzo,NG-KN-01358,Kutama,Gwarzo,3.44
+NG-KN-03063,Lajawa,Wudil,NG-KN-03064,Lajawa Hurumi,Wudil,4.44
+NG-KN-01362,Madadi,Gwarzo,NG-KN-01332,Garun Madadi,Gwarzo,3.96
+NG-KN-01133,Maimakawa,Gaya,NG-KN-01134,Maimakawa Gidan Wakili,Gaya,2.69
+NG-KN-01983,Makoda,Makoda,NG-KN-01984,Makoda,Makoda,3.17
+NG-KN-02109,Minjibir,Minjibir,NG-KN-02110,Minjibir,Minjibir,4.46
+NG-KN-02827,Nata-Ala,Tudun Wada,NG-KN-02828,Nata'Ala,Tudun Wada,2.89
+NG-KN-00874,Sabon Gari East,Fagge,NG-KN-00873,Sabon Gari,Fagge,4.44
+NG-KN-00518,San San,Dambatta,NG-KN-00519,Sansan,Dambatta,5.36
+NG-KN-02128,Sarbi,Minjibir,NG-KN-02129,Sarbi Gari,Minjibir,3.01
+NG-KN-00181,Sare-Sare,Bagwai,NG-KN-00182,Sare Sare,Bagwai,5.6
+NG-KN-02419,Shakogi,Shanono,NG-KN-02420,Shakogi,Shanono,5.97
+NG-KN-02542,Sumaila,Sumaila,NG-KN-02543,Sumaila,Sumaila,2.7
+NG-KN-01589,Tarai,Kibiya,NG-KN-01590,Tarai,Kibiya,5.21
+NG-KN-02724,Tsanyawa,Tsanyawa,NG-KN-02725,Tsanyawa,Tsanyawa,2.6
+NG-KN-02423,Tsaure,Shanono,NG-KN-02424,Tsaure,Shanono,6.0
+NG-KN-01527,Tudun Kaya,Karaye,NG-KN-01528,Tudun Kaya,Karaye,4.78
+NG-KN-00741,Tumfafi,Dawakin Tofa,NG-KN-00742,Tumfafi Kanawa,Dawakin Tofa,4.29
+NG-KN-03092,Utai,Wudil,NG-KN-03093,Utai Gabas,Wudil,2.71
+NG-KN-00345,Waire,Bichi,NG-KN-00346,Waire,Bichi,3.58
+NG-KN-02149,Wasai,Minjibir,NG-KN-02150,Wasai Cikin Gari,Minjibir,4.26
+NG-KN-02957,Yada Kunya,Ungongo,NG-KN-02958,Yada Kunya,Ungongo,4.17
+NG-KN-00634,Yan Barau,Dawakin Kudu,NG-KN-00637,Yanbarau,Dawakin Kudu,5.58
+NG-KN-02739,Yankamaye,Tsanyawa,NG-KN-02738,Yankamaya Jarawa,Tsanyawa,2.65
+NG-KN-02739,Yankamaye,Tsanyawa,NG-KN-02740,Yankamaye,Tsanyawa,2.95
+NG-KN-00641,Yargaya,Dawakin Kudu,NG-KN-00640,Yar Gaya,Dawakin Kudu,2.66
+NG-KN-01550,Yola,Karaye,NG-KN-01551,Yola,Karaye,2.95
+NG-KN-01464,Zango,Kano Municipal,NG-KN-02183,Zango,Nassarawa,5.02
+NG-KN-01274,Zango,Gezawa,NG-KN-01275,Zango Cikin Gari,Gezawa,3.03
+NG-KN-02961,Zango,Ungongo,NG-KN-02183,Zango,Nassarawa,5.73
+NG-KN-00413,Zangon Baure,Bunkure,NG-KN-00368,Bunkure,Bunkure,3.3
+NG-KN-02392,Zoza,Rogo,NG-KN-02324,Kaleku,Rogo,5.39
+NG-KN-00870,Police Barrack,Fagge,NG-KN-02175,Police Barrack,Nassarawa,3.78
+NG-KN-01462,Yamadawa,Kano Municipal,NG-KN-01313,Yamadawa,Gwale,3.84
+NG-KN-01724,Chalawa,Kumbotso,NG-KN-01725,Chalawa,Kumbotso,4.69
+NG-KN-01321,Dakwara,Gwarzo,NG-KN-01322,Dakwara,Gwarzo,5.34
+NG-KN-01478,Daura Mai Ruwa,Karaye,NG-KN-01528,Tudun Kaya,Karaye,5.44
+NG-KN-00448,Dawan Kaya,Dambatta,NG-KN-01958,Dawan Kaya,Makoda,4.43
+NG-KN-00897,Digilo,Gabasawa,NG-KN-00898,Digilo,Gabasawa,3.75
+NG-KN-02197,Fiyaran,Rano,NG-KN-02198,Fiyaran,Rano,3.95
+NG-KN-02463,Gacha,Sumaila,NG-KN-02771,Gacha,Tudun Wada,2.53
+NG-KN-00377,Gafan,Bunkure,NG-KN-00378,Gafan,Bunkure,4.31
+NG-KN-00913,Gandu,Gabasawa,NG-KN-00914,Gandu,Gabasawa,2.73
+NG-KN-00684,Geza,Dawakin Tofa,NG-KN-02067,Geza,Minjibir,2.88
+NG-KN-02783,Gishirya,Tudun Wada,NG-KN-02784,Gishirya,Tudun Wada,3.21
+NG-KN-01861,Imawa,Kura,NG-KN-01862,Imawa,Kura,4.43
+NG-KN-01485,Jakyankyan,Karaye,NG-KN-01488,Jan Kyankyan,Karaye,2.62
+NG-KN-00929,Kadage,Gabasawa,NG-KN-00477,Kadage,Dambatta,3.83
+NG-KN-00930,Kadage,Gabasawa,NG-KN-00931,Kadage,Gabasawa,3.57
+NG-KN-02503,Kantudu,Sumaila,NG-KN-02447,Danbazau,Sumaila,0.21
+NG-KN-00701,Keba,Dawakin Tofa,NG-KN-00702,Keba,Dawakin Tofa,5.37
+NG-KN-01500,Kilishi,Karaye,NG-KN-01501,Kilishi,Karaye,3.61
+NG-KN-01355,Koya,Gwarzo,NG-KN-01400,Zango,Gwarzo,4.12
+NG-KN-01355,Koya,Gwarzo,NG-KN-01401,Zango,Gwarzo,5.37
+NG-KN-01873,Kuri,Kura,NG-KN-01871,Kura,Kura,5.52
+NG-KN-02814,Kwantaki,Tudun Wada,NG-KN-01583,Kwantaki,Kibiya,5.74
+NG-KN-00804,Masama,Doguwa,NG-KN-00827,Unguwar Masama,Doguwa,0.0
+NG-KN-00959,Nasara,Gabasawa,NG-KN-01238,Nasara,Gezawa,4.96
+NG-KN-01679,Rahama,Kiru,NG-KN-00242,Rahama,Bebeji,5.68
+NG-KN-02531,Riyi,Sumaila,NG-KN-02532,Riyi,Sumaila,3.22
+NG-KN-02533,Rumo,Sumaila,NG-KN-02534,Rumo,Sumaila,5.55
+NG-KN-02852,Sumana,Tudun Wada,NG-KN-02853,Sumana,Tudun Wada,2.52
+NG-KN-00830,Unguwar Tanko,Doguwa,NG-KN-00831,Unguwar Tanko,Doguwa,2.99
+NG-KN-00261,Walawa,Bebeji,NG-KN-00262,Walawa,Bebeji,3.93
+NG-KN-03026,Warawa,Warawa,NG-KN-00633,Warawa,Dawakin Kudu,4.15
+NG-KN-03026,Warawa,Warawa,NG-KN-03027,Warawa,Warawa,3.94
+NG-KN-01893,Yakasai,Kura,NG-KN-01894,Yakasai,Kura,2.72
+NG-KN-01545,Yalwa,Karaye,NG-KN-01546,Yalwa,Karaye,3.12
+NG-KN-02732,Yan Amar,Tsanyawa,NG-KN-02733,Yan Amar,Tsanyawa,2.77
+NG-KN-02738,Yankamaya Jarawa,Tsanyawa,NG-KN-02740,Yankamaye,Tsanyawa,3.61
+NG-KN-00209,Dan Mako,Bebeji,NG-KN-00211,Danmako,Bebeji,4.82
+NG-KN-01188,Gezawa,Gezawa,NG-KN-01189,Gezawa,Gezawa,5.06
+NG-KN-01494,Karaye,Karaye,NG-KN-01495,Karaye,Karaye,4.89
+NG-KN-02506,Kargo,Sumaila,NG-KN-02507,Kargo,Sumaila,5.59
+NG-KN-02326,Karshi,Rogo,NG-KN-02327,Karshi,Rogo,3.34
+NG-KN-01715,Yola,Kiru,NG-KN-01551,Yola,Karaye,5.5

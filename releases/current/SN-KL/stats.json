@@ -1,0 +1,25 @@
+{
+  "region": "SN-KL",
+  "raw_records": {
+    "osm": 959,
+    "geonames": 980,
+    "dr5hn": 6
+  },
+  "places": 1327,
+  "by_kind": {
+    "town": 1005,
+    "hamlet": 111,
+    "village": 199,
+    "suburb": 10,
+    "neighbourhood": 2
+  },
+  "by_source_count": {
+    "1": 728,
+    "2": 594,
+    "3": 5
+  },
+  "possible_duplicates": 23,
+  "fuzzy_merges": 64,
+  "no_district": 0,
+  "checklist": {}
+}

@@ -1,0 +1,25 @@
+{
+  "region": "BF-09",
+  "raw_records": {
+    "osm": 575,
+    "geonames": 444,
+    "dr5hn": 5
+  },
+  "places": 664,
+  "by_kind": {
+    "town": 449,
+    "village": 147,
+    "hamlet": 60,
+    "neighbourhood": 2,
+    "suburb": 6
+  },
+  "by_source_count": {
+    "1": 322,
+    "2": 340,
+    "3": 2
+  },
+  "possible_duplicates": 48,
+  "fuzzy_merges": 25,
+  "no_district": 0,
+  "checklist": {}
+}

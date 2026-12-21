@@ -1,0 +1,24 @@
+{
+  "region": "CI-ZZ",
+  "raw_records": {
+    "osm": 1090,
+    "geonames": 1066,
+    "dr5hn": 6
+  },
+  "places": 1404,
+  "by_kind": {
+    "town": 1019,
+    "hamlet": 294,
+    "village": 86,
+    "suburb": 5
+  },
+  "by_source_count": {
+    "1": 726,
+    "2": 675,
+    "3": 3
+  },
+  "possible_duplicates": 45,
+  "fuzzy_merges": 31,
+  "no_district": 1,
+  "checklist": {}
+}

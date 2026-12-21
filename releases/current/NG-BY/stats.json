@@ -1,0 +1,22 @@
+{
+  "region": "NG-BY",
+  "raw_records": {
+    "osm": 360,
+    "geonames": 981,
+    "dr5hn": 10
+  },
+  "places": 989,
+  "by_kind": {
+    "town": 960,
+    "village": 29
+  },
+  "by_source_count": {
+    "1": 671,
+    "2": 314,
+    "3": 4
+  },
+  "possible_duplicates": 36,
+  "fuzzy_merges": 20,
+  "no_district": 0,
+  "checklist": {}
+}

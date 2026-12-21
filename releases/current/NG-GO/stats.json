@@ -1,0 +1,24 @@
+{
+  "region": "NG-GO",
+  "raw_records": {
+    "osm": 175,
+    "geonames": 549,
+    "dr5hn": 20
+  },
+  "places": 581,
+  "by_kind": {
+    "town": 552,
+    "suburb": 10,
+    "village": 18,
+    "neighbourhood": 1
+  },
+  "by_source_count": {
+    "1": 433,
+    "3": 9,
+    "2": 139
+  },
+  "possible_duplicates": 20,
+  "fuzzy_merges": 1,
+  "no_district": 1,
+  "checklist": {}
+}

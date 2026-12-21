@@ -1,0 +1,23 @@
+{
+  "region": "NG-NA",
+  "raw_records": {
+    "osm": 141,
+    "geonames": 1526,
+    "dr5hn": 14
+  },
+  "places": 1536,
+  "by_kind": {
+    "town": 1518,
+    "village": 14,
+    "hamlet": 4
+  },
+  "by_source_count": {
+    "1": 1413,
+    "2": 119,
+    "3": 4
+  },
+  "possible_duplicates": 38,
+  "fuzzy_merges": 1,
+  "no_district": 0,
+  "checklist": {}
+}

@@ -1,0 +1,24 @@
+{
+  "region": "NG-KD",
+  "raw_records": {
+    "osm": 759,
+    "geonames": 2144,
+    "dr5hn": 34
+  },
+  "places": 2349,
+  "by_kind": {
+    "town": 2316,
+    "village": 30,
+    "suburb": 2,
+    "hamlet": 1
+  },
+  "by_source_count": {
+    "1": 1827,
+    "2": 509,
+    "3": 13
+  },
+  "possible_duplicates": 115,
+  "fuzzy_merges": 8,
+  "no_district": 1,
+  "checklist": {}
+}
