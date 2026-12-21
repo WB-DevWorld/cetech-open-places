@@ -1,0 +1,23 @@
+{
+  "region": "NG-BA",
+  "raw_records": {
+    "osm": 620,
+    "geonames": 1185,
+    "dr5hn": 36
+  },
+  "places": 1490,
+  "by_kind": {
+    "town": 1450,
+    "village": 37,
+    "hamlet": 3
+  },
+  "by_source_count": {
+    "2": 298,
+    "1": 1178,
+    "3": 14
+  },
+  "possible_duplicates": 62,
+  "fuzzy_merges": 13,
+  "no_district": 0,
+  "checklist": {}
+}

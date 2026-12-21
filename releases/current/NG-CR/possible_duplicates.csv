@@ -1,0 +1,53 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-CR-00183,Abuochiche,Bekwarra,NG-CR-00184,Abuochiche,Bekwarra,3.52
+NG-CR-00338,Boje,Boki,NG-CR-00339,Boje,Boki,4.92
+NG-CR-00386,Calabar,Calabar Municipal,NG-CR-00387,Calabar,Calabar Municipal,2.57
+NG-CR-00217,Adim,Biase,NG-CR-00218,Adim,Biase,5.93
+NG-CR-00225,Agwu Agwuna,Biase,NG-CR-00232,Akunakuna,Biase,5.06
+NG-CR-00033,Aking,Akamkpa,NG-CR-00044,Awsawmba,Akamkpa,0.07
+NG-CR-00691,Atan,Odukpani,NG-CR-00694,Atan Onoyom,Odukpani,0.0
+NG-CR-00041,Awai,Akamkpa,NG-CR-00055,Ekuri Awai,Akamkpa,0.0
+NG-CR-00333,Basua,Boki,NG-CR-00334,Basua,Boki,3.43
+NG-CR-00591,Ebiom,Obubra,NG-CR-00637,Okposi,Obubra,0.93
+NG-CR-00593,Eja,Obubra,NG-CR-00588,Apiapum Eja,Obubra,0.12
+NG-CR-00053,Ekongahaku,Akamkpa,NG-CR-00054,Ekongahaku,Akamkpa,2.5
+NG-CR-00404,Esuk Mbai,Calabar South,NG-CR-00137,Esuk Mbat,Akpabuyo,4.96
+NG-CR-00253,Etono,Biase,NG-CR-00256,Ibinabam,Biase,4.59
+NG-CR-00253,Etono,Biase,NG-CR-00257,Ibinagbam,Biase,0.0
+NG-CR-00721,Ewe,Odukpani,NG-CR-00722,Ewe,Odukpani,4.23
+NG-CR-00256,Ibinabam,Biase,NG-CR-00257,Ibinagbam,Biase,4.59
+NG-CR-00484,Mbaka,Ikom,NG-CR-00486,Mgbaka,Ikom,5.22
+NG-CR-00070,Mbarakom,Akamkpa,NG-CR-00071,Mbarakom,Akamkpa,5.43
+NG-CR-00070,Mbarakom,Akamkpa,NG-CR-00072,Mbarakom,Akamkpa,2.7
+NG-CR-00073,Mbarakpa,Akamkpa,NG-CR-00074,Mbarakpa,Akamkpa,3.39
+NG-CR-00915,Mbok,Ogoja,NG-CR-00916,Mbok,Ogoja,3.1
+NG-CR-00425,Mfamkam,Etung,NG-CR-00426,Mfamkang,Etung,0.0
+NG-CR-00427,Mfamkom,Etung,NG-CR-00428,Mfamyan,Etung,0.0
+NG-CR-00427,Mfamkom,Etung,NG-CR-00435,Okoroba,Etung,0.0
+NG-CR-00490,Nde,Ikom,NG-CR-00491,Nde,Ikom,5.93
+NG-CR-00490,Nde,Ikom,NG-CR-00492,Nde,Ikom,5.53
+NG-CR-00491,Nde,Ikom,NG-CR-00492,Nde,Ikom,2.5
+NG-CR-00931,Nduk,Ogoja,NG-CR-00358,Nduk,Boki,4.12
+NG-CR-00499,Nkarasi,Ikom,NG-CR-00500,Nkarasi,Ikom,4.65
+NG-CR-00786,Nkpan,Odukpani,NG-CR-00787,Nkpan Uruk,Odukpani,0.0
+NG-CR-00947,Ntara,Ogoja,NG-CR-00949,Ntara One,Ogoja,4.37
+NG-CR-01073,Ntara Ayimaya,Yala,NG-CR-00949,Ntara One,Ogoja,5.97
+NG-CR-00624,Ogada,Obubra,NG-CR-00625,Ogada,Obubra,5.43
+NG-CR-00375,Olum,Boki,NG-CR-00376,Olum,Boki,3.06
+NG-CR-01114,Ujisim,Yala,NG-CR-01115,Ujisim,Yala,4.65
+NG-CR-01004,Alebo,Yala,NG-CR-01005,Alebo,Yala,3.52
+NG-CR-00191,Bekwara,Bekwarra,NG-CR-00192,Bekwarra,Bekwarra,5.05
+NG-CR-00454,Edor,Ikom,NG-CR-00455,Edor,Ikom,5.35
+NG-CR-00730,Idim Ndom,Odukpani,NG-CR-00259,Idim Ndom,Biase,3.92
+NG-CR-01041,Ijegbeji,Yala,NG-CR-01042,Ijegbeji,Yala,5.72
+NG-CR-00201,Ijibor,Bekwarra,NG-CR-00202,Ijibor,Bekwarra,3.89
+NG-CR-01060,Lefin,Yala,NG-CR-01061,Lefin,Yala,4.77
+NG-CR-00071,Mbarakom,Akamkpa,NG-CR-00072,Mbarakom,Akamkpa,2.74
+NG-CR-00769,Mbiabong,Odukpani,NG-CR-00834,Ukwa,Odukpani,4.82
+NG-CR-00924,Mpamaji,Ogoja,NG-CR-00925,Mpamaji,Ogoja,2.72
+NG-CR-00496,Ngo,Ikom,NG-CR-00497,Ngo,Ikom,4.71
+NG-CR-00646,Onyen,Obubra,NG-CR-00647,Onyen,Obubra,5.4
+NG-CR-01104,Otukpo,Yala,NG-CR-01105,Otukpo,Yala,3.74
+NG-CR-00830,Ukim Ita,Odukpani,NG-CR-00831,Ukim Ita,Odukpani,2.56
+NG-CR-00210,Ukpah,Bekwarra,NG-CR-00211,Ukpah,Bekwarra,3.82
+NG-CR-00317,Utuma,Biase,NG-CR-00318,Utuma,Biase,4.35

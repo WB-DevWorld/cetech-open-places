@@ -1,0 +1,25 @@
+{
+  "region": "BJ-ZO",
+  "raw_records": {
+    "osm": 1259,
+    "geonames": 296,
+    "dr5hn": 4
+  },
+  "places": 1414,
+  "by_kind": {
+    "town": 304,
+    "suburb": 115,
+    "village": 256,
+    "neighbourhood": 77,
+    "hamlet": 662
+  },
+  "by_source_count": {
+    "3": 3,
+    "1": 1294,
+    "2": 117
+  },
+  "possible_duplicates": 30,
+  "fuzzy_merges": 41,
+  "no_district": 0,
+  "checklist": {}
+}

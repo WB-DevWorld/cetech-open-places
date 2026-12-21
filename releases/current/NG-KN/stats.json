@@ -1,0 +1,24 @@
+{
+  "region": "NG-KN",
+  "raw_records": {
+    "osm": 2551,
+    "geonames": 1284,
+    "dr5hn": 46
+  },
+  "places": 3098,
+  "by_kind": {
+    "town": 1617,
+    "village": 1357,
+    "neighbourhood": 42,
+    "suburb": 82
+  },
+  "by_source_count": {
+    "2": 642,
+    "1": 2454,
+    "3": 2
+  },
+  "possible_duplicates": 115,
+  "fuzzy_merges": 20,
+  "no_district": 0,
+  "checklist": {}
+}

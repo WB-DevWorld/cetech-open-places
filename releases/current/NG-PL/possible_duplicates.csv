@@ -1,0 +1,38 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-PL-00279,Bar Jirgi Summa,Jos South,NG-PL-00292,Barikin Jirga Summa,Jos South,0.23
+NG-PL-00002,Bar-N-Bako,Barkin Ladi,NG-PL-00011,Barikin Bako,Barkin Ladi,0.05
+NG-PL-00291,Barikin Gidar Kanat,Jos South,NG-PL-00294,Barikin Sabon Gidan Kanat,Jos South,0.02
+NG-PL-00333,Dogon Ruwa,Kanam,NG-PL-00334,Dutsin Ruwa,Kanam,0.09
+NG-PL-00023,Durimi,Barkin Ladi,NG-PL-00024,Durumi,Barkin Ladi,0.15
+NG-PL-00025,Dutsin Kurra,Barkin Ladi,NG-PL-00046,Kurra,Barkin Ladi,0.47
+NG-PL-00189,Fursum,Jos East,NG-PL-00190,Fursum (1),Jos East,5.21
+NG-PL-00029,Gashish,Barkin Ladi,NG-PL-00030,Gashish,Barkin Ladi,4.14
+NG-PL-00143,Hausa,Bokkos,NG-PL-00159,Monguna,Bokkos,0.19
+NG-PL-00312,Kuru,Jos South,NG-PL-00314,Kuru,Jos South,4.62
+NG-PL-00051,Maiyanga,Barkin Ladi,NG-PL-00054,Mianga,Barkin Ladi,0.09
+NG-PL-00159,Monguna,Bokkos,NG-PL-00161,Monguna Hausawa,Bokkos,0.4
+NG-PL-00355,Mulas,Kanam,NG-PL-00922,Mulas,Wase,4.85
+NG-PL-00064,Soka ca Futa,Barkin Ladi,NG-PL-00065,Soki Kafuta,Barkin Ladi,0.59
+NG-PL-00532,Takkos,Pankshin,NG-PL-00536,Tokkos,Pankshin,0.31
+NG-PL-00945,Tungar Wada,Wase,NG-PL-00946,Tungar Wada,Wase,2.72
+NG-PL-00215,Zebir,Jos East,NG-PL-00216,Zebir,Jos East,3.65
+NG-PL-00962,Zok,Wase,NG-PL-00964,Zok,Wase,5.0
+NG-PL-00702,Mara Mara,Riyom,NG-PL-00712,Tashok,Riyom,0.74
+NG-PL-00671,Bachit,Riyom,NG-PL-00672,Bachit,Riyom,2.88
+NG-PL-00872,Bang,Wase,NG-PL-00873,Bang,Wase,2.57
+NG-PL-00133,Bargesh,Bokkos,NG-PL-00134,Bargesh,Bokkos,4.57
+NG-PL-00135,Batura,Bokkos,NG-PL-00136,Batura,Bokkos,4.11
+NG-PL-00751,Duruka,Shendam,NG-PL-00752,Duruka,Shendam,3.66
+NG-PL-00884,Feri,Wase,NG-PL-00885,Feri,Wase,2.61
+NG-PL-00756,Gaklang,Shendam,NG-PL-00757,Gaklang,Shendam,4.61
+NG-PL-00768,Inshar,Shendam,NG-PL-00867,Yelwa,Shendam,4.05
+NG-PL-00600,Kopar,Qua'An Pan,NG-PL-00606,Koppar,Qua'An Pan,3.57
+NG-PL-00491,Lahil,Mikang,NG-PL-00492,Lahil,Mikang,3.86
+NG-PL-00919,Magaria,Wase,NG-PL-00920,Magaria,Wase,2.82
+NG-PL-00048,Mahurum,Barkin Ladi,NG-PL-00150,Mahurum,Bokkos,4.1
+NG-PL-00930,New Zurak,Wase,NG-PL-00966,Zurak,Wase,4.65
+NG-PL-00633,Panjin,Qua'An Pan,NG-PL-00827,Panjin,Shendam,5.8
+NG-PL-00318,Rafin Bauna,Jos South,NG-PL-00118,Rafin Bauna,Bassa,4.41
+NG-PL-00646,Taram,Qua'An Pan,NG-PL-00647,Taram,Qua'An Pan,4.21
+NG-PL-00509,Wayi,Mikang,NG-PL-00510,Wayi,Mikang,2.99
+NG-PL-00416,Zamko,Langtang North,NG-PL-00417,Zamko,Langtang North,3.79

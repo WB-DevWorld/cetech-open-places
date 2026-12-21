@@ -1,0 +1,23 @@
+{
+  "region": "CI-DN",
+  "raw_records": {
+    "osm": 270,
+    "geonames": 281,
+    "dr5hn": 3
+  },
+  "places": 301,
+  "by_kind": {
+    "town": 277,
+    "village": 18,
+    "hamlet": 6
+  },
+  "by_source_count": {
+    "2": 231,
+    "1": 69,
+    "3": 1
+  },
+  "possible_duplicates": 6,
+  "fuzzy_merges": 8,
+  "no_district": 0,
+  "checklist": {}
+}

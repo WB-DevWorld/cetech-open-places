@@ -1,0 +1,26 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+CI-LC-00963,Agbanou,Moronou,CI-LC-00979,Anglanou,Moronou,4.92
+CI-LC-00972,Allakro,Moronou,CI-LC-01060,N'Drossou,Moronou,3.19
+CI-LC-01129,Aoussoukro,N’zi,CI-LC-01315,Ngassakro,N’zi,4.95
+CI-LC-01136,Assika Bayassou,N’zi,CI-LC-01137,Assika Bayassou,N’zi,4.17
+CI-LC-01157,Bokakro,N’zi,CI-LC-01158,Bokakro,N’zi,4.41
+CI-LC-01163,Booré Akpokro,N’zi,CI-LC-01164,Booré Etienkro,N’zi,2.65
+CI-LC-00551,Bédara,Iffou,CI-LC-00712,Kofikro,Iffou,3.36
+CI-LC-01176,Diakoubikro,N’zi,CI-LC-01175,Diakobikro,N’zi,2.76
+CI-LC-00154,Djékanou,Bélier,CI-LC-00266,Lalièkro,Bélier,1.6
+CI-LC-00648,Famienkro,Iffou,CI-LC-00832,Massadougou,Iffou,3.72
+CI-LC-00227,Kongonou,Bélier,CI-LC-00228,Kongonou,Bélier,3.69
+CI-LC-00743,Konkidougou,Iffou,CI-LC-00927,Tolédougou,Iffou,5.03
+CI-LC-01045,Kouadiotékro,Moronou,CI-LC-01046,Kouadiotékro,Moronou,4.11
+CI-LC-00272,Lékissou,Bélier,CI-LC-00273,Lékissou-Kaabo,Bélier,2.23
+CI-LC-00839,Morokro,Iffou,CI-LC-00840,Morokro,Iffou,5.13
+CI-LC-01304,Nangokro,N’zi,CI-LC-01305,Nangokro,N’zi,2.51
+CI-LC-00004,Abiguy,Bélier,CI-LC-00003,Abigou,Bélier,0.83
+CI-LC-00304,N'Dénou,Bélier,CI-LC-00305,Ndénou,Bélier,3.61
+CI-LC-01088,Aboukro,N’zi,CI-LC-01089,Aboukro,N’zi,5.56
+CI-LC-01104,Akakangakro,N’zi,CI-LC-01105,Akakangakro,N’zi,4.12
+CI-LC-00714,Kofikro,Iffou,CI-LC-00715,Kofikro,Iffou,5.82
+CI-LC-00723,Komanakra,Iffou,CI-LC-00724,Komanakra,Iffou,2.61
+CI-LC-00758,Kouadioukro,Iffou,CI-LC-00759,Kouadioukro,Iffou,5.86
+CI-LC-00767,Kouakoukro,Iffou,CI-LC-00768,Kouakoukro,Iffou,4.12
+CI-LC-00823,Liaguikouro,Iffou,CI-LC-00824,Liaguikouro,Iffou,4.14

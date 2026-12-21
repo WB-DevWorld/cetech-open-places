@@ -1,0 +1,24 @@
+{
+  "region": "NG-KW",
+  "raw_records": {
+    "osm": 355,
+    "geonames": 1950,
+    "dr5hn": 26
+  },
+  "places": 1988,
+  "by_kind": {
+    "town": 1947,
+    "village": 33,
+    "hamlet": 7,
+    "suburb": 1
+  },
+  "by_source_count": {
+    "2": 288,
+    "1": 1688,
+    "3": 12
+  },
+  "possible_duplicates": 85,
+  "fuzzy_merges": 15,
+  "no_district": 0,
+  "checklist": {}
+}

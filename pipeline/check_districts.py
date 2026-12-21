@@ -37,7 +37,7 @@ def main():
     ap.add_argument("--checklist", required=True)
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
-    rows = pq.read_table(os.path.join(a.data, "ov_gh_division.parquet")).to_pylist()
+    rows = pq.read_table(os.path.join(a.data, "ov_gh_division.parquet")  # Ghana only: the REGIONS table above is Ghana's).to_pylist()
     counties = [r for r in rows if r["subtype"] == "county"]
     choices = {r["id"]: base(r["names"]["primary"]) for r in counties}
     byid = {r["id"]: r for r in counties}

@@ -1,0 +1,24 @@
+{
+  "region": "NG-OY",
+  "raw_records": {
+    "osm": 378,
+    "geonames": 4388,
+    "dr5hn": 48
+  },
+  "places": 4416,
+  "by_kind": {
+    "town": 4390,
+    "neighbourhood": 11,
+    "village": 13,
+    "suburb": 2
+  },
+  "by_source_count": {
+    "1": 4063,
+    "2": 341,
+    "3": 12
+  },
+  "possible_duplicates": 126,
+  "fuzzy_merges": 4,
+  "no_district": 1,
+  "checklist": {}
+}

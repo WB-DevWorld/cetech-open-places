@@ -1,0 +1,116 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-KD-00870,Atuku,Jema'A,NG-KD-00871,Atuku,Jema'A,2.96
+NG-KD-00870,Atuku,Jema'A,NG-KD-00872,Atuku,Jema'A,4.4
+NG-KD-00172,Chikun,Chikun,NG-KD-00173,Chikun,Chikun,5.23
+NG-KD-00816,Chori,Jaba,NG-KD-00817,Chori,Jaba,5.14
+NG-KD-01421,Damakasuwa,Kauru,NG-KD-01422,Damakasuwa,Kauru,4.66
+NG-KD-00341,Danmahawayi,Giwa,NG-KD-00340,Dan Mahawayi,Giwa,3.56
+NG-KD-01998,Danwata,Soba,NG-KD-01997,Dan Wata,Soba,5.47
+NG-KD-01560,Doka,Kudan,NG-KD-01561,Doka,Kudan,2.6
+NG-KD-00573,Fanshanu,Igabi,NG-KD-00572,Fan Shanu,Igabi,5.62
+NG-KD-00355,Galadimawa,Giwa,NG-KD-00356,Galadimawa,Giwa,4.07
+NG-KD-01713,Gazara,Makarfi,NG-KD-01714,Gazara,Makarfi,5.91
+NG-KD-01057,Gidan Tagwai,Kachia,NG-KD-01058,Gidan Tangoi,Kachia,4.89
+NG-KD-02010,Gimba,Soba,NG-KD-02011,Gimba,Soba,4.22
+NG-KD-00365,Giwa,Giwa,NG-KD-00366,Giwa,Giwa,2.84
+NG-KD-00897,Godogodo,Jema'A,NG-KD-00898,Godogodo,Jema'A,3.64
+NG-KD-02154,Gora,Zangon Kataf,NG-KD-02249,Ungwan Dodo,Zangon Kataf,3.58
+NG-KD-01066,Gumel,Kachia,NG-KD-01067,Gumel,Kachia,5.11
+NG-KD-01718,Gwanki,Makarfi,NG-KD-01719,Gwanki,Makarfi,3.33
+NG-KD-00582,Gwaraji,Igabi,NG-KD-00583,Gwaraji,Igabi,4.94
+NG-KD-00909,Kagoma,Jema'A,NG-KD-00884,Fadan Kagoma,Jema'A,2.95
+NG-KD-00380,Kakangi,Giwa,NG-KD-00381,Kakangi,Giwa,5.09
+NG-KD-01385,Kaura,Kaura,NG-KD-01386,Kaura,Kaura,2.55
+NG-KD-00609,Kerawa,Igabi,NG-KD-00610,Kerawa,Igabi,5.54
+NG-KD-02016,Kinkiba,Soba,NG-KD-02018,Kinkiba,Soba,2.71
+NG-KD-01514,Kubau,Kubau,NG-KD-01515,Kubau,Kubau,3.22
+NG-KD-01569,Kudan,Kudan,NG-KD-01570,Kudan,Kudan,3.15
+NG-KD-01366,Kufana,Kajuru,NG-KD-01367,Kufana,Kajuru,4.66
+NG-KD-00267,Kuriga,Chikun,NG-KD-00268,Kuriga,Chikun,4.47
+NG-KD-01102,Kurmin Musa,Kachia,NG-KD-01103,Kurmin Musa,Kachia,4.17
+NG-KD-02021,Kwasallo,Soba,NG-KD-02022,Kwasallo,Soba,4.53
+NG-KD-01113,Kwaturu,Kachia,NG-KD-01114,Kwaturu,Kachia,2.59
+NG-KD-01463,Makami,Kauru,NG-KD-01464,Makami,Kauru,5.86
+NG-KD-01722,Makarfi,Makarfi,NG-KD-01723,Makarfi,Makarfi,2.54
+NG-KD-01393,Malagum,Kaura,NG-KD-01397,Matagami,Kaura,2.32
+NG-KD-00416,Panhauya,Giwa,NG-KD-00417,Panhauya,Giwa,3.9
+NG-KD-01467,Pari,Kauru,NG-KD-01468,Pari,Kauru,2.8
+NG-KD-00639,Rigachikun,Igabi,NG-KD-00640,Rigacikun,Igabi,4.46
+NG-KD-01371,Rimau,Kajuru,NG-KD-01372,Rumau,Kajuru,3.86
+NG-KD-01137,Sabon Sarki,Kachia,NG-KD-01136,Sabon Sariki,Kachia,4.38
+NG-KD-00846,Samban,Jaba,NG-KD-00845,Sambam Gida,Jaba,3.5
+NG-KD-00943,Takau,Jema'A,NG-KD-00944,Takau,Jema'A,5.03
+NG-KD-02047,Turawa,Soba,NG-KD-02048,Turawa,Soba,3.62
+NG-KD-00670,Turunku,Igabi,NG-KD-00654,Sabon Turunku,Igabi,3.64
+NG-KD-02242,Unguwar Gaya,Zangon Kataf,NG-KD-02253,Ungwan Gaya,Zangon Kataf,5.77
+NG-KD-02290,Zonkwa,Zangon Kataf,NG-KD-02289,Zenkuwa,Zangon Kataf,2.51
+NG-KD-02300,Aba,Zaria,NG-KD-02301,Aba,Zaria,5.3
+NG-KD-00690,Anguwan Yelwan Daji,Ikara,NG-KD-00803,Ungwan Yelwa Daji,Ikara,0.0
+NG-KD-00690,Anguwan Yelwan Daji,Ikara,NG-KD-00808,Yelwan Daji,Ikara,0.0
+NG-KD-00993,Awan,Kachia,NG-KD-00994,Awan,Kachia,2.54
+NG-KD-00161,Bakin Kasuan Gwari,Chikun,NG-KD-00160,Bakin Kasua,Chikun,2.83
+NG-KD-01834,Bako,Sanga,NG-KD-01918,Unguwar Bako,Sanga,0.25
+NG-KD-02123,Duchin Bako Station,Zangon Kataf,NG-KD-02124,Dutsin Bako,Zangon Kataf,0.01
+NG-KD-01232,Dufpe,Kagarko,NG-KD-01233,Dufpe,Kagarko,2.53
+NG-KD-00887,Gabi,Jema'A,NG-KD-00923,Kyayya,Jema'A,1.42
+NG-KD-00887,Gabi,Jema'A,NG-KD-00967,Wazo,Jema'A,4.58
+NG-KD-00354,Galadiman Maje,Giwa,NG-KD-00405,Maje,Giwa,1.34
+NG-KD-00893,Gerti,Jema'A,NG-KD-00894,Gerti,Jema'A,2.89
+NG-KD-02157,Goro,Zangon Kataf,NG-KD-02250,Ungwan Dodo,Zangon Kataf,4.86
+NG-KD-00056,Goron Dutse Sarki,Birnin Gwari,NG-KD-00100,Malekete,Birnin Gwari,0.0
+NG-KD-00368,Guga,Giwa,NG-KD-00369,Guga,Giwa,2.78
+NG-KD-00218,Hausawan,Chikun,NG-KD-00219,Hausawan Bugai,Chikun,0.05
+NG-KD-01650,Juran Kari,Lere,NG-KD-01655,Karfi,Lere,3.0
+NG-KD-00230,Kadi,Chikun,NG-KD-00231,Kadi,Chikun,4.24
+NG-KD-01863,Kanafi,Sanga,NG-KD-01865,Kanufi,Sanga,0.23
+NG-KD-02185,Kibori,Zangon Kataf,NG-KD-02186,Kibori,Zangon Kataf,4.15
+NG-KD-00082,Kurmin Sauchi,Birnin Gwari,NG-KD-00083,Kurumi-Sausi,Birnin Gwari,0.0
+NG-KD-01109,Kwagiri,Kachia,NG-KD-01110,Kwagiri,Kachia,4.94
+NG-KD-00404,Mai-Doka,Giwa,NG-KD-00496,Ungwan Mai Doka,Giwa,0.0
+NG-KD-00418,Pari,Giwa,NG-KD-00515,Ungwan Pari,Giwa,0.0
+NG-KD-00646,Rimi,Igabi,NG-KD-01169,Rimi,Kaduna North,5.99
+NG-KD-00941,Tafan,Jema'A,NG-KD-00940,Tafam,Jema'A,3.78
+NG-KD-00661,Tagwaye,Igabi,NG-KD-00662,Tagwaye,Igabi,3.4
+NG-KD-01909,Tare,Sanga,NG-KD-01910,Tari,Sanga,4.61
+NG-KD-01692,Tudai,Lere,NG-KD-01693,Tude,Lere,0.18
+NG-KD-01143,Unguwar Antai,Kachia,NG-KD-01148,Ungwan Antai,Kachia,0.03
+NG-KD-01143,Unguwar Antai,Kachia,NG-KD-00987,Antai,Kachia,4.87
+NG-KD-00968,Wuro Tabo,Jema'A,NG-KD-00965,Ungwan Tabo,Jema'A,5.34
+NG-KD-01989,Yashi,Sanga,NG-KD-01990,Yashi Mission,Sanga,0.08
+NG-KD-02090,Aduan,Zangon Kataf,NG-KD-02091,Aduan,Zangon Kataf,2.74
+NG-KD-01818,Ambe,Sanga,NG-KD-01819,Ambe,Sanga,4.08
+NG-KD-00871,Atuku,Jema'A,NG-KD-00872,Atuku,Jema'A,2.91
+NG-KD-01412,Bakin Kogi,Kauru,NG-KD-02244,Ungwan Ango,Zangon Kataf,3.52
+NG-KD-02111,Bato,Zangon Kataf,NG-KD-02112,Bato,Zangon Kataf,4.08
+NG-KD-00553,Baushe,Igabi,NG-KD-00554,Baushe,Igabi,3.17
+NG-KD-01222,Chigwa,Kagarko,NG-KD-01224,Cigwa Daji,Kagarko,3.05
+NG-KD-02117,Dajin Gafuri,Zangon Kataf,NG-KD-02118,Dajin Gafuri,Zangon Kataf,3.37
+NG-KD-01006,Danbaki,Kachia,NG-KD-01007,Danbaki,Kachia,5.44
+NG-KD-00889,Gakiya,Jema'A,NG-KD-00890,Gakiya,Jema'A,3.48
+NG-KD-02146,Gidan Jatau,Zangon Kataf,NG-KD-02212,Mazaki,Zangon Kataf,3.73
+NG-KD-01432,Gora,Kauru,NG-KD-02155,Gora,Zangon Kataf,5.6
+NG-KD-01854,Gwado,Sanga,NG-KD-01953,Ungwan Madakin Numbu,Sanga,5.18
+NG-KD-01186,Kaduna South,Kaduna South,NG-KD-01187,Kaduna South,Kaduna South,4.53
+NG-KD-02164,Kafom,Zangon Kataf,NG-KD-02165,Kafom,Zangon Kataf,2.92
+NG-KD-02178,Kankada,Zangon Kataf,NG-KD-02233,Suryang,Zangon Kataf,4.33
+NG-KD-01287,Kasiri,Kagarko,NG-KD-01288,Kasiri,Kagarko,5.03
+NG-KD-02183,Katul,Zangon Kataf,NG-KD-02184,Katul,Zangon Kataf,5.0
+NG-KD-01386,Kaura,Kaura,NG-KD-01387,Kaura,Kaura,5.57
+NG-KD-02017,Kinkiba,Soba,NG-KD-02018,Kinkiba,Soba,5.39
+NG-KD-01570,Kudan,Kudan,NG-KD-01571,Kudan,Kudan,4.54
+NG-KD-01456,Kurmin Ruwa,Kauru,NG-KD-01457,Kurmin Ruwa,Kauru,2.82
+NG-KD-02193,Lena,Zangon Kataf,NG-KD-02194,Lena,Zangon Kataf,3.37
+NG-KD-00930,Ninte,Jema'A,NG-KD-00931,Ninte,Jema'A,4.95
+NG-KD-00930,Ninte,Jema'A,NG-KD-00932,Ninte,Jema'A,3.13
+NG-KD-00931,Ninte,Jema'A,NG-KD-00932,Ninte,Jema'A,4.99
+NG-KD-02235,Talagan,Zangon Kataf,NG-KD-02236,Talagan,Zangon Kataf,2.67
+NG-KD-00310,Tudun Wada,Chikun,NG-KD-01198,Tudun Wada,Kaduna South,5.98
+NG-KD-01402,Ungwan Daji,Kaura,NG-KD-01403,Ungwan Daji,Kaura,2.61
+NG-KD-02249,Ungwan Dodo,Zangon Kataf,NG-KD-02250,Ungwan Dodo,Zangon Kataf,4.13
+NG-KD-02253,Ungwan Gaya,Zangon Kataf,NG-KD-02255,Ungwan Gaya,Zangon Kataf,5.68
+NG-KD-01947,Ungwan Kwaso,Sanga,NG-KD-01948,Ungwan Kwaso,Sanga,4.69
+NG-KD-00963,Ungwan Rana,Jema'A,NG-KD-00964,Ungwan Rana,Jema'A,2.62
+NG-KD-01986,Worra,Sanga,NG-KD-01987,Worra,Sanga,3.44
+NG-KD-00540,Yakawada,Giwa,NG-KD-00541,Yakawada,Giwa,3.13
+NG-KD-02279,Zagom,Zangon Kataf,NG-KD-02280,Zagom,Zangon Kataf,5.02
+NG-KD-02293,Zonzon,Zangon Kataf,NG-KD-02294,Zonzon,Zangon Kataf,3.21

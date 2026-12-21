@@ -1,0 +1,24 @@
+{
+  "region": "NG-KO",
+  "raw_records": {
+    "osm": 354,
+    "geonames": 600,
+    "dr5hn": 31
+  },
+  "places": 721,
+  "by_kind": {
+    "town": 625,
+    "village": 82,
+    "hamlet": 12,
+    "suburb": 2
+  },
+  "by_source_count": {
+    "1": 483,
+    "2": 229,
+    "3": 9
+  },
+  "possible_duplicates": 87,
+  "fuzzy_merges": 10,
+  "no_district": 0,
+  "checklist": {}
+}

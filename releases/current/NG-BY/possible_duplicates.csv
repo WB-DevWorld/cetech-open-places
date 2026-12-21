@@ -1,0 +1,37 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-BY-00658,Sagbama,Sagbama,NG-BY-00624,Ndiama,Sagbama,0.54
+NG-BY-00513,Abulabiri,Ogbia,NG-BY-00514,Abulabiri,Ogbia,3.69
+NG-BY-00166,Agge,Ekeremor,NG-BY-00167,Aggi,Ekeremor,0.0
+NG-BY-00170,Ajatiton,Ekeremor,NG-BY-00172,Ajatiton,Ekeremor,3.56
+NG-BY-00932,Akumani,Yenegoa,NG-BY-00933,Akumani,Yenegoa,4.61
+NG-BY-00018,Beletiama,Brass,NG-BY-00019,Beletiama,Brass,3.77
+NG-BY-00736,Ekau,Southern Ijaw,NG-BY-00740,Ekeu,Southern Ijaw,0.0
+NG-BY-00736,Ekau,Southern Ijaw,NG-BY-00743,Ekow,Southern Ijaw,0.0
+NG-BY-00737,Ekeme,Southern Ijaw,NG-BY-00738,Ekeni,Southern Ijaw,0.0
+NG-BY-00746,Eniwari,Southern Ijaw,NG-BY-00747,Enuwari,Southern Ijaw,0.0
+NG-BY-00763,Gbaran,Southern Ijaw,NG-BY-00764,Gbaran-Market,Southern Ijaw,3.54
+NG-BY-00278,Gbotebo,Ekeremor,NG-BY-00326,Ogbotobo,Ekeremor,0.1
+NG-BY-00063,Idema,Brass,NG-BY-00064,Idoma,Brass,0.0
+NG-BY-00459,Igbeta,Nembe,NG-BY-00460,Igbeta Ewoama,Nembe,0.09
+NG-BY-00782,Ikebiri II,Southern Ijaw,NG-BY-00849,Okurugbene,Southern Ijaw,0.1
+NG-BY-00090,Liama,Brass,NG-BY-00152,Tubuama,Brass,2.79
+NG-BY-00818,Logogbene,Southern Ijaw,NG-BY-00819,Logogbene,Southern Ijaw,4.98
+NG-BY-00316,Ndoro,Ekeremor,NG-BY-00317,Ndoro (II),Ekeremor,0.06
+NG-BY-00318,New Amatu,Ekeremor,NG-BY-00343,Old Amatu,Ekeremor,5.99
+NG-BY-00110,Odiama,Brass,NG-BY-00111,Odioma,Brass,0.0
+NG-BY-00543,Okodogu,Ogbia,NG-BY-00544,Okodugu,Ogbia,0.0
+NG-BY-00352,Orobiri,Ekeremor,NG-BY-00353,Orobiri,Ekeremor,2.94
+NG-BY-00552,Oruma,Ogbia,NG-BY-00561,Uruama,Ogbia,0.0
+NG-BY-00880,Peremabiri,Southern Ijaw,NG-BY-00883,Permobiri,Southern Ijaw,0.0
+NG-BY-00904,Tebidaba,Southern Ijaw,NG-BY-00857,Olugbogbene,Southern Ijaw,0.21
+NG-BY-00905,Tebidaba Market,Southern Ijaw,NG-BY-00906,Tebidaba Market,Southern Ijaw,3.43
+NG-BY-00569,Agorogbene,Sagbama,NG-BY-00392,Agorogbene,Kolokuma/Opokuma,3.11
+NG-BY-00175,Akpan Camp,Ekeremor,NG-BY-00176,Akpan Camp,Ekeremor,3.59
+NG-BY-00394,Amabebegbene,Kolokuma/Opokuma,NG-BY-00971,Okotiama,Yenegoa,2.86
+NG-BY-00221,Bisagbene,Ekeremor,NG-BY-00222,Bisagbene,Ekeremor,3.75
+NG-BY-00246,Egbemo Angalabri,Ekeremor,NG-BY-00248,Egbidiama-Market,Ekeremor,4.07
+NG-BY-00607,Grey-Gbene,Sagbama,NG-BY-00608,Grey-Gbene,Sagbama,3.2
+NG-BY-00779,Ijaw Fishing Camp,Southern Ijaw,NG-BY-00280,Ijaw Fishing Camp,Ekeremor,3.94
+NG-BY-00972,Okutukutu,Yenegoa,NG-BY-00973,Okutukutu,Yenegoa,3.53
+NG-BY-00975,Opolo,Yenegoa,NG-BY-00976,Opolo,Yenegoa,3.41
+NG-BY-00901,Talagbene,Southern Ijaw,NG-BY-00902,Talagbene,Southern Ijaw,5.83

@@ -1,0 +1,25 @@
+{
+  "region": "NG-LA",
+  "raw_records": {
+    "osm": 346,
+    "geonames": 561,
+    "dr5hn": 40
+  },
+  "places": 652,
+  "by_kind": {
+    "town": 479,
+    "suburb": 139,
+    "village": 21,
+    "neighbourhood": 11,
+    "hamlet": 2
+  },
+  "by_source_count": {
+    "3": 20,
+    "2": 241,
+    "1": 391
+  },
+  "possible_duplicates": 26,
+  "fuzzy_merges": 8,
+  "no_district": 1,
+  "checklist": {}
+}

@@ -1,0 +1,72 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-ZA-01113,Boko,Zurmi,NG-ZA-01114,Boko,Zurmi,3.99
+NG-ZA-01119,Dole,Zurmi,NG-ZA-01120,Dole,Zurmi,3.26
+NG-ZA-00553,Kagara,Kaura Namoda,NG-ZA-00554,Kagara,Kaura Namoda,2.83
+NG-ZA-01129,Kanwa,Zurmi,NG-ZA-01130,Kanwa,Zurmi,5.69
+NG-ZA-00459,Mada,Gusau,NG-ZA-00460,Mada,Gusau,3.1
+NG-ZA-00463,Magami,Gusau,NG-ZA-00464,Magami,Gusau,4.09
+NG-ZA-00052,Rini,Bakura,NG-ZA-00053,Rini,Bakura,3.68
+NG-ZA-00294,Samawa,Bungudu,NG-ZA-00295,Samawa,Bungudu,5.31
+NG-ZA-00517,Wanke,Gusau,NG-ZA-00518,Wanke,Gusau,5.86
+NG-ZA-00527,Aluku,Kaura Namoda,NG-ZA-00587,Unguwar Aluku,Kaura Namoda,0.58
+NG-ZA-00150,Audu,Bungudu,NG-ZA-00307,Unguwar Audu,Bungudu,0.55
+NG-ZA-00642,Baban Doka,Maru,NG-ZA-00691,Dousaye,Maru,0.09
+NG-ZA-00037,Bakura,Bakura,NG-ZA-00038,Bakura,Bakura,5.54
+NG-ZA-00158,Balewa,Bungudu,NG-ZA-00166,Belawa,Bungudu,0.04
+NG-ZA-00161,Barmo,Bungudu,NG-ZA-00308,Unguwar Barmo,Bungudu,2.0
+NG-ZA-00162,Bawa,Bungudu,NG-ZA-00309,Unguwar Bawa,Bungudu,1.18
+NG-ZA-00163,Bawa Gaga,Bungudu,NG-ZA-00198,Gidan Bawa Gaga,Bungudu,0.01
+NG-ZA-00392,Chida,Gusau,NG-ZA-00405,Gidan Chida,Gusau,0.0
+NG-ZA-00961,Dakala,Tsafe,NG-ZA-01065,Unguwar Dakala,Tsafe,0.12
+NG-ZA-00177,Dan Baba,Bungudu,NG-ZA-00322,Ungwan Dan Baba,Bungudu,0.03
+NG-ZA-00178,Dan Baji,Bungudu,NG-ZA-00179,Dan Boji,Bungudu,0.83
+NG-ZA-00180,Dan Rumji,Bungudu,NG-ZA-00290,Rumji,Bungudu,0.28
+NG-ZA-00181,Danabo,Bungudu,NG-ZA-00182,Danabu,Bungudu,0.08
+NG-ZA-00185,Falke,Bungudu,NG-ZA-00311,Unguwar Falke,Bungudu,0.13
+NG-ZA-00187,Fulani,Bungudu,NG-ZA-00312,Unguwar Fulani,Bungudu,0.81
+NG-ZA-00193,Galadima,Bungudu,NG-ZA-00313,Unguwar Galadima,Bungudu,0.29
+NG-ZA-00544,Gidan Mallam Haruna,Kaura Namoda,NG-ZA-00574,Mallam Haruna,Kaura Namoda,0.02
+NG-ZA-00411,Gude,Gusau,NG-ZA-00493,Unguwar Gude,Gusau,0.02
+NG-ZA-00417,Guidan Bawa,Gusau,NG-ZA-00418,Guidan Bawa,Gusau,3.89
+NG-ZA-00446,Hayi,Gusau,NG-ZA-00494,Unguwar Hayi,Gusau,0.11
+NG-ZA-00248,Jake,Bungudu,NG-ZA-00314,Unguwar Jake,Bungudu,2.1
+NG-ZA-00253,Karihe,Bungudu,NG-ZA-00315,Unguwar Karihe,Bungudu,0.49
+NG-ZA-00999,Katanga,Tsafe,NG-ZA-01015,Magaji Dan Kowi,Tsafe,0.78
+NG-ZA-00735,Kiyu,Maru,NG-ZA-00784,Mawadach,Maru,2.35
+NG-ZA-00260,Kotorkoshi,Bungudu,NG-ZA-00262,Kwatarkwashi,Bungudu,0.59
+NG-ZA-01009,Kutcheri,Tsafe,NG-ZA-01010,Kutcheri,Tsafe,3.53
+NG-ZA-00566,Labo,Kaura Namoda,NG-ZA-00588,Unguwar Labo,Kaura Namoda,0.18
+NG-ZA-00457,Lilu,Gusau,NG-ZA-00496,Unguwar Lilu,Gusau,0.0
+NG-ZA-00457,Lilu,Gusau,NG-ZA-00512,Ungwan Lilu,Gusau,0.0
+NG-ZA-01014,Magaji,Tsafe,NG-ZA-01015,Magaji Dan Kowi,Tsafe,0.05
+NG-ZA-00269,Magaji,Bungudu,NG-ZA-00317,Unguwar Magaji,Bungudu,0.04
+NG-ZA-01018,Mahuta,Tsafe,NG-ZA-01067,Unguwar Mahuta,Tsafe,1.78
+NG-ZA-01023,Makeri,Tsafe,NG-ZA-00499,Unguwar Makeri,Gusau,0.38
+NG-ZA-00766,Makina,Maru,NG-ZA-00813,Tabani-Marabawa,Maru,0.93
+NG-ZA-00766,Makina,Maru,NG-ZA-00841,Ungwan Gwandu,Maru,0.16
+NG-ZA-00573,Mallam Barau,Kaura Namoda,NG-ZA-00589,Unguwar Mallam Barau,Kaura Namoda,0.45
+NG-ZA-00469,Mallam Bawa,Gusau,NG-ZA-00500,Unguwar Mallam Bawa,Gusau,0.09
+NG-ZA-00274,Mane,Bungudu,NG-ZA-00318,Unguwar Mane,Bungudu,0.98
+NG-ZA-00778,Maraya,Maru,NG-ZA-00780,Mariya,Maru,1.14
+NG-ZA-00277,Masagu,Bungudu,NG-ZA-00278,Masagu (1),Bungudu,2.37
+NG-ZA-01033,Nabubu,Tsafe,NG-ZA-01068,Unguwar Nabubu,Tsafe,1.03
+NG-ZA-00476,Nadamau,Gusau,NG-ZA-00502,Unguwar Nadamau,Gusau,0.05
+NG-ZA-00282,Nafuche,Bungudu,NG-ZA-00283,Nafuchi,Bungudu,0.3
+NG-ZA-01034,Naiya,Tsafe,NG-ZA-01069,Unguwar Naiya,Tsafe,0.4
+NG-ZA-00477,Nakoto,Gusau,NG-ZA-00503,Unguwar Nakoto,Gusau,2.08
+NG-ZA-00800,Sabongeri,Maru,NG-ZA-00799,Sabongari,Maru,4.57
+NG-ZA-00297,Sarkin,Bungudu,NG-ZA-00324,Ungwan Sarkin,Bungudu,0.1
+NG-ZA-00299,Sauna,Bungudu,NG-ZA-00320,Unguwar Sauna,Bungudu,0.04
+NG-ZA-00809,Shauda,Maru,NG-ZA-00810,Shauda,Maru,3.45
+NG-ZA-01048,Shebu,Tsafe,NG-ZA-01070,Unguwar Shebu,Tsafe,0.06
+NG-ZA-01049,Tabani,Tsafe,NG-ZA-01071,Unguwar Tabani,Tsafe,0.03
+NG-ZA-00813,Tabani-Marabawa,Maru,NG-ZA-00841,Ungwan Gwandu,Maru,1.09
+NG-ZA-00486,Tangali,Gusau,NG-ZA-00505,Unguwar Tangali,Gusau,0.55
+NG-ZA-01054,Tofa,Tsafe,NG-ZA-01072,Unguwar Tofa,Tsafe,0.09
+NG-ZA-00304,Tudu,Bungudu,NG-ZA-00321,Unguwar Tudu,Bungudu,0.0
+NG-ZA-00492,Unguwar Gora,Gusau,NG-ZA-00507,Unguwar Wake,Gusau,0.06
+NG-ZA-01073,Unguwar Yantauri,Tsafe,NG-ZA-01106,Yantauri,Tsafe,0.08
+NG-ZA-01073,Unguwar Yantauri,Tsafe,NG-ZA-01111,Yontauri,Tsafe,1.17
+NG-ZA-00519,Waunaka,Gusau,NG-ZA-00521,Wonaka,Gusau,0.0
+NG-ZA-01139,Yambuki,Zurmi,NG-ZA-01140,Yanbuki,Zurmi,0.0
+NG-ZA-01104,Yantama,Tsafe,NG-ZA-01105,Yantama,Tsafe,4.78

@@ -1,0 +1,22 @@
+{
+  "region": "NG-JI",
+  "raw_records": {
+    "osm": 535,
+    "geonames": 1008,
+    "dr5hn": 29
+  },
+  "places": 1242,
+  "by_kind": {
+    "town": 1231,
+    "village": 11
+  },
+  "by_source_count": {
+    "1": 938,
+    "2": 292,
+    "3": 12
+  },
+  "possible_duplicates": 61,
+  "fuzzy_merges": 5,
+  "no_district": 0,
+  "checklist": {}
+}

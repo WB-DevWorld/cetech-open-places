@@ -1,0 +1,12 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-EK-00101,Ijan,Gbonyin,NG-EK-00102,Ijan-Ekiti,Gbonyin,0.37
+NG-EK-00165,Ikere-Ekiti,Ikere,NG-EK-00164,Ikere,Ikere,2.82
+NG-EK-00188,Araromi-Iyin,Irepodun/Ifelodun,NG-EK-00203,Iyin-Ekiti,Irepodun/Ifelodun,4.01
+NG-EK-00188,Araromi-Iyin,Irepodun/Ifelodun,NG-EK-00204,Uyin,Irepodun/Ifelodun,0.0
+NG-EK-00233,Awsun,Moba,NG-EK-00244,Osan,Moba,0.08
+NG-EK-00031,Effon Alaiye,Efon,NG-EK-00032,Efon,Efon,3.74
+NG-EK-00093,Emure-Ekiti,Emure,NG-EK-00092,Emure,Emure,5.92
+NG-EK-00014,Erifun,Adó-Èkìtì,NG-EK-00015,Erifun,Adó-Èkìtì,2.57
+NG-EK-00203,Iyin-Ekiti,Irepodun/Ifelodun,NG-EK-00204,Uyin,Irepodun/Ifelodun,4.01
+NG-EK-00006,Ago-Igbira,Adó-Èkìtì,NG-EK-00007,Ago-Igbira,Adó-Èkìtì,3.97
+NG-EK-00226,Odofin,Ise/Orun,NG-EK-00227,Odofin,Ise/Orun,4.81

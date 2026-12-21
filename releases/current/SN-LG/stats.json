@@ -1,0 +1,24 @@
+{
+  "region": "SN-LG",
+  "raw_records": {
+    "osm": 875,
+    "geonames": 1521,
+    "dr5hn": 6
+  },
+  "places": 2064,
+  "by_kind": {
+    "town": 1555,
+    "village": 265,
+    "hamlet": 242,
+    "neighbourhood": 2
+  },
+  "by_source_count": {
+    "1": 1757,
+    "2": 304,
+    "3": 3
+  },
+  "possible_duplicates": 40,
+  "fuzzy_merges": 60,
+  "no_district": 0,
+  "checklist": {}
+}

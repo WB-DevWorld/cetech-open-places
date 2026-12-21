@@ -1,0 +1,22 @@
+{
+  "region": "NG-SO",
+  "raw_records": {
+    "osm": 1643,
+    "geonames": 1780,
+    "dr5hn": 26
+  },
+  "places": 2097,
+  "by_kind": {
+    "town": 1910,
+    "village": 187
+  },
+  "by_source_count": {
+    "1": 820,
+    "2": 1268,
+    "3": 9
+  },
+  "possible_duplicates": 77,
+  "fuzzy_merges": 15,
+  "no_district": 0,
+  "checklist": {}
+}

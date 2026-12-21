@@ -1,0 +1,22 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-AB-00626,Nkwoagu Isuochi,Umu-Nneochi,NG-AB-00618,Isuochi,Umu-Nneochi,1.72
+NG-AB-00501,Ohafia,Ohafia,NG-AB-00502,Ohafia,Ohafia,3.3
+NG-AB-00465,Akwanu,Ohafia,NG-AB-00117,Akanu,Bende,4.62
+NG-AB-00678,Ama Achara,Umuahia South,NG-AB-00679,Ama-Achara,Umuahia South,2.96
+NG-AB-00207,Amawom,Ikwuano,NG-AB-00208,Amawom,Ikwuano,2.92
+NG-AB-00157,Isiegbu Ozuitem,Bende,NG-AB-00189,Ozuitem,Bende,0.0
+NG-AB-00157,Isiegbu Ozuitem,Bende,NG-AB-00188,Ozu-Item,Bende,5.7
+NG-AB-00371,Otampa,Isuikwuato,NG-AB-00376,Ozara Town,Isuikwuato,4.74
+NG-AB-00376,Ozara Town,Isuikwuato,NG-AB-00374,Ozara,Isuikwuato,3.49
+NG-AB-00189,Ozuitem,Bende,NG-AB-00188,Ozu-Item,Bende,5.7
+NG-AB-00631,Umuakwu,Umu-Nneochi,NG-AB-00633,Umuokwu,Umu-Nneochi,0.0
+NG-AB-00697,Umudike,Umuahia South,NG-AB-00262,Umudike,Ikwuano,3.14
+NG-AB-00540,Akanu,Ugwunagbo,NG-AB-00558,Akanu,Ukwa East,5.48
+NG-AB-00643,Avonkwu,Umuahia North,NG-AB-00644,Avonkwu,Umuahia North,5.16
+NG-AB-00359,Ezere,Isuikwuato,NG-AB-00360,Ezere,Isuikwuato,3.09
+NG-AB-00087,Ogo Ubi,Arochukwu,NG-AB-00088,Ogo-Ubi,Arochukwu,3.64
+NG-AB-00087,Ogo Ubi,Arochukwu,NG-AB-00499,Ogo-Ubi,Ohafia,3.56
+NG-AB-00088,Ogo-Ubi,Arochukwu,NG-AB-00500,Ogo-Ubi,Ohafia,5.58
+NG-AB-00591,Ogwe,Ukwa West,NG-AB-00592,Ogwe,Ukwa West,4.78
+NG-AB-00372,Ovim,Isuikwuato,NG-AB-00373,Ovim,Isuikwuato,3.17
+NG-AB-00096,Ozu-Abam,Arochukwu,NG-AB-00097,Ozu-Abam,Arochukwu,2.9

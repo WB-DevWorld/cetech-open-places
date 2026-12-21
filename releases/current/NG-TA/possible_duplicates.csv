@@ -1,0 +1,41 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-TA-01450,Karim Lamido,Karim Lamido,NG-TA-01466,Kogin Lamido,Karim Lamido,0.2
+NG-TA-01520,Mutum Daya,Karim Lamido,NG-TA-01504,Mallam Daya,Karim Lamido,0.39
+NG-TA-00549,Sabon Gari,Bali,NG-TA-00552,Sabon Gari,Bali,4.06
+NG-TA-00322,Bali,Bali,NG-TA-00330,Beli,Bali,0.8
+NG-TA-01930,Bang,Sardauna,NG-TA-01931,Bang,Sardauna,2.72
+NG-TA-01361,Darfai,Karim Lamido,NG-TA-01362,Darofoi,Karim Lamido,5.04
+NG-TA-00397,Ganyasum,Bali,NG-TA-00398,Ganyasum,Bali,3.23
+NG-TA-01683,Gatari,Kurmi,NG-TA-01703,Gidan Maikudu,Kurmi,0.0
+NG-TA-01683,Gatari,Kurmi,NG-TA-01737,Maikudu,Kurmi,0.0
+NG-TA-01696,Gidan Dujere,Kurmi,NG-TA-01674,Dujere,Kurmi,3.09
+NG-TA-00118,Jauro Majo,Ardo-Kola,NG-TA-00119,Jauro Majo,Ardo-Kola,4.27
+NG-TA-02762,Kenti,Wukari,NG-TA-02761,Kente,Wukari,4.08
+NG-TA-03054,Kona Garu,Yorro,NG-TA-03053,Kona,Yorro,2.93
+NG-TA-02062,Labare,Sardauna,NG-TA-02078,Madule,Sardauna,0.0
+NG-TA-02379,Lufu,Takum,NG-TA-02380,Lufu,Takum,4.15
+NG-TA-02388,Metagong,Takum,NG-TA-02389,Mgbe,Takum,0.09
+NG-TA-01754,Ndombo Kasa,Kurmi,NG-TA-01755,Ndombo Kasa,Kurmi,2.85
+NG-TA-00950,Nyasikasi,Gashaka,NG-TA-00951,Nyasikasi,Gashaka,2.65
+NG-TA-02205,Tepkwar,Sardauna,NG-TA-02206,Tepkwar,Sardauna,3.67
+NG-TA-02228,Warwar,Sardauna,NG-TA-02231,Wurwar,Sardauna,0.14
+NG-TA-00168,Kwantan Muri,Ardo-Kola,NG-TA-01481,Kwantan Muri,Karim Lamido,4.24
+NG-TA-02399,Ngadi,Takum,NG-TA-02324,Gadin,Takum,5.03
+NG-TA-02257,Adigi,Takum,NG-TA-02258,Adigi,Takum,2.71
+NG-TA-02658,Chia,Wukari,NG-TA-02659,Chia,Wukari,3.96
+NG-TA-00122,Jauro Mashi,Ardo-Kola,NG-TA-00124,Jauro Mashi,Ardo-Kola,4.02
+NG-TA-00162,Kassa Kuru,Ardo-Kola,NG-TA-00163,Kassa Kuru,Ardo-Kola,2.87
+NG-TA-02540,Lissam,Ussa,NG-TA-02541,Lissam,Ussa,2.58
+NG-TA-01261,Masho,Jalingo,NG-TA-01263,Masho,Jalingo,3.91
+NG-TA-02128,Ndunda,Sardauna,NG-TA-02129,Ndunda,Sardauna,4.74
+NG-TA-00550,Sabon Gari,Bali,NG-TA-00553,Sabon Gari,Bali,3.61
+NG-TA-02169,Sam,Sardauna,NG-TA-02170,Sam,Sardauna,5.46
+NG-TA-00573,Tiba,Bali,NG-TA-03120,Tibak,Yorro,3.95
+NG-TA-02909,Tseugye,Wukari,NG-TA-02910,Tseugye,Wukari,2.83
+NG-TA-00967,Tunga,Gashaka,NG-TA-00968,Tunga,Gashaka,5.07
+NG-TA-00598,Wuro Adamu,Bali,NG-TA-00599,Wuro Adamu,Bali,4.77
+NG-TA-01299,Yali,Jalingo,NG-TA-01300,Yali,Jalingo,5.19
+NG-TA-01300,Yali,Jalingo,NG-TA-00290,Yali,Ardo-Kola,5.58
+NG-TA-02475,Yongu,Takum,NG-TA-02476,Yongu,Takum,5.25
+NG-TA-03140,Yorro,Yorro,NG-TA-03142,Yorro,Yorro,4.1
+NG-TA-01899,Yusa Habe,Lau,NG-TA-01900,Yusa Habe,Lau,4.41

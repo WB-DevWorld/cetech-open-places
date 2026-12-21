@@ -1,0 +1,23 @@
+{
+  "region": "NG-AD",
+  "raw_records": {
+    "osm": 499,
+    "geonames": 4491,
+    "dr5hn": 26
+  },
+  "places": 4511,
+  "by_kind": {
+    "town": 4487,
+    "village": 23,
+    "hamlet": 1
+  },
+  "by_source_count": {
+    "1": 4049,
+    "2": 454,
+    "3": 8
+  },
+  "possible_duplicates": 60,
+  "fuzzy_merges": 4,
+  "no_district": 0,
+  "checklist": {}
+}

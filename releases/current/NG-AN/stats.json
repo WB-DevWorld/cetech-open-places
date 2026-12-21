@@ -1,0 +1,24 @@
+{
+  "region": "NG-AN",
+  "raw_records": {
+    "osm": 135,
+    "geonames": 283,
+    "dr5hn": 34
+  },
+  "places": 333,
+  "by_kind": {
+    "town": 305,
+    "village": 17,
+    "neighbourhood": 4,
+    "suburb": 7
+  },
+  "by_source_count": {
+    "2": 83,
+    "1": 236,
+    "3": 14
+  },
+  "possible_duplicates": 23,
+  "fuzzy_merges": 2,
+  "no_district": 0,
+  "checklist": {}
+}

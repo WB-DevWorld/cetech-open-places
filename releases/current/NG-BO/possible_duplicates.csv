@@ -1,0 +1,141 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-BO-06401,Baure,Shani,NG-BO-06518,Gora,Shani,0.0
+NG-BO-01320,Bila Nkeki,Chibok,NG-BO-01335,Bula Nkyaki,Chibok,2.85
+NG-BO-05231,Bolori I,Maiduguri,NG-BO-05229,Bolori,Maiduguri,3.87
+NG-BO-04042,Bundur,Kukawa,NG-BO-04039,Bindur,Kukawa,4.43
+NG-BO-01344,Chibok,Chibok,NG-BO-01345,Chibok,Chibok,3.09
+NG-BO-05676,Damakuli,Monguno,NG-BO-05677,Damakuli,Monguno,3.41
+NG-BO-01058,Dugja,Biu,NG-BO-01059,Dugja,Biu,5.59
+NG-BO-04805,Furram,Magumeri,NG-BO-04806,Furram,Magumeri,3.38
+NG-BO-03416,Galtimari,Jere,NG-BO-03417,Galtimari,Jere,3.43
+NG-BO-06681,Kubodeno,Shani,NG-BO-06510,Gasi,Shani,2.53
+NG-BO-04216,Gondi,Kwaya Kusar,NG-BO-04217,Gondi,Kwaya Kusar,2.99
+NG-BO-00535,Goniri,Bama,NG-BO-00536,Goniri,Bama,5.79
+NG-BO-04228,Guwal,Kwaya Kusar,NG-BO-04229,Guwal,Kwaya Kusar,2.93
+NG-BO-03577,Guwo,Kaga,NG-BO-03576,Gowo,Kaga,2.74
+NG-BO-06537,Gwalasho,Shani,NG-BO-06538,Gwalasho Bura,Shani,4.79
+NG-BO-04237,Ibrahim Baidu,Kwaya Kusar,NG-BO-04294,Kwaya Kusar,Kwaya Kusar,0.0
+NG-BO-00824,Jara-Gol,Bayo,NG-BO-00825,Jaragol,Bayo,5.15
+NG-BO-06115,Jigalta,Nganzai,NG-BO-06095,Goni Yanari,Nganzai,2.77
+NG-BO-03585,Karagawaru,Kaga,NG-BO-03584,Karaga Waro,Kaga,2.52
+NG-BO-04077,Kauwa,Kukawa,NG-BO-04078,Kauwa,Kukawa,2.83
+NG-BO-03904,Konduga,Konduga,NG-BO-03905,Konduga,Konduga,3.28
+NG-BO-06182,Kurnawa,Nganzai,NG-BO-06183,Kurnawa,Nganzai,4.65
+NG-BO-03472,Maimusari,Jere,NG-BO-03470,Mai Musari,Jere,4.89
+NG-BO-03596,Mainok,Kaga,NG-BO-03597,Mainuk,Kaga,2.68
+NG-BO-03941,Malari,Konduga,NG-BO-03942,Malari,Konduga,4.76
+NG-BO-03601,Marguba,Kaga,NG-BO-03602,Marguba,Kaga,4.72
+NG-BO-01424,Mbalala,Chibok,NG-BO-01425,Mbalala,Chibok,4.6
+NG-BO-00345,Mussa,Askira-Uba,NG-BO-00339,Moussa,Askira-Uba,4.22
+NG-BO-01462,Pemi,Chibok,NG-BO-01463,Pemi,Chibok,2.82
+NG-BO-02746,Pulka,Gwoza,NG-BO-02747,Pulka Bokko,Gwoza,2.94
+NG-BO-03748,Sigal,Kala-Balge,NG-BO-03743,Sgal,Kala-Balge,2.94
+NG-BO-03525,Tuba,Jere,NG-BO-03526,Tuba,Jere,3.96
+NG-BO-00675,Yabiri,Bama,NG-BO-00678,Ybiri,Bama,4.88
+NG-BO-00205,Yau,Abadam,NG-BO-00206,Yau Lawanti,Abadam,0.0
+NG-BO-00209,Yawa,Abadam,NG-BO-00210,Yawa,Abadam,2.71
+NG-BO-05630,Abriski,Monguno,NG-BO-05632,Afriski,Monguno,0.0
+NG-BO-02305,Agiri,Guzamala,NG-BO-02306,Agiri,Guzamala,4.47
+NG-BO-01725,Amtul,Dikwa,NG-BO-01728,Antul,Dikwa,4.21
+NG-BO-02797,Balungwe,Hawul,NG-BO-02850,Burugwi,Hawul,0.02
+NG-BO-05383,Bana,Mobbar,NG-BO-05384,Bana,Mobbar,2.91
+NG-BO-00431,Bararam Kura,Bama,NG-BO-00432,Bararam Kura,Bama,4.27
+NG-BO-04038,Barwati,Kukawa,NG-BO-04080,Kekeno,Kukawa,3.92
+NG-BO-02823,Billamaram,Hawul,NG-BO-03149,Minta Billa,Hawul,5.11
+NG-BO-02359,Bula Bulin,Guzamala,NG-BO-02360,Bulabulin,Guzamala,5.82
+NG-BO-05888,Bula Butube,Ngala,NG-BO-05891,Bulo Butube,Ngala,1.81
+NG-BO-02649,Dagalang,Gwoza,NG-BO-02652,Dangalang,Gwoza,4.98
+NG-BO-05893,Damare,Ngala,NG-BO-05894,Damare,Ngala,4.64
+NG-BO-00737,Dambowa,Bayo,NG-BO-00738,Dambowa,Bayo,3.07
+NG-BO-00742,Danbitam,Bayo,NG-BO-00740,Dampitan,Bayo,3.8
+NG-BO-00085,Foguwa,Abadam,NG-BO-00084,Fogua,Abadam,3.41
+NG-BO-02389,Gadaimari,Guzamala,NG-BO-02390,Gadaimari,Guzamala,5.08
+NG-BO-01569,Galmasku Lawanti,Damboa,NG-BO-01567,Galmaska,Damboa,3.84
+NG-BO-02392,Gam Gam,Guzamala,NG-BO-06067,Gamgam,Nganzai,3.26
+NG-BO-02409,Goni Mattari,Guzamala,NG-BO-06088,Goni Mattari,Nganzai,5.27
+NG-BO-02692,Isge-Rana,Gwoza,NG-BO-02691,Isge,Gwoza,3.1
+NG-BO-03685,Jarawa,Kala-Balge,NG-BO-03686,Jarawa,Kala-Balge,5.69
+NG-BO-06577,Jauro Alhaji Narumawa,Shani,NG-BO-06629,Jauroalhaji Narumawa,Shani,3.18
+NG-BO-05753,Kabal Balram,Monguno,NG-BO-05734,Gumnari,Monguno,0.67
+NG-BO-03693,Kala,Kala-Balge,NG-BO-03694,Kala/Balge,Kala-Balge,3.42
+NG-BO-05501,Kaneram,Mobbar,NG-BO-05502,Kaneram,Mobbar,3.11
+NG-BO-04072,Kangarwa,Kukawa,NG-BO-00121,Kangarwa,Abadam,5.54
+NG-BO-04072,Kangarwa,Kukawa,NG-BO-04074,Kangarwa,Kukawa,2.78
+NG-BO-04072,Kangarwa,Kukawa,NG-BO-00122,Kangarwa,Abadam,5.91
+NG-BO-05507,Kauwa Kura,Mobbar,NG-BO-05516,Kowa,Mobbar,5.16
+NG-BO-02478,Keleno Bulama Modu,Guzamala,NG-BO-02479,Keleno Bulama Modu,Guzamala,2.75
+NG-BO-03454,Khaddamari,Jere,NG-BO-03455,Khaddamari,Jere,2.57
+NG-BO-00859,Kukwal,Bayo,NG-BO-00789,Gokwa,Bayo,3.8
+NG-BO-04292,Kwardum Yunana,Kwaya Kusar,NG-BO-04284,Kurdun,Kwaya Kusar,2.8
+NG-BO-04544,Limanti,Mafa,NG-BO-04545,Limanti,Mafa,3.43
+NG-BO-04305,Mai Anguwa Ali,Kwaya Kusar,NG-BO-04351,Shafa,Kwaya Kusar,6.0
+NG-BO-06219,Maiduguri,Nganzai,NG-BO-06220,Maiduguri,Nganzai,5.04
+NG-BO-03147,Minta B,Hawul,NG-BO-03148,Minta B,Hawul,4.66
+NG-BO-05820,Mintar,Monguno,NG-BO-05821,Mintur,Monguno,5.42
+NG-BO-01774,Mugdala,Dikwa,NG-BO-01775,Mukdula,Dikwa,0.0
+NG-BO-02211,Musari,Gubio,NG-BO-02212,Musari,Gubio,4.26
+NG-BO-05930,Musseni,Ngala,NG-BO-05925,Missini,Ngala,2.56
+NG-BO-06774,Nafada,Shani,NG-BO-06775,Nafada,Shani,4.8
+NG-BO-05352,Runde,Marte,NG-BO-05353,Runde,Marte,2.66
+NG-BO-00923,Sakdiya Bulama,Bayo,NG-BO-00921,Sago Diya,Bayo,5.02
+NG-BO-04626,Saleri,Mafa,NG-BO-04627,Saleri,Mafa,3.54
+NG-BO-01475,Takulashi,Chibok,NG-BO-01476,Takulashi Buladunya,Chibok,2.94
+NG-BO-01251,Usman Dala,Biu,NG-BO-01220,Sabon Gari,Biu,4.16
+NG-BO-01251,Usman Dala,Biu,NG-BO-03223,Sabon Gari,Hawul,5.7
+NG-BO-03315,Wabara,Hawul,NG-BO-03316,Wabara,Hawul,4.05
+NG-BO-01704,Wawa Kura,Damboa,NG-BO-01702,Wawa,Damboa,4.84
+NG-BO-05943,Wurge,Ngala,NG-BO-05944,Wurge,Ngala,2.78
+NG-BO-01263,Wuyaku,Biu,NG-BO-01264,Wuyaku Birma Ali,Biu,2.74
+NG-BO-01275,Yaulari,Biu,NG-BO-01277,Yaulari,Biu,3.38
+NG-BO-00211,Yawa-Kura,Abadam,NG-BO-00214,Yowa,Abadam,2.18
+NG-BO-05359,Zaga,Marte,NG-BO-05360,Zaga,Marte,4.16
+NG-BO-00682,Zageri,Bama,NG-BO-00684,Zangeri,Bama,4.53
+NG-BO-00976,Zange,Bayo,NG-BO-00821,Jange,Bayo,4.08
+NG-BO-04678,Ambudu,Magumeri,NG-BO-04679,Ambudu,Magumeri,2.55
+NG-BO-01010,Bila,Biu,NG-BO-01020,Bula,Biu,2.55
+NG-BO-01327,Binawi,Chibok,NG-BO-01328,Binowi,Chibok,5.27
+NG-BO-02835,Birni Dema,Hawul,NG-BO-02833,Birni,Hawul,3.01
+NG-BO-00037,Bisku,Abadam,NG-BO-00038,Bisku,Abadam,3.43
+NG-BO-03384,Bololo,Jere,NG-BO-03385,Bololo,Jere,3.62
+NG-BO-04730,Bulabulin,Magumeri,NG-BO-05121,Musari,Magumeri,4.28
+NG-BO-01338,Bumbula,Chibok,NG-BO-01334,Bombula Bula-Wosa,Chibok,2.85
+NG-BO-02873,Dalwa,Hawul,NG-BO-00243,Dalwa,Askira-Uba,5.31
+NG-BO-04204,Gadan Bulama Usman,Kwaya Kusar,NG-BO-04316,Mallam Usman,Kwaya Kusar,4.6
+NG-BO-01974,Goni Bukarti,Gubio,NG-BO-01975,Goni Bukarti,Gubio,3.93
+NG-BO-04840,Goni Burari,Magumeri,NG-BO-04841,Goni Burari,Magumeri,4.39
+NG-BO-06098,Goniri Bindi,Nganzai,NG-BO-06100,Goniribindi,Nganzai,4.82
+NG-BO-06525,Gulungurung,Shani,NG-BO-06524,Guldungurun,Shani,2.97
+NG-BO-02963,Gumbirku,Hawul,NG-BO-02964,Gunburuku,Hawul,3.59
+NG-BO-00805,Guvapiya,Bayo,NG-BO-00806,Guvapiya,Bayo,4.45
+NG-BO-06646,Juli,Shani,NG-BO-06647,Juli,Shani,4.11
+NG-BO-02032,Kadauri,Gubio,NG-BO-06126,Kadauri,Nganzai,4.37
+NG-BO-04968,Kupti,Magumeri,NG-BO-04969,Kupti,Magumeri,5.21
+NG-BO-06700,Kwala,Shani,NG-BO-06695,Kwahala,Shani,4.02
+NG-BO-06708,Laduga,Shani,NG-BO-06709,Laduga,Shani,4.65
+NG-BO-03092,Lagana,Hawul,NG-BO-03093,Lagana,Hawul,2.56
+NG-BO-02140,Malari,Gubio,NG-BO-02142,Malari,Gubio,5.34
+NG-BO-05041,Mallam Kurti,Magumeri,NG-BO-05042,Mallam Kurti,Magumeri,4.22
+NG-BO-05816,Mbatti,Monguno,NG-BO-05817,Mbatti,Monguno,2.94
+NG-BO-03149,Minta Billa,Hawul,NG-BO-02816,Bila,Hawul,4.52
+NG-BO-01781,Muzine,Dikwa,NG-BO-01782,Muzni,Dikwa,5.76
+NG-BO-06301,Nanari,Nganzai,NG-BO-06302,Nanari,Nganzai,4.86
+NG-BO-03173,Ngwalangugwalang,Hawul,NG-BO-03174,Ngwalangwalam,Hawul,4.32
+NG-BO-06801,Panshani,Shani,NG-BO-06803,Pashani,Shani,3.02
+NG-BO-03239,Sapara,Hawul,NG-BO-03240,Sapara,Hawul,3.21
+NG-BO-03250,Shetani,Hawul,NG-BO-03256,Shimtami,Hawul,0.12
+NG-BO-03264,Taksaku,Hawul,NG-BO-03353,Zaku,Hawul,3.16
+NG-BO-06336,Tulur,Nganzai,NG-BO-06337,Tulur,Nganzai,3.08
+NG-BO-01478,Viyang,Chibok,NG-BO-01479,Viyang,Chibok,2.73
+NG-BO-03348,Yimana,Hawul,NG-BO-03007,Imana,Hawul,3.21
+NG-BO-02296,Zowo Lawanti,Gubio,NG-BO-02294,Zogo,Gubio,4.31
+NG-BO-00425,Arra,Bama,NG-BO-02748,Rha,Gwoza,5.06
+NG-BO-03665,Dakari,Kala-Balge,NG-BO-03666,Dakari,Kala-Balge,4.83
+NG-BO-00121,Kangarwa,Abadam,NG-BO-04074,Kangarwa,Kukawa,3.83
+NG-BO-00121,Kangarwa,Abadam,NG-BO-00122,Kangarwa,Abadam,3.58
+NG-BO-04074,Kangarwa,Kukawa,NG-BO-00122,Kangarwa,Abadam,3.14
+NG-BO-04527,Kasasaiwa,Mafa,NG-BO-04528,Kasasaiwa,Mafa,3.38
+NG-BO-04090,Kukiliya,Kukawa,NG-BO-04091,Kukiliya,Kukawa,2.86
+NG-BO-03711,Magaba,Kala-Balge,NG-BO-03712,Magaba,Kala-Balge,4.0
+NG-BO-04106,Sabo Daba,Kukawa,NG-BO-04107,Sabo Daba,Kukawa,5.89
+NG-BO-00387,Tuful,Askira-Uba,NG-BO-00388,Tuful,Askira-Uba,3.74
+NG-BO-04118,Walwal,Kukawa,NG-BO-04119,Walwal,Kukawa,3.51

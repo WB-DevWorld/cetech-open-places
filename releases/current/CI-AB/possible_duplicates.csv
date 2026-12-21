@@ -1,0 +1,22 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+CI-AB-00021,Abidjan,,CI-AB-00022,Abidjan,,4.11
+CI-AB-00136,Anyama,,CI-AB-00140,Anyama Sossokoua,,0.17
+CI-AB-00338,Djibi,,CI-AB-00339,Djibi,,4.09
+CI-AB-00721,Songon,,CI-AB-00723,Songon-Agban,,2.97
+CI-AB-00308,Cocody,,CI-AB-00309,Cocody,,2.67
+CI-AB-00619,Petit Bassam,,CI-AB-00626,Port-Bouët,,1.01
+CI-AB-00766,Vridi,,CI-AB-00767,Vridi,,4.34
+CI-AB-00787,Yopougon,,CI-AB-00788,Yopougon,,4.56
+CI-AB-00060,Adjouffou,,CI-AB-00061,Adjoufou,,4.31
+CI-AB-00398,Godoumé,,CI-AB-00399,Godoumé,,3.42
+CI-AB-00508,Les Pays-Bas,,CI-AB-00509,Les Pays-Bas,,4.73
+CI-AB-00582,Niangon sud,,CI-AB-00583,Niangon Sud,,3.59
+CI-AB-00689,Santé III,,CI-AB-00792,Yopougon-Santé,,3.14
+CI-AB-00722,Songon-Agban,,CI-AB-00724,Songon-Agban Attié II,,4.22
+CI-AB-00722,Songon-Agban,,CI-AB-00723,Songon-Agban,,2.89
+CI-AB-00725,Songon-Dagbé,,CI-AB-00726,Songon Dagbé,,4.69
+CI-AB-00779,Yapi,,CI-AB-00780,Yapi,,3.04
+CI-AB-00724,Songon-Agban Attié II,,CI-AB-00723,Songon-Agban,,5.38
+CI-AB-00041,Ada Kouassi,,CI-AB-00042,Ada Kouassi,,4.05
+CI-AB-00465,Kouadjo,,CI-AB-00466,Kouadjo,,4.09
+CI-AB-00522,Maffiblé,,CI-AB-00523,Maffiblé,,4.67

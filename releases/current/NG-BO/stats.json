@@ -1,0 +1,25 @@
+{
+  "region": "NG-BO",
+  "raw_records": {
+    "osm": 5947,
+    "geonames": 2512,
+    "dr5hn": 37
+  },
+  "places": 6920,
+  "by_kind": {
+    "town": 2670,
+    "hamlet": 3028,
+    "village": 1102,
+    "suburb": 48,
+    "neighbourhood": 72
+  },
+  "by_source_count": {
+    "2": 1319,
+    "1": 5580,
+    "3": 21
+  },
+  "possible_duplicates": 140,
+  "fuzzy_merges": 106,
+  "no_district": 0,
+  "checklist": {}
+}

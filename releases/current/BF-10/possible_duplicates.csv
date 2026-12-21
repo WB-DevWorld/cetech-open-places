@@ -1,0 +1,203 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+BF-10-00720,Camp d'orpailleurs,Yatenga,BF-10-00721,Camp d'orpailleurs,Yatenga,4.46
+BF-10-00728,Campement d'éleveurs,Yatenga,BF-10-00787,Campement d'éleveurs,Yatenga,5.39
+BF-10-00729,Campement d'éleveurs,Yatenga,BF-10-00786,Campement d'éleveurs,Yatenga,5.03
+BF-10-00730,Campement d'éleveurs,Yatenga,BF-10-00731,Campement d'éleveurs,Yatenga,4.08
+BF-10-00731,Campement d'éleveurs,Yatenga,BF-10-00732,Campement d'éleveurs,Yatenga,4.69
+BF-10-00731,Campement d'éleveurs,Yatenga,BF-10-00733,Campement d'éleveurs,Yatenga,3.43
+BF-10-00732,Campement d'éleveurs,Yatenga,BF-10-00733,Campement d'éleveurs,Yatenga,5.55
+BF-10-00735,Campement d'éleveurs,Yatenga,BF-10-00736,Campement d'éleveurs,Yatenga,4.52
+BF-10-00736,Campement d'éleveurs,Yatenga,BF-10-00739,Campement d'éleveurs,Yatenga,4.35
+BF-10-00738,Campement d'éleveurs,Yatenga,BF-10-00739,Campement d'éleveurs,Yatenga,3.52
+BF-10-00738,Campement d'éleveurs,Yatenga,BF-10-00754,Campement d'éleveurs,Yatenga,5.59
+BF-10-00740,Campement d'éleveurs,Yatenga,BF-10-00744,Campement d'éleveurs,Yatenga,5.8
+BF-10-00741,Campement d'éleveurs,Yatenga,BF-10-00742,Campement d'éleveurs,Yatenga,3.42
+BF-10-00741,Campement d'éleveurs,Yatenga,BF-10-00744,Campement d'éleveurs,Yatenga,4.79
+BF-10-00745,Campement d'éleveurs,Yatenga,BF-10-00746,Campement d'éleveurs,Yatenga,4.92
+BF-10-00745,Campement d'éleveurs,Yatenga,BF-10-00756,Campement d'éleveurs,Yatenga,5.35
+BF-10-00747,Campement d'éleveurs,Yatenga,BF-10-00749,Campement d'éleveurs,Yatenga,5.12
+BF-10-00747,Campement d'éleveurs,Yatenga,BF-10-00750,Campement d'éleveurs,Yatenga,5.48
+BF-10-00748,Campement d'éleveurs,Yatenga,BF-10-00752,Campement d'éleveurs,Yatenga,5.31
+BF-10-00748,Campement d'éleveurs,Yatenga,BF-10-00753,Campement d'éleveurs,Yatenga,4.73
+BF-10-00748,Campement d'éleveurs,Yatenga,BF-10-00754,Campement d'éleveurs,Yatenga,3.51
+BF-10-00748,Campement d'éleveurs,Yatenga,BF-10-00755,Campement d'éleveurs,Yatenga,5.34
+BF-10-00749,Campement d'éleveurs,Yatenga,BF-10-00750,Campement d'éleveurs,Yatenga,3.87
+BF-10-00749,Campement d'éleveurs,Yatenga,BF-10-00751,Campement d'éleveurs,Yatenga,5.73
+BF-10-00749,Campement d'éleveurs,Yatenga,BF-10-00755,Campement d'éleveurs,Yatenga,5.14
+BF-10-00750,Campement d'éleveurs,Yatenga,BF-10-00751,Campement d'éleveurs,Yatenga,3.72
+BF-10-00751,Campement d'éleveurs,Yatenga,BF-10-00752,Campement d'éleveurs,Yatenga,2.85
+BF-10-00753,Campement d'éleveurs,Yatenga,BF-10-00754,Campement d'éleveurs,Yatenga,4.16
+BF-10-00759,Campement d'éleveurs,Yatenga,BF-10-00762,Campement d'éleveurs,Yatenga,5.53
+BF-10-00760,Campement d'éleveurs,Yatenga,BF-10-00762,Campement d'éleveurs,Yatenga,5.63
+BF-10-00024,Campement d'éleveurs,Loroum,BF-10-00761,Campement d'éleveurs,Yatenga,4.15
+BF-10-00024,Campement d'éleveurs,Loroum,BF-10-00025,Campement d'éleveurs,Loroum,5.64
+BF-10-00024,Campement d'éleveurs,Loroum,BF-10-00041,Campement d'éleveurs,Loroum,4.28
+BF-10-00024,Campement d'éleveurs,Loroum,BF-10-00042,Campement d'éleveurs,Loroum,5.27
+BF-10-00761,Campement d'éleveurs,Yatenga,BF-10-00025,Campement d'éleveurs,Loroum,2.58
+BF-10-00761,Campement d'éleveurs,Yatenga,BF-10-00762,Campement d'éleveurs,Yatenga,5.65
+BF-10-00761,Campement d'éleveurs,Yatenga,BF-10-00042,Campement d'éleveurs,Loroum,4.8
+BF-10-00025,Campement d'éleveurs,Loroum,BF-10-00762,Campement d'éleveurs,Yatenga,5.46
+BF-10-00025,Campement d'éleveurs,Loroum,BF-10-00027,Campement d'éleveurs,Loroum,5.22
+BF-10-00025,Campement d'éleveurs,Loroum,BF-10-00042,Campement d'éleveurs,Loroum,3.27
+BF-10-00026,Campement d'éleveurs,Loroum,BF-10-00764,Campement d'éleveurs,Yatenga,4.44
+BF-10-00026,Campement d'éleveurs,Loroum,BF-10-00027,Campement d'éleveurs,Loroum,4.68
+BF-10-00026,Campement d'éleveurs,Loroum,BF-10-00028,Campement d'éleveurs,Loroum,5.32
+BF-10-00027,Campement d'éleveurs,Loroum,BF-10-00028,Campement d'éleveurs,Loroum,2.65
+BF-10-00027,Campement d'éleveurs,Loroum,BF-10-00040,Campement d'éleveurs,Loroum,3.51
+BF-10-00027,Campement d'éleveurs,Loroum,BF-10-00042,Campement d'éleveurs,Loroum,4.17
+BF-10-00028,Campement d'éleveurs,Loroum,BF-10-00030,Campement d'éleveurs,Loroum,4.28
+BF-10-00028,Campement d'éleveurs,Loroum,BF-10-00766,Campement d'éleveurs,Yatenga,4.25
+BF-10-00028,Campement d'éleveurs,Loroum,BF-10-00040,Campement d'éleveurs,Loroum,5.09
+BF-10-00765,Campement d'éleveurs,Yatenga,BF-10-00767,Campement d'éleveurs,Yatenga,5.88
+BF-10-00029,Campement d'éleveurs,Loroum,BF-10-00030,Campement d'éleveurs,Loroum,3.89
+BF-10-00029,Campement d'éleveurs,Loroum,BF-10-00766,Campement d'éleveurs,Yatenga,5.97
+BF-10-00029,Campement d'éleveurs,Loroum,BF-10-00032,Campement d'éleveurs,Loroum,5.32
+BF-10-00029,Campement d'éleveurs,Loroum,BF-10-00033,Campement d'éleveurs,Loroum,5.3
+BF-10-00029,Campement d'éleveurs,Loroum,BF-10-00050,Campement d'éleveurs,Loroum,3.34
+BF-10-00029,Campement d'éleveurs,Loroum,BF-10-00051,Campement d'éleveurs,Loroum,5.9
+BF-10-00029,Campement d'éleveurs,Loroum,BF-10-00769,Campement d'éleveurs,Yatenga,3.83
+BF-10-00030,Campement d'éleveurs,Loroum,BF-10-00766,Campement d'éleveurs,Yatenga,3.12
+BF-10-00030,Campement d'éleveurs,Loroum,BF-10-00032,Campement d'éleveurs,Loroum,4.61
+BF-10-00030,Campement d'éleveurs,Loroum,BF-10-00769,Campement d'éleveurs,Yatenga,5.71
+BF-10-00766,Campement d'éleveurs,Yatenga,BF-10-00767,Campement d'éleveurs,Yatenga,4.96
+BF-10-00766,Campement d'éleveurs,Yatenga,BF-10-00769,Campement d'éleveurs,Yatenga,5.74
+BF-10-00031,Campement d'éleveurs,Loroum,BF-10-00032,Campement d'éleveurs,Loroum,4.75
+BF-10-00031,Campement d'éleveurs,Loroum,BF-10-00033,Campement d'éleveurs,Loroum,5.98
+BF-10-00031,Campement d'éleveurs,Loroum,BF-10-00034,Campement d'éleveurs,Loroum,4.85
+BF-10-00031,Campement d'éleveurs,Loroum,BF-10-00036,Campement d'éleveurs,Loroum,3.78
+BF-10-00031,Campement d'éleveurs,Loroum,BF-10-00040,Campement d'éleveurs,Loroum,3.84
+BF-10-00031,Campement d'éleveurs,Loroum,BF-10-00041,Campement d'éleveurs,Loroum,4.25
+BF-10-00031,Campement d'éleveurs,Loroum,BF-10-00042,Campement d'éleveurs,Loroum,5.47
+BF-10-00032,Campement d'éleveurs,Loroum,BF-10-00033,Campement d'éleveurs,Loroum,2.63
+BF-10-00032,Campement d'éleveurs,Loroum,BF-10-00034,Campement d'éleveurs,Loroum,4.64
+BF-10-00032,Campement d'éleveurs,Loroum,BF-10-00040,Campement d'éleveurs,Loroum,4.91
+BF-10-00032,Campement d'éleveurs,Loroum,BF-10-00050,Campement d'éleveurs,Loroum,5.31
+BF-10-00033,Campement d'éleveurs,Loroum,BF-10-00034,Campement d'éleveurs,Loroum,3.22
+BF-10-00033,Campement d'éleveurs,Loroum,BF-10-00049,Campement d'éleveurs,Loroum,3.53
+BF-10-00033,Campement d'éleveurs,Loroum,BF-10-00050,Campement d'éleveurs,Loroum,3.65
+BF-10-00033,Campement d'éleveurs,Loroum,BF-10-00051,Campement d'éleveurs,Loroum,4.82
+BF-10-00034,Campement d'éleveurs,Loroum,BF-10-00036,Campement d'éleveurs,Loroum,4.87
+BF-10-00034,Campement d'éleveurs,Loroum,BF-10-00049,Campement d'éleveurs,Loroum,3.02
+BF-10-00035,Campement d'éleveurs,Loroum,BF-10-00037,Campement d'éleveurs,Loroum,5.66
+BF-10-00035,Campement d'éleveurs,Loroum,BF-10-00038,Campement d'éleveurs,Loroum,3.82
+BF-10-00035,Campement d'éleveurs,Loroum,BF-10-00043,Campement d'éleveurs,Loroum,5.02
+BF-10-00036,Campement d'éleveurs,Loroum,BF-10-00037,Campement d'éleveurs,Loroum,4.14
+BF-10-00036,Campement d'éleveurs,Loroum,BF-10-00039,Campement d'éleveurs,Loroum,5.12
+BF-10-00036,Campement d'éleveurs,Loroum,BF-10-00041,Campement d'éleveurs,Loroum,4.52
+BF-10-00037,Campement d'éleveurs,Loroum,BF-10-00038,Campement d'éleveurs,Loroum,2.69
+BF-10-00037,Campement d'éleveurs,Loroum,BF-10-00039,Campement d'éleveurs,Loroum,4.71
+BF-10-00039,Campement d'éleveurs,Loroum,BF-10-00041,Campement d'éleveurs,Loroum,3.9
+BF-10-00040,Campement d'éleveurs,Loroum,BF-10-00042,Campement d'éleveurs,Loroum,3.08
+BF-10-00041,Campement d'éleveurs,Loroum,BF-10-00042,Campement d'éleveurs,Loroum,5.3
+BF-10-00044,Campement d'éleveurs,Loroum,BF-10-00046,Campement d'éleveurs,Loroum,3.76
+BF-10-00044,Campement d'éleveurs,Loroum,BF-10-00057,Campement d'éleveurs,Loroum,5.29
+BF-10-00045,Campement d'éleveurs,Loroum,BF-10-00057,Campement d'éleveurs,Loroum,5.37
+BF-10-00046,Campement d'éleveurs,Loroum,BF-10-00057,Campement d'éleveurs,Loroum,5.1
+BF-10-00047,Campement d'éleveurs,Loroum,BF-10-00048,Campement d'éleveurs,Loroum,3.66
+BF-10-00049,Campement d'éleveurs,Loroum,BF-10-00050,Campement d'éleveurs,Loroum,4.99
+BF-10-00049,Campement d'éleveurs,Loroum,BF-10-00051,Campement d'éleveurs,Loroum,4.04
+BF-10-00050,Campement d'éleveurs,Loroum,BF-10-00051,Campement d'éleveurs,Loroum,2.63
+BF-10-00052,Campement d'éleveurs,Loroum,BF-10-00768,Campement d'éleveurs,Yatenga,5.76
+BF-10-00052,Campement d'éleveurs,Loroum,BF-10-00769,Campement d'éleveurs,Yatenga,5.9
+BF-10-00768,Campement d'éleveurs,Yatenga,BF-10-00769,Campement d'éleveurs,Yatenga,3.73
+BF-10-00768,Campement d'éleveurs,Yatenga,BF-10-00774,Campement d'éleveurs,Yatenga,4.47
+BF-10-00770,Campement d'éleveurs,Yatenga,BF-10-00771,Campement d'éleveurs,Yatenga,2.75
+BF-10-00770,Campement d'éleveurs,Yatenga,BF-10-00786,Campement d'éleveurs,Yatenga,2.97
+BF-10-00771,Campement d'éleveurs,Yatenga,BF-10-00772,Campement d'éleveurs,Yatenga,3.91
+BF-10-00771,Campement d'éleveurs,Yatenga,BF-10-00786,Campement d'éleveurs,Yatenga,5.68
+BF-10-00772,Campement d'éleveurs,Yatenga,BF-10-00773,Campement d'éleveurs,Yatenga,3.06
+BF-10-00773,Campement d'éleveurs,Yatenga,BF-10-00776,Campement d'éleveurs,Yatenga,3.74
+BF-10-00774,Campement d'éleveurs,Yatenga,BF-10-00775,Campement d'éleveurs,Yatenga,2.92
+BF-10-00774,Campement d'éleveurs,Yatenga,BF-10-00776,Campement d'éleveurs,Yatenga,4.07
+BF-10-00775,Campement d'éleveurs,Yatenga,BF-10-00776,Campement d'éleveurs,Yatenga,4.06
+BF-10-00053,Campement d'éleveurs,Loroum,BF-10-00054,Campement d'éleveurs,Loroum,5.27
+BF-10-00053,Campement d'éleveurs,Loroum,BF-10-00055,Campement d'éleveurs,Loroum,2.71
+BF-10-00054,Campement d'éleveurs,Loroum,BF-10-00055,Campement d'éleveurs,Loroum,2.69
+BF-10-00054,Campement d'éleveurs,Loroum,BF-10-00056,Campement d'éleveurs,Loroum,3.71
+BF-10-00054,Campement d'éleveurs,Loroum,BF-10-00067,Campement d'éleveurs,Loroum,5.44
+BF-10-00054,Campement d'éleveurs,Loroum,BF-10-00068,Campement d'éleveurs,Loroum,5.41
+BF-10-00055,Campement d'éleveurs,Loroum,BF-10-00056,Campement d'éleveurs,Loroum,5.28
+BF-10-00056,Campement d'éleveurs,Loroum,BF-10-00067,Campement d'éleveurs,Loroum,3.16
+BF-10-00058,Campement d'éleveurs,Loroum,BF-10-00059,Campement d'éleveurs,Loroum,4.25
+BF-10-00059,Campement d'éleveurs,Loroum,BF-10-00062,Campement d'éleveurs,Loroum,4.26
+BF-10-00059,Campement d'éleveurs,Loroum,BF-10-00063,Campement d'éleveurs,Loroum,2.72
+BF-10-00060,Campement d'éleveurs,Loroum,BF-10-00061,Campement d'éleveurs,Loroum,5.82
+BF-10-00060,Campement d'éleveurs,Loroum,BF-10-00066,Campement d'éleveurs,Loroum,2.7
+BF-10-00061,Campement d'éleveurs,Loroum,BF-10-00062,Campement d'éleveurs,Loroum,4.32
+BF-10-00061,Campement d'éleveurs,Loroum,BF-10-00064,Campement d'éleveurs,Loroum,5.6
+BF-10-00061,Campement d'éleveurs,Loroum,BF-10-00077,Campement d'éleveurs,Loroum,5.9
+BF-10-00062,Campement d'éleveurs,Loroum,BF-10-00063,Campement d'éleveurs,Loroum,3.63
+BF-10-00062,Campement d'éleveurs,Loroum,BF-10-00064,Campement d'éleveurs,Loroum,3.37
+BF-10-00063,Campement d'éleveurs,Loroum,BF-10-00064,Campement d'éleveurs,Loroum,3.96
+BF-10-00064,Campement d'éleveurs,Loroum,BF-10-00077,Campement d'éleveurs,Loroum,4.01
+BF-10-00064,Campement d'éleveurs,Loroum,BF-10-00078,Campement d'éleveurs,Loroum,5.7
+BF-10-00065,Campement d'éleveurs,Loroum,BF-10-00066,Campement d'éleveurs,Loroum,5.94
+BF-10-00066,Campement d'éleveurs,Loroum,BF-10-00067,Campement d'éleveurs,Loroum,5.69
+BF-10-00069,Campement d'éleveurs,Loroum,BF-10-00070,Campement d'éleveurs,Loroum,5.26
+BF-10-00069,Campement d'éleveurs,Loroum,BF-10-00073,Campement d'éleveurs,Loroum,5.11
+BF-10-00069,Campement d'éleveurs,Loroum,BF-10-00074,Campement d'éleveurs,Loroum,3.08
+BF-10-00070,Campement d'éleveurs,Loroum,BF-10-00072,Campement d'éleveurs,Loroum,5.34
+BF-10-00072,Campement d'éleveurs,Loroum,BF-10-00081,Campement d'éleveurs,Loroum,5.59
+BF-10-00073,Campement d'éleveurs,Loroum,BF-10-00074,Campement d'éleveurs,Loroum,3.6
+BF-10-00075,Campement d'éleveurs,Loroum,BF-10-00077,Campement d'éleveurs,Loroum,5.0
+BF-10-00075,Campement d'éleveurs,Loroum,BF-10-00078,Campement d'éleveurs,Loroum,2.79
+BF-10-00076,Campement d'éleveurs,Loroum,BF-10-00077,Campement d'éleveurs,Loroum,5.91
+BF-10-00077,Campement d'éleveurs,Loroum,BF-10-00078,Campement d'éleveurs,Loroum,3.92
+BF-10-00079,Campement d'éleveurs,Loroum,BF-10-00080,Campement d'éleveurs,Loroum,3.77
+BF-10-00079,Campement d'éleveurs,Loroum,BF-10-00081,Campement d'éleveurs,Loroum,4.63
+BF-10-00080,Campement d'éleveurs,Loroum,BF-10-00081,Campement d'éleveurs,Loroum,4.13
+BF-10-00083,Campement d'éleveurs,Loroum,BF-10-00086,Campement d'éleveurs,Loroum,3.94
+BF-10-00083,Campement d'éleveurs,Loroum,BF-10-00089,Campement d'éleveurs,Loroum,4.77
+BF-10-00087,Campement d'éleveurs,Loroum,BF-10-00090,Campement d'éleveurs,Loroum,3.5
+BF-10-00777,Campement d'éleveurs,Yatenga,BF-10-00779,Campement d'éleveurs,Yatenga,5.57
+BF-10-00093,Campement d'éleveurs,Loroum,BF-10-00094,Campement d'éleveurs,Loroum,3.48
+BF-10-00094,Campement d'éleveurs,Loroum,BF-10-00780,Campement d'éleveurs,Yatenga,4.18
+BF-10-00780,Campement d'éleveurs,Yatenga,BF-10-00783,Campement d'éleveurs,Yatenga,3.33
+BF-10-00782,Campement d'éleveurs,Yatenga,BF-10-00784,Campement d'éleveurs,Yatenga,5.46
+BF-10-00784,Campement d'éleveurs,Yatenga,BF-10-00785,Campement d'éleveurs,Yatenga,5.27
+BF-10-00787,Campement d'éleveurs,Yatenga,BF-10-00788,Campement d'éleveurs,Yatenga,5.54
+BF-10-00098,Campement d'éleveurs,Loroum,BF-10-00099,Campement d'éleveurs,Loroum,3.48
+BF-10-00797,DAPOYA,Yatenga,BF-10-00798,Dapoya,Yatenga,2.74
+BF-10-01096,Q-Bingo,Yatenga,BF-10-01097,Q-Bingo,Yatenga,5.38
+BF-10-01109,Q-Ikemdé,Yatenga,BF-10-01110,Q-Ikemdé,Yatenga,3.65
+BF-10-01535,Q-Itaoré,Zondoma,BF-10-01536,Q-Itaoré,Zondoma,5.03
+BF-10-01127,Q-Mossin,Yatenga,BF-10-01128,Q-Mossin,Yatenga,5.63
+BF-10-01136,Q-Nayiri,Yatenga,BF-10-01137,Q-Nayiri,Yatenga,4.66
+BF-10-01138,Q-Nayiri,Yatenga,BF-10-01139,Q-Nayiri,Yatenga,4.58
+BF-10-01156,Q-Sandogo,Yatenga,BF-10-01157,Q-Sandogo,Yatenga,3.63
+BF-10-01156,Q-Sandogo,Yatenga,BF-10-01158,Q-Sandogo,Yatenga,5.32
+BF-10-01157,Q-Sandogo,Yatenga,BF-10-01158,Q-Sandogo,Yatenga,5.04
+BF-10-01158,Q-Sandogo,Yatenga,BF-10-01159,Q-Sandogo,Yatenga,3.86
+BF-10-01175,Q-Toghin,Yatenga,BF-10-01176,Q-Toghin,Yatenga,4.7
+BF-10-01176,Q-Toghin,Yatenga,BF-10-01177,Q-Toghin,Yatenga,3.35
+BF-10-00280,Bisma,Passoré,BF-10-00281,Bisma,Passoré,2.65
+BF-10-00309,Darigma,Passoré,BF-10-00310,Darigma,Passoré,5.82
+BF-10-00804,Derhogo,Yatenga,BF-10-00805,Derhogo,Yatenga,3.62
+BF-10-00806,Dessé,Yatenga,BF-10-00807,Dessé,Yatenga,4.64
+BF-10-00917,Kessombodé,Yatenga,BF-10-00918,Kessombodé,Yatenga,2.75
+BF-10-01492,Kiripalogo,Zondoma,BF-10-01493,Kiripalogo,Zondoma,4.5
+BF-10-00394,Koullou,Passoré,BF-10-00395,Koulou,Passoré,3.41
+BF-10-00950,Koumbranga,Yatenga,BF-10-00951,Koumbranga,Yatenga,3.0
+BF-10-01483,Kèra,Zondoma,BF-10-00915,Kera,Yatenga,4.3
+BF-10-01480,Kéléguem,Zondoma,BF-10-01481,Kéléguem,Zondoma,3.83
+BF-10-00406,La Todin,Passoré,BF-10-00404,La,Passoré,2.54
+BF-10-00155,Lossa-Mossi,Loroum,BF-10-00153,Lossa,Loroum,3.15
+BF-10-01006,Nabaziniguima,Yatenga,BF-10-01007,Nabaziniguima,Yatenga,4.6
+BF-10-01080,Pirgo,Yatenga,BF-10-01081,Pirgo,Yatenga,2.87
+BF-10-01068,Péla,Yatenga,BF-10-01314,Tangabangoa,Yatenga,5.9
+BF-10-01068,Péla,Yatenga,BF-10-01315,Tangabaongo,Yatenga,2.94
+BF-10-01545,Raguèguèma,Zondoma,BF-10-01546,Raguéguéna,Zondoma,2.53
+BF-10-00482,Ramessoum,Passoré,BF-10-00483,Ramessoum,Passoré,3.07
+BF-10-00482,Ramessoum,Passoré,BF-10-00609,Zérounda,Passoré,3.98
+BF-10-01557,Rikiba,Zondoma,BF-10-01558,Rikiba,Zondoma,4.76
+BF-10-01230,Roko,Yatenga,BF-10-01231,Roko,Yatenga,3.36
+BF-10-00213,Silia,Loroum,BF-10-00214,Silia,Loroum,4.6
+BF-10-01349,Tiabwal,Yatenga,BF-10-01350,Tiabwal,Yatenga,3.52
+BF-10-01374,Tougou,Yatenga,BF-10-01375,Tougou,Yatenga,4.59
+BF-10-00563,Tèma,Passoré,BF-10-01336,Téma,Yatenga,4.68
+BF-10-00594,Yake,Passoré,BF-10-00595,Yaké,Passoré,5.53
+BF-10-01407,Yalka,Yatenga,BF-10-01409,Yalka,Yatenga,3.48
+BF-10-01314,Tangabangoa,Yatenga,BF-10-01315,Tangabaongo,Yatenga,3.22
+BF-10-00831,Fili,Yatenga,BF-10-00832,Fili,Yatenga,3.14
+BF-10-01554,Renguéba,Zondoma,BF-10-01555,Renguéba,Zondoma,4.54
+BF-10-00581,Toèssé,Passoré,BF-10-00582,Toèssé,Passoré,2.59

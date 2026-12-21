@@ -1,0 +1,24 @@
+{
+  "region": "NG-FC",
+  "raw_records": {
+    "osm": 123,
+    "geonames": 429,
+    "dr5hn": 19
+  },
+  "places": 488,
+  "by_kind": {
+    "town": 444,
+    "village": 13,
+    "neighbourhood": 8,
+    "suburb": 23
+  },
+  "by_source_count": {
+    "2": 55,
+    "1": 424,
+    "3": 9
+  },
+  "possible_duplicates": 15,
+  "fuzzy_merges": 3,
+  "no_district": 0,
+  "checklist": {}
+}

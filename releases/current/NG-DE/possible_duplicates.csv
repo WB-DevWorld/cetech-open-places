@@ -1,0 +1,67 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-DE-00227,Abraka,Ethiope East,NG-DE-00228,Abraka,Ethiope East,5.04
+NG-DE-00395,Agbor,Ika South,NG-DE-00396,Agbor,Ika South,3.14
+NG-DE-00803,Kwale,Ndokwa West,NG-DE-00804,Kwale Station,Ndokwa West,3.21
+NG-DE-00803,Kwale,Ndokwa West,NG-DE-00806,Obetim,Ndokwa West,3.24
+NG-DE-01177,Orogun,Ughelli North,NG-DE-00815,Orogun,Ndokwa West,5.53
+NG-DE-01670,Ugborodo,Warri South-West,NG-DE-01596,Gbodoro,Warri South-West,1.56
+NG-DE-00504,Abari,Isoko South,NG-DE-00505,Abari,Isoko South,4.03
+NG-DE-00392,Abavo,Ika South,NG-DE-00393,Abavo,Ika South,3.34
+NG-DE-01101,Agbarha Otor,Ughelli North,NG-DE-01102,Agbarha-Otor,Ughelli North,3.65
+NG-DE-01104,Agor,Ughelli North,NG-DE-01156,Ogor,Ughelli North,0.0
+NG-DE-00610,Aguetiti,Ndokwa East,NG-DE-00611,Aguetiti I,Ndokwa East,1.84
+NG-DE-00106,Akorugbene,Burutu,NG-DE-00111,Amatonyegbene,Burutu,0.0
+NG-DE-00404,Alihagun,Ika South,NG-DE-00403,Alihagu,Ika South,5.78
+NG-DE-00516,Asaba Assay,Isoko South,NG-DE-00521,Asidani,Isoko South,3.96
+NG-DE-00637,Azagba,Ndokwa East,NG-DE-00447,Azagba,Isoko North,3.71
+NG-DE-00116,Beniboye,Burutu,NG-DE-00117,Beniboye,Burutu,4.81
+NG-DE-00127,Edegbene,Burutu,NG-DE-00145,Idegbene,Burutu,0.0
+NG-DE-01490,Ekarkorkor,Warri South,NG-DE-01491,Ekokor 2,Warri South,0.0
+NG-DE-00129,Ekogbene,Burutu,NG-DE-00152,Kalaftogbene Camp,Burutu,2.14
+NG-DE-01127,Evereni,Ughelli North,NG-DE-01128,Evwreni,Ughelli North,0.0
+NG-DE-00661,Ewhogu,Ndokwa East,NG-DE-00662,Ewhogu,Ndokwa East,3.19
+NG-DE-00137,Foukou,Burutu,NG-DE-00138,Foukou,Burutu,5.42
+NG-DE-00143,Gulani,Burutu,NG-DE-00180,Ogula,Burutu,3.31
+NG-DE-00539,Igbide,Isoko South,NG-DE-00466,Igbide,Isoko North,2.78
+NG-DE-00906,Illah,Oshimili North,NG-DE-00908,Illah Waterside,Oshimili North,4.49
+NG-DE-00906,Illah,Oshimili North,NG-DE-00909,Illah Waterside,Oshimili North,4.39
+NG-DE-00908,Illah Waterside,Oshimili North,NG-DE-00909,Illah Waterside,Oshimili North,4.13
+NG-DE-01403,Jakpa,Warri North,NG-DE-01460,Ugogegin,Warri North,5.18
+NG-DE-01044,Jikwa,Sapele,NG-DE-01052,Ojiguo,Sapele,2.81
+NG-DE-00984,Koloware,Patani,NG-DE-00983,Koloiliare II,Patani,3.88
+NG-DE-00160,Mbu Ntu,Burutu,NG-DE-00161,Mbu Ntu,Burutu,5.19
+NG-DE-01513,Obagboro,Warri South,NG-DE-01524,Okogho,Warri South,5.15
+NG-DE-01333,Odi,Uvwie,NG-DE-01541,Ubeji,Warri South,2.84
+NG-DE-01417,Ogbonbiri,Warri North,NG-DE-01418,Ogbonbiri,Warri North,2.84
+NG-DE-01048,Oghareki,Sapele,NG-DE-00363,Warrigi,Ethiope West,1.49
+NG-DE-01624,Ogoba,Warri South-West,NG-DE-01625,Ogoba,Warri South-West,2.91
+NG-DE-00182,Ojoba,Burutu,NG-DE-00203,Ozobo,Burutu,0.12
+NG-DE-01627,Oke,Warri South-West,NG-DE-01422,Oke,Warri North,5.72
+NG-DE-00939,Okogbele,Oshimili South,NG-DE-00723,Okogbele,Ndokwa East,2.56
+NG-DE-00341,Okwode,Ethiope West,NG-DE-00342,Okwode Omoniyi,Ethiope West,1.22
+NG-DE-00490,Onogboko,Isoko North,NG-DE-00733,Onogboko,Ndokwa East,5.2
+NG-DE-00344,Onyobru,Ethiope West,NG-DE-00345,Onyobru,Ethiope West,2.65
+NG-DE-00344,Onyobru,Ethiope West,NG-DE-00346,Onyobru Inland,Ethiope West,0.92
+NG-DE-00344,Onyobru,Ethiope West,NG-DE-00347,Onyobru-Oghobeye,Ethiope West,0.0
+NG-DE-00345,Onyobru,Ethiope West,NG-DE-00346,Onyobru Inland,Ethiope West,2.79
+NG-DE-00345,Onyobru,Ethiope West,NG-DE-00348,Onyobru Waterside,Ethiope West,0.0
+NG-DE-00743,Osimili,Ndokwa East,NG-DE-00742,Osi Mili,Ndokwa East,3.33
+NG-DE-00744,Ossissa,Ndokwa East,NG-DE-00745,Ossissa-Stat,Ndokwa East,2.91
+NG-DE-01535,Oteghele,Warri South,NG-DE-01536,Oteghele,Warri South,3.71
+NG-DE-00287,Ovu,Ethiope East,NG-DE-00235,Ekpan,Ethiope East,2.51
+NG-DE-01190,Owerun,Ughelli North,NG-DE-01210,Uwherun,Ughelli North,0.0
+NG-DE-00200,Oyangbene,Burutu,NG-DE-00202,Oyangbene,Burutu,4.24
+NG-DE-01650,Saghara,Warri South-West,NG-DE-01651,Sara,Warri South-West,0.34
+NG-DE-00773,Umugboma,Ndokwa East,NG-DE-00774,Umugbome Camp,Ndokwa East,2.54
+NG-DE-01464,Utogbo,Warri North,NG-DE-01463,Utagbo,Warri North,2.78
+NG-DE-00220,White Tappers,Burutu,NG-DE-00221,Wine Tappers,Burutu,0.0
+NG-DE-00611,Aguetiti I,Ndokwa East,NG-DE-00612,Aguetiti III,Ndokwa East,2.19
+NG-DE-00896,Anikoko,Oshimili North,NG-DE-00897,Anikoko,Oshimili North,6.0
+NG-DE-00367,Aniwachor,Ika North East,NG-DE-00368,Aniwachor,Ika North East,2.91
+NG-DE-01223,Asa,Ughelli South,NG-DE-01224,Asa,Ughelli South,4.21
+NG-DE-00060,Ogbe-Odogwu,Aniocha South,NG-DE-00061,Ogbe-Odogwu,Aniocha South,2.81
+NG-DE-00721,Ogwashi,Ndokwa East,NG-DE-00722,Ogwashi,Ndokwa East,2.56
+NG-DE-01436,Tebu I,Warri North,NG-DE-01437,Tebu II,Warri North,3.33
+NG-DE-00924,Ugbolu,Oshimili North,NG-DE-00925,Ugbolu Camp,Oshimili North,3.04
+NG-DE-00765,Umueche,Ndokwa East,NG-DE-00766,Umueche,Ndokwa East,5.61
+NG-DE-00390,Uteh-Enugu,Ika North East,NG-DE-00079,Uteh-Enugu,Aniocha South,4.62

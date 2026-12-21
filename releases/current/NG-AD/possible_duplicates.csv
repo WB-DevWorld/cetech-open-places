@@ -1,0 +1,61 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-AD-01614,Dilpurtu,Hong,NG-AD-01615,Dilpurtu,Hong,3.81
+NG-AD-01312,Gombi,Gombi,NG-AD-01311,Gombe,Gombi,0.76
+NG-AD-01312,Gombi,Gombi,NG-AD-01313,Gombi Fulani,Gombi,0.55
+NG-AD-01312,Gombi,Gombi,NG-AD-01417,Little Gombi,Gombi,0.7
+NG-AD-03168,Michika,Michika,NG-AD-03169,Michika,Michika,4.64
+NG-AD-01931,Bakari Goso,Jada,NG-AD-01932,Bakari Goso,Jada,2.66
+NG-AD-01969,Boro,Jada,NG-AD-01970,Boro,Jada,3.05
+NG-AD-04369,Dumnga,Yola North,NG-AD-04484,Dumnga,Yola South,5.96
+NG-AD-01624,Duwa,Hong,NG-AD-01625,Duwa,Hong,4.27
+NG-AD-01683,Husa,Hong,NG-AD-01684,Husa,Hong,3.03
+NG-AD-02485,Kircinga,Madagali,NG-AD-02486,Kirsinga,Madagali,0.0
+NG-AD-03397,Koja,Mubi South,NG-AD-03400,Kotcha,Mubi South,0.0
+NG-AD-04414,Mayel Kohi,Yola North,NG-AD-04497,Mayel Kohi,Yola South,5.51
+NG-AD-02230,Mbulo,Jada,NG-AD-02231,Mbulo,Jada,3.02
+NG-AD-01803,Mutuku,Hong,NG-AD-01800,Mutaku,Hong,5.84
+NG-AD-02236,Najira,Jada,NG-AD-02211,Mangala,Jada,2.53
+NG-AD-00608,Nyibango,Fufore,NG-AD-00610,Nyibango,Fufore,5.05
+NG-AD-00145,Pasam,Demsa,NG-AD-03490,Pasam,Numan,3.84
+NG-AD-02977,Tola Jabu,Mayo-Belwa,NG-AD-02976,Tola,Mayo-Belwa,3.78
+NG-AD-00239,Bai,Fufore,NG-AD-00240,Bai,Fufore,3.5
+NG-AD-00012,Bange,Demsa,NG-AD-00013,Bange,Demsa,4.56
+NG-AD-03721,Bate,Song,NG-AD-03722,Bate,Song,5.72
+NG-AD-03721,Bate,Song,NG-AD-03723,Bate,Song,3.48
+NG-AD-00287,Boilire,Fufore,NG-AD-00288,Boilire,Fufore,4.49
+NG-AD-04349,Bole,Yola North,NG-AD-04350,Bole,Yola North,4.51
+NG-AD-01254,Burama,Gombi,NG-AD-03761,Burama,Song,5.03
+NG-AD-00877,Daguni,Ganye,NG-AD-00878,Daguni,Ganye,5.63
+NG-AD-01992,Dalahi,Jada,NG-AD-01994,Dalihi,Jada,3.75
+NG-AD-04361,Danbore,Yola North,NG-AD-04362,Danbore,Yola North,5.07
+NG-AD-04480,Dankakare,Yola South,NG-AD-04363,Dankakare,Yola North,4.27
+NG-AD-02779,Diko,Mayo-Belwa,NG-AD-02780,Diko,Mayo-Belwa,4.61
+NG-AD-01606,Dilfafa,Hong,NG-AD-01607,Dilfafa,Hong,3.39
+NG-AD-03797,Dugulo,Song,NG-AD-03798,Dugulo,Song,3.38
+NG-AD-02819,Hammajoda,Mayo-Belwa,NG-AD-02820,Hammajoda,Mayo-Belwa,5.98
+NG-AD-01673,Hawu,Hong,NG-AD-01674,Hawu,Hong,4.23
+NG-AD-02479,Juyel,Madagali,NG-AD-02480,Juyel,Madagali,5.37
+NG-AD-03922,Kesure,Song,NG-AD-03923,Kesure,Song,3.46
+NG-AD-04492,Kofare,Yola South,NG-AD-04493,Kofare,Yola South,3.72
+NG-AD-03597,Kondonsum,Shelleng,NG-AD-03598,Kondonsum,Shelleng,2.9
+NG-AD-03938,Koribu,Song,NG-AD-03939,Koribu,Song,4.45
+NG-AD-00508,Lamurde,Fufore,NG-AD-00509,Lamurde,Fufore,4.2
+NG-AD-04494,Lugere,Yola South,NG-AD-04495,Lugere,Yola South,4.43
+NG-AD-00523,Lugga,Fufore,NG-AD-00524,Lugga,Fufore,3.58
+NG-AD-02648,Mbalagi,Maiha,NG-AD-02649,Mbalagi,Maiha,2.66
+NG-AD-00569,Mbodejam,Fufore,NG-AD-00570,Mbodejam,Fufore,4.82
+NG-AD-04018,Nassarawo,Song,NG-AD-04019,Nassarawo,Song,4.06
+NG-AD-00609,Nyibango,Fufore,NG-AD-00614,Nyibango,Fufore,4.09
+NG-AD-01455,Pim,Gombi,NG-AD-01456,Pim,Gombi,5.65
+NG-AD-01460,Pishahar,Gombi,NG-AD-04040,Pishahar,Song,4.76
+NG-AD-01460,Pishahar,Gombi,NG-AD-01461,Pishahar,Gombi,4.73
+NG-AD-04045,Pulambe,Song,NG-AD-04046,Pulambe,Song,2.66
+NG-AD-02282,Sankapo,Jada,NG-AD-02283,Sankapo,Jada,3.63
+NG-AD-01493,Tangasa,Gombi,NG-AD-01494,Tangasa,Gombi,4.16
+NG-AD-04115,Tara,Song,NG-AD-04116,Tara,Song,4.85
+NG-AD-04445,Tongare,Yola North,NG-AD-04446,Tongare,Yola North,5.36
+NG-AD-00711,Ugi,Fufore,NG-AD-00712,Ugi,Fufore,3.06
+NG-AD-00816,Wuro Sheli,Fufore,NG-AD-02382,Wuro Sheli,Jada,2.78
+NG-AD-02394,Wuro Yaya,Jada,NG-AD-02395,Wuro Yaya,Jada,3.67
+NG-AD-03683,Yang Karemi,Shelleng,NG-AD-01541,Yang Karemi,Gombi,3.93
+NG-AD-04188,Yerku,Song,NG-AD-04189,Yerku,Song,5.76

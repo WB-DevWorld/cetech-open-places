@@ -1,0 +1,25 @@
+{
+  "region": "BJ-AL",
+  "raw_records": {
+    "osm": 1688,
+    "geonames": 563,
+    "dr5hn": 3
+  },
+  "places": 2041,
+  "by_kind": {
+    "hamlet": 1100,
+    "town": 567,
+    "village": 214,
+    "neighbourhood": 71,
+    "suburb": 89
+  },
+  "by_source_count": {
+    "1": 1857,
+    "2": 181,
+    "3": 3
+  },
+  "possible_duplicates": 24,
+  "fuzzy_merges": 45,
+  "no_district": 0,
+  "checklist": {}
+}

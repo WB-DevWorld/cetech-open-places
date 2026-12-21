@@ -1,0 +1,27 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-LA-00015,Abule Egba,Alimosho,NG-LA-00016,Abule Egba,Alimosho,4.33
+NG-LA-00379,Eleko,Ibeju Lekki,NG-LA-00380,Eleko,Ibeju Lekki,3.93
+NG-LA-00612,Ikorodu,Ìkòròdú,NG-LA-00591,Ebute Ikorodu,Ìkòròdú,2.29
+NG-LA-00473,Lagos Island,Lagos Island,NG-LA-00336,Lagos Island,Eti Osa,3.42
+NG-LA-00339,Lekki Peninsula II,Eti Osa,NG-LA-00338,Lekki,Eti Osa,4.77
+NG-LA-00359,Victoria Island,Eti Osa,NG-LA-00360,Victoria Island,Eti Osa,2.62
+NG-LA-00446,Agboyi,Kosofe,NG-LA-00467,Oruba,Kosofe,0.62
+NG-LA-00505,Alasia,Ojo,NG-LA-00506,Alasia,Ojo,4.15
+NG-LA-00028,Alimosho,Alimosho,NG-LA-00029,Alimosho,Alimosho,3.73
+NG-LA-00028,Alimosho,Alimosho,NG-LA-00030,Alimosho,Alimosho,5.63
+NG-LA-00321,Igbo-Efon,Eti Osa,NG-LA-00322,Igboefon,Eti Osa,2.58
+NG-LA-00115,Ijora,Apapa,NG-LA-00012,Ijora,Ajeromi/Ifelodun,3.03
+NG-LA-00060,Ipaja,Alimosho,NG-LA-00061,Ipaja,Alimosho,4.89
+NG-LA-00455,Kosofe,Kosofe,NG-LA-00456,Kosofe,Kosofe,4.37
+NG-LA-00521,Ilogbo Elegba,Ojo,NG-LA-00522,Ilogbo Elegba,Ojo,2.63
+NG-LA-00078,Abagbo,Amuwo Odofin,NG-LA-00102,Oko Agbo,Amuwo Odofin,0.35
+NG-LA-00129,Agaw Awusa,Badagry,NG-LA-00132,Ago Hausa,Badagry,0.42
+NG-LA-00580,Agbaku,Ìkòròdú,NG-LA-00630,Maya,Ìkòròdú,0.62
+NG-LA-00215,Ajebo,Epe,NG-LA-00272,Odo,Epe,0.39
+NG-LA-00144,Akoko,Badagry,NG-LA-00143,Akawkaw,Badagry,0.78
+NG-LA-00087,Elachi,Amuwo Odofin,NG-LA-00093,Ilashe,Amuwo Odofin,1.09
+NG-LA-00592,Elesin,Ìkòròdú,NG-LA-00639,Oke,Ìkòròdú,1.25
+NG-LA-00602,Igbe,Ìkòròdú,NG-LA-00603,Igbe Ewoliwo,Ìkòròdú,0.0
+NG-LA-00256,Ladeba,Epe,NG-LA-00257,Ladeda Ebute,Epe,1.46
+NG-LA-00186,Mosafejaw,Badagry,NG-LA-00187,Mosafejo,Badagry,0.3
+NG-LA-00194,Pashi,Badagry,NG-LA-00195,Pasi,Badagry,1.94

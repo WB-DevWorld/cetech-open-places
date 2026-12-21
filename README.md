@@ -4,14 +4,22 @@ An open, cleaned list of places for delivery: countries, regions, districts, tow
 suburbs and neighbourhoods, starting with Ghana (Greater Accra first). Built from open
 sources, checked by CETECH staff, and published so other sellers can use it.
 
-Status: **release 2027.01**. All 16 regions of Ghana, 21,254 places. Greater Accra has been
-reviewed by CETECH staff (443 confirmed) and checked against public records (142 supported).
-The other 15 regions are open-source drafts awaiting staff review.
+Status: **release 2027.02**, in `releases/current/`. 160,037 places in 7 countries:
+
+| Country | Places | Review |
+|---|---|---|
+| Ghana (16 regions) | 21,257 | Greater Accra reviewed by CETECH staff (443 confirmed, 145 supported); other regions are drafts |
+| Nigeria | 70,726 | open-source draft |
+| Senegal | 16,609 | open-source draft |
+| Benin | 15,871 | open-source draft |
+| Burkina Faso | 15,811 | open-source draft |
+| Côte d'Ivoire | 14,510 | open-source draft (Abidjan and Yamoussoukro have no district boundaries in open data) |
+| Togo | 5,253 | open-source draft |
 
 | Status | Meaning | Shown at checkout by default |
 |---|---|---|
 | confirmed | Checked by CETECH staff | yes |
-| supported | A named public record (e.g. a polling station or assembly document) backs it; no staff check yet | yes |
+| supported | A named public record (e.g. a polling station or assembly document) backs it, or the CETECH owner approved it; no staff check yet (`confirmed_by` says which) | yes |
 | draft | From open map sources only | no |
 | needs_check | A question is open (district, pin, which of two places) | no |
 | merged | Same as another place: use `merged_into` | no (its name is an alias of that place) |
@@ -39,9 +47,10 @@ shopper's country).
 
 ## Files
 
-`releases/2027.01/` (see its `RELEASE.md`)
+`releases/current/` (see `VERSION` and `RELEASE-<country>.md`). Earlier releases are in the git history
+(2027.01: commit a2ae15a).
 
-- `id_registry.csv`: every source ID mapped to its `place_id`, for the whole country
+- `id_registry_<CC>.csv`: every source ID mapped to its `place_id`, one file per country
 - `<region>/places.csv`, `places.json`: one row per place (`place_id`, name, aliases, kind, district, coordinates,
   status, `merged_into`, `linked_id`, `pin_check`, evidence keys, source IDs, licences)
 - `<region>/districts.csv`, `possible_duplicates.csv`, `stats.json`
@@ -53,16 +62,25 @@ shopper's country).
 and never confirms a place on its own), `references.csv` (what the evidence keys point to),
 `proposed.csv` (candidates waiting for a staff yes; not in the release), `review_notes.csv`.
 
-`releases/draft-v0.1/` is the first Greater Accra draft, kept for history.
+## Automatic updates
+
+- **tests** (every push and PR): unit tests, plus a check that every release file parses and all IDs are unique.
+- **monthly refresh** (25th of each month, or run by hand): fetches the newest Overture, GeoNames and dr5hn data,
+  rebuilds every country, re-applies `regions/`, runs the tests and opens a pull request. It merges on its own
+  only when `pipeline/release_gate.py` passes: IDs unique, no place gone from the sources, and under 5% renames or
+  region moves per region. Anything else waits for a person.
 
 ## Pipeline
 
 ```
 pip install -r requirements.txt
-python pipeline/fetch_sources.py --country GH --overture-release 2026-12-16.0 --data data/
-python pipeline/build_draft.py --data data/ --region all \
-    --registry releases/2027.01/id_registry.csv --decisions regions/ --out out/
-python pipeline/make_release.py --build out/ --version 2027.02 --previous releases/2027.01 --out releases/
+python pipeline/fetch_sources.py --country GH --overture-release 2026-12-16.0 --data data/GH
+pipeline/refresh.sh 2027.03 2027-01-21.0            # all countries, or list some: ... GH NG
+# or step by step for one country:
+python pipeline/build_draft.py --country GH --data data/ --region all \
+    --registry releases/current/id_registry_GH.csv --decisions regions/ --out out/GH
+python pipeline/make_release.py --build out/GH --version 2027.03 --dir-name current \
+    --notes-name RELEASE-GH.md --previous releases/current --out releases/
 python pipeline/make_review_sheet.py --draft out/GH-AH --xlsx out/ashanti-review.xlsx
 
 # when a review sheet comes back (one or more copies):

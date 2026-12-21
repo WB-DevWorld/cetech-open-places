@@ -1,0 +1,25 @@
+{
+  "region": "BJ-AQ",
+  "raw_records": {
+    "osm": 1158,
+    "geonames": 147,
+    "dr5hn": 6
+  },
+  "places": 1212,
+  "by_kind": {
+    "town": 159,
+    "village": 291,
+    "neighbourhood": 61,
+    "hamlet": 634,
+    "suburb": 67
+  },
+  "by_source_count": {
+    "3": 6,
+    "2": 63,
+    "1": 1143
+  },
+  "possible_duplicates": 34,
+  "fuzzy_merges": 15,
+  "no_district": 0,
+  "checklist": {}
+}

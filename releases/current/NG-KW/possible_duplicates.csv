@@ -1,0 +1,86 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-KW-01312,Omu Aran,Irepodun,NG-KW-01365,Omu-Aran,Isin,4.17
+NG-KW-01315,Oro,Irepodun,NG-KW-01316,Oro,Irepodun,2.54
+NG-KW-00858,Adegun,Ifelodun,NG-KW-00859,Adigun,Ifelodun,0.0
+NG-KW-01277,Agbanda,Irepodun,NG-KW-01283,Agbonda,Irepodun,0.0
+NG-KW-00883,Aireke,Ifelodun,NG-KW-00887,Aiyereke,Ifelodun,0.0
+NG-KW-00908,Alama,Ifelodun,NG-KW-00909,Alama,Ifelodun,2.54
+NG-KW-00915,Amodu,Ifelodun,NG-KW-00947,Birnin Amadu,Ifelodun,1.07
+NG-KW-00938,Balogun,Ifelodun,NG-KW-00940,Balogun Budoloke,Ifelodun,0.0
+NG-KW-00962,Budoare,Ifelodun,NG-KW-00963,Buduare,Ifelodun,0.0
+NG-KW-01333,Edidi,Isin,NG-KW-01334,Edidi Oja,Isin,0.0
+NG-KW-00666,Gbani,Baruten,NG-KW-00667,Gbani,Baruten,5.23
+NG-KW-01302,Ijomo,Irepodun,NG-KW-01303,Ijomu Oro,Irepodun,0.0
+NG-KW-01306,Ipetu,Irepodun,NG-KW-01313,Omu Ipetu,Irepodun,0.0
+NG-KW-00837,Isapa,Ekiti,NG-KW-00846,Oke-Sapa,Ekiti,0.0
+NG-KW-01392,Jekana,Kaiama,NG-KW-01393,Jekana,Kaiama,4.85
+NG-KW-01397,Kemenji,Kaiama,NG-KW-01398,Kemenji,Kaiama,2.89
+NG-KW-01353,Obate,Isin,NG-KW-01356,Oke Aba,Isin,0.0
+NG-KW-00844,Obo Ile,Ekiti,NG-KW-00847,Old-Obo,Ekiti,0.0
+NG-KW-01042,Ofunmi,Ifelodun,NG-KW-01047,Ohunfumi,Ifelodun,0.0
+NG-KW-00714,Ohijo,Baruten,NG-KW-00715,Ohijo,Baruten,2.74
+NG-KW-01921,Ojoku,Oyun,NG-KW-01922,Ojonu,Oyun,0.0
+NG-KW-00521,Olori,Asa,NG-KW-01718,Olori,Moro,3.63
+NG-KW-01083,Owode,Ifelodun,NG-KW-01084,Owode,Ifelodun,4.73
+NG-KW-01370,Pama,Isin,NG-KW-01371,Pamo,Isin,0.0
+NG-KW-00724,Sare,Baruten,NG-KW-00728,Share,Baruten,4.87
+NG-KW-00730,Shindaruru,Baruten,NG-KW-00731,Shindaruru,Baruten,3.45
+NG-KW-00822,Sunti,Edu,NG-KW-00823,Sunti,Edu,3.0
+NG-KW-00611,Tope,Asa,NG-KW-00613,Tope,Asa,3.56
+NG-KW-00902,Alade,Ifelodun,NG-KW-00903,Alade,Ifelodun,3.21
+NG-KW-00179,Asipa,Asa,NG-KW-01863,Asipa,Oyun,4.93
+NG-KW-00943,Basanyin,Ifelodun,NG-KW-01868,Basanyin,Oyun,5.24
+NG-KW-00971,Elenjere,Ifelodun,NG-KW-01068,Olorunjare,Ifelodun,0.04
+NG-KW-00370,Ila-Oke,Asa,NG-KW-00489,Okeso,Asa,0.0
+NG-KW-01007,Ita Olowo,Ifelodun,NG-KW-01081,Otaloro,Ifelodun,0.0
+NG-KW-01007,Ita Olowo,Ifelodun,NG-KW-01082,Otaluro,Ifelodun,0.0
+NG-KW-01429,Abemi,Moro,NG-KW-01430,Abemi,Moro,3.79
+NG-KW-01435,Abuyanrin,Moro,NG-KW-01486,Alagbede,Moro,5.67
+NG-KW-01280,Agberun,Irepodun,NG-KW-01281,Agberun,Irepodun,4.03
+NG-KW-00043,Ago,Asa,NG-KW-00046,Ago,Asa,5.88
+NG-KW-00047,Ago,Asa,NG-KW-00053,Ago,Asa,5.81
+NG-KW-00049,Ago,Asa,NG-KW-00050,Ago,Asa,3.68
+NG-KW-00050,Ago,Asa,NG-KW-00051,Ago,Asa,3.03
+NG-KW-00050,Ago,Asa,NG-KW-00055,Ago,Asa,5.94
+NG-KW-00051,Ago,Asa,NG-KW-01834,Ago,Oyun,4.49
+NG-KW-00051,Ago,Asa,NG-KW-00055,Ago,Asa,3.45
+NG-KW-01834,Ago,Oyun,NG-KW-00055,Ago,Asa,3.37
+NG-KW-01835,Ago,Oyun,NG-KW-01836,Ago,Oyun,4.25
+NG-KW-00867,Ago,Ifelodun,NG-KW-00870,Ago,Ifelodun,5.1
+NG-KW-00868,Ago,Ifelodun,NG-KW-00874,Ago,Ifelodun,4.27
+NG-KW-00870,Ago,Ifelodun,NG-KW-00872,Ago,Ifelodun,3.48
+NG-KW-00871,Ago,Ifelodun,NG-KW-01326,Ago,Isin,5.93
+NG-KW-00871,Ago,Ifelodun,NG-KW-00874,Ago,Ifelodun,5.46
+NG-KW-01284,Ago,Irepodun,NG-KW-01326,Ago,Isin,5.4
+NG-KW-01284,Ago,Irepodun,NG-KW-01285,Ago,Irepodun,5.96
+NG-KW-01284,Ago,Irepodun,NG-KW-01327,Ago,Isin,5.31
+NG-KW-01326,Ago,Isin,NG-KW-01327,Ago,Isin,4.21
+NG-KW-01163,Ago,Ilorin South,NG-KW-01164,Ago,Ilorin South,5.17
+NG-KW-01163,Ago,Ilorin South,NG-KW-01165,Ago,Ilorin South,4.99
+NG-KW-01165,Ago,Ilorin South,NG-KW-01166,Ago,Ilorin South,2.73
+NG-KW-01165,Ago,Ilorin South,NG-KW-01167,Ago,Ilorin South,5.47
+NG-KW-01166,Ago,Ilorin South,NG-KW-01167,Ago,Ilorin South,5.49
+NG-KW-00877,Ago-Fulani,Ifelodun,NG-KW-00878,Ago-Fulani,Ifelodun,3.91
+NG-KW-00877,Ago-Fulani,Ifelodun,NG-KW-00879,Ago-Fulani,Ifelodun,3.88
+NG-KW-00878,Ago-Fulani,Ifelodun,NG-KW-00879,Ago-Fulani,Ifelodun,4.48
+NG-KW-00070,Aiyegun,Asa,NG-KW-00071,Aiyegun,Asa,4.99
+NG-KW-01460,Aiyekale,Moro,NG-KW-01461,Aiyekale,Moro,4.03
+NG-KW-01474,Ajuba,Moro,NG-KW-01475,Ajuba,Moro,3.48
+NG-KW-00148,Alusekere,Asa,NG-KW-00149,Alusekere,Asa,3.7
+NG-KW-00149,Alusekere,Asa,NG-KW-00150,Alusekere,Asa,5.48
+NG-KW-01519,Apo,Moro,NG-KW-01520,Apo,Moro,3.92
+NG-KW-00921,Araromi,Ifelodun,NG-KW-00922,Araromi,Ifelodun,3.24
+NG-KW-00190,Baba-Dudu,Asa,NG-KW-00191,Baba-Dudu,Asa,5.14
+NG-KW-01600,Elepo,Moro,NG-KW-00275,Elepo,Asa,4.82
+NG-KW-00293,Eruoba,Asa,NG-KW-00294,Eruoba,Asa,3.87
+NG-KW-00346,Igbejila,Asa,NG-KW-00347,Igbejila,Asa,5.01
+NG-KW-01205,Iletitun,Ilorin South,NG-KW-01206,Iletitun,Ilorin South,2.81
+NG-KW-00379,Isale-Awe,Asa,NG-KW-00381,Isaleawe,Asa,3.84
+NG-KW-00452,Obate,Asa,NG-KW-00453,Obate,Asa,5.18
+NG-KW-01034,Obate,Ifelodun,NG-KW-01036,Obate,Ifelodun,4.88
+NG-KW-00525,Olose,Asa,NG-KW-00526,Olose,Asa,3.22
+NG-KW-00527,Olowo,Asa,NG-KW-00528,Olowo,Asa,5.45
+NG-KW-01743,Onilearo,Moro,NG-KW-01744,Onilearo,Moro,4.07
+NG-KW-01752,Orogun,Moro,NG-KW-01753,Orogun,Moro,3.76
+NG-KW-00603,Takoro,Asa,NG-KW-00604,Takoro,Asa,2.7
+NG-KW-01274,Yemoja,Ilorin West,NG-KW-00623,Yemoja,Asa,3.53

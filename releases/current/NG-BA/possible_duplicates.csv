@@ -1,0 +1,63 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-BA-01372,Baima,Warji,NG-BA-01373,Baima,Warji,3.61
+NG-BA-00169,Bauchi,Bauchi,NG-BA-00241,Yakubu,Bauchi,1.22
+NG-BA-00808,Beni,Kirfi,NG-BA-00809,Beni,Kirfi,5.68
+NG-BA-00911,Beti,Misau,NG-BA-00912,Beti,Misau,5.49
+NG-BA-00260,Bugun,Bogoro,NG-BA-00261,Bugun,Bogoro,4.3
+NG-BA-01047,Bukul,Shira,NG-BA-01048,Bukul,Shira,3.79
+NG-BA-00973,Burra,Ningi,NG-BA-00974,Burra,Ningi,3.98
+NG-BA-00030,Dan,Alkaleri,NG-BA-00031,Dan,Alkaleri,2.92
+NG-BA-00821,Dewu,Kirfi,NG-BA-00822,Dewu,Kirfi,4.97
+NG-BA-00414,Dott,Dass,NG-BA-00413,Doti,Dass,3.58
+NG-BA-01057,Faggo,Shira,NG-BA-01059,Foggo,Shira,0.45
+NG-BA-00690,Gadau,Itas/Gadau,NG-BA-00689,Gadan,Itas/Gadau,0.82
+NG-BA-00657,Giade A,Giade,NG-BA-00656,Giade,Giade,4.57
+NG-BA-00659,Isawa,Giade,NG-BA-00660,Isawa,Giade,2.8
+NG-BA-00739,Jama'are A,Jama'Are,NG-BA-00743,Jamaari,Jama'Are,1.4
+NG-BA-00303,Janda,Damban,NG-BA-00304,Janda,Damban,2.92
+NG-BA-00205,Kangere,Bauchi,NG-BA-00206,Kangere,Bauchi,3.58
+NG-BA-00859,Kirfi,Kirfi,NG-BA-00860,Kirfi,Kirfi,2.73
+NG-BA-00356,Lago,Darazo,NG-BA-00357,Lago,Darazo,5.4
+NG-BA-00786,Madara,Katagum,NG-BA-00787,Madara,Katagum,4.17
+NG-BA-00282,Mwari,Bogoro,NG-BA-00283,Mwari,Bogoro,4.69
+NG-BA-01088,Shira,Shira,NG-BA-01089,Shira,Shira,4.95
+NG-BA-01093,Tsafi,Shira,NG-BA-01094,Tsafi,Shira,2.89
+NG-BA-00240,Yakoba,Bauchi,NG-BA-00241,Yakubu,Bauchi,1.36
+NG-BA-00242,Yamrat,Bauchi,NG-BA-00243,Yamrat,Bauchi,2.5
+NG-BA-00512,Zindiwa,Gamawa,NG-BA-00513,Zindiwa,Gamawa,4.66
+NG-BA-00797,Abore,Kirfi,NG-BA-00798,Abure,Kirfi,0.08
+NG-BA-00405,Bununu Dass,Dass,NG-BA-00410,Dass,Dass,0.13
+NG-BA-01121,Bununu Kasa,Tafawa-Balewa,NG-BA-01118,Bununu,Tafawa-Balewa,3.39
+NG-BA-00687,Dumunu,Itas/Gadau,NG-BA-00688,Dumuwu,Itas/Gadau,0.0
+NG-BA-01222,Dutsen Fulani,Toro,NG-BA-01226,Fulani,Toro,0.06
+NG-BA-01223,Dutsen Habe,Toro,NG-BA-01244,Habe,Toro,0.01
+NG-BA-01224,Dutsin Haba,Toro,NG-BA-01244,Habe,Toro,0.04
+NG-BA-00743,Jamaari,Jama'Are,NG-BA-00744,Jemma’are,Jama'Are,0.01
+NG-BA-00275,Jigawa,Bogoro,NG-BA-00276,Jigawa,Bogoro,4.53
+NG-BA-00275,Jigawa,Bogoro,NG-BA-01146,Jigawa,Tafawa-Balewa,4.86
+NG-BA-01449,Kafin Larabawa,Zaki,NG-BA-01457,Larabawa,Zaki,0.0
+NG-BA-00581,Kafin Madaki,Ganjuwa,NG-BA-00589,Keffin Madaki,Ganjuwa,0.04
+NG-BA-00581,Kafin Madaki,Ganjuwa,NG-BA-00603,Madaki,Ganjuwa,0.03
+NG-BA-01004,Madaiki,Ningi,NG-BA-01030,Unguwar Madaiki,Ningi,0.03
+NG-BA-00872,Mado,Kirfi,NG-BA-00876,Modo,Kirfi,0.11
+NG-BA-01281,Mallam Baka,Toro,NG-BA-01286,Masu Baka,Toro,0.0
+NG-BA-00223,Miri,Bauchi,NG-BA-00224,Miri,Bauchi,4.76
+NG-BA-00876,Modo,Kirfi,NG-BA-00877,Mudo,Kirfi,0.09
+NG-BA-00281,Mogaro,Bogoro,NG-BA-00255,Bogoro,Bogoro,3.06
+NG-BA-00137,Shuga,Alkaleri,NG-BA-00138,Shugu,Alkaleri,0.22
+NG-BA-01169,Sol,Tafawa-Balewa,NG-BA-01182,Zol,Tafawa-Balewa,0.25
+NG-BA-01332,Tilden Fulani,Toro,NG-BA-01341,Tungan Fulani,Toro,0.08
+NG-BA-01180,Zall,Tafawa-Balewa,NG-BA-01182,Zol,Tafawa-Balewa,0.54
+NG-BA-01366,Zull,Toro,NG-BA-01367,Zull,Toro,3.05
+NG-BA-00411,Dass,Dass,NG-BA-00412,Dass,Dass,3.87
+NG-BA-00541,Degele,Ganjuwa,NG-BA-00542,Degele,Ganjuwa,2.62
+NG-BA-01127,Dugum,Tafawa-Balewa,NG-BA-01128,Dugum,Tafawa-Balewa,2.69
+NG-BA-01127,Dugum,Tafawa-Balewa,NG-BA-01129,Dugum,Tafawa-Balewa,4.05
+NG-BA-01128,Dugum,Tafawa-Balewa,NG-BA-01129,Dugum,Tafawa-Balewa,3.12
+NG-BA-00068,Jubajo,Alkaleri,NG-BA-00152,Yalo,Alkaleri,5.8
+NG-BA-00470,Kealori,Gamawa,NG-BA-00471,Kealori,Gamawa,5.42
+NG-BA-00470,Kealori,Gamawa,NG-BA-01466,Mainari,Zaki,4.91
+NG-BA-01270,Kwambo,Toro,NG-BA-01271,Kwambo,Toro,4.91
+NG-BA-00108,Makadangi,Alkaleri,NG-BA-00109,Makadangi,Alkaleri,3.81
+NG-BA-00114,Marsala,Alkaleri,NG-BA-00118,Murtalan Jeji,Alkaleri,3.33
+NG-BA-00498,Shufa,Gamawa,NG-BA-00501,Sufa,Gamawa,4.56

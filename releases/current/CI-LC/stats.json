@@ -1,0 +1,25 @@
+{
+  "region": "CI-LC",
+  "raw_records": {
+    "osm": 884,
+    "geonames": 1340,
+    "dr5hn": 10
+  },
+  "places": 1387,
+  "by_kind": {
+    "village": 53,
+    "town": 1303,
+    "hamlet": 23,
+    "suburb": 5,
+    "neighbourhood": 3
+  },
+  "by_source_count": {
+    "1": 595,
+    "2": 786,
+    "3": 6
+  },
+  "possible_duplicates": 25,
+  "fuzzy_merges": 23,
+  "no_district": 0,
+  "checklist": {}
+}

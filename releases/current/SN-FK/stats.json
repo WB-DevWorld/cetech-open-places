@@ -1,0 +1,25 @@
+{
+  "region": "SN-FK",
+  "raw_records": {
+    "osm": 948,
+    "geonames": 1095,
+    "dr5hn": 7
+  },
+  "places": 1272,
+  "by_kind": {
+    "town": 1115,
+    "hamlet": 95,
+    "village": 58,
+    "neighbourhood": 3,
+    "suburb": 1
+  },
+  "by_source_count": {
+    "1": 520,
+    "2": 746,
+    "3": 6
+  },
+  "possible_duplicates": 29,
+  "fuzzy_merges": 30,
+  "no_district": 0,
+  "checklist": {}
+}

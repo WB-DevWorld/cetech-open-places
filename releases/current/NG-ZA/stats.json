@@ -1,0 +1,23 @@
+{
+  "region": "NG-ZA",
+  "raw_records": {
+    "osm": 971,
+    "geonames": 917,
+    "dr5hn": 18
+  },
+  "places": 1143,
+  "by_kind": {
+    "village": 101,
+    "town": 1041,
+    "hamlet": 1
+  },
+  "by_source_count": {
+    "1": 444,
+    "3": 8,
+    "2": 691
+  },
+  "possible_duplicates": 71,
+  "fuzzy_merges": 48,
+  "no_district": 0,
+  "checklist": {}
+}

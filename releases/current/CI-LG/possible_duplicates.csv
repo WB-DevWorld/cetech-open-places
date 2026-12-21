@@ -1,0 +1,33 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+CI-LG-00578,N'douci,Agnéby-Tiassa,CI-LG-00579,N’Douci,Agnéby-Tiassa,4.5
+CI-LG-00015,Aboudé,Agnéby-Tiassa,CI-LG-00016,Aboudé Kouassikro,Agnéby-Tiassa,0.75
+CI-LG-00015,Aboudé,Agnéby-Tiassa,CI-LG-00017,Aboudé Mendeké,Agnéby-Tiassa,2.95
+CI-LG-00049,Ahiroa,Agnéby-Tiassa,CI-LG-00050,Ahiroa,Agnéby-Tiassa,3.5
+CI-LG-00052,Ahondo,Agnéby-Tiassa,CI-LG-00129,Aondo,Agnéby-Tiassa,2.76
+CI-LG-00869,Avagou,Grands-Ponts,CI-LG-01046,Tabot Avagou,Grands-Ponts,5.33
+CI-LG-00883,Bengrédon,Grands-Ponts,CI-LG-00888,Beugrédon,Grands-Ponts,3.26
+CI-LG-00357,Grand Moutcho,Agnéby-Tiassa,CI-LG-00356,Grand Motcho,Agnéby-Tiassa,2.63
+CI-LG-00945,Guébo 1,Grands-Ponts,CI-LG-00946,Guébo-I,Grands-Ponts,3.12
+CI-LG-00425,Kokoti-Kouamékro,Agnéby-Tiassa,CI-LG-00426,Kokoti-Kouamèkro,Agnéby-Tiassa,3.92
+CI-LG-01423,Motobé,Mé,CI-LG-01424,Motobé,Mé,2.73
+CI-LG-01024,Ousrou,Grands-Ponts,CI-LG-01067,Vieux Ousrou,Grands-Ponts,2.51
+CI-LG-01550,Yapokoua,Mé,CI-LG-01549,Yapokoi,Mé,4.75
+CI-LG-01076,Zagbalé bé,Grands-Ponts,CI-LG-01077,Zagbalédé,Grands-Ponts,3.79
+CI-LG-01098,Achi,Mé,CI-LG-01099,Achi,Mé,3.61
+CI-LG-00084,Akissi,Agnéby-Tiassa,CI-LG-00085,Akissi,Agnéby-Tiassa,2.8
+CI-LG-00096,Ali,Agnéby-Tiassa,CI-LG-00097,Ali,Agnéby-Tiassa,4.05
+CI-LG-00193,Bassa,Agnéby-Tiassa,CI-LG-00194,Bassa,Agnéby-Tiassa,2.83
+CI-LG-00936,Gossou,Grands-Ponts,CI-LG-00352,Gossou,Agnéby-Tiassa,3.92
+CI-LG-00428,Konan,Agnéby-Tiassa,CI-LG-00429,Konan,Agnéby-Tiassa,4.91
+CI-LG-00460,Kouame,Agnéby-Tiassa,CI-LG-00461,Kouamé,Agnéby-Tiassa,5.81
+CI-LG-00463,Kouamé,Agnéby-Tiassa,CI-LG-00464,Kouamé,Agnéby-Tiassa,2.64
+CI-LG-00464,Kouamé,Agnéby-Tiassa,CI-LG-00465,Kouamé,Agnéby-Tiassa,4.51
+CI-LG-01357,Kouao,Mé,CI-LG-01358,Kouao,Mé,4.9
+CI-LG-01362,Kouao Kouao,Mé,CI-LG-01363,Kouao Kouao,Mé,3.35
+CI-LG-01428,Ncho,Mé,CI-LG-01429,Ncho,Mé,5.44
+CI-LG-00588,Nguessan,Agnéby-Tiassa,CI-LG-00589,Nguessan,Agnéby-Tiassa,3.56
+CI-LG-00588,Nguessan,Agnéby-Tiassa,CI-LG-00590,Nguessan,Agnéby-Tiassa,3.28
+CI-LG-00589,Nguessan,Agnéby-Tiassa,CI-LG-00590,Nguessan,Agnéby-Tiassa,4.84
+CI-LG-01466,Ogou,Mé,CI-LG-01467,Ogou,Mé,5.55
+CI-LG-00737,Taabo,Agnéby-Tiassa,CI-LG-00740,Tabo,Agnéby-Tiassa,5.13
+CI-LG-01531,Yapi Séka,Mé,CI-LG-01532,Yapi Séka,Mé,4.51

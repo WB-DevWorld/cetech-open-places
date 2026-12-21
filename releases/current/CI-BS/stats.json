@@ -1,0 +1,25 @@
+{
+  "region": "CI-BS",
+  "raw_records": {
+    "osm": 916,
+    "geonames": 762,
+    "dr5hn": 7
+  },
+  "places": 1223,
+  "by_kind": {
+    "hamlet": 164,
+    "town": 736,
+    "neighbourhood": 11,
+    "village": 291,
+    "suburb": 21
+  },
+  "by_source_count": {
+    "1": 815,
+    "2": 403,
+    "3": 5
+  },
+  "possible_duplicates": 51,
+  "fuzzy_merges": 44,
+  "no_district": 2,
+  "checklist": {}
+}

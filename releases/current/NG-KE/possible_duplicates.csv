@@ -1,0 +1,73 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-KE-00001,Aliero,Aleiro,NG-KE-00002,Aliero,Aleiro,3.83
+NG-KE-01710,Andarai,Maiyama,NG-KE-01711,Anderai,Maiyama,3.01
+NG-KE-00481,Bagudo,Bagudo,NG-KE-00593,Tuga,Bagudo,0.86
+NG-KE-00057,Bui,Arewa Dandi,NG-KE-00058,Bwi,Arewa Dandi,1.44
+NG-KE-02118,Dakin Gari,Suru,NG-KE-02119,Dakingari,Suru,3.14
+NG-KE-01010,Geza,Dandi,NG-KE-01009,Geta,Dandi,3.47
+NG-KE-01612,Jadadi,Koko-Besse,NG-KE-01592,Dadadi,Koko-Besse,3.54
+NG-KE-01340,Kambaza,Gwandu,NG-KE-01342,Kambaza-Hausawa,Gwandu,1.2
+NG-KE-00786,Kardi,Birnin Kebbi,NG-KE-00787,Kardi,Birnin Kebbi,5.99
+NG-KE-02160,Kwaifa,Suru,NG-KE-02164,Kwawai,Suru,4.68
+NG-KE-00346,Lailaba,Argungu,NG-KE-00348,Lelaba,Argungu,5.74
+NG-KE-01041,Maigwaza,Dandi,NG-KE-01042,Maigwaza,Dandi,4.82
+NG-KE-00796,Makera,Birnin Kebbi,NG-KE-00797,Makera,Birnin Kebbi,3.15
+NG-KE-02366,Rikoto,Zuru,NG-KE-02367,Rikoto,Zuru,3.31
+NG-KE-00920,Sabon Birni,Bunza,NG-KE-00921,Sabon Birnin,Bunza,5.09
+NG-KE-00926,Salwai,Bunza,NG-KE-00927,Salwia,Bunza,2.27
+NG-KE-01772,Sarandosa,Maiyama,NG-KE-01773,Sarandose,Maiyama,1.59
+NG-KE-01063,Shiko,Dandi,NG-KE-01064,Shiko,Dandi,3.85
+NG-KE-00393,Zazagawa,Argungu,NG-KE-00386,Tungar Zazzagawa,Argungu,4.39
+NG-KE-00047,Babulada,Arewa Dandi,NG-KE-00178,Marina,Arewa Dandi,2.25
+NG-KE-00479,Badariya,Bagudo,NG-KE-00480,Badariya,Bagudo,5.14
+NG-KE-00402,Bagai,Augie,NG-KE-00455,Samna,Augie,0.72
+NG-KE-01937,Bakin-Turu,Shanga,NG-KE-01973,Gwatango,Shanga,5.59
+NG-KE-00735,Bame-Fadama,Birnin Kebbi,NG-KE-00794,Laga,Birnin Kebbi,2.4
+NG-KE-00746,Bunga Baba,Birnin Kebbi,NG-KE-00747,Bunga Baba,Birnin Kebbi,3.83
+NG-KE-00060,Cibiki Baba,Arewa Dandi,NG-KE-00183,Massama,Arewa Dandi,0.05
+NG-KE-00866,Damase,Bunza,NG-KE-00911,Owa,Bunza,4.81
+NG-KE-00757,Danzomu,Birnin Kebbi,NG-KE-00781,Janzomo,Birnin Kebbi,0.0
+NG-KE-00499,Derri,Bagudo,NG-KE-00500,Derri,Bagudo,2.59
+NG-KE-00070,Dogon Daji,Arewa Dandi,NG-KE-00112,Gumundi,Arewa Dandi,0.24
+NG-KE-00502,Dugan Daji,Bagudo,NG-KE-00503,Dugan Daji,Bagudo,2.58
+NG-KE-01599,Dungere,Koko-Besse,NG-KE-01600,Dungere,Koko-Besse,4.73
+NG-KE-02127,Fala,Suru,NG-KE-02214,Tungan Kiria,Suru,0.76
+NG-KE-00315,Foraye,Argungu,NG-KE-00316,Foraye,Argungu,3.33
+NG-KE-01008,Gari Bara Serki,Dandi,NG-KE-01019,Goru Angu,Dandi,0.65
+NG-KE-02134,Gawasu,Suru,NG-KE-02140,Goran Dutse,Suru,0.67
+NG-KE-01190,Gidan Kabawa,Fakai,NG-KE-01191,Gidan Kabawa,Fakai,3.59
+NG-KE-01184,Gidan-Bala,Fakai,NG-KE-01185,Gidan-Bala,Fakai,2.65
+NG-KE-01205,Gonabi,Fakai,NG-KE-01206,Gonabi,Fakai,3.89
+NG-KE-01210,Gulbin Kuka,Fakai,NG-KE-01192,Gidan Kuka,Fakai,4.83
+NG-KE-01805,Gungu Masu,Ngaski,NG-KE-01806,Gungu Masu,Ngaski,4.36
+NG-KE-00136,Karamin-Tago,Arewa Dandi,NG-KE-00215,Tago,Arewa Dandi,0.05
+NG-KE-01821,Kolio,Ngaski,NG-KE-01891,Tungan Uwar Yara,Ngaski,2.97
+NG-KE-01514,Kutukulu,Kalgo,NG-KE-01515,Kutukulu,Kalgo,4.04
+NG-KE-00154,Kwakware,Arewa Dandi,NG-KE-00155,Kwakware,Arewa Dandi,5.41
+NG-KE-01836,Machipa,Ngaski,NG-KE-01837,Machipa,Ngaski,2.55
+NG-KE-01232,Maigaraya,Fakai,NG-KE-01271,Tune,Fakai,0.03
+NG-KE-00168,Maisi,Arewa Dandi,NG-KE-00169,Maisi,Arewa Dandi,2.54
+NG-KE-02276,Marafe,Wasagu-Danko,NG-KE-02277,Marafe,Wasagu-Danko,2.57
+NG-KE-01054,Nibu,Dandi,NG-KE-01070,Tunga Kokani,Dandi,0.06
+NG-KE-00914,Raha,Bunza,NG-KE-00915,Raha,Bunza,4.04
+NG-KE-00574,Ruga Duka,Bagudo,NG-KE-00723,Zondo,Bagudo,2.34
+NG-KE-01767,Sabon Birni,Maiyama,NG-KE-01780,Uru,Maiyama,0.04
+NG-KE-01455,Sabon Gari,Jega,NG-KE-01456,Sabon Gari,Jega,4.28
+NG-KE-00809,Sabon Gari,Birnin Kebbi,NG-KE-01533,Sabon Gari,Kalgo,3.58
+NG-KE-02369,Senchi,Zuru,NG-KE-02370,Senchi,Zuru,2.99
+NG-KE-01536,Sire Bundum,Kalgo,NG-KE-01537,Sire Bundum,Kalgo,4.16
+NG-KE-02186,Sirimodubo,Suru,NG-KE-00588,Sirimodubo,Bagudo,2.99
+NG-KE-01068,Tunga,Dandi,NG-KE-01115,Tungan Noma,Dandi,0.03
+NG-KE-00601,Tunga Asarara,Bagudo,NG-KE-00602,Tunga Asarara,Bagudo,2.92
+NG-KE-00650,Tunga Manu,Bagudo,NG-KE-00651,Tunga Manu,Bagudo,3.08
+NG-KE-00650,Tunga Manu,Bagudo,NG-KE-00652,Tunga Manu,Bagudo,2.79
+NG-KE-02063,Tungan Duchi,Shanga,NG-KE-02084,Tungar Duchi,Shanga,4.6
+NG-KE-01104,Tungan Maje,Dandi,NG-KE-01105,Tungan Maje,Dandi,2.99
+NG-KE-01881,Tungan Mangoro,Ngaski,NG-KE-01882,Tungan Mangoro,Ngaski,3.14
+NG-KE-01873,Tungan-Garubi,Ngaski,NG-KE-01874,Tungan-Garubi,Ngaski,3.88
+NG-KE-01899,Ukolo,Ngaski,NG-KE-01900,Ukolo,Ngaski,3.93
+NG-KE-01131,Ungwan Wada,Dandi,NG-KE-01132,Ungwan Wada,Dandi,3.81
+NG-KE-02096,Aljenaari,Suru,NG-KE-02097,Aljenaari,Suru,2.53
+NG-KE-00629,Tunga Hassan,Bagudo,NG-KE-00630,Tunga Hassan,Bagudo,2.98
+NG-KE-00651,Tunga Manu,Bagudo,NG-KE-00652,Tunga Manu,Bagudo,3.51
+NG-KE-01904,Wara,Ngaski,NG-KE-01905,Warra,Ngaski,5.91

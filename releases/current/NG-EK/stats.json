@@ -1,0 +1,23 @@
+{
+  "region": "NG-EK",
+  "raw_records": {
+    "osm": 92,
+    "geonames": 243,
+    "dr5hn": 30
+  },
+  "places": 262,
+  "by_kind": {
+    "town": 257,
+    "village": 4,
+    "neighbourhood": 1
+  },
+  "by_source_count": {
+    "3": 12,
+    "1": 183,
+    "2": 67
+  },
+  "possible_duplicates": 11,
+  "fuzzy_merges": 1,
+  "no_district": 0,
+  "checklist": {}
+}

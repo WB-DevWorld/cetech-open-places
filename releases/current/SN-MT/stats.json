@@ -1,0 +1,24 @@
+{
+  "region": "SN-MT",
+  "raw_records": {
+    "osm": 357,
+    "geonames": 409,
+    "dr5hn": 8
+  },
+  "places": 562,
+  "by_kind": {
+    "town": 426,
+    "hamlet": 79,
+    "village": 54,
+    "neighbourhood": 3
+  },
+  "by_source_count": {
+    "2": 194,
+    "1": 362,
+    "3": 6
+  },
+  "possible_duplicates": 7,
+  "fuzzy_merges": 44,
+  "no_district": 1,
+  "checklist": {}
+}

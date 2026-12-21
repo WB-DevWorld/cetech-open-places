@@ -1,0 +1,25 @@
+{
+  "region": "BJ-CO",
+  "raw_records": {
+    "osm": 816,
+    "geonames": 235,
+    "dr5hn": 4
+  },
+  "places": 975,
+  "by_kind": {
+    "neighbourhood": 62,
+    "hamlet": 491,
+    "town": 240,
+    "village": 162,
+    "suburb": 20
+  },
+  "by_source_count": {
+    "1": 908,
+    "2": 65,
+    "3": 2
+  },
+  "possible_duplicates": 3,
+  "fuzzy_merges": 13,
+  "no_district": 1,
+  "checklist": {}
+}

@@ -1,0 +1,39 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-NA-01269,Gadabuka,Toto,NG-NA-01270,Gadabuke,Toto,0.0
+NG-NA-00657,Gidan Shaba,Kokona,NG-NA-00700,Shaba,Kokona,4.83
+NG-NA-00180,Jangwa,Awe,NG-NA-00182,Jungwa,Awe,0.0
+NG-NA-00828,Judun,Lafia,NG-NA-00834,Kawaki,Lafia,0.67
+NG-NA-00440,Kabusu,Karu,NG-NA-00441,Kabusu,Karu,3.61
+NG-NA-01330,Kuru,Toto,NG-NA-01331,Kuru,Toto,4.39
+NG-NA-01492,Mangar,Wamba,NG-NA-01497,Mungar,Wamba,0.1
+NG-NA-00112,Rinze,Akwanga,NG-NA-00013,Ancho,Akwanga,1.16
+NG-NA-00863,Sabon Gida,Lafia,NG-NA-00838,Kireyi,Lafia,0.38
+NG-NA-01401,Shikwokwa,Toto,NG-NA-01400,Shikokwa,Toto,2.92
+NG-NA-01517,Ukambu,Wamba,NG-NA-01504,Okambu,Wamba,5.23
+NG-NA-00903,Agwadama,Nasarawa,NG-NA-00904,Agwadama,Nasarawa,2.69
+NG-NA-01040,Ushim,Nasarawa,NG-NA-01041,Ushini,Nasarawa,0.0
+NG-NA-00001,Aban,Akwanga,NG-NA-00073,Kobur,Akwanga,4.69
+NG-NA-01137,Akarekwu,Obi,NG-NA-01138,Akarekwu,Obi,4.58
+NG-NA-00012,Ancho,Akwanga,NG-NA-00013,Ancho,Akwanga,4.86
+NG-NA-00016,Andaha-Daji,Akwanga,NG-NA-00018,Andahan Daji,Akwanga,3.22
+NG-NA-00757,Arugwa,Lafia,NG-NA-00758,Arugwa,Lafia,4.91
+NG-NA-01066,Arugwadu,Nasarawa Egon,NG-NA-01107,Old-Arugwadu,Nasarawa Egon,5.27
+NG-NA-00365,Gidan Audu,Karu,NG-NA-00366,Gidan Audu,Karu,4.85
+NG-NA-00650,Gidan Audu,Kokona,NG-NA-00366,Gidan Audu,Karu,5.14
+NG-NA-00942,Gidan-Biri,Nasarawa,NG-NA-00943,Gidan-Biri,Nasarawa,3.62
+NG-NA-00063,Gunje,Akwanga,NG-NA-00064,Gunje,Akwanga,3.25
+NG-NA-00063,Gunje,Akwanga,NG-NA-00066,Gwuje,Akwanga,3.97
+NG-NA-00064,Gunje,Akwanga,NG-NA-00066,Gwuje,Akwanga,4.05
+NG-NA-00553,Hagh,Keana,NG-NA-00554,Hagh,Keana,3.8
+NG-NA-00275,Iminyin,Doma,NG-NA-00967,Iminyin,Nasarawa,3.6
+NG-NA-01298,Kakana,Toto,NG-NA-01299,Kakana,Toto,3.52
+NG-NA-01090,Leizi,Nasarawa Egon,NG-NA-01091,Leizi,Nasarawa Egon,3.56
+NG-NA-01090,Leizi,Nasarawa Egon,NG-NA-01092,Leizi,Nasarawa Egon,5.62
+NG-NA-01090,Leizi,Nasarawa Egon,NG-NA-01093,Leizi,Nasarawa Egon,4.66
+NG-NA-01091,Leizi,Nasarawa Egon,NG-NA-01093,Leizi,Nasarawa Egon,5.38
+NG-NA-01180,Obi,Obi,NG-NA-01181,Obi,Obi,4.16
+NG-NA-01012,Rafin Gabas,Nasarawa,NG-NA-01013,Rafin Gabas,Nasarawa,3.49
+NG-NA-00498,Ruhu,Karu,NG-NA-00499,Ruhu,Karu,3.71
+NG-NA-00584,Sule,Keana,NG-NA-00585,Sule,Keana,3.61
+NG-NA-01418,Tudu Uku,Toto,NG-NA-01419,Tudu-Uku,Toto,4.91
+NG-NA-00507,Tudu Uku,Karu,NG-NA-00508,Tudu Uku,Karu,3.71

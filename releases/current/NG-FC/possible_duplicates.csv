@@ -1,0 +1,16 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+NG-FC-00283,Asokoro,Municipal Area Council,NG-FC-00282,Aso,Municipal Area Council,1.55
+NG-FC-00372,Kado,Municipal Area Council,NG-FC-00373,Kado,Municipal Area Council,2.83
+NG-FC-00314,Garki,Municipal Area Council,NG-FC-00315,Garki,Municipal Area Council,2.59
+NG-FC-00144,Buzai Tudai,Kuje,NG-FC-00205,Tude,Kuje,2.97
+NG-FC-00046,Bwari,Bwari,NG-FC-00047,Bwari,Bwari,3.32
+NG-FC-00353,Idon Kasa,Municipal Area Council,NG-FC-00352,Idon Basa,Municipal Area Council,4.69
+NG-FC-00247,Kwakoto,Kwali,NG-FC-00268,Wako,Kwali,4.49
+NG-FC-00019,Maje,Abaji,NG-FC-00032,Shimbo,Abaji,0.0
+NG-FC-00024,Pandaji,Abaji,NG-FC-00026,Pandaji,Abaji,5.89
+NG-FC-00089,Bamburu,Gwagwalada,NG-FC-00090,Bamburu,Gwagwalada,3.81
+NG-FC-00235,Gboro,Kwali,NG-FC-00236,Gboro,Kwali,4.2
+NG-FC-00173,Kafat,Kuje,NG-FC-00174,Kafat,Kuje,3.67
+NG-FC-00257,Sabon Gida,Kwali,NG-FC-00258,Sabon-Gida,Kwali,5.98
+NG-FC-00260,Sukuku,Kwali,NG-FC-00261,Sukuku,Kwali,4.64
+NG-FC-00204,Tudar,Kuje,NG-FC-00205,Tude,Kuje,5.37

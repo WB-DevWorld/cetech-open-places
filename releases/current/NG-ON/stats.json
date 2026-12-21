@@ -1,0 +1,23 @@
+{
+  "region": "NG-ON",
+  "raw_records": {
+    "osm": 225,
+    "geonames": 1255,
+    "dr5hn": 25
+  },
+  "places": 1273,
+  "by_kind": {
+    "town": 1261,
+    "village": 11,
+    "neighbourhood": 1
+  },
+  "by_source_count": {
+    "1": 1067,
+    "2": 200,
+    "3": 6
+  },
+  "possible_duplicates": 38,
+  "fuzzy_merges": 7,
+  "no_district": 1,
+  "checklist": {}
+}

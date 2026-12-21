@@ -1,0 +1,24 @@
+{
+  "region": "TG-C",
+  "raw_records": {
+    "osm": 202,
+    "geonames": 252,
+    "dr5hn": 3
+  },
+  "places": 377,
+  "by_kind": {
+    "town": 253,
+    "village": 109,
+    "hamlet": 3,
+    "suburb": 12
+  },
+  "by_source_count": {
+    "1": 308,
+    "2": 66,
+    "3": 3
+  },
+  "possible_duplicates": 6,
+  "fuzzy_merges": 8,
+  "no_district": 0,
+  "checklist": {}
+}

@@ -1,0 +1,86 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+BF-08-01617,Q Centre,Tapoa,BF-08-01618,Q Centre,Tapoa,5.49
+BF-08-01643,Q Foambiga,Tapoa,BF-08-01315,Fouambiga,Tapoa,5.4
+BF-08-01644,Q Foamboanli,Tapoa,BF-08-01645,Q Foamboanli,Tapoa,3.45
+BF-08-01659,Q Gniampori,Tapoa,BF-08-01661,Q Gniampori,Tapoa,2.73
+BF-08-01660,Q Gniampori,Tapoa,BF-08-01661,Q Gniampori,Tapoa,4.81
+BF-08-01672,Q Gniansiga,Tapoa,BF-08-01673,Q Gniansiga,Tapoa,3.72
+BF-08-01678,Q Gniansiga,Tapoa,BF-08-01679,Q Gniansiga,Tapoa,5.87
+BF-08-01681,Q Gniantouari,Tapoa,BF-08-01682,Q Gniantouari,Tapoa,4.14
+BF-08-01708,Q Kalimama,Tapoa,BF-08-01711,Q Kalmama,Tapoa,4.5
+BF-08-01737,Q Kpaliengou,Tapoa,BF-08-01738,Q Kpaliengou,Tapoa,3.93
+BF-08-01745,Q Maldaga,Tapoa,BF-08-01746,Q Maldaga,Tapoa,3.46
+BF-08-01772,Q Niampouoli,Tapoa,BF-08-01773,Q Niampouoli,Tapoa,5.19
+BF-08-01772,Q Niampouoli,Tapoa,BF-08-01775,Q Niampouoli,Tapoa,3.46
+BF-08-01772,Q Niampouoli,Tapoa,BF-08-01776,Q Niampouoli,Tapoa,3.38
+BF-08-01774,Q Niampouoli,Tapoa,BF-08-01775,Q Niampouoli,Tapoa,4.14
+BF-08-01775,Q Niampouoli,Tapoa,BF-08-01776,Q Niampouoli,Tapoa,4.31
+BF-08-01779,Q Nianintouali,Tapoa,BF-08-01780,Q Nianintouali,Tapoa,3.79
+BF-08-01779,Q Nianintouali,Tapoa,BF-08-01782,Q Nianintouali,Tapoa,2.85
+BF-08-01780,Q Nianintouali,Tapoa,BF-08-01781,Q Nianintouali,Tapoa,4.38
+BF-08-01780,Q Nianintouali,Tapoa,BF-08-01782,Q Nianintouali,Tapoa,5.32
+BF-08-01780,Q Nianintouali,Tapoa,BF-08-01783,Q Nianintouali,Tapoa,3.82
+BF-08-01781,Q Nianintouali,Tapoa,BF-08-01783,Q Nianintouali,Tapoa,5.38
+BF-08-01787,Q Niansiga,Tapoa,BF-08-01797,Q Niansiga,Tapoa,4.9
+BF-08-01788,Q Niansiga,Tapoa,BF-08-01789,Q Niansiga,Tapoa,2.93
+BF-08-01788,Q Niansiga,Tapoa,BF-08-01791,Q Niansiga,Tapoa,3.2
+BF-08-01788,Q Niansiga,Tapoa,BF-08-01792,Q Niansiga,Tapoa,2.5
+BF-08-01789,Q Niansiga,Tapoa,BF-08-01790,Q Niansiga,Tapoa,4.06
+BF-08-01789,Q Niansiga,Tapoa,BF-08-01791,Q Niansiga,Tapoa,3.31
+BF-08-01789,Q Niansiga,Tapoa,BF-08-01792,Q Niansiga,Tapoa,4.62
+BF-08-01789,Q Niansiga,Tapoa,BF-08-01796,Q Niansiga,Tapoa,4.53
+BF-08-01790,Q Niansiga,Tapoa,BF-08-01791,Q Niansiga,Tapoa,5.42
+BF-08-01790,Q Niansiga,Tapoa,BF-08-01796,Q Niansiga,Tapoa,5.3
+BF-08-01791,Q Niansiga,Tapoa,BF-08-01792,Q Niansiga,Tapoa,2.54
+BF-08-01795,Q Niansiga,Tapoa,BF-08-01796,Q Niansiga,Tapoa,4.18
+BF-08-01827,Q Sébouga 2,Tapoa,BF-08-01828,Q Sébouga 2,Tapoa,5.06
+BF-08-00802,Q-Douré,Gourma,BF-08-00803,Q-Douré,Gourma,5.25
+BF-08-00750,Ouanga,Gourma,BF-08-00751,Ouanga,Gourma,3.47
+BF-08-00508,Bolontou,Gourma,BF-08-00509,Bolontou,Gourma,4.37
+BF-08-00508,Bolontou,Gourma,BF-08-00510,Bolontou,Gourma,2.69
+BF-08-00588,Fouanmbori,Gourma,BF-08-00589,Fouanmbori,Gourma,4.09
+BF-08-01346,Ichenguilita,Tapoa,BF-08-01940,Tyenkilibi,Tapoa,1.36
+BF-08-00157,Kamissi,Gnagna,BF-08-00158,Kamissi,Gnagna,2.63
+BF-08-01023,Kapol,Komondjari,BF-08-01067,Oue,Komondjari,0.86
+BF-08-01398,Kogdangou,Tapoa,BF-08-01399,Kogdangou,Tapoa,2.76
+BF-08-00648,Kontaga,Gourma,BF-08-00649,Kontaga,Gourma,4.92
+BF-08-00204,Kossougoudou,Gnagna,BF-08-00205,Kossougoudou,Gnagna,3.53
+BF-08-01046,Lafya,Komondjari,BF-08-01047,Lafya,Komondjari,2.73
+BF-08-01465,Mandiari,Tapoa,BF-08-01466,Mandiari,Tapoa,5.82
+BF-08-01472,Mantougou,Tapoa,BF-08-01473,Mantougou,Tapoa,3.84
+BF-08-01482,Moridéni,Tapoa,BF-08-01483,Morideni,Tapoa,3.3
+BF-08-00708,Nagaré,Gourma,BF-08-00711,Nagré,Gourma,1.92
+BF-08-01540,Ounougou,Tapoa,BF-08-01541,Ounougou,Tapoa,5.05
+BF-08-01859,Saborga-Kori,Tapoa,BF-08-01860,Saborga-Kori,Tapoa,3.33
+BF-08-01861,Saborga-Péra,Tapoa,BF-08-01862,Saborga-Pera,Tapoa,3.14
+BF-08-01863,Sakoani,Tapoa,BF-08-01864,Sakoani,Tapoa,3.32
+BF-08-01863,Sakoani,Tapoa,BF-08-01905,Tchapani,Tapoa,3.89
+BF-08-00869,Tangaye,Gourma,BF-08-00868,Tangay,Gourma,2.54
+BF-08-00415,Tieri,Gnagna,BF-08-00416,Tiéri,Gnagna,2.98
+BF-08-01211,Bantouani,Tapoa,BF-08-01212,Bantouani,Tapoa,4.69
+BF-08-01239,Bormangou,Tapoa,BF-08-01500,Nalougou,Tapoa,0.0
+BF-08-01245,Bouandyaga,Tapoa,BF-08-01246,Bouandyaga,Tapoa,3.13
+BF-08-01252,Bounga,Tapoa,BF-08-01253,Bounga,Tapoa,4.45
+BF-08-01256,Boupengou,Tapoa,BF-08-01257,Boupengou,Tapoa,4.68
+BF-08-01273,Dangou,Tapoa,BF-08-01274,Dangou,Tapoa,4.76
+BF-08-01002,Gabouga,Komondjari,BF-08-01003,Gabouga,Komondjari,2.66
+BF-08-01337,Gounda,Tapoa,BF-08-01338,Gounda,Tapoa,3.49
+BF-08-01358,Kampyagui,Tapoa,BF-08-01359,Kampyagui,Tapoa,2.57
+BF-08-01371,Kanlayenou,Tapoa,BF-08-01372,Kanlayénou,Tapoa,2.73
+BF-08-01385,Kinyanga,Tapoa,BF-08-01386,Kinyanga,Tapoa,2.76
+BF-08-01387,Kirta,Tapoa,BF-08-01388,Kirta,Tapoa,2.95
+BF-08-01429,Koyati,Tapoa,BF-08-01430,Koyati,Tapoa,2.57
+BF-08-01454,Loguil,Tapoa,BF-08-01455,Loguil,Tapoa,4.02
+BF-08-01485,Moumougou,Tapoa,BF-08-01486,Moumougou,Tapoa,3.55
+BF-08-01578,Potyertougou,Tapoa,BF-08-01579,Potyèrtougou,Tapoa,4.27
+BF-08-01864,Sakoani,Tapoa,BF-08-01905,Tchapani,Tapoa,1.19
+BF-08-01874,Sembou,Tapoa,BF-08-01875,Sèmbou,Tapoa,2.63
+BF-08-01918,Titouti,Tapoa,BF-08-01919,Titouti,Tapoa,3.35
+BF-08-01949,Yerimbandi,Tapoa,BF-08-01950,Yérimbandi,Tapoa,3.82
+BF-08-00015,Balé,Gnagna,BF-08-00016,Balé,Gnagna,5.06
+BF-08-00509,Bolontou,Gourma,BF-08-00510,Bolontou,Gourma,3.82
+BF-08-00084,Damkoko,Gnagna,BF-08-00085,Damkoko,Gnagna,4.82
+BF-08-00093,Dépèrgou,Gnagna,BF-08-00094,Dépèrgou,Gnagna,2.59
+BF-08-00242,Loagré,Gnagna,BF-08-00243,Loari,Gnagna,3.73
+BF-08-01157,Nanissonga,Kompienga,BF-08-01158,Nanissonga,Kompienga,2.6
+BF-08-00362,Samou,Gnagna,BF-08-00363,Samou,Gnagna,2.8

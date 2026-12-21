@@ -1,0 +1,85 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+BF-07-01062,Guiba,Zoundwéogo,BF-07-01063,Guiba,Zoundwéogo,4.43
+BF-07-00061,Campement d'éleveurs,Bazèga,BF-07-00062,Campement d'éleveurs,Bazèga,2.61
+BF-07-00061,Campement d'éleveurs,Bazèga,BF-07-00063,Campement d'éleveurs,Bazèga,2.83
+BF-07-00061,Campement d'éleveurs,Bazèga,BF-07-00064,Campement d'éleveurs,Bazèga,2.98
+BF-07-00062,Campement d'éleveurs,Bazèga,BF-07-00063,Campement d'éleveurs,Bazèga,3.64
+BF-07-00062,Campement d'éleveurs,Bazèga,BF-07-00064,Campement d'éleveurs,Bazèga,5.58
+BF-07-00063,Campement d'éleveurs,Bazèga,BF-07-00064,Campement d'éleveurs,Bazèga,4.48
+BF-07-00065,Campemwnt d'éleveurs,Bazèga,BF-07-00066,Campemwnt d'éleveurs,Bazèga,4.14
+BF-07-00067,Campemwnt d'éleveurs,Bazèga,BF-07-00068,Campemwnt d'éleveurs,Bazèga,4.91
+BF-07-00067,Campemwnt d'éleveurs,Bazèga,BF-07-00069,Campemwnt d'éleveurs,Bazèga,2.53
+BF-07-00068,Campemwnt d'éleveurs,Bazèga,BF-07-00069,Campemwnt d'éleveurs,Bazèga,4.03
+BF-07-00553,Q Nayiri,Bazèga,BF-07-00554,Q Nayiri,Bazèga,3.94
+BF-07-00553,Q Nayiri,Bazèga,BF-07-00557,Q Nayiri,Bazèga,5.37
+BF-07-00555,Q Nayiri,Bazèga,BF-07-00556,Q Nayiri,Bazèga,3.06
+BF-07-00406,Q-Goghin,Bazèga,BF-07-00408,Q-Goghin,Bazèga,5.39
+BF-07-00436,Q-Koakin,Bazèga,BF-07-00437,Q-Koakin,Bazèga,5.85
+BF-07-00501,Q-Nabitenga,Bazèga,BF-07-00503,Q-Nabitenga,Bazèga,4.77
+BF-07-00502,Q-Nabitenga,Bazèga,BF-07-00503,Q-Nabitenga,Bazèga,2.65
+BF-07-00514,Q-Nacombgo,Bazèga,BF-07-00515,Q-Nacombgo,Bazèga,4.13
+BF-07-00515,Q-Nacombgo,Bazèga,BF-07-00516,Q-Nacombgo,Bazèga,4.18
+BF-07-00519,Q-Nafzouwéogo,Bazèga,BF-07-00520,Q-Nafzouwéogo,Bazèga,3.99
+BF-07-00539,Q-Natenga,Bazèga,BF-07-00540,Q-Natenga,Bazèga,5.76
+BF-07-00539,Q-Natenga,Bazèga,BF-07-00541,Q-Natenga,Bazèga,3.29
+BF-07-00540,Q-Natenga,Bazèga,BF-07-00541,Q-Natenga,Bazèga,5.36
+BF-07-00566,Q-Norghin,Bazèga,BF-07-00567,Q-Norghin,Bazèga,2.88
+BF-07-00002,Badnogo,Bazèga,BF-07-00003,Badnogo,Bazèga,3.11
+BF-07-00999,Bakogo,Zoundwéogo,BF-07-01000,Bakogo,Zoundwéogo,3.52
+BF-07-00024,Batinga,Bazèga,BF-07-00025,Bâtinga,Bazèga,5.16
+BF-07-00040,Bissighin,Bazèga,BF-07-00038,Bissiga,Bazèga,4.69
+BF-07-01016,Boulgue,Zoundwéogo,BF-07-01017,Boulgué,Zoundwéogo,2.98
+BF-07-00907,Boungou,Nahouri,BF-07-00985,Toungou,Nahouri,3.18
+BF-07-01022,Dabinsema,Zoundwéogo,BF-07-01023,Dabinséma,Zoundwéogo,4.12
+BF-07-01024,Dagamba,Zoundwéogo,BF-07-01025,Dagamba,Zoundwéogo,4.41
+BF-07-00072,Daguili,Bazèga,BF-07-00073,Daguili,Bazèga,2.71
+BF-07-00096,Fourgo,Bazèga,BF-07-00097,Fourgo,Bazèga,4.52
+BF-07-00101,Gaoko,Bazèga,BF-07-00102,Gaoko,Bazèga,3.47
+BF-07-00916,Gho,Nahouri,BF-07-00991,Yo,Nahouri,3.38
+BF-07-01055,Goubla,Zoundwéogo,BF-07-00118,Goubla,Bazèga,3.92
+BF-07-00921,Guien,Nahouri,BF-07-00922,Guien,Nahouri,3.23
+BF-07-00141,Ilemaka,Bazèga,BF-07-00142,Ilémaka,Bazèga,3.14
+BF-07-00148,Kagamzensé,Bazèga,BF-07-00149,Kagamzensé,Bazèga,2.98
+BF-07-00168,Karpore,Bazèga,BF-07-00169,Karporé,Bazèga,2.7
+BF-07-00179,Koaken,Bazèga,BF-07-00182,Koakin,Bazèga,3.83
+BF-07-01084,Kougricinsé,Zoundwéogo,BF-07-01086,Kourissiensé,Zoundwéogo,2.85
+BF-07-00259,Lanogo,Bazèga,BF-07-00260,Lanogo,Bazèga,2.58
+BF-07-00287,Nabitinga,Bazèga,BF-07-00286,Nabitenga,Bazèga,3.8
+BF-07-00298,Nakonbogo,Bazèga,BF-07-00299,Nakonbogo,Bazèga,5.4
+BF-07-01106,Nassanba,Zoundwéogo,BF-07-01107,Nassanba,Zoundwéogo,3.12
+BF-07-01114,Nobili,Zoundwéogo,BF-07-01115,Nobili,Zoundwéogo,2.91
+BF-07-00323,Ouidi,Bazèga,BF-07-00324,Ouidi,Bazèga,3.29
+BF-07-00335,Pinsi,Bazèga,BF-07-00794,Tengandogo,Bazèga,0.82
+BF-07-01122,Pinssin,Zoundwéogo,BF-07-01123,Pinssin,Zoundwéogo,3.79
+BF-07-00338,Poédogo,Bazèga,BF-07-00340,Poédogo,Bazèga,5.73
+BF-07-00721,Samben,Bazèga,BF-07-00725,Sambsin,Bazèga,2.86
+BF-07-00736,Saré-de-Guirgo,Bazèga,BF-07-00735,Saré,Bazèga,3.94
+BF-07-00737,Saré-de-Tuili,Bazèga,BF-07-00827,Tuili,Bazèga,3.38
+BF-07-00746,Silkouka,Bazèga,BF-07-00747,Silkouka,Bazèga,3.45
+BF-07-00749,Silmissin,Bazèga,BF-07-00750,Silmissin,Bazèga,4.57
+BF-07-01142,Siltouko,Zoundwéogo,BF-07-01143,Siltouko,Zoundwéogo,2.92
+BF-07-00771,Tambouè,Bazèga,BF-07-00806,Timboué,Bazèga,4.83
+BF-07-00781,Tanghin,Bazèga,BF-07-00787,Tanguen,Bazèga,1.62
+BF-07-00798,Tenore,Bazèga,BF-07-00797,Ténoghin,Bazèga,2.54
+BF-07-01162,Togsé,Zoundwéogo,BF-07-01161,Togossé,Zoundwéogo,3.11
+BF-07-01165,Toueyoko,Zoundwéogo,BF-07-01166,Touéyoko,Zoundwéogo,4.21
+BF-07-00830,Vossé,Bazèga,BF-07-00831,Vossé,Bazèga,5.22
+BF-07-00839,Wiliga,Bazèga,BF-07-00840,Wiliga,Bazèga,2.91
+BF-07-01172,Yakala,Zoundwéogo,BF-07-01173,Yakala,Zoundwéogo,4.38
+BF-07-00857,Yélou-Gouroungo,Bazèga,BF-07-00856,Yélou,Bazèga,4.18
+BF-07-00883,Zimtenga,Bazèga,BF-07-00884,Zimtenga,Bazèga,4.59
+BF-07-01190,Zourma,Zoundwéogo,BF-07-01191,Zourma-Kita,Zoundwéogo,1.11
+BF-07-00893,Avogonia,Nahouri,BF-07-00894,Avogonia,Nahouri,4.16
+BF-07-00895,Badabiessan,Nahouri,BF-07-00896,Badabiessan,Nahouri,3.79
+BF-07-01001,Bana,Zoundwéogo,BF-07-01002,Bana,Zoundwéogo,2.57
+BF-07-00901,Bedari,Nahouri,BF-07-00902,Bédari,Nahouri,2.66
+BF-07-01042,Gingou Toungou,Zoundwéogo,BF-07-01043,Gingou Toungou,Zoundwéogo,4.36
+BF-07-01057,Goulouga,Zoundwéogo,BF-07-01058,Goulouga,Zoundwéogo,2.6
+BF-07-00930,Kassola,Nahouri,BF-07-00931,Kassola,Nahouri,2.59
+BF-07-00938,Kolo,Nahouri,BF-07-00939,Kolo,Nahouri,2.81
+BF-07-01087,Ladre,Zoundwéogo,BF-07-01088,Ladré,Zoundwéogo,3.03
+BF-07-01163,Toi Yako,Zoundwéogo,BF-07-01164,Toï Yako,Zoundwéogo,4.61
+BF-07-01168,Vayaga,Zoundwéogo,BF-07-01169,Vayaga,Zoundwéogo,3.98
+BF-07-00872,Zangogho,Bazèga,BF-07-00873,Zangogo,Bazèga,3.7
+BF-07-00877,Zarsin,Bazèga,BF-07-00876,Zarsen,Bazèga,0.27
+BF-07-00125,Goumsé,Bazèga,BF-07-00126,Goumsé,Bazèga,5.94

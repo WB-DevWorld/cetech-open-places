@@ -30,7 +30,7 @@ def main():
     out = []
     for r in rows[head_i + 1:]:
         d = dict(zip(head, r))
-        if d.get("Place ID", "").startswith("GH-"):
+        if d.get("Place ID", "")[:3] == a.region[:3]:
             out.append({v: d.get(k, "") for k, v in COLS.items()})
     os.makedirs(os.path.join(a.out, a.region), exist_ok=True)
     path = os.path.join(a.out, a.region, "research.csv")

@@ -1,0 +1,23 @@
+{
+  "region": "NG-NI",
+  "raw_records": {
+    "osm": 571,
+    "geonames": 3241,
+    "dr5hn": 42
+  },
+  "places": 3289,
+  "by_kind": {
+    "town": 3228,
+    "village": 55,
+    "hamlet": 6
+  },
+  "by_source_count": {
+    "1": 2791,
+    "2": 479,
+    "3": 19
+  },
+  "possible_duplicates": 72,
+  "fuzzy_merges": 9,
+  "no_district": 0,
+  "checklist": {}
+}

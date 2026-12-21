@@ -1,0 +1,25 @@
+{
+  "region": "SN-ZG",
+  "raw_records": {
+    "osm": 505,
+    "geonames": 762,
+    "dr5hn": 5
+  },
+  "places": 897,
+  "by_kind": {
+    "town": 773,
+    "village": 39,
+    "hamlet": 54,
+    "suburb": 7,
+    "neighbourhood": 24
+  },
+  "by_source_count": {
+    "2": 348,
+    "1": 544,
+    "3": 5
+  },
+  "possible_duplicates": 19,
+  "fuzzy_merges": 34,
+  "no_district": 0,
+  "checklist": {}
+}
