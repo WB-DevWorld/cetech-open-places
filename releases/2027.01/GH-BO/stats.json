@@ -1,0 +1,25 @@
+{
+  "region": "GH-BO",
+  "raw_records": {
+    "osm": 395,
+    "geonames": 732,
+    "dr5hn": 16
+  },
+  "places": 897,
+  "by_kind": {
+    "village": 104,
+    "town": 717,
+    "suburb": 21,
+    "hamlet": 51,
+    "neighbourhood": 4
+  },
+  "by_source_count": {
+    "1": 686,
+    "2": 205,
+    "3": 6
+  },
+  "possible_duplicates": 6,
+  "fuzzy_merges": 65,
+  "no_district": 3,
+  "checklist": {}
+}

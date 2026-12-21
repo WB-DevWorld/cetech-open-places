@@ -82,16 +82,17 @@ def main():
     ws["A1"].font = Font(bold=True, size=14)
     ws.column_dimensions["A"].width = 120
 
-    pcols = ["place_id", "name", "staff_decision", "staff_name_fix", "staff_notes", "aliases", "kind", "district",
+    pcols = ["place_id", "name", "status", "staff_decision", "staff_name_fix", "staff_notes", "research", "pin_check",
+             "linked_id", "merged_into", "aliases", "kind", "district",
              "district_check", "on_checklist", "sources", "source_count", "merge_notes", "lat", "lon", "coord_source",
-             "osm_id", "geonames_id", "dr5hn_id", "overture_id", "wikidata", "population", "licences", "status"]
+             "evidence", "osm_id", "geonames_id", "dr5hn_id", "overture_id", "wikidata", "population", "licences"]
     for p in places:
-        p["lat"], p["lon"] = float(p["lat"]), float(p["lon"])
+        p["lat"], p["lon"] = (float(p["lat"]) if p["lat"] else ""), (float(p["lon"]) if p["lon"] else "")
         p["source_count"] = int(p["source_count"])
     pw = {"name": 24, "aliases": 36, "district": 30, "district_check": 22, "merge_notes": 40, "staff_notes": 30,
           "staff_decision": 20, "staff_name_fix": 18, "overture_id": 20, "licences": 40, "on_checklist": 16}
     ws = sheet(wb, "Places", places, pcols, pw, review_cols=("staff_decision", "staff_name_fix", "staff_notes"),
-               warn=lambda r: r["district_check"] or r["merge_notes"])
+               warn=lambda r: r["district_check"] or r["merge_notes"] or r.get("status") == "needs_check")
     dv = DataValidation(type="list", formula1=f'"{DECISIONS}"', allow_blank=True)
     ws.add_data_validation(dv); dv.add(f"C2:C{len(places) + 500}")
 

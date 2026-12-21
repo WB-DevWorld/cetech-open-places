@@ -1,0 +1,854 @@
+place_id,name,change,detail
+GH-AA-00001,Abossey Okai,status changed,draft -> confirmed
+GH-AA-00002,Agbogbloshie,status changed,draft -> confirmed
+GH-AA-00003,Asoredanho,status changed,draft -> needs_check
+GH-AA-00004,Banana Inn,status changed,draft -> confirmed
+GH-AA-00006,Lartebiokorshie,status changed,draft -> confirmed
+GH-AA-00007,Mataheko,status changed,draft -> confirmed
+GH-AA-00008,New Abossey Okai,status changed,draft -> confirmed
+GH-AA-00009,New Mamprobi,district changed,Ablekuma Central Municipal District -> Accra Metropolitan District
+GH-AA-00009,New Mamprobi,status changed,draft -> confirmed
+GH-AA-00010,New Russia,status changed,draft -> confirmed
+GH-AA-00011,Russia,status changed,draft -> confirmed
+GH-AA-00012,Sabon Zongo,status changed,draft -> confirmed
+GH-AA-00013,Sempe,status changed,draft -> confirmed
+GH-AA-00014,Sukura,status changed,draft -> confirmed
+GH-AA-00015,Zamrama Line,status changed,draft -> confirmed
+GH-AA-00016,Awoshie,status changed,draft -> confirmed
+GH-AA-00018,Darkuman,status changed,draft -> confirmed
+GH-AA-00019,Hansonic,status changed,draft -> confirmed
+GH-AA-00020,Hong Kong,status changed,draft -> confirmed
+GH-AA-00021,Kata,status changed,draft -> confirmed
+GH-AA-00022,Kwashiebu,status changed,draft -> confirmed
+GH-AA-00023,Kwashieman,status changed,draft -> confirmed
+GH-AA-00024,Masalatsi,status changed,draft -> confirmed
+GH-AA-00025,North Odorkor,status changed,draft -> confirmed
+GH-AA-00026,Odorkor,status changed,draft -> confirmed
+GH-AA-00027,Official Town,status changed,draft -> confirmed
+GH-AA-00028,Otaten,status changed,draft -> confirmed
+GH-AA-00029,Otojor,district changed,Ablekuma North Municipal District -> Ablekuma West Municipal District
+GH-AA-00029,Otojor,status changed,draft -> confirmed
+GH-AA-00030,Sakaman,status changed,draft -> confirmed
+GH-AA-00031,South Odorkor,status changed,draft -> confirmed
+GH-AA-00032,Tsabaa,status changed,draft -> supported
+GH-AA-00033,Tweneboa,status changed,draft -> confirmed
+GH-AA-00034,Akweteman,status changed,draft -> needs_check
+GH-AA-00035,Damba,status changed,draft -> merged
+GH-AA-00036,Dansoman,status changed,draft -> confirmed
+GH-AA-00037,Gbegbeyise,status changed,draft -> confirmed
+GH-AA-00038,Glefe,renamed,Grefi -> Glefe
+GH-AA-00038,Glefe,status changed,draft -> confirmed
+GH-AA-00039,Jonkobri,status changed,draft -> needs_check
+GH-AA-00040,Mamponse,renamed,Manponse -> Mamponse
+GH-AA-00040,Mamponse,status changed,draft -> confirmed
+GH-AA-00041,Mpoase,status changed,draft -> confirmed
+GH-AA-00042,Opetekwei,renamed,Opetekwe -> Opetekwei
+GH-AA-00042,Opetekwei,status changed,draft -> confirmed
+GH-AA-00043,Tunga,status changed,draft -> confirmed
+GH-AA-00044,Ablekuma South Sub Metropolitan District,status changed,draft -> confirmed
+GH-AA-00045,Aborgwe,status changed,draft -> confirmed
+GH-AA-00046,Accra Central,status changed,draft -> confirmed
+GH-AA-00047,Adedeinkpo,status changed,draft -> confirmed
+GH-AA-00048,Ashiedu Keteke Sub Metropolitan District,status changed,draft -> confirmed
+GH-AA-00049,Avenor,status changed,draft -> confirmed
+GH-AA-00050,Awudome,status changed,draft -> confirmed
+GH-AA-00051,Bubuashie,status changed,draft -> confirmed
+GH-AA-00052,Bubuashie Ayigbe Town,status changed,draft -> confirmed
+GH-AA-00053,Bukom,status changed,draft -> confirmed
+GH-AA-00054,Camara,status changed,draft -> confirmed
+GH-AA-00055,Chorkor,status changed,draft -> confirmed
+GH-AA-00056,James Town,status changed,draft -> confirmed
+GH-AA-00057,Kaneshie,status changed,draft -> confirmed
+GH-AA-00058,Kokompe,status changed,draft -> confirmed
+GH-AA-00059,Korle Bu,status changed,draft -> confirmed
+GH-AA-00060,Korle Bu Hospital,status changed,draft -> merged
+GH-AA-00061,Korle Dudor,status changed,draft -> confirmed
+GH-AA-00062,Korle Gonno,status changed,draft -> confirmed
+GH-AA-00063,Lantemame,status changed,draft -> confirmed
+GH-AA-00064,Mamprobi,status changed,draft -> confirmed
+GH-AA-00065,North Industrial Area,status changed,draft -> confirmed
+GH-AA-00066,North Kaneshie,status changed,draft -> confirmed
+GH-AA-00067,Okaikoi South Sub Metropolitan District,status changed,draft -> confirmed
+GH-AA-00068,Old Dansoman,status changed,draft -> confirmed
+GH-AA-00069,Old Fadama,status changed,draft -> confirmed
+GH-AA-00070,Quarters,status changed,draft -> confirmed
+GH-AA-00071,South Industrial Area,district changed,Accra Metropolitan District -> Ablekuma Central Municipal District
+GH-AA-00071,South Industrial Area,status changed,draft -> confirmed
+GH-AA-00072,South Tesano,status changed,draft -> confirmed
+GH-AA-00073,Ussher Town,status changed,draft -> confirmed
+GH-AA-00074,Victoriaborg,status changed,draft -> confirmed
+GH-AA-00075,Wiaboman,status changed,draft -> confirmed
+GH-AA-00076,Zoti,status changed,draft -> confirmed
+GH-AA-00077,Ada Foah,status changed,draft -> supported
+GH-AA-00078,Ada Fua,status changed,draft -> needs_check
+GH-AA-00079,Ada Kasseh,status changed,draft -> supported
+GH-AA-00082,Adiawukope,status changed,draft -> needs_check
+GH-AA-00083,Afiadenyigba,status changed,draft -> needs_check
+GH-AA-00085,Agbokpi,moved to another region,GH-TV
+GH-AA-00086,Agbove,moved to another region,GH-TV
+GH-AA-00088,Agudekope,status changed,draft -> needs_check
+GH-AA-00090,Ahiamajikope,status changed,draft -> needs_check
+GH-AA-00091,Ajake,moved to another region,GH-TV
+GH-AA-00092,Ajakpakope,status changed,draft -> needs_check
+GH-AA-00093,Akamukope,moved to another region,GH-TV
+GH-AA-00094,Akligbekope,status changed,draft -> needs_check
+GH-AA-00095,Akudome,moved to another region,GH-TV
+GH-AA-00096,Akwekope,moved to another region,GH-TV
+GH-AA-00098,Aminapa,status changed,draft -> supported
+GH-AA-00099,Amlakpo,status changed,draft -> supported
+GH-AA-00100,Anazome,moved to another region,GH-TV
+GH-AA-00101,Anyakope,status changed,draft -> needs_check
+GH-AA-00102,Anyapo,status changed,draft -> needs_check
+GH-AA-00103,Asigbekope,status changed,draft -> supported
+GH-AA-00104,Atawtawkope,status changed,draft -> needs_check
+GH-AA-00105,Atropo,moved to another region,GH-TV
+GH-AA-00108,Azizanya,status changed,draft -> supported
+GH-AA-00109,Banavekope,status changed,draft -> needs_check
+GH-AA-00110,Bedeku,status changed,draft -> supported
+GH-AA-00111,Big Ada,status changed,draft -> supported
+GH-AA-00112,Bunikoshikope,moved to another region,GH-TV
+GH-AA-00114,Chichekope,moved to another region,GH-TV
+GH-AA-00116,Dedo,status changed,draft -> needs_check
+GH-AA-00117,Dogo,status changed,draft -> supported
+GH-AA-00118,Dongwam,status changed,draft -> supported
+GH-AA-00119,Elavanyo,status changed,draft -> supported
+GH-AA-00120,Fantivikope,status changed,draft -> supported
+GH-AA-00121,Fiave,moved to another region,GH-TV
+GH-AA-00124,Ikenyakope,moved to another region,GH-TV
+GH-AA-00125,Jetokwe,moved to another region,GH-TV
+GH-AA-00126,Kaja,status changed,draft -> supported
+GH-AA-00127,Kase,status changed,draft -> needs_check
+GH-AA-00129,Kopehem,status changed,draft -> supported
+GH-AA-00130,Korlekope,status changed,draft -> supported
+GH-AA-00131,Kotobebe,status changed,draft -> needs_check
+GH-AA-00132,Kpajakope,status changed,draft -> needs_check
+GH-AA-00133,Kpetsupanya,status changed,draft -> supported
+GH-AA-00134,Kpodokope,status changed,draft -> supported
+GH-AA-00135,Kujetukope,moved to another region,GH-TV
+GH-AA-00136,Kumikope,status changed,draft -> needs_check
+GH-AA-00138,Kunyenya,status changed,draft -> supported
+GH-AA-00140,Kwaotakope,moved to another region,GH-TV
+GH-AA-00141,Lufenya,status changed,draft -> supported
+GH-AA-00142,Mawujingwa,status changed,draft -> needs_check
+GH-AA-00144,Obame,status changed,draft -> needs_check
+GH-AA-00145,Obane,status changed,draft -> supported
+GH-AA-00146,Obane,status changed,draft -> supported
+GH-AA-00148,Otropoe,status changed,draft -> needs_check
+GH-AA-00149,Owulakofe,moved to another region,GH-TV
+GH-AA-00151,Pute,status changed,draft -> supported
+GH-AA-00153,Sondo,moved to another region,GH-TV
+GH-AA-00155,Tamatoku,status changed,draft -> supported
+GH-AA-00156,Tamino,status changed,draft -> needs_check
+GH-AA-00157,Tamlago,moved to another region,GH-TV
+GH-AA-00158,Tawvi,moved to another region,GH-TV
+GH-AA-00159,Togbloku,status changed,draft -> supported
+GH-AA-00160,Togbloku Okor,status changed,draft -> supported
+GH-AA-00161,Tojeh,status changed,draft -> supported
+GH-AA-00163,Totimekope,status changed,draft -> supported
+GH-AA-00164,Totope,status changed,draft -> supported
+GH-AA-00165,Wasakuse (Ngwa),status changed,draft -> supported
+GH-AA-00168,Yaopaw,status changed,draft -> needs_check
+GH-AA-00169,Ziwenu,moved to another region,GH-TV
+GH-AA-00170,Abochikope,moved to another region,GH-TV
+GH-AA-00171,Abuanokope,status changed,draft -> confirmed
+GH-AA-00172,Abyukope,status changed,draft -> needs_check
+GH-AA-00173,Addokope,status changed,draft -> confirmed
+GH-AA-00174,Adebiaweh Madovunu,status changed,draft -> confirmed
+GH-AA-00175,Adedetsekope,district changed,Ada West District -> Ada East District
+GH-AA-00175,Adedetsekope,status changed,draft -> confirmed
+GH-AA-00176,Aditcherekope,renamed,Adichrekope -> Aditcherekope
+GH-AA-00176,Aditcherekope,status changed,draft -> confirmed
+GH-AA-00177,Adodoadjikope,status changed,draft -> confirmed
+GH-AA-00178,Adunajikope,status changed,draft -> needs_check
+GH-AA-00179,Adzomanukope,status changed,draft -> confirmed
+GH-AA-00180,Agbe Wonorkope,status changed,draft -> confirmed
+GH-AA-00181,Agbegakope,status changed,draft -> merged
+GH-AA-00182,Agbenyegakope,status changed,draft -> confirmed
+GH-AA-00183,Agedrafokope,status changed,draft -> needs_check
+GH-AA-00184,Aklaya,moved to another region,GH-TV
+GH-AA-00185,Akpakpavikope,status changed,draft -> needs_check
+GH-AA-00186,Akplabanya,status changed,draft -> confirmed
+GH-AA-00187,Amewuga,status changed,draft -> confirmed
+GH-AA-00188,Amoniete,status changed,draft -> needs_check
+GH-AA-00189,Anyamam,renamed,Anyaman -> Anyamam
+GH-AA-00189,Anyamam,status changed,draft -> confirmed
+GH-AA-00190,Ayisah,status changed,draft -> confirmed
+GH-AA-00191,Badzoohe,status changed,draft -> confirmed
+GH-AA-00192,Bornikope,status changed,draft -> confirmed
+GH-AA-00193,Dokpe,status changed,draft -> needs_check
+GH-AA-00194,Doratsekope,status changed,draft -> confirmed
+GH-AA-00195,Dorgobom,status changed,draft -> confirmed
+GH-AA-00196,Folikope,status changed,draft -> needs_check
+GH-AA-00197,Gedematukope,status changed,draft -> needs_check
+GH-AA-00198,Goi,status changed,draft -> confirmed
+GH-AA-00199,Hlove,status changed,draft -> needs_check
+GH-AA-00200,Hwakpo,status changed,draft -> confirmed
+GH-AA-00201,Jerusalem,status changed,draft -> confirmed
+GH-AA-00202,Kablenu,status changed,draft -> merged
+GH-AA-00203,Kablevu,status changed,draft -> confirmed
+GH-AA-00204,Kenya,status changed,draft -> confirmed
+GH-AA-00205,Koluedor,status changed,draft -> confirmed
+GH-AA-00206,Koni,status changed,draft -> confirmed
+GH-AA-00207,Koni Amatey,status changed,draft -> confirmed
+GH-AA-00208,Kotokolikope,status changed,draft -> confirmed
+GH-AA-00209,Kportitsekope,status changed,draft -> confirmed
+GH-AA-00210,Kposem,status changed,draft -> confirmed
+GH-AA-00211,Kubikope,status changed,draft -> confirmed
+GH-AA-00212,Kududaw,moved to another region,GH-TV
+GH-AA-00213,Lolonya,status changed,draft -> confirmed
+GH-AA-00214,Luhuor,status changed,draft -> confirmed
+GH-AA-00215,Madovunu,status changed,draft -> confirmed
+GH-AA-00216,Magbomada,status changed,draft -> needs_check
+GH-AA-00217,Mahem,status changed,draft -> confirmed
+GH-AA-00218,Mangoase,status changed,draft -> confirmed
+GH-AA-00219,Mataheko,status changed,draft -> confirmed
+GH-AA-00220,Matsekope,status changed,draft -> confirmed
+GH-AA-00221,Medaluvaw,status changed,draft -> needs_check
+GH-AA-00222,Narkitsekope,status changed,draft -> confirmed
+GH-AA-00223,Nawhalenya,status changed,draft -> merged
+GH-AA-00224,New Salem,status changed,draft -> confirmed
+GH-AA-00225,Nuhaley,status changed,draft -> confirmed
+GH-AA-00226,Numbwakope,status changed,draft -> needs_check
+GH-AA-00227,Panya,status changed,draft -> needs_check
+GH-AA-00228,Penya,status changed,draft -> confirmed
+GH-AA-00229,Pwoji,moved to another region,GH-TV
+GH-AA-00230,Salom,status changed,draft -> confirmed
+GH-AA-00231,Sege,status changed,draft -> confirmed
+GH-AA-00232,Sege Donya,renamed,Sege -> Sege Donya
+GH-AA-00232,Sege Donya,status changed,draft -> confirmed
+GH-AA-00233,Sege Ahlakposisi,status changed,draft -> confirmed
+GH-AA-00234,Sege Akaye,status changed,draft -> confirmed
+GH-AA-00235,Sege Blornya,status changed,draft -> confirmed
+GH-AA-00236,Sege Nakonkope,status changed,draft -> confirmed
+GH-AA-00237,Segese,status changed,draft -> confirmed
+GH-AA-00238,Sisakope,status changed,draft -> needs_check
+GH-AA-00239,Songonya,status changed,draft -> confirmed
+GH-AA-00240,Talibanya,status changed,draft -> confirmed
+GH-AA-00241,Tehe,moved to another region,GH-TV
+GH-AA-00242,Toflokpo,status changed,draft -> confirmed
+GH-AA-00243,Togakope,status changed,draft -> merged
+GH-AA-00244,Togokope,status changed,draft -> confirmed
+GH-AA-00245,Tsekokope Wonyi,status changed,draft -> confirmed
+GH-AA-00246,Tugakope,status changed,draft -> confirmed
+GH-AA-00247,Woge,status changed,draft -> confirmed
+GH-AA-00248,Wokumagbe,renamed,Wokumegbe -> Wokumagbe
+GH-AA-00248,Wokumagbe,status changed,draft -> confirmed
+GH-AA-00249,Wonyi Ada,status changed,draft -> confirmed
+GH-AA-00250,Wuonyi,status changed,draft -> confirmed
+GH-AA-00251,Yayrakope,status changed,draft -> confirmed
+GH-AA-00252,Yediatsekope,status changed,draft -> confirmed
+GH-AA-00253,Yomourkope,status changed,draft -> confirmed
+GH-AA-00254,Adenta,status changed,draft -> confirmed
+GH-AA-00255,Adjiringanor,status changed,draft -> confirmed
+GH-AA-00256,Amanfro,status changed,draft -> confirmed
+GH-AA-00257,Amrahia,status changed,draft -> confirmed
+GH-AA-00258,Apenkwa,status changed,draft -> confirmed
+GH-AA-00259,Ashaley Botwe,status changed,draft -> confirmed
+GH-AA-00260,Borteyman,status changed,draft -> confirmed
+GH-AA-00261,Dzen Ayor,status changed,draft -> confirmed
+GH-AA-00262,Dzornaman,status changed,draft -> confirmed
+GH-AA-00263,Frafraha,status changed,draft -> confirmed
+GH-AA-00264,Madina,status changed,draft -> confirmed
+GH-AA-00265,Maijaw,status changed,draft -> confirmed
+GH-AA-00266,NanaKrom,status changed,draft -> confirmed
+GH-AA-00267,New Legon,status changed,draft -> confirmed
+GH-AA-00268,Nmai Dzorm,status changed,draft -> confirmed
+GH-AA-00269,Ogbojo,status changed,draft -> confirmed
+GH-AA-00270,Otanor,status changed,draft -> confirmed
+GH-AA-00271,Otinshi,status changed,draft -> confirmed
+GH-AA-00272,Tesa,status changed,draft -> confirmed
+GH-AA-00273,Trasacco Valley,status changed,draft -> confirmed
+GH-AA-00274,Agric,status changed,draft -> confirmed
+GH-AA-00275,Asensu,status changed,draft -> confirmed
+GH-AA-00276,Ashaiman,status changed,draft -> confirmed
+GH-AA-00279,Community 22,status changed,draft -> confirmed
+GH-AA-00280,Jericho,status changed,draft -> confirmed
+GH-AA-00282,Lebanon,status changed,draft -> confirmed
+GH-AA-00283,New Town,status changed,draft -> confirmed
+GH-AA-00284,Roman Down,status changed,draft -> confirmed
+GH-AA-00285,Tsui Bleo,status changed,draft -> confirmed
+GH-AA-00286,Zongo Laka,status changed,draft -> confirmed
+GH-AA-00287,Akoa Ndor,status changed,draft -> confirmed
+GH-AA-00288,Alajo,status changed,draft -> confirmed
+GH-AA-00289,Alajo Central,status changed,draft -> confirmed
+GH-AA-00290,Alajo North,status changed,draft -> confirmed
+GH-AA-00291,Aryee Diki,status changed,draft -> confirmed
+GH-AA-00292,Kokomlemle,status changed,draft -> confirmed
+GH-AA-00293,Kokomlemle East,status changed,draft -> confirmed
+GH-AA-00294,Kokomlemle West,status changed,draft -> confirmed
+GH-AA-00295,Kotobabi,status changed,draft -> confirmed
+GH-AA-00296,Kpehe,status changed,draft -> confirmed
+GH-AA-00297,Mallam Atta,status changed,draft -> confirmed
+GH-AA-00298,Mpehuasem,status changed,draft -> needs_check
+GH-AA-00299,Nii Nortey Agbo,status changed,draft -> confirmed
+GH-AA-00300,Nkansah Djan,status changed,draft -> confirmed
+GH-AA-00301,Pig Farm,status changed,draft -> confirmed
+GH-AA-00302,Quaye Mensah,status changed,draft -> confirmed
+GH-AA-00303,Adesawe,status changed,draft -> needs_check
+GH-AA-00304,Kanda,status changed,draft -> confirmed
+GH-AA-00305,Nima,status changed,draft -> confirmed
+GH-AA-00306,Accra New Town,status changed,draft -> confirmed
+GH-AA-00307,Agbadzena,status changed,draft -> confirmed
+GH-AA-00308,Alidu,status changed,draft -> confirmed
+GH-AA-00309,Estate,status changed,draft -> confirmed
+GH-AA-00310,IMS,status changed,draft -> confirmed
+GH-AA-00311,Kwaotsuru,status changed,draft -> confirmed
+GH-AA-00312,Ladidi,status changed,draft -> confirmed
+GH-AA-00313,Maamobi,status changed,draft -> confirmed
+GH-AA-00314,Sawaba,status changed,draft -> confirmed
+GH-AA-00315,Senya,status changed,draft -> confirmed
+GH-AA-00316,Timber Market,status changed,draft -> confirmed
+GH-AA-00317,Abelenkpe,status changed,draft -> confirmed
+GH-AA-00318,Airport Residential Area,status changed,draft -> confirmed
+GH-AA-00319,Airport West,status changed,draft -> confirmed
+GH-AA-00320,Dzorwulu,status changed,draft -> confirmed
+GH-AA-00321,East Dzorwulu Residential Area,status changed,draft -> confirmed
+GH-AA-00322,East Legon,status changed,draft -> confirmed
+GH-AA-00323,East Legon Extension,status changed,draft -> confirmed
+GH-AA-00324,Games Arena,status changed,draft -> confirmed
+GH-AA-00325,La Bawaleshie,status changed,draft -> confirmed
+GH-AA-00326,Legon,status changed,draft -> confirmed
+GH-AA-00327,Little Legon,status changed,draft -> confirmed
+GH-AA-00328,Mempeasem,status changed,draft -> confirmed
+GH-AA-00329,Mepeasm,status changed,draft -> merged
+GH-AA-00330,North Dzorwolu,status changed,draft -> confirmed
+GH-AA-00331,Okponglo,status changed,draft -> confirmed
+GH-AA-00332,Old Tesano,status changed,draft -> confirmed
+GH-AA-00333,Roman Ridge,status changed,draft -> confirmed
+GH-AA-00334,Shiashie,status changed,draft -> confirmed
+GH-AA-00335,South Legon,status changed,draft -> confirmed
+GH-AA-00336,Ablekuma,status changed,draft -> confirmed
+GH-AA-00337,Ablekuma Newtown,status changed,draft -> confirmed
+GH-AA-00338,Anyaa,status changed,draft -> confirmed
+GH-AA-00339,Chantan,status changed,draft -> confirmed
+GH-AA-00340,Israel,status changed,draft -> confirmed
+GH-AA-00341,Joma,status changed,draft -> confirmed
+GH-AA-00342,Niiboye Town,status changed,draft -> needs_check
+GH-AA-00343,Nsunfa,status changed,draft -> confirmed
+GH-AA-00344,Olebu,renamed,Olobu -> Olebu
+GH-AA-00344,Olebu,status changed,draft -> confirmed
+GH-AA-00346,Race Course,status changed,draft -> confirmed
+GH-AA-00347,Santa Maria,status changed,draft -> confirmed
+GH-AA-00348,Sowutuom,status changed,draft -> confirmed
+GH-AA-00349,Tabora,status changed,draft -> confirmed
+GH-AA-00350,Abladjei,status changed,draft -> confirmed
+GH-AA-00351,Abokobi,status changed,draft -> confirmed
+GH-AA-00352,Adenkrebi,status changed,draft -> confirmed
+GH-AA-00353,Agbogba,status changed,draft -> confirmed
+GH-AA-00354,Aiyim,moved to another region,GH-EP
+GH-AA-00355,Ajako,status changed,draft -> confirmed
+GH-AA-00356,Akokome,status changed,draft -> needs_check
+GH-AA-00357,Akporman,renamed,Akpoman -> Akporman
+GH-AA-00357,Akporman,status changed,draft -> confirmed
+GH-AA-00358,Alogboshie,district changed,Ga East Municipal District -> Okaikwei North Municipal District
+GH-AA-00358,Alogboshie,status changed,draft -> confirmed
+GH-AA-00359,Apkormang,status changed,draft -> needs_check
+GH-AA-00360,Old Ashongman,renamed,Ashongman -> Old Ashongman
+GH-AA-00360,Old Ashongman,status changed,draft -> confirmed
+GH-AA-00361,Ashongman Estate,status changed,draft -> confirmed
+GH-AA-00362,Atomic,status changed,draft -> confirmed
+GH-AA-00363,Ayi Mensah,status changed,draft -> confirmed
+GH-AA-00364,Boi,status changed,draft -> confirmed
+GH-AA-00365,Dome,status changed,draft -> confirmed
+GH-AA-00366,Ecomog,status changed,draft -> confirmed
+GH-AA-00367,Haatso,status changed,draft -> confirmed
+GH-AA-00368,Kponkpo,renamed,Kpomkpo -> Kponkpo
+GH-AA-00368,Kponkpo,status changed,draft -> confirmed
+GH-AA-00369,Kwabenya,status changed,draft -> confirmed
+GH-AA-00370,Papao,status changed,draft -> confirmed
+GH-AA-00371,Paraku Estate,status changed,draft -> needs_check
+GH-AA-00372,Parakuo Estate,status changed,draft -> needs_check
+GH-AA-00373,Pillar 2,status changed,draft -> confirmed
+GH-AA-00374,Sempene,status changed,draft -> needs_check
+GH-AA-00375,Sesemi,renamed,Sessemi -> Sesemi
+GH-AA-00375,Sesemi,status changed,draft -> confirmed
+GH-AA-00376,Taifa,status changed,draft -> confirmed
+GH-AA-00377,Abansu,status changed,draft -> supported
+GH-AA-00379,Afiaman,status changed,draft -> supported
+GH-AA-00381,Alhaji,status changed,draft -> supported
+GH-AA-00382,Amamoley,status changed,draft -> supported
+GH-AA-00383,Amanfrom,status changed,draft -> supported
+GH-AA-00384,Asofan,status changed,draft -> supported
+GH-AA-00386,Ayawaso,status changed,draft -> supported
+GH-AA-00387,Fise,status changed,draft -> supported
+GH-AA-00388,Ga Odumase,status changed,draft -> supported
+GH-AA-00390,Lomnava,status changed,draft -> needs_check
+GH-AA-00391,Mile 7,status changed,draft -> supported
+GH-AA-00392,Nii Ankraman,status changed,draft -> supported
+GH-AA-00393,Odumase,status changed,draft -> needs_check
+GH-AA-00394,Ofankor,status changed,draft -> supported
+GH-AA-00395,Omajor,status changed,draft -> supported
+GH-AA-00396,Pokuase,status changed,draft -> supported
+GH-AA-00397,South Ofankor,status changed,draft -> supported
+GH-AA-00398,Tantra Hill,status changed,draft -> supported
+GH-AA-00400,Adiembra,status changed,draft -> confirmed
+GH-AA-00402,Akutuase,status changed,draft -> confirmed
+GH-AA-00404,Amanfrom,status changed,draft -> merged
+GH-AA-00405,Anotema,status changed,draft -> needs_check
+GH-AA-00406,Aplaku,status changed,draft -> confirmed
+GH-AA-00407,Asabaham,status changed,draft -> confirmed
+GH-AA-00408,Asamoa,status changed,draft -> needs_check
+GH-AA-00409,Ashalaja,renamed,Ashaaladza -> Ashalaja
+GH-AA-00409,Ashalaja,status changed,draft -> confirmed
+GH-AA-00411,Asifura,status changed,draft -> confirmed
+GH-AA-00412,Asuobonta,moved to another region,GH-CP
+GH-AA-00414,Ayigbe Town,status changed,draft -> confirmed
+GH-AA-00415,Bebianiha,status changed,draft -> confirmed
+GH-AA-00416,Besease,status changed,draft -> confirmed
+GH-AA-00417,Bortianor,status changed,draft -> confirmed
+GH-AA-00418,Bukor,status changed,draft -> confirmed
+GH-AA-00420,Danchira,renamed,Dantsera -> Danchira
+GH-AA-00420,Danchira,status changed,draft -> confirmed
+GH-AA-00421,Domeabra,status changed,draft -> confirmed
+GH-AA-00422,Domeabra,status changed,draft -> merged
+GH-AA-00423,Galilea,renamed,Galiliea -> Galilea
+GH-AA-00423,Galilea,status changed,draft -> confirmed
+GH-AA-00424,Galuluya,status changed,draft -> needs_check
+GH-AA-00425,Gyatoman,status changed,draft -> confirmed
+GH-AA-00426,Gyeikrodua,moved to another region,GH-CP
+GH-AA-00427,Hobor,status changed,draft -> confirmed
+GH-AA-00428,Honi,status changed,draft -> confirmed
+GH-AA-00429,Honiakyem,status changed,draft -> confirmed
+GH-AA-00430,Honise,status changed,draft -> confirmed
+GH-AA-00431,Kasoa,moved to another region,GH-CP
+GH-AA-00433,Kokrobite,status changed,draft -> confirmed
+GH-AA-00434,Krokohwe,renamed,Kolokowhe -> Krokohwe
+GH-AA-00434,Krokohwe,status changed,draft -> confirmed
+GH-AA-00435,Konkon,status changed,draft -> confirmed
+GH-AA-00436,Koteaku,status changed,draft -> needs_check
+GH-AA-00437,Kpormetey,status changed,draft -> needs_check
+GH-AA-00438,Kurabi,status changed,draft -> confirmed
+GH-AA-00439,Kwame Anum,renamed,Kwamianum -> Kwame Anum
+GH-AA-00439,Kwame Anum,status changed,draft -> confirmed
+GH-AA-00440,Kweku Panfo,status changed,draft -> confirmed
+GH-AA-00441,Maampehia,status changed,draft -> confirmed
+GH-AA-00442,Mandela,status changed,draft -> confirmed
+GH-AA-00443,Fante Mayera,renamed,Mayera -> Fante Mayera
+GH-AA-00443,Fante Mayera,status changed,draft -> confirmed
+GH-AA-00444,New Aplaku,status changed,draft -> confirmed
+GH-AA-00445,New Weija,status changed,draft -> confirmed
+GH-AA-00446,Ngleshie Amanfro,status changed,draft -> confirmed
+GH-AA-00448,Nsuobri,renamed,Nsobri -> Nsuobri
+GH-AA-00448,Nsuobri,status changed,draft -> confirmed
+GH-AA-00449,Nyanyanu,moved to another region,GH-CP
+GH-AA-00450,Obakrowa,renamed,Obakrowe -> Obakrowa
+GH-AA-00450,Obakrowa,status changed,draft -> confirmed
+GH-AA-00451,Obeman,status changed,draft -> confirmed
+GH-AA-00452,Obiliakua,moved to another region,GH-CP
+GH-AA-00453,Obeliakwa,renamed,Obiliakua -> Obeliakwa
+GH-AA-00453,Obeliakwa,status changed,draft -> confirmed
+GH-AA-00455,Obom,renamed,Obuom -> Obom
+GH-AA-00455,Obom,status changed,draft -> confirmed
+GH-AA-00456,Odenke,status changed,draft -> confirmed
+GH-AA-00457,Ofrajato,moved to another region,GH-CP
+GH-AA-00458,Oklu,status changed,draft -> needs_check
+GH-AA-00459,Okoman,status changed,draft -> confirmed
+GH-AA-00460,Okwabinabetinso,status changed,draft -> needs_check
+GH-AA-00461,Omankope,status changed,draft -> confirmed
+GH-AA-00462,Onyawonso,status changed,draft -> confirmed
+GH-AA-00463,Oshiyie,status changed,draft -> confirmed
+GH-AA-00464,Otaten,status changed,draft -> confirmed
+GH-AA-00465,Pantampo,moved to another region,GH-CP
+GH-AA-00467,Tebu,status changed,draft -> confirmed
+GH-AA-00468,Tenbibian,status changed,draft -> confirmed
+GH-AA-00469,Tokusemitsigani,status changed,draft -> confirmed
+GH-AA-00470,Tomefa,status changed,draft -> confirmed
+GH-AA-00471,Topiasi,moved to another region,GH-CP
+GH-AA-00472,Tuba,status changed,draft -> confirmed
+GH-AA-00473,Yamoa,moved to another region,GH-CP
+GH-AA-00474,Abehenease,status changed,draft -> supported
+GH-AA-00475,Ablefu,moved to another region,GH-EP
+GH-AA-00478,Adjen Kotoku,status changed,draft -> supported
+GH-AA-00479,Adukwajo,moved to another region,GH-EP
+GH-AA-00480,Adusa,status changed,draft -> supported
+GH-AA-00481,Afuaman,status changed,draft -> supported
+GH-AA-00482,Agbon Number One,status changed,draft -> supported
+GH-AA-00485,Akotoshie,status changed,draft -> supported
+GH-AA-00486,Akramaman,status changed,draft -> supported
+GH-AA-00487,Akweiman,status changed,draft -> needs_check
+GH-AA-00488,Amasaman,status changed,draft -> supported
+GH-AA-00489,Ankwadoboro,moved to another region,GH-EP
+GH-AA-00490,Ardeyman,status changed,draft -> supported
+GH-AA-00491,Ashwenanmo,status changed,draft -> needs_check
+GH-AA-00493,Asuom,moved to another region,GH-EP
+GH-AA-00494,Atsiama,status changed,draft -> supported
+GH-AA-00496,Awchioma,status changed,draft -> needs_check
+GH-AA-00497,Ayikai-Doblo,status changed,draft -> supported
+GH-AA-00499,Bobomase,status changed,draft -> needs_check
+GH-AA-00503,Chwinto,moved to another region,GH-EP
+GH-AA-00504,Dedeiman,status changed,draft -> supported
+GH-AA-00506,Doboro,moved to another region,GH-EP
+GH-AA-00507,Dome,status changed,draft -> needs_check
+GH-AA-00508,Dome Faase,status changed,draft -> needs_check
+GH-AA-00509,Dome Sampaman,status changed,draft -> supported
+GH-AA-00510,Donkorman,status changed,draft -> needs_check
+GH-AA-00511,Duayeden,moved to another region,GH-EP
+GH-AA-00513,Fotobi,moved to another region,GH-EP
+GH-AA-00515,Gonse,status changed,draft -> needs_check
+GH-AA-00516,Hebron,status changed,draft -> supported
+GH-AA-00517,Katakpo,status changed,draft -> needs_check
+GH-AA-00518,Katapor,status changed,draft -> supported
+GH-AA-00519,Kodwo Goku,status changed,draft -> needs_check
+GH-AA-00520,Kodwoashon,status changed,draft -> needs_check
+GH-AA-00521,Kojo Ashong,status changed,draft -> supported
+GH-AA-00522,Kojokrom,status changed,draft -> needs_check
+GH-AA-00523,Kojoman,status changed,draft -> needs_check
+GH-AA-00524,Koleman,status changed,draft -> supported
+GH-AA-00528,Kutunse,status changed,draft -> supported
+GH-AA-00529,Kwashiekuma,status changed,draft -> supported
+GH-AA-00532,Manhean,status changed,draft -> supported
+GH-AA-00533,Mantsi,status changed,draft -> supported
+GH-AA-00534,Mayera,status changed,draft -> supported
+GH-AA-00535,Medie,status changed,draft -> supported
+GH-AA-00536,Mfojoboating,moved to another region,GH-EP
+GH-AA-00537,Midie,status changed,draft -> needs_check
+GH-AA-00538,Mpehuasem,status changed,draft -> supported
+GH-AA-00539,Nankanso,status changed,draft -> needs_check
+GH-AA-00541,Nkuntunse,status changed,draft -> needs_check
+GH-AA-00542,Nsaki,moved to another region,GH-EP
+GH-AA-00543,Nsakyina,status changed,draft -> supported
+GH-AA-00544,Obeyeyie,status changed,draft -> supported
+GH-AA-00545,Obeyie,status changed,draft -> needs_check
+GH-AA-00547,Obuasi,status changed,draft -> needs_check
+GH-AA-00548,Ochirekumfo,status changed,draft -> needs_check
+GH-AA-00549,Oduman,status changed,draft -> supported
+GH-AA-00550,Oduntia,status changed,draft -> supported
+GH-AA-00552,Okushibiade,status changed,draft -> needs_check
+GH-AA-00553,Okushibiade,status changed,draft -> needs_check
+GH-AA-00555,Onyansana,status changed,draft -> supported
+GH-AA-00557,Oshiuman,status changed,draft -> supported
+GH-AA-00558,Osofoman,status changed,draft -> supported
+GH-AA-00559,Otaomina,status changed,draft -> supported
+GH-AA-00560,Otuaple,status changed,draft -> supported
+GH-AA-00561,Oyinso,moved to another region,GH-EP
+GH-AA-00562,Papasi,status changed,draft -> supported
+GH-AA-00563,Pobiman,status changed,draft -> supported
+GH-AA-00564,Salam,moved to another region,GH-EP
+GH-AA-00565,Samsam,status changed,draft -> supported
+GH-AA-00566,Samsam Odumase,status changed,draft -> needs_check
+GH-AA-00567,Sapeman,status changed,draft -> needs_check
+GH-AA-00568,Sarpeiman,status changed,draft -> supported
+GH-AA-00569,Shikpantele,status changed,draft -> needs_check
+GH-AA-00571,Toman,status changed,draft -> needs_check
+GH-AA-00572,Torman,status changed,draft -> needs_check
+GH-AA-00573,Treba,status changed,draft -> needs_check
+GH-AA-00574,Wiriman,status changed,draft -> needs_check
+GH-AA-00575,Yaawoman,status changed,draft -> supported
+GH-AA-00577,Adabraka,status changed,draft -> confirmed
+GH-AA-00578,Asylum Down,status changed,draft -> confirmed
+GH-AA-00580,Christiansborg,status changed,draft -> merged
+GH-AA-00581,East Ridge,status changed,draft -> confirmed
+GH-AA-00582,Ministerial Area,status changed,draft -> confirmed
+GH-AA-00583,North Ridge,status changed,draft -> confirmed
+GH-AA-00584,Osu,status changed,draft -> confirmed
+GH-AA-00585,Ridge,status changed,draft -> confirmed
+GH-AA-00586,Ringway Estates,status changed,draft -> confirmed
+GH-AA-00587,Tudu,status changed,draft -> confirmed
+GH-AA-00588,West Ridge,status changed,draft -> confirmed
+GH-AA-00589,Adamorobe,status changed,draft -> needs_check
+GH-AA-00590,Afianya,status changed,draft -> needs_check
+GH-AA-00591,Akrubi,moved to another region,GH-EP
+GH-AA-00592,Akwani,status changed,draft -> needs_check
+GH-AA-00593,Appolonia,status changed,draft -> supported
+GH-AA-00594,Awuku,status changed,draft -> needs_check
+GH-AA-00595,Bethlehem,status changed,draft -> supported
+GH-AA-00598,Freetown,status changed,draft -> supported
+GH-AA-00599,Gbetsile,status changed,draft -> supported
+GH-AA-00600,Gonten,status changed,draft -> supported
+GH-AA-00602,Katamanso,status changed,draft -> supported
+GH-AA-00605,Kpone,status changed,draft -> supported
+GH-AA-00606,Kpone Bawaleshie,status changed,draft -> supported
+GH-AA-00607,Kpose,status changed,draft -> needs_check
+GH-AA-00608,Kposi,status changed,draft -> needs_check
+GH-AA-00609,Kubekro,status changed,draft -> supported
+GH-AA-00610,Malejor,status changed,draft -> supported
+GH-AA-00611,Malijaw,status changed,draft -> needs_check
+GH-AA-00613,Mensah Bar,status changed,draft -> supported
+GH-AA-00615,Nanoman,status changed,draft -> supported
+GH-AA-00619,Oyibi,status changed,draft -> supported
+GH-AA-00620,Saduasi,status changed,draft -> needs_check
+GH-AA-00622,Santeo,status changed,draft -> supported
+GH-AA-00623,Sasabi,status changed,draft -> supported
+GH-AA-00624,Sebrepor,status changed,draft -> supported
+GH-AA-00625,Seduase,status changed,draft -> supported
+GH-AA-00627,Tulaku,status changed,draft -> supported
+GH-AA-00628,Zenu,status changed,draft -> supported
+GH-AA-00629,Ablekuma,status changed,draft -> needs_check
+GH-AA-00630,Addogonno,status changed,draft -> confirmed
+GH-AA-00631,Buade,status changed,draft -> confirmed
+GH-AA-00632,Greda Estate,district changed,Krowor Municipal District -> Ledzokuku Municipal District
+GH-AA-00632,Greda Estate,status changed,draft -> confirmed
+GH-AA-00633,Nungua,status changed,draft -> confirmed
+GH-AA-00634,Nungua Old Town,status changed,draft -> confirmed
+GH-AA-00635,Okpoi Gonno,status changed,draft -> confirmed
+GH-AA-00636,Police Residential Quarters,renamed,Police Residential Quaters -> Police Residential Quarters
+GH-AA-00636,Police Residential Quarters,status changed,draft -> confirmed
+GH-AA-00637,Spintex,status changed,draft -> confirmed
+GH-AA-00638,Adiembra,status changed,draft -> confirmed
+GH-AA-00639,Adobetor,status changed,draft -> confirmed
+GH-AA-00640,Airport City,status changed,draft -> confirmed
+GH-AA-00641,Apapa,status changed,draft -> confirmed
+GH-AA-00642,Burma Camp,status changed,draft -> confirmed
+GH-AA-00643,Cantonments,status changed,draft -> confirmed
+GH-AA-00644,Juba Villas,status changed,draft -> confirmed
+GH-AA-00645,Kaajaanor,status changed,draft -> confirmed
+GH-AA-00646,La,status changed,draft -> confirmed
+GH-AA-00647,Labadi Villas,status changed,draft -> needs_check
+GH-AA-00648,Labone,status changed,draft -> confirmed
+GH-AA-00649,North Labone Estate,status changed,draft -> confirmed
+GH-AA-00650,Nyaniba Estates,status changed,draft -> confirmed
+GH-AA-00651,South La Estates,status changed,draft -> confirmed
+GH-AA-00652,Trade Fair,renamed,Trade Center -> Trade Fair
+GH-AA-00652,Trade Fair,status changed,draft -> confirmed
+GH-AA-00653,Tse-Addo,status changed,draft -> confirmed
+GH-AA-00654,Aboman,status changed,draft -> confirmed
+GH-AA-00655,Adenta West,status changed,draft -> confirmed
+GH-AA-00656,Adoteiman,status changed,draft -> confirmed
+GH-AA-00657,Amanfrokoo,status changed,draft -> needs_check
+GH-AA-00658,Ampomah Village,status changed,draft -> confirmed
+GH-AA-00659,Ashiyie,status changed,draft -> confirmed
+GH-AA-00660,Bribon,moved to another region,GH-EP
+GH-AA-00661,Danfa,status changed,draft -> confirmed
+GH-AA-00662,Kplenkoo,status changed,draft -> confirmed
+GH-AA-00663,Kweiman,status changed,draft -> confirmed
+GH-AA-00664,Lateman,district changed,La-Nkwantanang-Madina Municipal District -> Tema Metropolitan District
+GH-AA-00664,Lateman,status changed,draft -> confirmed
+GH-AA-00665,Madina Zongo,status changed,draft -> confirmed
+GH-AA-00666,New Kweiman,status changed,draft -> confirmed
+GH-AA-00667,Nkwantanang,status changed,draft -> confirmed
+GH-AA-00668,North Legon,status changed,draft -> confirmed
+GH-AA-00669,Nyamekrom,status changed,draft -> confirmed
+GH-AA-00670,Oshiyie,status changed,draft -> confirmed
+GH-AA-00671,Otinibi,status changed,draft -> confirmed
+GH-AA-00672,Owusu Ansah,status changed,draft -> confirmed
+GH-AA-00673,Oyarifa,status changed,draft -> confirmed
+GH-AA-00674,Pantang,status changed,draft -> confirmed
+GH-AA-00675,Peduase,moved to another region,GH-EP
+GH-AA-00676,Redco,status changed,draft -> confirmed
+GH-AA-00677,Ritz,status changed,draft -> confirmed
+GH-AA-00678,Teiman,status changed,draft -> confirmed
+GH-AA-00679,Airport Hills,status changed,draft -> confirmed
+GH-AA-00681,East Airport,status changed,draft -> confirmed
+GH-AA-00682,Industrial Area,status changed,draft -> needs_check
+GH-AA-00683,Martey Tsuru,status changed,draft -> confirmed
+GH-AA-00684,Teshie,status changed,draft -> confirmed
+GH-AA-00685,Teshie Manheam,status changed,draft -> needs_check
+GH-AA-00686,Teshie Nungua Estates,status changed,draft -> confirmed
+GH-AA-00687,Teshie Zongo,status changed,draft -> confirmed
+GH-AA-00688,Abekope,status changed,draft -> supported
+GH-AA-00689,Abia,status changed,draft -> supported
+GH-AA-00690,Afienya,status changed,draft -> supported
+GH-AA-00691,Ahwhiam,status changed,draft -> supported
+GH-AA-00692,Amanakpo,status changed,draft -> supported
+GH-AA-00693,Aplalu,status changed,draft -> needs_check
+GH-AA-00694,Ayeetepa,status changed,draft -> supported
+GH-AA-00695,Ayitepa,status changed,draft -> needs_check
+GH-AA-00696,Bogwabo,status changed,draft -> needs_check
+GH-AA-00700,Community 25,status changed,draft -> needs_check
+GH-AA-00701,Dawa,status changed,draft -> supported
+GH-AA-00702,Dawhenya,status changed,draft -> supported
+GH-AA-00704,Hanya,status changed,draft -> needs_check
+GH-AA-00707,Kofikope,status changed,draft -> supported
+GH-AA-00711,Kponguner,status changed,draft -> supported
+GH-AA-00713,Lekpongunor,status changed,draft -> supported
+GH-AA-00714,Lotsubuer,status changed,draft -> supported
+GH-AA-00715,Lower Town,status changed,draft -> needs_check
+GH-AA-00718,Mataheko,status changed,draft -> supported
+GH-AA-00720,Minya,status changed,draft -> supported
+GH-AA-00721,Miocho,status changed,draft -> supported
+GH-AA-00722,Mobole,status changed,draft -> supported
+GH-AA-00723,Mongochonya,status changed,draft -> supported
+GH-AA-00725,New Dawhenya,status changed,draft -> supported
+GH-AA-00726,New Jerusalem,status changed,draft -> supported
+GH-AA-00727,New Ningo,status changed,draft -> supported
+GH-AA-00730,Nyigbenya,status changed,draft -> supported
+GH-AA-00733,Old Ningo,status changed,draft -> needs_check
+GH-AA-00734,Old Ningo,status changed,draft -> supported
+GH-AA-00735,Omainkope,status changed,draft -> supported
+GH-AA-00736,Osiokpo,status changed,draft -> needs_check
+GH-AA-00737,Prampram,status changed,draft -> supported
+GH-AA-00739,Sege,status changed,draft -> needs_check
+GH-AA-00741,Some,status changed,draft -> needs_check
+GH-AA-00745,Tenkpobo,status changed,draft -> needs_check
+GH-AA-00747,Tsopoli,status changed,draft -> supported
+GH-AA-00748,Upper Town,status changed,draft -> needs_check
+GH-AA-00749,Abeka,status changed,draft -> confirmed
+GH-AA-00750,Abofu,status changed,draft -> confirmed
+GH-AA-00751,Achimota,status changed,draft -> confirmed
+GH-AA-00752,Achimota Forest,status changed,draft -> confirmed
+GH-AA-00753,Akweteyman,status changed,draft -> confirmed
+GH-AA-00754,Anumle,status changed,draft -> confirmed
+GH-AA-00755,Apenkwa,status changed,draft -> confirmed
+GH-AA-00756,Ayido,status changed,draft -> needs_check
+GH-AA-00757,Christian Village,status changed,draft -> confirmed
+GH-AA-00758,Green Hill,status changed,draft -> needs_check
+GH-AA-00759,Kisseman,status changed,draft -> confirmed
+GH-AA-00760,Lapaz,status changed,draft -> confirmed
+GH-AA-00761,Nasalat,status changed,draft -> needs_check
+GH-AA-00762,New Achimota,status changed,draft -> confirmed
+GH-AA-00763,New Fadama,status changed,draft -> confirmed
+GH-AA-00764,Nii Boi Town,status changed,draft -> confirmed
+GH-AA-00765,Nyamekye,status changed,draft -> confirmed
+GH-AA-00766,Oko,status changed,draft -> confirmed
+GH-AA-00767,Tesano,status changed,draft -> confirmed
+GH-AA-00768,West Legon Residential,status changed,draft -> merged
+GH-AA-00769,Westland,district changed,Okaikwei North Municipal District -> Ayawaso West Municipal District
+GH-AA-00769,Westland,status changed,draft -> confirmed
+GH-AA-00770,Ablevenia,status changed,draft -> needs_check
+GH-AA-00771,Abominya,status changed,draft -> confirmed
+GH-AA-00773,Adumanya,status changed,draft -> confirmed
+GH-AA-00774,Agortor,renamed,Agawtaw -> Agortor
+GH-AA-00774,Agortor,status changed,draft -> confirmed
+GH-AA-00775,Agbetipo,moved to another region,GH-TV
+GH-AA-00776,Agbleviem,moved to another region,GH-TV
+GH-AA-00777,Agomeda,status changed,draft -> confirmed
+GH-AA-00778,Ajaikope,status changed,draft -> needs_check
+GH-AA-00780,Akawli,moved to another region,GH-EP
+GH-AA-00781,Akuffupanya,status changed,draft -> confirmed
+GH-AA-00782,Akwangi,status changed,draft -> needs_check
+GH-AA-00783,Amanfro,status changed,draft -> needs_check
+GH-AA-00784,Amanfro,status changed,draft -> needs_check
+GH-AA-00786,Apasakope,moved to another region,GH-EP
+GH-AA-00787,Apinya,status changed,draft -> confirmed
+GH-AA-00788,Asabe,status changed,draft -> merged
+GH-AA-00789,Asebi,status changed,draft -> confirmed
+GH-AA-00790,Ashimi,status changed,draft -> needs_check
+GH-AA-00791,Asutsuare,status changed,draft -> confirmed
+GH-AA-00793,Atsavanya,status changed,draft -> confirmed
+GH-AA-00794,Avakpo,renamed,Avapo -> Avakpo
+GH-AA-00794,Avakpo,status changed,draft -> confirmed
+GH-AA-00796,Ayikuma,status changed,draft -> confirmed
+GH-AA-00797,Beretum,status changed,draft -> confirmed
+GH-AA-00798,Blonya,moved to another region,GH-TV
+GH-AA-00799,Bogwabo,status changed,draft -> confirmed
+GH-AA-00800,Bokpo,status changed,draft -> needs_check
+GH-AA-00801,Bundase,status changed,draft -> confirmed
+GH-AA-00804,Chuana,status changed,draft -> needs_check
+GH-AA-00806,Dawmelan,moved to another region,GH-TV
+GH-AA-00807,Dedenya,status changed,draft -> confirmed
+GH-AA-00809,Dodowa,status changed,draft -> confirmed
+GH-AA-00810,Doryumu,status changed,draft -> confirmed
+GH-AA-00812,Fawkpi,status changed,draft -> confirmed
+GH-AA-00813,Fiakonya,status changed,draft -> confirmed
+GH-AA-00815,Gigedokum,renamed,Gigiduku -> Gigedokum
+GH-AA-00815,Gigedokum,status changed,draft -> confirmed
+GH-AA-00816,Hedohekumi,status changed,draft -> needs_check
+GH-AA-00817,Hwapa,status changed,draft -> confirmed
+GH-AA-00818,Janbakope,status changed,draft -> needs_check
+GH-AA-00822,Kabuteti,status changed,draft -> needs_check
+GH-AA-00823,Kajanya,moved to another region,GH-EP
+GH-AA-00824,Kasunya,status changed,draft -> confirmed
+GH-AA-00825,Kewum,renamed,Keyumi -> Kewum
+GH-AA-00825,Kewum,status changed,draft -> confirmed
+GH-AA-00827,Klodosukofe,moved to another region,GH-TV
+GH-AA-00828,Kodiabe,status changed,draft -> confirmed
+GH-AA-00830,Kotiyim,status changed,draft -> needs_check
+GH-AA-00831,Kotoko,status changed,draft -> confirmed
+GH-AA-00833,Kwasivi,moved to another region,GH-TV
+GH-AA-00834,Lanor,renamed,Lanaw -> Lanor
+GH-AA-00834,Lanor,status changed,draft -> confirmed
+GH-AA-00835,Larteh Kubeasi,moved to another region,GH-EP
+GH-AA-00838,Lota,moved to another region,GH-TV
+GH-AA-00839,Luepunya,status changed,draft -> needs_check
+GH-AA-00840,Luom,status changed,draft -> confirmed
+GH-AA-00841,Luponya,status changed,draft -> needs_check
+GH-AA-00842,Lupunya,status changed,draft -> confirmed
+GH-AA-00843,Mangochunia,status changed,draft -> needs_check
+GH-AA-00844,Manhaim,status changed,draft -> needs_check
+GH-AA-00845,Mankese,status changed,draft -> needs_check
+GH-AA-00846,Manya-Jorpanya,status changed,draft -> confirmed
+GH-AA-00847,Memonya,moved to another region,GH-TV
+GH-AA-00848,Muete,status changed,draft -> confirmed
+GH-AA-00849,New Dufo,moved to another region,GH-TV
+GH-AA-00851,Ningo Kope,status changed,draft -> confirmed
+GH-AA-00852,Numuchu,status changed,draft -> needs_check
+GH-AA-00853,Nyapienya,status changed,draft -> confirmed
+GH-AA-00854,Nyem,status changed,draft -> needs_check
+GH-AA-00855,Obetenya,status changed,draft -> needs_check
+GH-AA-00856,Odumase,status changed,draft -> confirmed
+GH-AA-00857,Odumsi,status changed,draft -> needs_check
+GH-AA-00859,Osuwem,status changed,draft -> confirmed
+GH-AA-00861,Pena,status changed,draft -> needs_check
+GH-AA-00862,Pochuenu,status changed,draft -> needs_check
+GH-AA-00863,Sonukofe,moved to another region,GH-TV
+GH-AA-00864,Takpe,status changed,draft -> confirmed
+GH-AA-00865,Tawdum,status changed,draft -> needs_check
+GH-AA-00866,Techuchi,status changed,draft -> needs_check
+GH-AA-00867,Teti,status changed,draft -> needs_check
+GH-AA-00868,Tokpo,moved to another region,GH-TV
+GH-AA-00869,Trakunkope,status changed,draft -> needs_check
+GH-AA-00871,Vesekpo,moved to another region,GH-TV
+GH-AA-00872,Volivo,status changed,draft -> confirmed
+GH-AA-00873,Volo,moved to another region,GH-TV
+GH-AA-00874,Wedokum,status changed,draft -> confirmed
+GH-AA-00875,Widokom,status changed,draft -> merged
+GH-AA-00878,Zanidor,renamed,Zanidaw -> Zanidor
+GH-AA-00878,Zanidor,status changed,draft -> confirmed
+GH-AA-00880,Zipanya,status changed,draft -> confirmed
+GH-AA-00882,Bankuman,status changed,draft -> supported
+GH-AA-00883,Community 1,status changed,draft -> supported
+GH-AA-00884,Community 10,status changed,draft -> supported
+GH-AA-00885,Community 11,status changed,draft -> supported
+GH-AA-00886,Community 12,status changed,draft -> supported
+GH-AA-00887,Community 2,status changed,draft -> supported
+GH-AA-00888,Community 3,status changed,draft -> needs_check
+GH-AA-00889,Community 4,status changed,draft -> supported
+GH-AA-00892,Community 5,status changed,draft -> supported
+GH-AA-00893,Community 6,status changed,draft -> supported
+GH-AA-00894,Community 7,status changed,draft -> supported
+GH-AA-00895,Community 8,status changed,draft -> supported
+GH-AA-00896,Community 9,status changed,draft -> supported
+GH-AA-00897,Obenyade,status changed,draft -> needs_check
+GH-AA-00899,SSNIT Flats,status changed,draft -> needs_check
+GH-AA-00901,Tema Community 12,status changed,draft -> needs_check
+GH-AA-00902,Tema Community 2,status changed,draft -> needs_check
+GH-AA-00903,Tema Community Four,status changed,draft -> needs_check
+GH-AA-00904,Tema Community Seven,status changed,draft -> needs_check
+GH-AA-00905,Tema Newtown,status changed,draft -> supported
+GH-AA-00906,Valco Estates,status changed,draft -> needs_check
+GH-AA-00907,Adjei Kojo,status changed,draft -> confirmed
+GH-AA-00908,Agblesia,status changed,draft -> confirmed
+GH-AA-00909,Asokrochona,status changed,draft -> confirmed
+GH-AA-00910,Asoprotwona,status changed,draft -> confirmed
+GH-AA-00911,Baatsona,status changed,draft -> confirmed
+GH-AA-00912,Community 13,status changed,draft -> confirmed
+GH-AA-00913,Community 14,status changed,draft -> confirmed
+GH-AA-00914,Community 15,status changed,draft -> confirmed
+GH-AA-00915,Community 16,status changed,draft -> confirmed
+GH-AA-00916,Community 17,status changed,draft -> confirmed
+GH-AA-00917,Community 18,status changed,draft -> confirmed
+GH-AA-00918,Community 19,status changed,draft -> confirmed
+GH-AA-00919,Community 20,status changed,draft -> confirmed
+GH-AA-00920,Kanewu,status changed,draft -> confirmed
+GH-AA-00921,Klagon,status changed,draft -> confirmed
+GH-AA-00922,Kwasiman,status changed,draft -> confirmed
+GH-AA-00923,Kwedonu,status changed,draft -> confirmed
+GH-AA-00924,Lashibi,status changed,draft -> confirmed
+GH-AA-00925,Owiawosro,status changed,draft -> needs_check
+GH-AA-00926,Regimanuel Gray Estate,status changed,draft -> confirmed
+GH-AA-00927,Sakumono,status changed,draft -> confirmed
+GH-AA-00928,Tema Community 3,status changed,draft -> confirmed
+GH-AA-00929,Chokome,status changed,draft -> confirmed
+GH-AA-00930,Faana,status changed,draft -> confirmed
+GH-AA-00931,Gbawe,status changed,draft -> confirmed
+GH-AA-00932,Jaman,status changed,draft -> confirmed
+GH-AA-00933,Kle,status changed,draft -> confirmed
+GH-AA-00934,Kokroko,status changed,draft -> merged
+GH-AA-00935,Mallam,status changed,draft -> confirmed
+GH-AA-00936,Mallam Borla,status changed,draft -> merged
+GH-AA-00937,McCarthy Hill,status changed,draft -> confirmed
+GH-AA-00938,Mendskrom,status changed,draft -> confirmed
+GH-AA-00939,New Gbawe,status changed,draft -> confirmed
+GH-AA-00940,New Tetegbu,status changed,draft -> supported
+GH-AA-00941,Oblogo,status changed,draft -> confirmed
+GH-AA-00942,Pambros Salt Ponds,status changed,draft -> confirmed
+GH-AA-00943,Pambros Village,status changed,draft -> confirmed
+GH-AA-00944,Sakumo,status changed,draft -> confirmed
+GH-AA-00945,Shiayena,status changed,draft -> confirmed
+GH-AA-00946,Tetegu,status changed,draft -> confirmed
+GH-AA-00947,Tsokomey,status changed,draft -> confirmed
+GH-AA-00948,Weija,status changed,draft -> confirmed
+GH-AA-00949,Wiaboman,status changed,draft -> confirmed
+GH-AA-00950,Wiejoshi,status changed,draft -> confirmed
+GH-AA-00951,Dansoman Control Market,added,"landmark, Ablekuma West Municipal District"
+GH-AA-00952,Taifa-Burkina,added,"neighbourhood, Ga East Municipal District"

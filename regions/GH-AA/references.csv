@@ -1,0 +1,84 @@
+key,publisher,supports,url
+EC,Electoral Commission of Ghana,Polling stations in 2024. Search by station code. A school or polling site corroborates a name but cannot verify an address.,https://ec.gov.gh/wp-content/uploads/2024/10/Polling_stations.pdf
+MF,Ministry of Finance,First quarter of 2026. The 261 assemblies are listed by financial code.,https://mofep.gov.gh/sites/default/files/reports/economic/2026_Q1_Transfers_Publication.pdf
+GNM,GeoNames,Ghana names and administrative codes. Some boundaries are historical. CC BY 4.0.,https://download.geonames.org/export/dump/GH.zip
+GN1,GeoNames,Ghana names and administrative codes. Some boundaries are historical. CC BY 4.0.,https://download.geonames.org/export/dump/admin1CodesASCII.txt
+GN2,GeoNames,Ghana names and administrative codes. Some boundaries are historical. CC BY 4.0.,https://download.geonames.org/export/dump/admin2Codes.txt
+HD,OCHA via HDX,Ghana administrative boundaries. Polygon check. CC BY-IGO.,https://data.humdata.org/dataset/cod-ab-gha
+GB,"geoBoundaries, Ghana Statistical Service and USAID Ghana HPNO",GHA ADM2. The 2019 layer shares source material with HD. CC BY 4.0.,https://www.geoboundaries.org/api/current/gbOpen/GHA/ADM2/
+NG,NGA via HDX,Historical names and points. Some names also appear in GeoNames.,https://data.humdata.org/dataset/ghana-settlements
+GR,"GRID3 • CIESIN, Columbia University","Ghana settlement grid v3.0, 2024. Derived distances on Pin checks. CC BY-SA 4.0. © Trustees of Columbia University.",https://data.humdata.org/dataset/grid3-gha-settlement-extents-v3-0
+OA,Open Admin Data,Three approximate points on the new entries. The source identifiers are in column P of Places. CC BY 4.0.,https://github.com/open-admin-data/ghana-administrative-divisions/blob/master/data/all-town.json
+OSM,OpenStreetMap via Overture,Map IDs in Places come from the supplied file. © OpenStreetMap contributors. ODbL 1.0.,https://www.openstreetmap.org/copyright
+SO,Shai Osudoku Assembly,"2026 composite budget, published by the Ministry of Finance.",https://www.mofep.gov.gh/sites/default/files/composite-budget/2026/GR/Shai_Osudoku.pdf
+N6,Ningo Prampram Assembly,"2026 composite budget, published by the Ministry of Finance.",https://mofep.gov.gh/sites/default/files/composite-budget/2026/GR/Ningo_Prampram.pdf
+K6,Kpone Katamanso Assembly,"2026 composite budget, published by the Ministry of Finance.",https://www.mofep.gov.gh/sites/default/files/composite-budget/2026/GR/Kpone_Katamanso.pdf
+F6,Ga West Assembly,"2026 composite budget, published by the Ministry of Finance.",https://mofep.gov.gh/sites/default/files/composite-budget/2026/GR/Ga_West.pdf
+A6,Ada East Assembly,"2026 composite budget, published by the Ministry of Finance.",https://www.mofep.gov.gh/sites/default/files/composite-budget/2026/GR/Ada_East.pdf
+G6,Ga South Assembly,"2026 composite budget, published by the Ministry of Finance.",https://mofep.gov.gh/sites/default/files/composite-budget/2026/GR/Ga_South.pdf
+Y6,Ayawaso West Assembly,"2026 composite budget, published by the Ministry of Finance.",https://mofep.gov.gh/sites/default/files/composite-budget/2026/GR/Ayawaso_West.pdf
+AS,Ashaiman Assembly,"2026 composite budget, published by the Ministry of Finance.",https://mofep.gov.gh/sites/default/files/composite-budget/2026/GR/Ashaiman.pdf
+T6,Tema Metropolitan Assembly,"2026 composite budget, published by the Ministry of Finance.",https://mofep.gov.gh/sites/default/files/composite-budget/2026/GR/Tema.pdf
+W6,Weija Gbawe Assembly,"2026 composite budget, published by the Ministry of Finance.",https://www.mofep.gov.gh/sites/default/files/composite-budget/2026/GR/Weija_Gbawe.pdf
+AD,Adentan Assembly,"2026 composite budget, published by the Ministry of Finance.",https://mofep.gov.gh/sites/default/files/composite-budget/2026/GR/Adentan.pdf
+KM,Krowor Assembly,"2026 composite budget, published by the Ministry of Finance.",https://mofep.gov.gh/sites/default/files/composite-budget/2026/GR/Krowor.pdf
+D6,Ablekuma West Assembly,"2026 composite budget, published by the Ministry of Finance.",https://www.mofep.gov.gh/sites/default/files/composite-budget/2026/GR/Ablekuma_West.pdf
+AM6,Accra Metropolitan Assembly,"2026 composite budget, published by the Ministry of Finance.",https://mofep.gov.gh/sites/default/files/composite-budget/2026/GR/Accra.pdf
+LM,La Nkwantanang Madina Assembly,"2026 composite budget, published by the Ministry of Finance.",https://mofep.gov.gh/sites/default/files/composite-budget/2026/GR/La_Nkwantanang_Madina.pdf
+TW6,Tema West Assembly,"2026 composite budget, published by the Ministry of Finance.",https://mofep.gov.gh/sites/default/files/composite-budget/2026/GR/Tema_West.pdf
+KZ,Korle Klottey Assembly,"2026 composite budget, published by the Ministry of Finance.",https://mofep.gov.gh/sites/default/files/composite-budget/2026/GR/Korle_Klottey.pdf
+XX,Ayawaso North Assembly,"2026 composite budget, published by the Ministry of Finance.",https://mofep.gov.gh/sites/default/files/composite-budget/2026/GR/Ayawaso_North.pdf
+LE2,Ledzokuku Assembly,"2026 composite budget, published by the Ministry of Finance.",https://www.mofep.gov.gh/sites/default/files/composite-budget/2026/GR/Ledzokuku_Krowor.pdf
+LA,La Dade Kotopon Assembly,"2026 composite budget, published by the Ministry of Finance.",https://mofep.gov.gh/sites/default/files/composite-budget/2026/GR/La_Dade_Kotopon.pdf
+ZZ,Ablekuma Central Assembly,"2026 composite budget, published by the Ministry of Finance.",https://mofep.gov.gh/sites/default/files/composite-budget/2026/GR/Ablekuma_Central.pdf
+AE,Ada East Assembly,"Ada East medium-term plan, 2018–2021. Includes village population and road tables.",https://www.ndpc.gov.gh/media/GR_Ada_East_MTDP_2018-2021.pdf
+YY,Ayawaso Central Assembly,"2026 composite budget, published by the Ministry of Finance.",https://mofep.gov.gh/sites/default/files/composite-budget/2026/GR/Ayawaso_Central.pdf
+GE,Ga East Assembly,District development or progress report. Use historical names with care.,https://ndpc.gov.gh/media/GR_Ga_East_MTDP_2018-2021.pdf
+GN,Ga North Assembly,Municipal development plan. Check district changes against recent station names.,https://www.gnma.gov.gh/api/download.php?id=2&view=1
+YW,Ayawaso West Assembly,District development or progress report. Use historical names with care.,https://ndpc.gov.gh/media/GR_Ayawaso_West_APR_2020.pdf
+GW,Ga West Assembly,District development or progress report. Use historical names with care.,https://www.ndpc.gov.gh/media/GR_Ga_West_MTDP_2018-2021.pdf
+K2,Kpone Katamanso Assembly,District development or progress report. Use historical names with care.,https://ndpc.gov.gh/media/GR_Kpone_Katamanso_MTDP_2018-2021.pdf
+AW,Ada West Assembly,District development or progress report. Use historical names with care.,https://ndpc.gov.gh/media/GR_Ada_West_MTDP_2018-2021.pdf
+TA,Ga East Assembly,Ga East 2021 budget. Taifa-Burkina Market on PDF p. 4.,https://mofep.gov.gh/sites/default/files/composite-budget/2021/GR/Ga_East.pdf
+ON,Okaikwei North Assembly,District development or progress report. Use historical names with care.,https://www.ndpc.gov.gh/media/GR_Okaikwei_North_APR_2020.pdf
+NP,Ningo Prampram Assembly,District development or progress report. Use historical names with care.,https://ndpc.gov.gh/media/GR_Ningo_Prampram_APR_2020.pdf
+T5,Tema Metropolitan Assembly,"Tema medium-term development plan, 2022–2025. Communities are named in the municipal tables.",https://tma.gov.gh/wp-content/uploads/2024/09/TMA-2022-2025-MTDP.pdf
+S2,Shai Osudoku Assembly,District development or progress report. Use historical names with care.,https://ndpc.gov.gh/media/GR_Shai-Osudoku_APR_2020.pdf
+GG,Ga East Assembly,Composite budget for 2026.,https://mofep.gov.gh/sites/default/files/composite-budget/2026/GR/Ga_East.pdf
+DUD,University of Ghana • Korle Dudor and Ussher Town,ugspace.ug.edu.gh,https://ugspace.ug.edu.gh/server/api/core/bitstreams/d4082c9b-9f0d-41ad-b131-260d8d03640a/content#page=35
+WB,World Bank • Old and New Obane,Historical table listing Old Obane and New Obane separately on PDF p. 133.,https://documents1.worldbank.org/curated/en/396621468251981053/pdf/511660ESW0Whit10Box342025B01PUBLIC1.pdf#page=133
+OKA,Okaishie trading district,ama.gov.gh,https://ama.gov.gh/news-details.php?n=cTcyODcxMDRyNjdubjIwM3FuNjYzN28xMTVxMTJxNTVuM285OG5wMw%3D%3D
+FAD,Old Fadama in the Agbogbloshie area,ugspace.ug.edu.gh,https://ugspace.ug.edu.gh/bitstream/handle/123456789/8309/Emmanuel%20Anyang%20Abeka_%20%20Adaptation%20to%20Urban%20Floods%20Among%20the%20Poor%20in%20the%20Accra%20Metropolitan%20Area_2014.pdf?isAllowed=y&sequence=1#page=110
+CIR,Kwame Nkrumah Circle interchange,luspa.gov.gh,https://luspa.gov.gh/wp-content/uploads/2023/11/GARSDF-Vol-2.pdf#page=79
+WES,Westland and West Legon,"Ayawaso West assembly engagement in the Westland electoral area, also known as West Legon.",https://aywma.gov.gh/news-details.php?n=b29zMjgzMDU5c3EyNDluODZzNjVyNXIzN3E2MjcycjYyczVyNW9vcw%3D%3D
+BOG,Bogwabo school address,www.gcihs.online,https://www.gcihs.online/index.php/contact-us/
+NEW,Old Ningo coastal location,gmmb.gov.gh,https://gmmb.gov.gh/fort-fredensborg-old-ningo/
+AKR,Okushibiade and Akramaman,gawest.gov.gh,https://gawest.gov.gh/documents/2024_Fee_Fixing.pdf#page=1
+SHI,Historic use of South Shiashie,ugspace.ug.edu.gh,https://ugspace.ug.edu.gh/server/api/core/bitstreams/57808674-1a22-4d79-8c5a-5fa48410cc0e/content#page=81
+LAS,Lashibi and Ashaiman,moffa.gov.gh,https://moffa.gov.gh/list-of-licensed-facilites/
+LARTE,Lartebiokorshie area,abcma.gov.gh,https://abcma.gov.gh/commissioned-the-ibe-footbridge-and-unveiled-the-renovated-12-unit-classroom-block-at-lartebiokorshie/
+GRE,Greda Estate,ndpc.gov.gh,https://ndpc.gov.gh/media/GR_Ledzokuku_APR_2020.pdf#page=15
+ADA,Adamorobe in Akuapem South,aksma.gov.gh,https://aksma.gov.gh/documents/2024%20Annual%20Progress%20Report-%20Akuapim%20South%20Municipal%20Assembly.pdf#page=28
+LOM,Lomnava electoral area,www.gcma.gov.gh,https://www.gcma.gov.gh/FINALGCMAMTDP2026-2029.pdf#page=52
+KAS,Kasoa district seat,mofep.gov.gh,https://mofep.gov.gh/sites/default/files/composite-budget/2026/CR/Awutu_Senya_East.pdf#page=4
+TKP,Tokpo resettlement,www.soda.gov.gh,https://www.soda.gov.gh/management-citi-tvciti-fm-hands-over-2unit-block-affected-flood-victims-tokpo
+FAA,Faana assembly visit,gsma.gov.gh,https://gsma.gov.gh/departments/social_welfare_and_community_development.html
+OSU,Christiansborg and Osu,gmmb.gov.gh,https://gmmb.gov.gh/christiansborg-castle-accra-1661/
+KBU,Korle Bu Teaching Hospital,ama.gov.gh,https://ama.gov.gh/sub-metro-details.php?s=Mg%3D%3D
+KOK,Darkuman Kokompe,abnma.gov.gh,https://abnma.gov.gh/the-assembly/about
+SEM,University of Ghana,Sempe New Town and Zabrama Line.,https://ugspace.ug.edu.gh/server/api/core/bitstreams/b2bea7b3-17c6-41e8-8026-7d43d0964099/content#page=14
+CTR,Open Admin Data,"Dansoman Control Market, Ablekuma West. CC BY 4.0.",https://openadmindata.org/gh/towns/dansoman-control-market/
+AW2,Ada West Assembly,Nakomkope in the 2024 agriculture report.,https://www.adawest.gov.gh/wp-content/uploads/2025/03/DEPARTMENT-OF-AGRICULTURE-ANNUAL-REPORT-2024.pdf#page=6
+QUA,University of Ghana,The former quarry at Mallam was a specific site.,https://ugspace.ug.edu.gh/server/api/core/bitstreams/3ff2ea03-ed8d-45c1-8ea3-7c2892223e49/content#page=48
+GAS,Ga South Assembly,List of communities under the reorganised assembly.,https://gsma.gov.gh/faq.html
+GS1,Ga South Assembly,March 2024 visit to five communities.,https://gsma.gov.gh/news/mcd.html
+GS2,Ga South Assembly,February 2024 visit to Akweiman and neighbouring communities.,https://www.gsma.gov.gh/news/mcd1.html
+TW,Tema West Assembly,"Annual action plan showing communities on the municipal map, PDF p. 17.",https://twma.gov.gh/document/TWMA_2021_AAP_DPAT.pdf#page=17
+NW,University of Ghana,New Weija in a study of Ga South. Compare with the current polling list.,https://ugspace.ug.edu.gh/server/api/core/bitstreams/bafde7c1-fc41-47bf-9d55-6e8e6e0105bb/content#page=96
+GS4,Ga South Assembly,"2024 budget, Tsokomey.",https://www.mofep.gov.gh/sites/default/files/composite-budget/2024/GR/Ga_South.pdf#page=10
+DA,University of Ghana,Adentan neighbourhoods and variant spellings.,https://ugspace.ug.edu.gh/server/api/core/bitstreams/bf2ffad8-b287-490c-b38a-247bfb59a466/content#page=46
+ND,Adentan Assembly,"Adentan development plan, 2018–2021.",https://ndpc.gov.gh/media/GR_Adentan_MTDP_2018-2021.pdf
+AO,"Greater Accra • flood hotspots, 2023",Flood-prone areas by assembly.,https://adma.gov.gh/wp-content/uploads/2024/01/GARID-MMAs-FLOOD-HOTSPOT-AREAS-1.pdf
+JS,New Juaben North Assembly • history,mofep.gov.gh,https://mofep.gov.gh/sites/default/files/composite-budget/2026/ER/New_Juaben_North.pdf#page=4
+LB,Bibiani Anhwiaso Bekwai Assembly,mofep.gov.gh,https://mofep.gov.gh/sites/default/files/composite-budget/2023/WN/Bibiani.pdf#page=4
+KR,Ofankor and Pokuase zonal council,gnma.gov.gh,https://gnma.gov.gh/pages/department.php?slug=ofankor-pokuase-zonal-council

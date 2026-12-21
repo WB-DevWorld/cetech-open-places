@@ -1,0 +1,26 @@
+{
+  "region": "GH-AA",
+  "raw_records": {
+    "osm": 528,
+    "geonames": 604,
+    "dr5hn": 14
+  },
+  "places": 885,
+  "by_kind": {
+    "town": 495,
+    "suburb": 228,
+    "neighbourhood": 75,
+    "village": 65,
+    "hamlet": 21,
+    "landmark": 1
+  },
+  "by_source_count": {
+    "2": 217,
+    "1": 655,
+    "3": 13
+  },
+  "possible_duplicates": 13,
+  "fuzzy_merges": 50,
+  "no_district": 0,
+  "checklist": {}
+}

@@ -1,0 +1,23 @@
+{
+  "region": "GH-SV",
+  "raw_records": {
+    "osm": 228,
+    "geonames": 456,
+    "dr5hn": 8
+  },
+  "places": 583,
+  "by_kind": {
+    "village": 98,
+    "town": 460,
+    "hamlet": 25
+  },
+  "by_source_count": {
+    "1": 482,
+    "2": 99,
+    "3": 2
+  },
+  "possible_duplicates": 13,
+  "fuzzy_merges": 7,
+  "no_district": 1,
+  "checklist": {}
+}

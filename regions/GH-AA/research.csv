@@ -1,0 +1,951 @@
+place_id,assessment,proposed_name,proposed_district,region_name,pin_action,relationship,linked_id,search_variants,evidence,research_decision,question
+GH-AA-00001,Supported,Abossey Okai,Ablekuma Central,Greater Accra,No alert,,,,"Staff, EC C170101, ZZ p. 4",keep,A polling site in Ablekuma Central uses “Abossey Okai”.
+GH-AA-00002,Supported,Agbogbloshie,Accra Metro,Greater Accra,Check pin,,,Agbogloshie,"AO p. 2, FAD",wrong district,Keep the Agbogbloshie market area distinct from Old Fadama. The assembly list places the market under Accra.
+GH-AA-00003,Check locally,Asoredanho,Ablekuma Central,Greater Accra,Hold pin,,,,EC C161216A and C170325,not sure,The name appears in both Ablekuma North and Central. Ask for a junction or street before choosing the side.
+GH-AA-00004,Supported,Banana Inn,Ablekuma Central,Greater Accra,Check pin,,,,"Staff, EC C170520, ZZ p. 11",keep,A polling site in Ablekuma Central uses “Banana Inn”.
+GH-AA-00005,Area or landmark,Korle Lagoon Area,Ablekuma Central,Greater Accra,Ask for detail,,,,"Staff, HD",keep,"Lagoon area. Ask for the bank, nearest community and entrance before choosing a district."
+GH-AA-00006,Supported,Lartebiokorshie,Ablekuma Central,Greater Accra,No alert,,,Lartebiokorshi | Larterbiokorshie | Lartebiokoshie,"Staff, EC C170601A, ZZ p. 10",keep,A polling site in Ablekuma Central uses “Lartebiokorshie”.
+GH-AA-00007,Supported,Mataheko,Ablekuma Central,Greater Accra,Check pin,,,,"Staff, EC C170201A, ZZ p. 4",keep,A polling site in Ablekuma Central uses “Mataheko”. Verify the street because the map differs.
+GH-AA-00008,Supported,New Abossey Okai,Ablekuma Central,Greater Accra,Check pin,,,West Abossey Okai,"Staff, EC C170311, ZZ p. 11",keep,A polling site in Ablekuma Central uses “New Abossey Okai”. Verify the street because the map differs.
+GH-AA-00009,Supported,New Mamprobi,Accra Metro,Greater Accra,Check pin,,,,"EC C130508, AM6 p. 4",wrong district,New Mamprobi is in the Ablekuma South sub-metro of Accra.
+GH-AA-00010,Supported,New Russia,Ablekuma Central,Greater Accra,No alert,,,,"Staff, EC C170411",keep,A polling site in Ablekuma Central uses “New Russia”.
+GH-AA-00011,Supported,Russia,Ablekuma Central,Greater Accra,No alert,,,,"Staff, EC C170401A",keep,A polling site in Ablekuma Central uses “Russia”.
+GH-AA-00012,Supported,Sabon Zongo,Ablekuma Central,Greater Accra,No alert,,,,"Staff, EC C170707, ZZ p. 11",keep,A polling site in Ablekuma Central uses “Sabon Zongo”.
+GH-AA-00013,Supported,Sempe,Ablekuma Central,Greater Accra,Check pin,,,,"Staff, EC C170601A",keep,A polling site in Ablekuma Central uses “Sempe”.
+GH-AA-00014,Supported,Sukura,Ablekuma Central,Greater Accra,No alert,,,Shukura,"EC C170414A, Staff",keep,Retain Sukura and the polling spelling Shukura for search.
+GH-AA-00015,Supported,Zamrama Line,Ablekuma Central,Greater Accra,Check pin,,,Zamarama Line | Zambrama Line | Zabrama Line | Sempe New Town,"SEM, EC C170518A, Staff",keep,The traditional name Sempe New Town matches Zabrama Line. The EC uses Zamarama Line. Confirm the exact local section before activating this alias.
+GH-AA-00016,Supported,Awoshie,Ablekuma North,Greater Accra,No alert,,,Awoshi,"Staff, EC C160601A, AO p. 1",keep,A polling site in Ablekuma North uses “Awoshie”.
+GH-AA-00017,Provisional,Chuim,Ablekuma North,Greater Accra,Local check,,,,Staff,not sure,Check whether riders use Chuim or Tsuim for this older locality near Odorkor.
+GH-AA-00018,Supported,Darkuman,Ablekuma North,Greater Accra,No alert,,,,"Staff, EC C160101A",keep,A polling site in Ablekuma North uses “Darkuman”.
+GH-AA-00019,Staff basis,Hansonic,Ablekuma North,Greater Accra,No alert,,,Dansoman Junction,"Staff, OSM n12791524520@2",keep,Retain the staff choice for Ablekuma North. Additional documentary confirmation is limited.
+GH-AA-00020,Supported,Hong Kong,Ablekuma North,Greater Accra,No alert,,,,"Staff, EC C160410A",keep,A polling site in Ablekuma North uses “Hong Kong”.
+GH-AA-00021,Staff basis,Kata,Ablekuma North,Greater Accra,No alert,,,,"Staff, OSM n12787844176@1",keep,Retain the staff choice for Ablekuma North. Additional documentary confirmation is limited.
+GH-AA-00022,Supported,Kwashiebu,Ablekuma North,Greater Accra,No alert,,,Kwashie Bu,EC C160709A and C031301,keep,Use Kwashiebu with a street qualifier. Kwashie Bu appears in two electoral districts.
+GH-AA-00023,Supported,Kwashieman,Ablekuma North,Greater Accra,No alert,,,Kwasiman,"Staff, EC C160401A",keep,A polling site in Ablekuma North uses “Kwashieman”.
+GH-AA-00024,Staff basis,Masalatsi,Ablekuma North,Greater Accra,No alert,,,,"Staff, OSM n13594693923@1",keep,Retain the staff choice for Ablekuma North. Additional documentary confirmation is limited.
+GH-AA-00025,Supported,North Odorkor,Ablekuma North,Greater Accra,No alert,,,North Ordokor,"Staff, EC C161005A",keep,A polling site in Ablekuma North uses “North Odorkor”.
+GH-AA-00026,Supported,Odorkor,Ablekuma North,Greater Accra,No alert,,,,"Staff, EC C160207A, AO p. 1",keep,A polling site in Ablekuma North uses “Odorkor”.
+GH-AA-00027,Supported,Official Town,Ablekuma North,Greater Accra,No alert,,,,"Staff, EC C160103",keep,A polling site in Ablekuma North uses “Official Town”.
+GH-AA-00028,Supported,Otaten,Ablekuma North,Greater Accra,No alert,,,,"Staff, EC C161112",keep,A polling site in Ablekuma North uses “Otaten”.
+GH-AA-00029,Supported,Otojor,Ablekuma West,Greater Accra,Check pin,,,,AO p. 1,wrong district,The assembly list identifies Otojor near SSNIT Down in Ablekuma West.
+GH-AA-00030,Supported,Sakaman,Ablekuma North,Greater Accra,No alert,,,,"Staff, EC C161403A",keep,A polling site in Ablekuma North uses “Sakaman”.
+GH-AA-00031,Supported,South Odorkor,Ablekuma North,Greater Accra,No alert,,,South Ordokor,"Staff, EC C161101A",keep,A polling site in Ablekuma North uses “South Odorkor”.
+GH-AA-00032,Supported,Tsabaa,Ablekuma North,Greater Accra,No alert,,,,AO p. 1,keep,The assembly list places Odorkor Tsabaa in Ablekuma North. Retain the name separately from Sakaman.
+GH-AA-00033,Supported,Tweneboa,Ablekuma North,Greater Accra,No alert,,,,"Staff, EC C161104A",keep,A polling site in Ablekuma North uses “Tweneboa”.
+GH-AA-00034,Check locally,Akweteman,Ablekuma West,Greater Accra,Hold pin,,,,EC C150903,not sure,Akweteman is on the Okaikwei North list. Check the southern point near Mpoase against GH-AA-00753.
+GH-AA-00035,Area or landmark,Damba,Ablekuma West,Greater Accra,Ask for detail,Part of,GH-AA-00036,,Staff,keep,Retain this name under Dansoman. Staff identify an older village and Damba Street. Ask for the street.
+GH-AA-00036,Supported,Dansoman,Ablekuma West,Greater Accra,No alert,,,Dansoman Estate,"Staff, EC C180101A, D6 p. 4",keep,A polling site in Ablekuma West uses “Dansoman”.
+GH-AA-00037,Supported,Gbegbeyise,Ablekuma West,Greater Accra,No alert,,,Gbegbe | Gbegbese,"Staff, EC C180106, D6 p. 6",keep,A polling site in Ablekuma West uses “Gbegbeyise”.
+GH-AA-00038,Supported,Glefe,Ablekuma West,Greater Accra,Check pin,,,Grefi,"Staff, EC C180205A, D6 p. 53",rename,A polling site in Ablekuma West uses “Glefe”. Use the staff spelling and retain Grefi as an alias. Verify the street because the map differs.
+GH-AA-00039,Check locally,Jonkobri,Ablekuma West,Greater Accra,Hold pin,,,,Staff,not sure,Confirm whether Jonkobri is still used as a separate destination within Dansoman Estates.
+GH-AA-00040,Supported,Mamponse,Ablekuma West,Greater Accra,No alert,,,Manponse,"Staff, EC C180306A, AO p. 1",rename,A polling site in Ablekuma West uses “Mamponse”. Use the staff spelling and retain Manponse as an alias.
+GH-AA-00041,Supported,Mpoase,Ablekuma West,Greater Accra,No alert,,,Mampoase | Mpuase | Mpuasee,"Staff, EC C180201A, D6 p. 10",keep,A polling site in Ablekuma West uses “Mpoase”.
+GH-AA-00042,Supported,Opetekwei,Ablekuma West,Greater Accra,No alert,,,Opetekwe,"Staff, EC C180413",rename,A polling site in Ablekuma West uses “Opetekwei”. Use the staff spelling and retain Opetekwe as an alias.
+GH-AA-00043,Supported,Tunga,Ablekuma West,Greater Accra,No alert,,,,"Staff, EC C180601",keep,A polling site in Ablekuma West uses “Tunga”.
+GH-AA-00044,Area or landmark,Ablekuma South Sub Metropolitan District,Accra Metro,Greater Accra,Check pin,,,Ablekuma South Sub Metro,"KBU, AM6 p. 4",keep,Use this administrative area as a heading and request a neighbourhood in Accra.
+GH-AA-00045,Staff basis,Aborgwe,Accra Metro,Greater Accra,Check pin,,,,"Staff, OSM n12791524515@2",keep,Retain the staff choice for Accra. Check the district against the street.
+GH-AA-00046,Staff basis,Accra Central,Accra Metro,Greater Accra,No alert,,,,"Staff, GNM 8541920",keep,Retain the staff choice for Accra. Additional documentary confirmation is limited.
+GH-AA-00047,Staff basis,Adedeinkpo,Accra Metro,Greater Accra,No alert,,,,"Staff, OSM r20413039@1",keep,Retain the staff choice for Accra. Additional documentary confirmation is limited.
+GH-AA-00048,Area or landmark,Ashiedu Keteke Sub Metropolitan District,Accra Metro,Greater Accra,Ask for detail,,,Ashiedu Keteke Sub Metro,AM6 p. 4,keep,Ask for the neighbourhood within the Ashiedu Keteke sub-metro of Accra.
+GH-AA-00049,Supported,Avenor,Accra Metro,Greater Accra,Check pin,,,,"Staff, EC C120408",keep,A polling site in Accra uses “Avenor”. Verify the street because the map differs.
+GH-AA-00050,Supported,Awudome,Accra Metro,Greater Accra,Check pin,,,Awudome Estate,"Staff, EC C120201",keep,A polling site in Accra uses “Awudome”. Verify the street because the map differs.
+GH-AA-00051,Supported,Bubuashie,Accra Metro,Greater Accra,Check pin,,,Bubiashie,"Staff, EC C120101",keep,A polling site in Accra uses “Bubiashie”. Preserve both search forms. Verify the street because the map differs.
+GH-AA-00052,Staff basis,Bubuashie Ayigbe Town,Accra Metro,Greater Accra,Check pin,,,,"Staff, OSM n12787844174@1",keep,Retain the staff choice for Accra. Check the district against the street.
+GH-AA-00053,Supported,Bukom,Accra Metro,Greater Accra,No alert,,,,"Staff, EC C140305A",keep,A polling site in Accra uses “Bukom”.
+GH-AA-00054,Supported,Camara,Accra Metro,Greater Accra,Check pin,,,,"Staff, EC C130507",keep,A polling site in Accra uses “Camara”. Verify the street because the map differs.
+GH-AA-00055,Supported,Chorkor,Accra Metro,Greater Accra,Check pin,,,,"Staff, EC C130401A",keep,A polling site in Accra uses “Chorkor”. Verify the street because the map differs.
+GH-AA-00056,Supported,James Town,Accra Metro,Greater Accra,No alert,,,Jamestown,"Staff, EC C140108A, AM6 p. 15",keep,A polling site in Accra uses “James Town”.
+GH-AA-00057,Supported,Kaneshie,Accra Metro,Greater Accra,Check pin,,,,"Staff, EC C120205A, AM6 p. 9",keep,A polling site in Accra uses “Kaneshie”. Verify the street because the map differs.
+GH-AA-00058,Supported,Darkuman Kokompe,Ablekuma North,Greater Accra,Check pin,,,Kokompe,KOK,wrong district,Use Darkuman Kokompe to distinguish this assembly area from other Kokompe names.
+GH-AA-00059,Supported,Korle Bu,Accra Metro,Greater Accra,Check pin,,,,"Staff, EC C130201",keep,A polling site in Accra uses “Korle Bu”. Verify the street because the map differs.
+GH-AA-00060,Area or landmark,Korle Bu Teaching Hospital,Accra Metro,Greater Accra,Check pin,Part of,GH-AA-00059,Korle Bu Hospital,"KBU, EC C130214A",rename,Keep under Accra’s Ablekuma South sub-metro. Ask for a gate or department at the hospital.
+GH-AA-00061,Supported,Korle Dudor,Accra Metro,Greater Accra,No alert,,,,DUD,keep,The study lists Korle Dudor separately from Ussher Town. Keep both records.
+GH-AA-00062,Supported,Korle Gonno,Accra Metro,Greater Accra,Check pin,,,,"Staff, EC C130101",keep,A polling site in Accra uses “Korle Gonno”. Verify the street because the map differs.
+GH-AA-00063,Staff basis,Lantemame,Accra Metro,Greater Accra,Check pin,,,,"Staff, OSM n2147840742@5",keep,Retain the staff choice for Accra. Check the district against the street.
+GH-AA-00064,Supported,Mamprobi,Accra Metro,Greater Accra,Check pin,,,,"Staff, EC C130301, AM6 p. 15",keep,A polling site in Accra uses “Mamprobi”. Verify the street because the map differs.
+GH-AA-00065,Staff basis,North Industrial Area,Accra Metro,Greater Accra,Check pin,,,,"Staff, GNM 8457208",keep,Retain the staff choice for Accra. Check the district against the street.
+GH-AA-00066,Staff basis,North Kaneshie,Accra Metro,Greater Accra,Check pin,,,,"Staff, GNM 8457209",keep,Retain the staff choice for Accra. Check the district against the street.
+GH-AA-00067,Area or landmark,Okaikoi South Sub Metropolitan District,Accra Metro,Greater Accra,Check pin,,,Okaikoi South Sub Metro,AM6 p. 4,keep,Ask for a neighbourhood inside the Okaikoi South sub-metro.
+GH-AA-00068,Provisional,Old Dansoman,Ablekuma West,Greater Accra,Check pin,,,Old Damsoman,"AO p. 1, EC C180101A",not sure,Dansoman is in Ablekuma West. Verify the old-town label and access landmark.
+GH-AA-00069,Supported,Old Fadama,Accra Metro,Greater Accra,Check pin,Part of,GH-AA-00002,Sodom and Gomorah | Sodom and Gomorrah,"FAD, EC C140625A",keep,Old Fadama is a settlement within the wider Agbogbloshie area. Distinguish it from the market.
+GH-AA-00070,Check locally,Quarters,Accra Metro,Greater Accra,Hold pin,,,,Staff,not sure,Quarters is too broad. Ask which quarters and for a street or landmark in Accra.
+GH-AA-00071,Staff basis,South Industrial Area,Accra Metro,Greater Accra,Check pin,,,,"Staff, GNM 8457023",keep,Retain the staff choice for Accra. Check the district against the street.
+GH-AA-00072,Check locally,South Tesano,Okaikwei North,Greater Accra,Hold pin,,,,"Staff, EC C120422",not sure,Tesano addresses cover different authorities. Confirm the street before assigning the South qualifier.
+GH-AA-00073,Supported,Ussher Town,Accra Metro,Greater Accra,No alert,,,,DUD,keep,The community study lists Ussher Town separately. Suppress the inherited Korle Dudor alias.
+GH-AA-00074,Staff basis,Victoriaborg,Accra Metro,Greater Accra,No alert,,,,"Staff, GNM 8456974",keep,Retain the staff choice for Accra. Additional documentary confirmation is limited.
+GH-AA-00075,Check locally,Wiaboman,Weija-Gbawe,Greater Accra,Hold pin,,,,EC C021404A,not sure,The EC lists Wiaboman in Weija-Gbawe. Confirm this southern point against GH-AA-00949 before linking.
+GH-AA-00076,Staff basis,Zoti,Accra Metro,Greater Accra,Check pin,,,,"Staff, OSM n12791524517@2",keep,Retain the staff choice for Accra. Check the district against the street.
+GH-AA-00077,Supported,Ada Foah,Ada East,Greater Accra,No alert,,,Ada | Adda | Addafoa | Addah | Beachtown | Ada Fua | Foah,"MF 102, EC C311601",keep,Keep the district seat and add the nearby Ada Fua variant as an alias.
+GH-AA-00078,Redirect,Ada Foah,Ada East,Greater Accra,Use linked ID,Use instead,GH-AA-00077,,"MF 102, EC C311601, Places",merge into another place,The names and locations support a link to Ada Foah (188 m apart). Retain both source IDs.
+GH-AA-00079,Supported,Kasseh,Ada East,Greater Accra,No alert,,,Ada Kasseh,"EC C310101, AE p. 57",rename,Use the market and school spelling Kasseh. Preserve Ada Kasseh for search.
+GH-AA-00080,Provisional,Ada Panya,Ada East,Greater Accra,Local check,,,Ada Payna,AE p. 19,not sure,The plan names Panya on a route from Big Ada. Verify the Riverside label before use.
+GH-AA-00081,Provisional,Adewuke,Ada East,Greater Accra,Local check,,,Adouke,"NG, GNM 2305902, HD",not sure,A nearby historical point uses “Adewuke”. Confirm present usage and an access landmark in Ada East.
+GH-AA-00082,Check locally,Adiawukope,Ada East,Greater Accra,Hold pin,,,Adiawakope | Ametepe Korpe,"GNM 2305897, GR",not sure,The nearest settlement grid cell is over 500 m away. Ask for a road or landmark in Adiawukope. A grid gap alone cannot rule out a village.
+GH-AA-00083,Check locally,Afiadenyigba,Ada West,Greater Accra,Hold pin,,,Afiadenyiba,"EC C300901, GNM",not sure,The school and gazetteer suggest Ada West. Verify the boundary and approach near Yomourkope before moving.
+GH-AA-00084,Provisional,Afruve,Ada East,Greater Accra,Local check,,,Afrive,EC C312101,not sure,Afrive is an alternate spelling. Check whether the Aflive school serves this settlement.
+GH-AA-00085,Check locally,Agbokpi,Ada East,Greater Accra,Hold pin,,,,"GNM 2305574, HD",not sure,Confirm the side of the mapped boundary and the road serving Agbokpi.
+GH-AA-00086,Outside region,Agbove,South Tongu,Volta,Exclude,,,Agbeve,"GNM 2305566, HD, MF 131",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00087,Provisional,Agbutiakope,Ada East,Greater Accra,Local check,,,,"NG, GNM 2305564, HD",not sure,A nearby historical point uses “Agbutiakope”. Confirm present usage and an access landmark in Ada East.
+GH-AA-00088,Outside region,Agudekope,South Tongu,Volta,Exclude,,,Agude Korpe,"GNM 2305481, HD, MF 131",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list. Confirm the boundary before reassignment.
+GH-AA-00089,Provisional,Ahakukope,Ada East,Greater Accra,Local check,,,Abakukope,"GNM 2305470, HD",not sure,The point lies within Ada East. Check whether residents use “Ahakukope” today and obtain a nearby landmark.
+GH-AA-00090,Check locally,Ahiamajikope,Ada East,Greater Accra,Hold pin,,,,"GNM 2305449, GR",not sure,The nearest settlement grid cell is over 500 m away. Ask for a road or landmark in Ahiamajikope. A grid gap alone cannot rule out a village.
+GH-AA-00091,Outside region,Ajake,South Tongu,Volta,Exclude,,,Adzake,"GNM 2305332, HD, MF 131",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00092,Check locally,Ajakpakope,Ada East,Greater Accra,Hold pin,,,,"GNM 2305330, GR, NG",not sure,The nearest settlement grid cell is over 500 m away. Ask for a road or landmark in Ajakpakope. A grid gap alone cannot rule out a village.
+GH-AA-00093,Outside region,Akamukope,South Tongu,Volta,Exclude,,,Akamkorpe,"GNM 2305216, HD, MF 131",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list. Confirm the boundary before reassignment.
+GH-AA-00094,Check locally,Akligbekope,Ada East,Greater Accra,Hold pin,,,Aklibwekope | Akligbe Korpe,"GNM 2305156, HD",not sure,Confirm the side of the mapped boundary and the road serving Akligbekope.
+GH-AA-00095,Outside region,Akudome,South Tongu,Volta,Exclude,,,,"GNM 2305003, HD, MF 131",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00096,Outside region,Akwekope,South Tongu,Volta,Exclude,,,Akwe Korpe,"GNM 2304926, HD, MF 131",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00097,Provisional,Alokpe,Ada East,Greater Accra,Local check,,,,EC C312103,not sure,Ask whether Alokpe and the Alorkpem school locality are the same community.
+GH-AA-00098,Supported,Aminapa,Ada East,Greater Accra,No alert,,,,"EC C312705, A6 p. 17",keep,A polling site in Ada East uses “Aminapa”.
+GH-AA-00099,Supported,Amlakpo,Ada East,Greater Accra,No alert,,,,"EC C310601, AE p. 38",keep,A polling site in Ada East uses “Amlakpo”.
+GH-AA-00100,Check locally,Anazome,Ada East,Greater Accra,Hold pin,,,Anasome,"HD, GNM",not sure,"Near the river boundary. Obtain the correct bank, community and crossing."
+GH-AA-00101,Check locally,Anyakope,Ada East,Greater Accra,Hold pin,,,,EC C312501,not sure,Anyapo is nearby. Ask if Anyakpor is intended and confirm the local spelling.
+GH-AA-00102,Check locally,Anyapo,Ada East,Greater Accra,Hold pin,,,,"HD, GNM",not sure,"Check the island, bank or landing point separately from Anyakope."
+GH-AA-00103,Supported,Asigbekope,Ada East,Greater Accra,No alert,,,,"EC C310201A, A6 p. 4",keep,A polling site in Ada East uses “Asigbekope”.
+GH-AA-00104,Check locally,Atawtawkope,Ada East,Greater Accra,Hold pin,,,,"GNM 2303882, GR, NG",not sure,The nearest settlement grid cell is over 500 m away. Ask for a road or landmark in Atawtawkope. A grid gap alone cannot rule out a village.
+GH-AA-00105,Outside region,Atropo,South Tongu,Volta,Exclude,,,Atrukpo,"GNM 2303788, HD, MF 131",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list. Confirm the boundary before reassignment.
+GH-AA-00106,Provisional,Avegoeme,Ada East,Greater Accra,Local check,,,,"GNM 2303731, HD",not sure,The point lies within Ada East. Check whether residents use “Avegoeme” today and obtain a nearby landmark.
+GH-AA-00107,Provisional,Ayonukope,Ada East,Greater Accra,Local check,,,,"NG, GNM 2303562, HD",not sure,A nearby historical point uses “Ayonukope”. Confirm present usage and an access landmark in Ada East.
+GH-AA-00108,Supported,Azizanya,Ada East,Greater Accra,No alert,,,,"EC C311901, A6 p. 17",keep,A polling site in Ada East uses “Azizanya”.
+GH-AA-00109,Check locally,Banavekope,Ada East,Greater Accra,Hold pin,,,Gbanave Korpe,"GNM 2303418, GR",not sure,The nearest settlement grid cell is over 500 m away. Ask for a road or landmark in Banavekope. A grid gap alone cannot rule out a village.
+GH-AA-00110,Supported,Bedeku,Ada East,Greater Accra,No alert,,,,"EC C310301, A6 p. 12",keep,A polling site in Ada East uses “Bedeku”.
+GH-AA-00111,Supported,Big Ada,Ada East,Greater Accra,No alert,,,Big Adda,"EC C311001, A6 p. 4",keep,A polling site in Ada East uses “Big Ada”.
+GH-AA-00112,Outside region,Bunikoshikope,South Tongu,Volta,Exclude,,,,"GNM 2302437, HD, MF 131",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00113,Provisional,Bwetakope,Ada East,Greater Accra,Local check,,,,"NG, GNM 2302358, HD",not sure,A nearby historical point uses “Bwetakope”. Confirm present usage and an access landmark in Ada East.
+GH-AA-00114,Outside region,Chichekope,South Tongu,Volta,Exclude,,,,"GNM 2302248, HD, MF 131",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00115,Provisional,Dedekope,Ada East,Greater Accra,Local check,,,Dedekorpe,"NG, GNM 2301877, HD",not sure,A nearby historical point uses “Dedekorpe”. Confirm present usage and an access landmark in Ada East.
+GH-AA-00116,Check locally,Dedo,Ada East,Greater Accra,Hold pin,,,,"GNM 2301869, HD",not sure,Confirm the side of the mapped boundary and the road serving Dedo.
+GH-AA-00117,Supported,Dogo,Ada East,Greater Accra,No alert,,,,"EC C310501, AE p. 57",keep,A polling site in Ada East uses “Dogo”.
+GH-AA-00118,Supported,Dornguam,Ada East,Greater Accra,No alert,,,Dongwam,EC C310505,rename,Use the school spelling Dornguam and preserve Dongwam.
+GH-AA-00119,Supported,Elavanyo,Ada East,Greater Accra,No alert,,,Alavanyo,"A6 p. 4, EC C312601",keep,Preserve Elavanyo and the electoral spelling Alavanyo.
+GH-AA-00120,Supported,Fantevikope,Ada East,Greater Accra,No alert,,,Fantivikope | Fantevi Korpe,EC C310202,rename,Use the primary school spelling Fantevikope for search. Keep the original name as an alias.
+GH-AA-00121,Outside region,Fiave,South Tongu,Volta,Exclude,,,,"GNM 2300933, HD, MF 131",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00122,Provisional,Glume,Ada East,Greater Accra,Local check,,,,"NG, GNM 2300630, HD",not sure,A nearby historical point uses “Glume”. Confirm present usage and an access landmark in Ada East.
+GH-AA-00123,Provisional,Halagbe,Ada East,Greater Accra,Local check,,,Aragbe,"NG, GNM 2300472, HD",not sure,A nearby historical point uses “Aragbe”. Confirm present usage and an access landmark in Ada East.
+GH-AA-00124,Outside region,Ikenyakope,South Tongu,Volta,Exclude,,,,"GNM 2300301, HD, MF 131",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list. Confirm the boundary before reassignment.
+GH-AA-00125,Outside region,Jetokwe,South Tongu,Volta,Exclude,,,Dzetokwe,"GNM 2300120, HD, MF 131",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00126,Supported,Kaja,Ada East,Greater Accra,No alert,,,Kadza,AE p. 19,keep,A district publication for Ada East uses “Kaja”.
+GH-AA-00127,Check locally,Kase,Ada East,Greater Accra,Hold pin,,,Kesse,"EC C310101, GNM",not sure,Check if Kase refers to Kasseh or an independent village. Obtain a landmark before any merge.
+GH-AA-00128,Provisional,Kenaw,Ada East,Greater Accra,Local check,,,Keno Dokupiti Korpe,"NG, GNM 2299668, HD",not sure,A nearby historical point uses “Kenaw”. Confirm present usage and an access landmark in Ada East.
+GH-AA-00129,Supported,Korpehem,Ada East,Greater Accra,No alert,,,Kopehem,EC C310602,rename,The school is listed as Korpehem. Keep the original spelling for search.
+GH-AA-00130,Supported,Korlekope,Ada East,Greater Accra,Check pin,,,Kolekorpe,EC C310304A,keep,Use Korlekope. Verify the separate Kolikope point before treating it as an alias.
+GH-AA-00131,Check locally,Kotobebe,Ada East,Greater Accra,Hold pin,,,Kotobebi,"GNM 2299293, GR, NG",not sure,The nearest settlement grid cell is over 500 m away. Ask for a road or landmark in Kotobebe. A grid gap alone cannot rule out a village.
+GH-AA-00132,Outside region,Kpajakope,South Tongu,Volta,Exclude,,,Kpa Korpe,"GNM 2299266, HD, MF 131",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list. Confirm the boundary before reassignment.
+GH-AA-00133,Supported,Kpetsupanya,Ada East,Greater Accra,No alert,,,,"EC C310903, AE p. 57",keep,A polling site in Ada East uses “Kpetsupanya”.
+GH-AA-00134,Supported,Kpodokope,Ada East,Greater Accra,No alert,,,,AE p. 57,keep,A district publication for Ada East uses “Kpodokope”.
+GH-AA-00135,Provisional,Kujetukope,Ada West,Greater Accra,Check pin,,,Kudzetokorpe,"GNM, HD",not sure,The GeoNames code suggests Ada West. Ask which electoral area serves this village before reassignment.
+GH-AA-00136,Check locally,Kumikope,Ada East,Greater Accra,Hold pin,,,Kumi Korpe,"GNM 2298873, GR, NG",not sure,The nearest settlement grid cell is over 500 m away. Ask for a road or landmark in Kumikope. A grid gap alone cannot rule out a village.
+GH-AA-00137,Provisional,Kungbo,Ada East,Greater Accra,Local check,,,Kunmo,"NG, GNM 2298847, HD",not sure,A nearby historical point uses “Kungbo”. Confirm present usage and an access landmark in Ada East.
+GH-AA-00138,Supported,Kunyenya,Ada East,Greater Accra,Check pin,,,,"EC C310305, AE p. 19",keep,A polling site in Ada East uses “Kunyenya”.
+GH-AA-00139,Provisional,Kuvenya Ada,Ada East,Greater Accra,Local check,,,,"OSM n9537670694@1, HD",not sure,The point lies within Ada East. Check whether residents use “Kuvenya Ada” today and obtain a nearby landmark.
+GH-AA-00140,Outside region,Kwaotakope,South Tongu,Volta,Exclude,,,,"GNM 2298614, HD, MF 131",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00141,Supported,Lufenya,Ada East,Greater Accra,Check pin,,,,EC C310603,keep,A polling site in Ada East uses “Lufenya”.
+GH-AA-00142,Check locally,Mawujingwa,Ada East,Greater Accra,Hold pin,,,,"GNM 2298125, GR",not sure,The nearest settlement grid cell is over 500 m away. Ask for a road or landmark in Mawujingwa. A grid gap alone cannot rule out a village.
+GH-AA-00143,Provisional,Nubwakope,Ada East,Greater Accra,Local check,,,Nubuo Korpe Doosi | Nubwakofe,"NG, GNM 2296993, HD",not sure,A nearby historical point uses “Nubuo Korpe Doosi”. Confirm present usage and an access landmark in Ada East.
+GH-AA-00144,Check locally,Obame,Ada East,Greater Accra,Hold pin,,,,"WB p. 133, GNM",not sure,Confirm Obame independently from Old and New Obane. The final consonant alone cannot settle the match.
+GH-AA-00145,Supported,Old Obane,Ada East,Greater Accra,Check pin,,,Obane Old,"WB p. 133, Places",rename,The population table distinguishes old and new settlements. The original alias identifies this as Old Obane.
+GH-AA-00146,Supported,New Obane,Ada East,Greater Accra,Check pin,,,Abane | Obane New,"WB p. 133, Places",rename,The original alias and the historical population table identify New Obane separately.
+GH-AA-00147,Provisional,Okansekope,Ada East,Greater Accra,Local check,,,Ocansey Korpe,"NG, GNM 2296381, HD",not sure,A nearby historical point uses “Ocansey Korpe”. Confirm present usage and an access landmark in Ada East.
+GH-AA-00148,Check locally,Otrokpe,Ada East,Greater Accra,Hold pin,,,Otropoe,"EC C312403A, HD",not sure,The coordinate is outside the mapped land. Check the Otrokpe spelling and obtain the correct landing point.
+GH-AA-00149,Outside region,Owulakofe,South Tongu,Volta,Exclude,,,,"GNM 2296209, HD, MF 131",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00150,Provisional,Ponya,Ada East,Greater Accra,Local check,,,,"NG, GNM 2295885, HD",not sure,A nearby historical point uses “Ponya”. Confirm present usage and an access landmark in Ada East.
+GH-AA-00151,Supported,Pute,Ada East,Greater Accra,No alert,,,Fute | Occo,"EC C312701, A6 p. 4",keep,A polling site in Ada East uses “Pute”.
+GH-AA-00152,Provisional,Soli Korpe,Ada East,Greater Accra,Local check,,,,"OSM n5093102564@1, HD",not sure,The point lies within Ada East. Check whether residents use “Soli Korpe” today and obtain a nearby landmark.
+GH-AA-00153,Outside region,Sondo,South Tongu,Volta,Exclude,,,,"GNM 2295229, HD, MF 131",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00154,Provisional,Sunkwenya,Ada East,Greater Accra,Local check,,,,"NG, GNM 2295027, HD",not sure,A nearby historical point uses “Sunkwenya”. Confirm present usage and an access landmark in Ada East.
+GH-AA-00155,Supported,Tamatoku,Ada East,Greater Accra,No alert,,,Tamatuku,"EC C310401, A6 p. 12",keep,A polling site in Ada East uses “Tamatoku”.
+GH-AA-00156,Check locally,Tamino,Ada East,Greater Accra,Hold pin,,,,"GNM 2294862, GR, NG",not sure,The nearest settlement grid cell is over 500 m away. Ask for a road or landmark in Tamino. A grid gap alone cannot rule out a village.
+GH-AA-00157,Outside region,Tamlago,South Tongu,Volta,Exclude,,,,"GNM 2294861, HD, MF 131",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00158,Outside region,Tawvi,South Tongu,Volta,Exclude,,,,"GNM 2294752, HD, MF 131",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list. Confirm the boundary before reassignment.
+GH-AA-00159,Supported,Togbloku,Ada East,Greater Accra,Check pin,,,Tobluku | Togloku,"EC C310503, AE p. 19",keep,A polling site in Ada East uses “Togbloku”.
+GH-AA-00160,Supported,Togbloku Okor,Ada East,Greater Accra,No alert,,,,AE p. 57,keep,A district publication for Ada East uses “Togbloku Okor”.
+GH-AA-00161,Supported,Tojeh,Ada East,Greater Accra,Check pin,,,Toje,A6 p. 52,keep,A district publication for Ada East uses “Tojeh”.
+GH-AA-00162,Provisional,Tomivawkope,Ada East,Greater Accra,Local check,,,,"GNM 2294473, HD",not sure,The point lies within Ada East. Check whether residents use “Tomivawkope” today and obtain a nearby landmark.
+GH-AA-00163,Supported,Totimekope,Ada East,Greater Accra,No alert,,,Totimekorpe,"EC C312303, A6 p. 58",keep,A polling site in Ada East uses “Totimekope”.
+GH-AA-00164,Supported,Totope,Ada East,Greater Accra,No alert,,,,"EC C312704, A6 p. 4",keep,A polling site in Ada East uses “Totope”.
+GH-AA-00165,Supported,Wasakuse (Ngwa),Ada East,Greater Accra,No alert,,,,EC C310504,keep,The school uses Wasakusengua. Keep the local Ngwa qualifier separate from Wayo.
+GH-AA-00166,Provisional,Wasakuse Wayo,Ada East,Greater Accra,Local check,,,Wasakuse | Wasakusi,"EC C310504, Places",not sure,Confirm the Wayo section with a school or market. Keep the Ngwa section separate.
+GH-AA-00167,Provisional,Yakakope,Ada East,Greater Accra,Local check,,,Yaka Korpe,"NG, GNM 2293905, HD",not sure,A nearby historical point uses “Yaka Korpe”. Confirm present usage and an access landmark in Ada East.
+GH-AA-00168,Outside region,Yaopaw,South Tongu,Volta,Exclude,,,,"GNM 2293850, HD, MF 131",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list. Confirm the boundary before reassignment.
+GH-AA-00169,Outside region,Ziwenu,South Tongu,Volta,Exclude,,,,"GNM 2293625, HD, MF 131",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00170,Outside region,Abochikope,North Tongu,Volta,Exclude,,,Aboehikope | Abotsi Korpe,"GNM 2306295, HD, MF 141",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00171,Supported,Abuanokope,Ada West,Greater Accra,No alert,,,Azinakponya,"Staff, AW p. 78",keep,A district publication for Ada West uses “Abuanokope”.
+GH-AA-00172,Check locally,Abyukope,Ada West,Greater Accra,Hold pin,,,Abue Korpe,"GNM, Staff",not sure,Ask a Luhuor contact whether Abyukope and Abue Korpe identify one community.
+GH-AA-00173,Supported,Addokope,Ada West,Greater Accra,Check pin,,,Addokorpe | Adokope | Adukope,"Staff, EC C300804, AW p. 78",keep,A polling site in Ada West uses “Addokope”.
+GH-AA-00174,Staff basis,Adebiaweh Madovunu,Ada West,Greater Accra,No alert,,,,"Staff, OSM n12802200552@1",keep,Retain the staff choice for Ada West. Additional documentary confirmation is limited.
+GH-AA-00175,Supported,Adedetsekope,Ada East,Greater Accra,Check pin,,,,EC C312503 and C300904,wrong district,Adedetsekope school is in Ada East. Aditcherekope is separate in Ada West.
+GH-AA-00176,Supported,Aditcherekope,Ada West,Greater Accra,No alert,,,Adichrekope | Adechrekope | Aditsre Korpe,"Staff, EC C300904",rename,A polling site in Ada West uses “Aditcherekope”. Use the staff spelling and retain Adichrekope as an alias.
+GH-AA-00177,Staff basis,Adodoadjikope,Ada West,Greater Accra,No alert,,,,"Staff, OSM n12802200547@1",keep,Retain the staff choice for Ada West. Additional documentary confirmation is limited.
+GH-AA-00178,Check locally,Adunajikope,Ada West,Greater Accra,Hold pin,,,,"Staff, GNM 2305753",not sure,Confirm this hamlet and its road near Sisakope.
+GH-AA-00179,Supported,Adzomanukope,Ada West,Greater Accra,No alert,,,Adjomanikope | Adzomanikorpe,"Staff, AW p. 78",keep,A district publication for Ada West uses “Adzomanukope”.
+GH-AA-00180,Staff basis,Agbe Wonorkope,Ada West,Greater Accra,No alert,,,,"Staff, OSM n12802200531@1",keep,Retain the staff choice for Ada West. Additional documentary confirmation is limited.
+GH-AA-00181,Redirect,Agbenyegakope,Ada West,Greater Accra,Use linked ID,Use instead,GH-AA-00182,,"Staff, EC C301002, Places",merge into another place,The names and locations support a link to Agbenyegakope (76 m apart). Retain both source IDs.
+GH-AA-00182,Supported,Agbenyegakope,Ada West,Greater Accra,No alert,,,Agbegakope | Agbenyaga,"Staff, EC C301002",keep,A polling site in Ada West uses “Agbenyegakope”.
+GH-AA-00183,Check locally,Agedrafokope,Ada West,Greater Accra,Hold pin,,,Agdrafokope,"Staff, GNM",not sure,Verify whether this is Agbedrafor near Bornikope or a different village.
+GH-AA-00184,Outside region,Aklaya,North Tongu,Volta,Exclude,,,,"GNM 2305158, HD, MF 141",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00185,Check locally,Akpakpavikope,Ada West,Greater Accra,Hold pin,,,Akpakpavi Korpe,"Staff, GNM 2305085",not sure,Confirm Akpakpavi Korpe with a local school or village landmark.
+GH-AA-00186,Supported,Akplabanya,Ada West,Greater Accra,No alert,,,Aplabanya,"Staff, EC C301201, AW p. 70",keep,A polling site in Ada West uses “Akplabanya”.
+GH-AA-00187,Staff basis,Amewuga,Ada West,Greater Accra,No alert,,,,"Staff, OSM n12802200543@1",keep,Retain the staff choice for Ada West. Additional documentary confirmation is limited.
+GH-AA-00188,Outside region,Amoniete,North Tongu,Volta,Exclude,,,,"GNM 2304732, HD, MF 141",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list. Confirm the boundary before reassignment. Check the shared point.
+GH-AA-00189,Supported,Anyamam,Ada West,Greater Accra,No alert,,,Anyaman,"Staff, EC C301301, AW p. 70",rename,A polling site in Ada West uses “Anyamam”. Use the staff spelling and retain Anyaman as an alias.
+GH-AA-00190,Supported,Ayisah,Ada West,Greater Accra,Check pin,,,,"Staff, EC C300203, AW p. 78",keep,A polling site in Ada West uses “Ayisah”.
+GH-AA-00191,Supported,Badzoohe,Ada West,Greater Accra,No alert,,,,"Staff, EC C300201A",keep,A polling site in Ada West uses “Badzoohe”.
+GH-AA-00192,Supported,Bornikope,Ada West,Greater Accra,No alert,,,,"Staff, AW p. 77",keep,A district publication for Ada West uses “Bornikope”.
+GH-AA-00193,Check locally,Dokpe,Ada West,Greater Accra,Hold pin,,,,GNM,not sure,Ask for a current landmark in Dokpe. The gazetteer point alone cannot establish current use.
+GH-AA-00194,Staff basis,Doratsekope,Ada West,Greater Accra,No alert,,,,"Staff, OSM n12802200561@1",keep,Retain the staff choice for Ada West. Additional documentary confirmation is limited.
+GH-AA-00195,Supported,Dorgobom,Ada West,Greater Accra,Check pin,,,Dogobom | Dogubom,"Staff, EC C300903, AW p. 142",keep,A polling site in Ada West uses “Dorgobom”.
+GH-AA-00196,Check locally,Folikope,Ada West,Greater Accra,Hold pin,,,Foli Korpe,"Staff, GNM 2300895",not sure,Check the village near Talibanya with a resident.
+GH-AA-00197,Check locally,Gedematukope,Ada West,Greater Accra,Hold pin,,,,"Staff, GNM 2300667",not sure,Confirm the name and approach near Sege Donya.
+GH-AA-00198,Supported,Goi,Ada West,Greater Accra,No alert,,,,"Staff, EC C301401A",keep,A polling site in Ada West uses “Goi”.
+GH-AA-00199,Outside region,Hlove,North Tongu,Volta,Exclude,,,,"GNM 2300381, HD, MF 141",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00200,Supported,Hwakpo,Ada West,Greater Accra,No alert,,,Huakpo,"Staff, EC C300801, AW p. 99",keep,A polling site in Ada West uses “Hwakpo”.
+GH-AA-00201,Supported,Jerusalem,Ada West,Greater Accra,No alert,,,,"Staff, EC C301208A",keep,A polling site in Ada West uses “Jerusalem”.
+GH-AA-00202,Redirect,Kablevu,Ada West,Greater Accra,Use linked ID,Use instead,GH-AA-00203,,"Staff, EC C301506, AW p. 69, Places",merge into another place,The names and locations support a link to Kablevu (165 m apart). Retain both source IDs.
+GH-AA-00203,Supported,Kablevu,Ada West,Greater Accra,No alert,,,Kablenu,"Staff, EC C301506, AW p. 69",keep,A polling site in Ada West uses “Kablevu”.
+GH-AA-00204,Supported,Kenya,Ada West,Greater Accra,No alert,,,,"Staff, AW p. 99",keep,A district publication for Ada West uses “Kenya”.
+GH-AA-00205,Supported,Koluedor,Ada West,Greater Accra,No alert,,,Koloidaw | Koluedo,"Staff, EC C300603, AW p. 205",keep,A polling site in Ada West uses “Koluedor”.
+GH-AA-00206,Supported,Koni,Ada West,Greater Accra,Check pin,,,Amatekope | Sege Koni,"Staff, EC C300103, AW p. 78",keep,A polling site in Ada West uses “Koni”.
+GH-AA-00207,Staff basis,Koni Amatey,Ada West,Greater Accra,No alert,,,Amatey Koni,"Staff, OSM n12802200566@1",keep,Retain the staff choice for Ada West. Additional documentary confirmation is limited.
+GH-AA-00208,Staff basis,Kotokolikope,Ada West,Greater Accra,No alert,,,,"Staff, OSM n12802200560@1",keep,Retain the staff choice for Ada West. Additional documentary confirmation is limited.
+GH-AA-00209,Supported,Kportitsekope,Ada West,Greater Accra,No alert,,,Kpotichekope | Kpotitsekorpe,"Staff, EC C301505, AW p. 93",keep,A polling site in Ada West uses “Kportitsekope”.
+GH-AA-00210,Staff basis,Kposem,Ada West,Greater Accra,No alert,,,Zuta Korpe | Zutakope,"Staff, GNM 2293572, NG",keep,Retain the staff choice for Ada West. A nearby historical record also uses this name.
+GH-AA-00211,Check locally,Kubikope,Ada West,Greater Accra,Shared point,,,Achubwekope | Kubi Korpe,"GNM 2299026, Places",not sure,The pin is shared with Magbomada. Obtain a separate landmark or an explicit confirmation that the names are aliases.
+GH-AA-00212,Outside region,Kududaw,North Tongu,Volta,Exclude,,,,"GNM 2299005, HD, MF 141",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00213,Supported,Lolonya,Ada West,Greater Accra,No alert,,,Lolanya,EC C301501,keep,The polling list names the Lolonya school. Keep Lolanya for search.
+GH-AA-00214,Supported,Luhuor,Ada West,Greater Accra,No alert,,,Luho | Luhuo,"Staff, EC C300802, AW p. 99",keep,A polling site in Ada West uses “Luhuor”.
+GH-AA-00215,Supported,Madavunu,Ada West,Greater Accra,Hold pin,,,Madovunu | Medovunu,"EC C300705, HD",rename,"The school is in Ada West. Retain the locality, but verify this point on the Volta side of the map."
+GH-AA-00216,Check locally,Magbomada,Ada West,Greater Accra,Shared point,,,,"GNM 2298322, Places",not sure,The pin is shared with Kubikope. Obtain a separate landmark or an explicit confirmation that the names are aliases.
+GH-AA-00217,Supported,Mahem,Ada West,Greater Accra,No alert,,,Manhem,"Staff, EC C300603, AW p. 101",keep,A polling site in Ada West uses “Mahem”.
+GH-AA-00218,Supported,Mangoase,Ada West,Greater Accra,No alert,,,,"Staff, EC C301003",keep,A polling site in Ada West uses “Mangoase”.
+GH-AA-00219,Supported,Mataheko,Ada West,Greater Accra,No alert,,,,"Staff, AW p. 101",keep,A district publication for Ada West uses “Mataheko”.
+GH-AA-00220,Supported,Matsekope,Ada West,Greater Accra,No alert,,,Maatsekorpe | Manchekope,"Staff, EC C300601, AW p. 78",keep,A polling site in Ada West uses “Matsekope”.
+GH-AA-00221,Check locally,Medaluvaw,Ada West,Greater Accra,Hold pin,,,,GNM,not sure,Obtain the current village name and access road for Medaluvaw.
+GH-AA-00222,Staff basis,Narkitsekope,Ada West,Greater Accra,No alert,,,,"Staff, OSM n12802200562@1",keep,Retain the staff choice for Ada West. Additional documentary confirmation is limited.
+GH-AA-00223,Redirect,Nuhaley,Ada West,Greater Accra,Use linked ID,Use instead,GH-AA-00225,,"Staff, EC C300805, Places",merge into another place,The names and locations support a link to Nuhaley (97 m apart). Retain both source IDs.
+GH-AA-00224,Staff basis,New Salem,Ada West,Greater Accra,No alert,,,,"Staff, OSM n12802200539@1",keep,Retain the staff choice for Ada West. Additional documentary confirmation is limited.
+GH-AA-00225,Supported,Nuhaley,Ada West,Greater Accra,No alert,,,Nawhalenya | Nuahale,"Staff, EC C300805",keep,A polling site in Ada West uses “Nuhaley”.
+GH-AA-00226,Outside region,Numbwakope,North Tongu,Volta,Exclude,,,,"GNM 2296975, HD, MF 141",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list. Confirm the boundary before reassignment. Check the shared point.
+GH-AA-00227,Check locally,Panya,Ada West,Greater Accra,Hold pin,,,,"Staff, Places",not sure,"Ask whether the destination is Caesarkope Panya, Penya or another locality. Require a landmark."
+GH-AA-00228,Staff basis,Penya,Ada West,Greater Accra,No alert,,,,"Staff, OSM n12802200545@1",keep,Retain the staff choice for Ada West. Additional documentary confirmation is limited.
+GH-AA-00229,Outside region,Pwoji,North Tongu,Volta,Exclude,,,,"GNM 2295778, HD, MF 141",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00230,Supported,Salom,Ada West,Greater Accra,No alert,,,,"Staff, EC C300503, AW p. 78",keep,A polling site in Ada West uses “Salom”.
+GH-AA-00231,Supported,Sege,Ada West,Greater Accra,No alert,,,Sege Junction,"MF 111, EC C300106A",keep,Use this record for the Ada West seat. Preserve Sege Junction as a search spelling.
+GH-AA-00232,Provisional,Sege Donya,Ada West,Greater Accra,Check pin,,,,"Staff, GNM",not sure,Keep Sege Donya for the southern point and confirm the spelling locally.
+GH-AA-00233,Staff basis,Sege Ahlakposisi,Ada West,Greater Accra,No alert,,,,"Staff, OSM n12802200534@1",keep,Retain the staff choice for Ada West. Additional documentary confirmation is limited.
+GH-AA-00234,Staff basis,Sege Akaye,Ada West,Greater Accra,No alert,,,,"Staff, OSM n12802200533@1",keep,Retain the staff choice for Ada West. Additional documentary confirmation is limited.
+GH-AA-00235,Staff basis,Sege Blornya,Ada West,Greater Accra,No alert,,,,"Staff, OSM n12802200564@1",keep,Retain the staff choice for Ada West. Additional documentary confirmation is limited.
+GH-AA-00236,Supported,Sege Nakonkope,Ada West,Greater Accra,No alert,,,Nakomkope,"EC C300301, AW2",keep,The EC uses Nakomkope. Keep the Sege qualifier and check the similar alias on GH-AA-00739.
+GH-AA-00237,Supported,Segese,Ada West,Greater Accra,Check pin,,,,"Staff, EC C300303",keep,A polling site in Ada West uses “Segese”.
+GH-AA-00238,Check locally,Sisakope,Ada West,Greater Accra,Hold pin,,,Sisakorpe,GNM,not sure,Confirm whether Sisakope or Sisakorpe is used today and ask for the nearest landmark.
+GH-AA-00239,Supported,Songonya,Ada West,Greater Accra,Check pin,,,,"Staff, AW p. 99",keep,A district publication for Ada West uses “Songonya”.
+GH-AA-00240,Supported,Talibanya,Ada West,Greater Accra,No alert,,,,"Staff, EC C301004, AW p. 70",keep,A polling site in Ada West uses “Talibanya”.
+GH-AA-00241,Check locally,Tehe,Ada West,Greater Accra,Hold pin,,,,"EC C300706, HD, GNM",not sure,Tehey is in Ada West’s electoral list. This pin and the GeoNames code indicate North Tongu. Ask for the exact village.
+GH-AA-00242,Supported,Toflokpo,Ada West,Greater Accra,No alert,,,Toflokpo Saloom,"Staff, EC C300502, AW p. 78",keep,A polling site in Ada West uses “Toflokpo”.
+GH-AA-00243,Redirect,Tugakope,Ada West,Greater Accra,Use linked ID,Use instead,GH-AA-00246,,"Staff, AW p. 78, Places",merge into another place,The names and locations support a link to Tugakope (44 m apart). Retain both source IDs.
+GH-AA-00244,Staff basis,Togokope,Ada West,Greater Accra,No alert,,,,"Staff, OSM n12802200526@1",keep,Retain the staff choice for Ada West. Additional documentary confirmation is limited.
+GH-AA-00245,Staff basis,Tsekokope Wonyi,Ada West,Greater Accra,No alert,,,,"Staff, OSM n12802200556@1",keep,Retain the staff choice for Ada West. Additional documentary confirmation is limited.
+GH-AA-00246,Supported,Tugakope,Ada West,Greater Accra,No alert,,,Togakope,"Staff, AW p. 78",keep,A district publication for Ada West uses “Tugakope”.
+GH-AA-00247,Staff basis,Woge,Ada West,Greater Accra,No alert,,,,"Staff, OSM n12802200557@1",keep,Retain the staff choice for Ada West. Additional documentary confirmation is limited.
+GH-AA-00248,Supported,Wokumagbe,Ada West,Greater Accra,Check pin,,,Wokumegbe | Wekumagbe | Woekumagbe,"Staff, EC C301101, AW p. 69",rename,A polling site in Ada West uses “Wokumagbe”. Use the staff spelling and retain Wokumegbe as an alias. Verify the street because the map differs.
+GH-AA-00249,Staff basis,Wonyi Ada,Ada West,Greater Accra,No alert,,,,"Staff, OSM n12802200555@2",keep,Retain the staff choice for Ada West. Additional documentary confirmation is limited.
+GH-AA-00250,Staff basis,Wuonyi,Ada West,Greater Accra,No alert,,,,"Staff, GNM 2293968, NG",keep,Retain the staff choice for Ada West. A nearby historical record also uses this name.
+GH-AA-00251,Staff basis,Yayrakope,Ada West,Greater Accra,No alert,,,,"Staff, OSM n12802200544@1",keep,Retain the staff choice for Ada West. Additional documentary confirmation is limited.
+GH-AA-00252,Staff basis,Yediatsekope,Ada West,Greater Accra,No alert,,,,"Staff, OSM n12802200563@1",keep,Retain the staff choice for Ada West. Additional documentary confirmation is limited.
+GH-AA-00253,Staff basis,Yomourkope,Ada West,Greater Accra,No alert,,,,"Staff, OSM n12802200537@1",keep,Retain the staff choice for Ada West. Additional documentary confirmation is limited.
+GH-AA-00254,Supported,Adenta,Adenta,Greater Accra,No alert,,,Adentan,"Staff, EC C270705, AD p. 5",keep,A polling site in Adenta uses “Adentan”. Preserve both search forms.
+GH-AA-00255,Supported,Adjiringanor,Adenta,Greater Accra,No alert,,,Ajiringano | Adjiriganor,"Staff, EC C270101A, AD p. 10",keep,A polling site in Adenta uses “Adjiringanor”.
+GH-AA-00256,Supported,Amanfro,Adenta,Greater Accra,No alert,,,,"Staff, EC C271107A, AD p. 9",keep,A polling site in Adenta uses “Amanfro”.
+GH-AA-00257,Supported,Amrahia,Adenta,Greater Accra,No alert,,,,"Staff, EC C271201, AD p. 9",keep,A polling site in Adenta uses “Amrahia”.
+GH-AA-00258,Staff basis,Apenkwa,Adenta,Greater Accra,No alert,,,,"Staff, GNM 2304358, NG",keep,Retain the staff choice for Adenta. A nearby historical record also uses this name.
+GH-AA-00259,Supported,Ashaley Botwe,Adenta,Greater Accra,No alert,,,Ashaladza Botchway | Ashalebotwe | Ashale Botwe,"EC C270404A, AD p. 10",keep,Retain Ashaley Botwe and the Ashale Botwe spelling used by the central mosque.
+GH-AA-00260,Staff basis,Borteyman,Adenta,Greater Accra,No alert,,,,"Staff, OSM n12862616074@1",keep,Retain the staff choice for Adenta. Additional documentary confirmation is limited.
+GH-AA-00261,Supported,Dzen Ayor,Adenta,Greater Accra,No alert,,,Dzen-Ayor,DA,keep,A study of Adentan names part of Dzen-Ayor. Confirm the precise district at street level.
+GH-AA-00262,Supported,Dzornaman,Adenta,Greater Accra,No alert,,,Adanaman | Dzornaaman,DA,keep,The study uses Dzornaaman. Keep both spellings in Adenta searches.
+GH-AA-00263,Supported,Frafraha,Adenta,Greater Accra,No alert,,,,"Staff, EC C270717A, AD p. 10",keep,A polling site in Adenta uses “Frafraha”.
+GH-AA-00264,Check locally,Madina,La Nkwantanang Madina,Greater Accra,Hold pin,,,Medina Estates,"MF 114, EC C070801A, GNM",not sure,Madina is the seat of La Nkwantanang Madina. The draft point near Adenta refers to Medina Estates in GeoNames. Verify the town centre pin.
+GH-AA-00265,Staff basis,Maijaw,Adenta,Greater Accra,No alert,,,,"Staff, GNM 2298314, NG",keep,Retain the staff choice for Adenta. A nearby historical record also uses this name.
+GH-AA-00266,Supported,NanaKrom,Adenta,Greater Accra,No alert,,,NanaKrom Estates,"Staff, AO p. 2",keep,A district publication for Adenta uses “NanaKrom”.
+GH-AA-00267,Supported,New Legon,Adenta,Greater Accra,No alert,,,,"Staff, EC C271004A, AD p. 10",keep,A polling site in Adenta uses “New Legon”.
+GH-AA-00268,Supported,Nmai Dzorn,Adenta,Greater Accra,No alert,,,Nmai Dzorm,"EC C270301A, DA",rename,Use the school spelling Nmai Dzorn and retain Nmai Dzorm for search.
+GH-AA-00269,Supported,Ogbojo,Adenta,Greater Accra,No alert,,,Ogbodzo,"Staff, EC C270501A, AD p. 16",keep,A polling site in Adenta uses “Ogbojo”.
+GH-AA-00270,Supported,Otanor,Adenta,Greater Accra,No alert,,,,"Staff, EC C270201A, AD p. 16",keep,A polling site in Adenta uses “Otanor”.
+GH-AA-00271,Supported,Otinshi,Adenta,Greater Accra,No alert,,,,"Staff, EC C270109A",keep,A polling site in Adenta uses “Otinshi”.
+GH-AA-00272,Supported,Tesa,Adenta,Greater Accra,No alert,,,,"Staff, EC C270105, AD p. 18",keep,A polling site in Adenta uses “Tesa”.
+GH-AA-00273,Staff basis,Trasacco Valley,Adenta,Greater Accra,No alert,,,,"Staff, OSM n1831819675@1",keep,Retain the staff choice for Adenta. Additional documentary confirmation is limited.
+GH-AA-00274,Staff basis,Agric,Ashaiman,Greater Accra,No alert,,,,"Staff, OSM n1603898058@1",keep,Retain the staff choice for Ashaiman. Additional documentary confirmation is limited.
+GH-AA-00275,Staff basis,Asensu,Ashaiman,Greater Accra,No alert,,,,"Staff, OSM n11091294456@1",keep,Retain the staff choice for Ashaiman. Additional documentary confirmation is limited.
+GH-AA-00276,Supported,Ashaiman,Ashaiman,Greater Accra,No alert,,,ao ba xi | Asaimana | Asaimanas | Aschaiman | ashaman | Ashiaman | ashyaman | asi'amana | asiaman | asimana | asiyaman | asyamena | Ašaimana | Ašaimanas,"Staff, EC C260501, AS p. 1",keep,A polling site in Ashaiman uses “Ashaiman”.
+GH-AA-00277,Area or landmark,Ashaiman East,Ashaiman,Greater Accra,Ask for detail,Part of,GH-AA-00276,,Staff,keep,Use the east side as a qualifier under Ashaiman. Ask for the street.
+GH-AA-00278,Area or landmark,Ashaiman West,Ashaiman,Greater Accra,Ask for detail,Part of,GH-AA-00276,,Staff,keep,Use the west side as a qualifier under Ashaiman. Ask for the street.
+GH-AA-00279,Supported,Community 22,Ashaiman,Greater Accra,No alert,,,,"Staff, AS p. 111",keep,A district publication for Ashaiman uses “Community 22”.
+GH-AA-00280,Supported,Jericho,Ashaiman,Greater Accra,No alert,,,,"Staff, EC C261210, AS p. 112",keep,A polling site in Ashaiman uses “Jericho”.
+GH-AA-00281,Provisional,Lashibi (Ashaiman),Ashaiman,Greater Accra,Check pin,,,,"AS p. 16, LAS",not sure,The Ashaiman budget mentions Lashibi Bridge. Identify the exact landmark to distinguish the Tema West namesake.
+GH-AA-00282,Supported,Lebanon,Ashaiman,Greater Accra,No alert,,,,"Staff, EC C261410",keep,A polling site in Ashaiman uses “Lebanon”.
+GH-AA-00283,Staff basis,New Town,Ashaiman,Greater Accra,No alert,,,,"Staff, OSM n12806129074@1",keep,Retain the staff choice for Ashaiman. Additional documentary confirmation is limited.
+GH-AA-00284,Supported,Roman Down,Ashaiman,Greater Accra,No alert,,,,"Staff, EC C261108, AS p. 14",keep,A polling site in Ashaiman uses “Roman Down”.
+GH-AA-00285,Staff basis,Tsui Bleo,Ashaiman,Greater Accra,No alert,,,,"Staff, OSM n12806129075@1",keep,Retain the staff choice for Ashaiman. Additional documentary confirmation is limited.
+GH-AA-00286,Staff basis,Zongo Laka,Ashaiman,Greater Accra,No alert,,,,"Staff, OSM n3745535675@1",keep,Retain the staff choice for Ashaiman. Additional documentary confirmation is limited.
+GH-AA-00287,Supported,Akoa Ndor,Ayawaso Central,Greater Accra,Check pin,,,,"Staff, EC C100410",keep,A polling site in Ayawaso Central uses “Akoa Ndor”. Verify the street because the map differs.
+GH-AA-00288,Supported,Alajo,Ayawaso Central,Greater Accra,Check pin,,,Aladzo,"Staff, EC C101001, YY p. 4",keep,A polling site in Ayawaso Central uses “Alajo”. Verify the street because the map differs.
+GH-AA-00289,Supported,Alajo Central,Ayawaso Central,Greater Accra,Check pin,,,,"Staff, EC C101207, AO p. 1",keep,A polling site in Ayawaso Central uses “Alajo Central”. Verify the street because the map differs.
+GH-AA-00290,Supported,Alajo North,Ayawaso Central,Greater Accra,Check pin,,,,"Staff, AO p. 1",keep,A district publication for Ayawaso Central uses “Alajo North”. Verify the street because the map differs.
+GH-AA-00291,Staff basis,Aryee Diki,Ayawaso Central,Greater Accra,Check pin,,,,"Staff, OSM n12806209011@1",keep,Retain the staff choice for Ayawaso Central. Check the district against the street.
+GH-AA-00292,Supported,Kokomlemle,Ayawaso Central,Greater Accra,No alert,,,,"Staff, EC C100101, YY p. 4",keep,A polling site in Ayawaso Central uses “Kokomlemle”.
+GH-AA-00293,Staff basis,Kokomlemle East,Ayawaso Central,Greater Accra,Check pin,,,,"Staff, OSM n12806209007@1",keep,Retain the staff choice for Ayawaso Central. Check the district against the street.
+GH-AA-00294,Staff basis,Kokomlemle West,Ayawaso Central,Greater Accra,Check pin,,,,"Staff, OSM n12806209008@1",keep,Retain the staff choice for Ayawaso Central. Check the district against the street.
+GH-AA-00295,Supported,Kotobabi,Ayawaso Central,Greater Accra,Check pin,,,,"Staff, EC C100701, YY p. 13",keep,A polling site in Ayawaso Central uses “Kotobabi”. Verify the street because the map differs.
+GH-AA-00296,Supported,Kpehe,Ayawaso Central,Greater Accra,Check pin,,,,"Staff, EC C100501",keep,A polling site in Ayawaso Central uses “Kpehe”. Verify the street because the map differs.
+GH-AA-00297,Supported,Mallam Atta,Ayawaso Central,Greater Accra,No alert,,,,"Staff, EC C100214, YY p. 4",keep,A polling site in Ayawaso Central uses “Mallam Atta”.
+GH-AA-00298,Check locally,Mpehuasem,Ayawaso Central,Greater Accra,Hold pin,,,,"Staff, HD",not sure,The Alajo point is separate from the Ayawaso West spelling cluster. Check the street.
+GH-AA-00299,Staff basis,Nii Nortey Agbo,Ayawaso Central,Greater Accra,Check pin,,,,"Staff, OSM n12806209014@1",keep,Retain the staff choice for Ayawaso Central. Check the district against the street.
+GH-AA-00300,Supported,Nkansah Djan,Ayawaso Central,Greater Accra,Check pin,,,,"Staff, EC C100608, YY p. 103",keep,A polling site in Ayawaso Central uses “Nkansah Djan”. Verify the street because the map differs.
+GH-AA-00301,Supported,Pig Farm,Ayawaso Central,Greater Accra,Check pin,,,,"Staff, EC C100909A, YY p. 102",keep,A polling site in Ayawaso Central uses “Pig Farm”. Verify the street because the map differs.
+GH-AA-00302,Staff basis,Quaye Mensah,Ayawaso Central,Greater Accra,Check pin,,,,"Staff, OSM n12806209013@1",keep,Retain the staff choice for Ayawaso Central. Check the district against the street.
+GH-AA-00303,Check locally,Adesawe,Ayawaso East,Greater Accra,Hold pin,,,,Staff,not sure,Verify the local name and district with a landmark near Kanda or TV3.
+GH-AA-00304,Supported,Kanda,Ayawaso East,Greater Accra,No alert,,,Kanda Estate | Kanda Estates,"Staff, EC C080101",keep,A polling site in Ayawaso East uses “Kanda”.
+GH-AA-00305,Supported,Nima,Ayawaso East,Greater Accra,Check pin,,,,"Staff, EC C080403",keep,A polling site in Ayawaso East uses “Nima”. Verify the street because the map differs.
+GH-AA-00306,Supported,Accra New Town,Ayawaso North,Greater Accra,Check pin,,,,"Staff, EC C090505",keep,A polling site in Ayawaso North uses “Accra New Town”.
+GH-AA-00307,Supported,Agbadzena,Ayawaso North,Greater Accra,Check pin,,,,"Staff, EC C091207",keep,A polling site in Ayawaso North uses “Agbadzena”.
+GH-AA-00308,Supported,Alidu,Ayawaso North,Greater Accra,Check pin,,,,"Staff, EC C090706A",keep,A polling site in Ayawaso North uses “Alidu”. Verify the street because the map differs.
+GH-AA-00309,Check locally,Estate,Ayawaso North,Greater Accra,Hold pin,,,,Staff,not sure,Estate alone cannot identify a destination. Ask for the estate name and street.
+GH-AA-00310,Staff basis,IMS,Ayawaso North,Greater Accra,Check pin,,,,"Staff, OSM n12809347815@1",keep,Retain the staff choice for Ayawaso North. Additional documentary confirmation is limited.
+GH-AA-00311,Supported,Kwaotsuru,Ayawaso North,Greater Accra,Check pin,,,,"Staff, XX p. 10",keep,A district publication for Ayawaso North uses “Kwaotsuru”. Verify the street because the map differs.
+GH-AA-00312,Staff basis,Ladidi,Ayawaso North,Greater Accra,Check pin,,,,"Staff, OSM n12809347821@1",keep,Retain the staff choice for Ayawaso North. Check the district against the street.
+GH-AA-00313,Supported,Maamobi,Ayawaso North,Greater Accra,Check pin,,,Mamobi,"Staff, EC C090104, XX p. 19",keep,A polling site in Ayawaso North uses “Mamobi”. Preserve both search forms. Verify the street because the map differs.
+GH-AA-00314,Staff basis,Sawaba,Ayawaso North,Greater Accra,Check pin,,,,"Staff, OSM n12809347820@1",keep,Retain the staff choice for Ayawaso North. Check the district against the street.
+GH-AA-00315,Supported,Senya,Ayawaso North,Greater Accra,Check pin,,,,"Staff, EC C090603",keep,A polling site in Ayawaso North uses “Senya”. Verify the street because the map differs.
+GH-AA-00316,Supported,Timber Market,Ayawaso North,Greater Accra,Check pin,,,,"Staff, EC C090905A",keep,A polling site in Ayawaso North uses “Timber Market”. Verify the street because the map differs.
+GH-AA-00317,Supported,Abelenkpe,Ayawaso West,Greater Accra,Check pin,,,Ablemkpe | Ablenkpe | Abelemkpe,"Staff, EC C110101A, Y6 p. 5",keep,A polling site in Ayawaso West uses “Abelenkpe”.
+GH-AA-00318,Supported,Airport Residential Area,Ayawaso West,Greater Accra,No alert,,,,"Staff, EC C110408A",keep,A polling site in Ayawaso West uses “Airport Residential Area”.
+GH-AA-00319,Staff basis,Airport West,Ayawaso West,Greater Accra,No alert,,,,"Staff, OSM r20426443@1",keep,Retain the staff choice for Ayawaso West. Additional documentary confirmation is limited.
+GH-AA-00320,Supported,Dzorwulu,Ayawaso West,Greater Accra,No alert,,,Dzorwulu Residential Area | Dworwulu,"Staff, EC C110501, Y6 p. 3",keep,A polling site in Ayawaso West uses “Dzorwulu”.
+GH-AA-00321,Staff basis,East Dzorwulu Residential Area,Ayawaso West,Greater Accra,No alert,,,,"Staff, GNM 8456984",keep,Retain the staff choice for Ayawaso West. Additional documentary confirmation is limited.
+GH-AA-00322,Supported,East Legon,Ayawaso West,Greater Accra,No alert,,,East Legon Residential Area,"Staff, EC C111004A, Y6 p. 7",keep,A polling site in Ayawaso West uses “East Legon”.
+GH-AA-00323,Staff basis,East Legon Extension,Ayawaso West,Greater Accra,No alert,,,,"Staff, OSM r20426437@1",keep,Retain the staff choice for Ayawaso West. Additional documentary confirmation is limited.
+GH-AA-00324,Staff basis,Games Arena,Ayawaso West,Greater Accra,No alert,,,,"Staff, OSM w765261443@2",keep,Retain the staff choice for Ayawaso West. Additional documentary confirmation is limited.
+GH-AA-00325,Supported,La Bawaleshie,Ayawaso West,Greater Accra,No alert,,,Bawaleshi | La Bawalshie,"Staff, EC C111007",keep,A polling site in Ayawaso West uses “La Bawaleshie”.
+GH-AA-00326,Supported,Legon,Ayawaso West,Greater Accra,Check pin,,,Legion | regon,"Staff, EC C110713A, Y6 p. 5",keep,A polling site in Ayawaso West uses “Legon”. Verify the street because the map differs.
+GH-AA-00327,Staff basis,Little Legon,Ayawaso West,Greater Accra,Check pin,,,,"Staff, OSM n2152138378@2",keep,Retain the staff choice for Ayawaso West. Check the district against the street.
+GH-AA-00328,Supported,Mempeasem,Ayawaso West,Greater Accra,No alert,,,Mepeasm | Mpehuasem,"Staff, EC C111101, Y6 p. 7",keep,A polling site in Ayawaso West uses “Mempeasem”.
+GH-AA-00329,Redirect,Mempeasem,Ayawaso West,Greater Accra,Use linked ID,Use instead,GH-AA-00328,,"Staff, EC C111101, Y6 p. 7, Places",merge into another place,The names and locations support a link to Mempeasem (15 m apart). Retain both source IDs.
+GH-AA-00330,Supported,North Dzorwolu,Ayawaso West,Greater Accra,No alert,,,North Dzorwulu | North Dzorwulu Residential Area,"Staff, EC C110804A",keep,A polling site in Ayawaso West uses “North Dzorwulu”. Preserve both search forms.
+GH-AA-00331,Supported,Okponglo,Ayawaso West,Greater Accra,No alert,,,,"Staff, EC C111004A",keep,A polling site in Ayawaso West uses “Okponglo”.
+GH-AA-00332,Staff basis,Old Tesano,Ayawaso West,Greater Accra,Check pin,,,,"Staff, OSM r20426446@2",keep,Retain the staff choice for Ayawaso West. Check the district against the street.
+GH-AA-00333,Supported,Roman Ridge,Ayawaso West,Greater Accra,Check pin,,,,"Staff, EC C110301A, Y6 p. 7",keep,A polling site in Ayawaso West uses “Roman Ridge”. Verify the street because the map differs.
+GH-AA-00334,Supported,Shiashie,Ayawaso West,Greater Accra,No alert,,,,"Staff, EC C111203, Y6 p. 4",keep,A polling site in Ayawaso West uses “Shiashie”.
+GH-AA-00335,Staff basis,South Legon,Ayawaso West,Greater Accra,No alert,,,,"Staff, OSM r20426440@1",keep,Retain the staff choice for Ayawaso West. Additional documentary confirmation is limited.
+GH-AA-00336,Supported,Ablekuma,Ga Central,Greater Accra,No alert,,,Abrekuma,"Staff, EC C030401A, AO p. 1",keep,A polling site in Ga Central uses “Ablekuma”.
+GH-AA-00337,Staff basis,Ablekuma Newtown,Ga Central,Greater Accra,No alert,,,,"Staff, OSM n5661964021@2",keep,Retain the staff choice for Ga Central. Additional documentary confirmation is limited.
+GH-AA-00338,Supported,Anyaa,Ga Central,Greater Accra,No alert,,,,"Staff, EC C030201",keep,A polling site in Ga Central uses “Anyaa”.
+GH-AA-00339,Supported,Chantan,Ga Central,Greater Accra,Check pin,,,,"Staff, EC C031101A",keep,A polling site in Ga Central uses “Chantan”. Verify the street because the map differs.
+GH-AA-00340,Supported,Israel,Ga Central,Greater Accra,No alert,,,,"Staff, EC C031012",keep,A polling site in Ga Central uses “Israel”.
+GH-AA-00341,Staff basis,Joma,Ga Central,Greater Accra,No alert,,,Dzamai | Dzoma,"Staff, GNM 11675635, NG",keep,Retain the staff choice for Ga Central. A nearby historical record also uses this name.
+GH-AA-00342,Check locally,Nii Boi Town,Okaikwei North,Greater Accra,Hold pin,,,Niiboye Town,"Places, ON",not sure,Compare with Nii Boi Town in Okaikwei North. Verify both points before redirecting to GH-AA-00764.
+GH-AA-00343,Staff basis,Nsunfa,Ga Central,Greater Accra,No alert,,,,"Staff, GNM 11675653",keep,Retain the staff choice for Ga Central. Additional documentary confirmation is limited.
+GH-AA-00344,Supported,Olebu,Ga Central,Greater Accra,No alert,,,Olobu,"Staff, EC C030601A",rename,A polling site in Ga Central uses “Olebu”. Use the staff spelling and retain Olobu as an alias.
+GH-AA-00345,Provisional,Owuraman,Ga Central,Greater Accra,Local check,,,,"Staff, GNM 2296203",not sure,Check local usage near Awoshie and Anyaa.
+GH-AA-00346,Supported,Race Course,Ga Central,Greater Accra,No alert,,,,"Staff, EC C031315A, AO p. 2",keep,A polling site in Ga Central uses “Race Course”.
+GH-AA-00347,Supported,Santa Maria,Ga Central,Greater Accra,No alert,,,,"Staff, EC C030701A",keep,A polling site in Ga Central uses “Santa Maria”.
+GH-AA-00348,Supported,Sowutuom,Ga Central,Greater Accra,No alert,,,Sotuom | Sowutwuom,"Staff, EC C030901A",keep,A polling site in Ga Central uses “Sowutuom”.
+GH-AA-00349,Supported,Tabora,Ga Central,Greater Accra,Check pin,,,,"Staff, EC C031103A",keep,A polling site in Ga Central uses “Tabora”. Verify the street because the map differs.
+GH-AA-00350,Supported,Abladjei,Ga East,Greater Accra,No alert,,,Ablajei | Abloradjei,"GE p. 54, AO p. 2",keep,The district plan uses Abladjei. Ablajei Down may be a subarea. Preserve the base spelling.
+GH-AA-00351,Supported,Abokobi,Ga East,Greater Accra,No alert,,,abwkwby,"Staff, EC C060104A, GG p. 4",keep,A polling site in Ga East uses “Abokobi”.
+GH-AA-00352,Supported,Adenkrebi,Ga East,Greater Accra,No alert,,,,"Staff, GG p. 4",keep,A district publication for Ga East uses “Adenkrebi”.
+GH-AA-00353,Supported,Agbogba,Ga East,Greater Accra,No alert,,,Agboogba,"Staff, EC C060301A, GG p. 4",keep,A polling site in Ga East uses “Agbogba”.
+GH-AA-00354,Outside region,Aiyim,Akuapem South,Eastern,Exclude,,,Ayim,"GNM 2305351, HD, MF 174",wrong district,The map and GeoNames region place this point in Eastern. Keep its ID outside the Greater Accra search list.
+GH-AA-00355,Supported,Ajako,Ga East,Greater Accra,No alert,,,,"Staff, GE p. 34",keep,A district publication for Ga East uses “Ajako”.
+GH-AA-00356,Check locally,Akokome,Ga East,Greater Accra,Shared point,,,,"GNM 2305136, Places",not sure,The pin is shared with Sempene. Obtain a separate landmark or an explicit confirmation that the names are aliases.
+GH-AA-00357,Supported,Akporman,Ga East,Greater Accra,No alert,,,Akpoman | Apkormang,"Staff, EC C060105A, GG p. 11",rename,A polling site in Ga East uses “Akporman”. Use the staff spelling and retain Akpoman as an alias.
+GH-AA-00358,Supported,Alogboshie,Okaikwei North,Greater Accra,Check pin,,,Algoboshie,"EC C151005, AO p. 1",wrong district,Alogboshie appears in Okaikwei North. Verify the street because the point and assembly records disagree.
+GH-AA-00359,Redirect,Akporman,Ga East,Greater Accra,Use linked ID,Use instead,GH-AA-00357,,"Staff, EC C060105A, GG p. 11, Places",merge into another place,The names and locations support a link to Akporman (282 m apart). Retain both source IDs.
+GH-AA-00360,Supported,Old Ashongman,Ga East,Greater Accra,No alert,,,Ashonman | Ashouman | Old Ashomang,"Staff, EC C060313, GG p. 17",rename,A polling site in Ga East uses “Old Ashongman”. Use the staff spelling and retain Ashongman as an alias.
+GH-AA-00361,Supported,Ashongman Estate,Ga East,Greater Accra,No alert,,,Ashomang Estate,"Staff, GE p. 42",keep,A district publication for Ga East uses “Ashongman Estate”.
+GH-AA-00362,Supported,Atomic,Ga East,Greater Accra,No alert,,,,"Staff, EC C060505A, GG p. 9",keep,A polling site in Ga East uses “Atomic”.
+GH-AA-00363,Supported,Ayi Mensah,Ga East,Greater Accra,No alert,,,Ayimensa,"Staff, GE p. 89",keep,A district publication for Ga East uses “Ayimensa”. Preserve both search forms.
+GH-AA-00364,Supported,Boi,Ga East,Greater Accra,No alert,,,,"Staff, EC C060104A",keep,A polling site in Ga East uses “Boi”.
+GH-AA-00365,Supported,Dome,Ga East,Greater Accra,No alert,,,Dam | Dom,"Staff, EC C060701A, GG p. 4",keep,A polling site in Ga East uses “Dome”.
+GH-AA-00366,Supported,Ecomog,Ga East,Greater Accra,No alert,,,,"Staff, GG p. 17",keep,A district publication for Ga East uses “Ecomog”.
+GH-AA-00367,Supported,Haatso,Ga East,Greater Accra,No alert,,,,"Staff, EC C060401A, GG p. 4",keep,A polling site in Ga East uses “Haatso”.
+GH-AA-00368,Supported,Kponkpo,Ga East,Greater Accra,No alert,,,Kpomkpo,"Staff, GG p. 4",rename,A district publication for Ga East uses “Kponkpo”. Use the staff spelling and retain Kpomkpo as an alias.
+GH-AA-00369,Supported,Kwabenya,Ga East,Greater Accra,No alert,,,Kwabenyan,"Staff, EC C060606A, GG p. 4",keep,A polling site in Ga East uses “Kwabenya”.
+GH-AA-00370,Supported,Papao,Ga East,Greater Accra,No alert,,,,"Staff, GG p. 4",keep,A district publication for Ga East uses “Papao”.
+GH-AA-00371,Check locally,Paraku Estate,Ga East,Greater Accra,Hold pin,,,,"Staff, Places",not sure,Parakuo Estate has a separate point about 9 km away. Ask for the estate entrance before linking.
+GH-AA-00372,Check locally,Parakuo Estate,Ga East,Greater Accra,Hold pin,,,Parakuo Estates,"Staff, Places",not sure,Verify this estate independently from GH-AA-00371. Ask for the nearest junction.
+GH-AA-00373,Supported,Pillar 2,Ga East,Greater Accra,No alert,,,Pillar Two,"Staff, GG p. 4",keep,A district publication for Ga East uses “Pillar 2”.
+GH-AA-00374,Check locally,Sempene,Ga East,Greater Accra,Shared point,,,,"GNM 2295443, Places",not sure,The pin is shared with Akokome. Obtain a separate landmark or an explicit confirmation that the names are aliases.
+GH-AA-00375,Supported,Sesemi,Ga East,Greater Accra,No alert,,,Sessemi,"Staff, EC C060102A, GG p. 4",rename,A polling site in Ga East uses “Sesemi”. Use the staff spelling and retain Sessemi as an alias.
+GH-AA-00376,Supported,Taifa,Ga East,Greater Accra,No alert,,,,"Staff, EC C060901, GG p. 4",keep,A polling site in Ga East uses “Taifa”.
+GH-AA-00377,Supported,Abensu,Ga North,Greater Accra,No alert,,,Abansu,EC C041403A,rename,Use the spelling at the GPRTU office near Afiaman. Keep Abansu as an alias.
+GH-AA-00378,Provisional,Abesey,Ga North,Greater Accra,Local check,,,,"OSM n12827888795@1, HD",not sure,The point lies within Ga North. Check whether residents use “Abesey” today and obtain a nearby landmark.
+GH-AA-00379,Supported,Afiaman,Ga North,Greater Accra,No alert,,,,"EC C041301A, GN p. 25",keep,A polling site in Ga North uses “Afiaman”.
+GH-AA-00380,Provisional,Akyiato,Ga North,Greater Accra,Local check,,,,"GNM 11675652, HD",not sure,The point lies within Ga North. Check whether residents use “Akyiato” today and obtain a nearby landmark.
+GH-AA-00381,Supported,Alhaji,Ga North,Greater Accra,Check pin,,,,EC C040305A,keep,A polling site in Ga North uses “Alhaji”. Verify the street because the map differs.
+GH-AA-00382,Supported,Amamoley,Ga North,Greater Accra,Check pin,,,Amamole | Amamoli | Amamorley,"EC C040701A, GN p. 33",keep,A polling site in Ga North uses “Amamorley”. Preserve both search forms. Verify the street because the map differs.
+GH-AA-00383,Supported,Amanfrom,Ga North,Greater Accra,Check pin,,,Amanfro,"EC C041201A, GN p. 25",keep,A polling site in Ga North uses “Amanfrom”. Verify the street because the map differs.
+GH-AA-00384,Supported,Asofan,Ga North,Greater Accra,Check pin,,,Asofa | Asofaa | Asorfan,"EC C040601A, GN p. 25",keep,A polling site in Ga North uses “Asofa”. Preserve both search forms. Verify the street because the map differs.
+GH-AA-00385,Provisional,Ayasu,Ga North,Greater Accra,Local check,,,Ayaso,Places,not sure,Check the Ayaso form separately from nearby Ayawaso before combining them.
+GH-AA-00386,Supported,Ayawaso,Ga North,Greater Accra,No alert,,,,"EC C041004A, GN p. 6",keep,A polling site in Ga North uses “Ayawaso”.
+GH-AA-00387,Supported,Fise,Ga North,Greater Accra,No alert,,,,"EC C041101A, GN p. 25",keep,A polling site in Ga North uses “Fise”.
+GH-AA-00388,Supported,Ga Odumase,Ga North,Greater Accra,Check pin,,,Odumase | Odumasi,"GN, Places",keep,Keep the Ga qualifier for this Odumase. Use a street to distinguish it from namesakes.
+GH-AA-00389,Provisional,Janman,Ga North,Greater Accra,Local check,,,,"GNM 2300194, HD",not sure,The point lies within Ga North. Check whether residents use “Janman” today and obtain a nearby landmark.
+GH-AA-00390,Check locally,Lomnava,Ga Central,Greater Accra,Hold pin,,,,"LOM, HD",not sure,Ga Central lists a Lomnava electoral area. The draft and maps differ. Ask for the nearest junction.
+GH-AA-00391,Supported,Mile 7,Ga North,Greater Accra,No alert,,,,"EC C040103, GN p. 59",keep,A polling site in Ga North uses “Mile 7”.
+GH-AA-00392,Supported,Nii Ankraman,Ga North,Greater Accra,Check pin,,,,EC C040303A,keep,A polling site in Ga North uses “Nii Ankraman”. Verify the street because the map differs.
+GH-AA-00393,Redirect,Ga Odumase,Ga North,Greater Accra,Use linked ID,Use instead,GH-AA-00388,,"GN, Places",merge into another place,The names and locations support a link to Ga Odumase (78 m apart). Retain both source IDs.
+GH-AA-00394,Supported,Ofankor,Ga North,Greater Accra,Check pin,,,Ofako,"EC C040401A, GN p. 6",keep,A polling site in Ga North uses “Ofankor”. Verify the street because the map differs.
+GH-AA-00395,Supported,Omanjor,Ga North,Greater Accra,Check pin,,,Omajor,EC C040808A,rename,The lorry station uses Omanjor. Retain Omajor as an alias.
+GH-AA-00396,Supported,Pokuase,Ga North,Greater Accra,No alert,,,Kokoasi | Pokoase | Pokoasi | Poukuase,"EC C040901A, GN p. 5",keep,A polling site in Ga North uses “Pokuase”.
+GH-AA-00397,Supported,South Ofankor,Ga North,Greater Accra,Check pin,,,,EC C040201A,keep,A polling site in Ga North uses “South Ofankor”. Verify the street because the map differs.
+GH-AA-00398,Supported,Tantra Hill,Ga North,Greater Accra,No alert,,,Tantra Hills,"EC C040203, GN p. 59",keep,A polling site in Ga North uses “Tantra Hill”.
+GH-AA-00399,Provisional,Abetinso,Ga South,Greater Accra,Local check,,,,"Staff, GNM 2306385",not sure,Confirm local usage of Abetinso with a current road or landmark in Ga South.
+GH-AA-00400,Supported,Adiembra,Ga South,Greater Accra,No alert,,,,"Staff, EC C011903",keep,A polling site in Ga South uses “Adiembra”.
+GH-AA-00401,Provisional,Agbon,Ga South,Greater Accra,Local check,,,,"Staff, GNM 11675603",not sure,Confirm local usage of Agbon with a current road or landmark in Ga South.
+GH-AA-00402,Supported,Akutuase,Ga South,Greater Accra,No alert,,,,GS1,keep,The assembly records a visit to Akutuase in Ga South.
+GH-AA-00403,Provisional,Alafai,Ga South,Greater Accra,Local check,,,,"Staff, GNM 11675625",not sure,Check the Alafia spelling and ask for a road.
+GH-AA-00404,Redirect,Ngleshie Amanfro,Ga South,Greater Accra,Use linked ID,Use instead,GH-AA-00446,,"Staff, EC C010101, G6 p. 4, Places",merge into another place,Staff identify this Amanfrom record with Ngleshie Amanfro. Use the full name to distinguish other towns.
+GH-AA-00405,Check locally,Anotema,Ga South,Greater Accra,Hold pin,,,,"Staff, GNM 11675600",not sure,Check Anotema against Anotemo using a school or junction.
+GH-AA-00406,Supported,Aplaku,Ga South,Greater Accra,Check pin,,,,"Staff, EC C010301A, GS4 p. 59",keep,A polling site in Ga South uses “Aplaku”. Verify the street because the map differs.
+GH-AA-00407,Staff basis,Asabaham,Ga South,Greater Accra,No alert,,,,"Staff, GNM 2304267, NG",keep,Retain the staff choice for Ga South. A nearby historical record also uses this name.
+GH-AA-00408,Check locally,Asamoa,Ga South,Greater Accra,Hold pin,,,,"GS2, Staff",not sure,Check whether Ashamoah refers to this point or Honiakyem. Obtain a landmark.
+GH-AA-00409,Supported,Ashalaja,Ga South,Greater Accra,No alert,,,Ashaaladza,"Staff, EC C011801A, G6 p. 13",rename,A polling site in Ga South uses “Ashalaja”. Use the staff spelling and retain Ashaaladza as an alias.
+GH-AA-00410,Provisional,Ashaliaman,Ga South,Greater Accra,Local check,,,Ashale Anan | Ashaleanan | Ashalianan,"Staff, GNM 2304118",not sure,Confirm local usage of Ashaliaman with a current road or landmark in Ga South.
+GH-AA-00411,Staff basis,Asifura,Ga South,Greater Accra,No alert,,,,"Staff, GNM 11675612",keep,Retain the staff choice for Ga South. Additional documentary confirmation is limited.
+GH-AA-00412,Outside region,Asuobonta,Awutu Senya West,Central,Exclude,,,,"GNM 2303951, HD, MF 204",wrong district,The map and GeoNames region place this point in Central. Keep its ID outside the Greater Accra search list.
+GH-AA-00413,Provisional,Atorman,Ga South,Greater Accra,Local check,,,Owulabu,"Staff, GNM 2296210",not sure,Ask if the name Owulabu still identifies the same locality.
+GH-AA-00414,Supported,Ayigbe Town,Ga South,Greater Accra,Check pin,,,,"Staff, EC C010306A",keep,A polling site in Ga South uses “Ayigbe Town”. Verify the street because the map differs.
+GH-AA-00415,Supported,Bebianiha,Ga South,Greater Accra,No alert,,,Bebianeha | Babianeha,"EC C011205, Staff",keep,The school uses Babianeha. Keep the staff spelling and the school variant.
+GH-AA-00416,Supported,Besease,Ga South,Greater Accra,No alert,,,,"Staff, EC C010707",keep,A polling site in Ga South uses “Besease”.
+GH-AA-00417,Supported,Bortianor,Ga South,Greater Accra,Check pin,,,Botiana | Botianaw,"Staff, EC C010313A, G6 p. 9",keep,A polling site in Ga South uses “Bortianor”. Verify the street because the map differs.
+GH-AA-00418,Staff basis,Bukor,Ga South,Greater Accra,No alert,,,,"Staff, GNM 11675609",keep,Retain the staff choice for Ga South. Additional documentary confirmation is limited.
+GH-AA-00419,Provisional,Bunmu,Ga South,Greater Accra,Local check,,,,"Staff, GNM 2302432",not sure,Confirm local usage of Bunmu with a current road or landmark in Ga South.
+GH-AA-00420,Supported,Danchira,Ga South,Greater Accra,No alert,,,Dantsera,"Staff, EC C011701A, G6 p. 10",rename,A polling site in Ga South uses “Danchira”. Use the staff spelling and retain Dantsera as an alias.
+GH-AA-00421,Supported,Domeabra,Ga South,Greater Accra,No alert,,,Domiabra,"EC C011601A, G6 p. 9",keep,Use the Methodist school locality as the staff-selected Domeabra entry.
+GH-AA-00422,Redirect,Domeabra,Ga South,Greater Accra,Use linked ID,Use instead,GH-AA-00421,,"Staff, EC C011601A, G6 p. 9, Places",merge into another place,Staff identify the school locality as the main record. Retain the older pin outside automatic routing.
+GH-AA-00423,Supported,Galilea,Ga South,Greater Accra,Check pin,,,Galiliea | Galuluya,"Staff, EC C010201A, G6 p. 8",rename,A polling site in Ga South uses “Galilea”. Use the staff spelling and retain Galiliea as an alias. Verify the street because the map differs.
+GH-AA-00424,Redirect,Galilea,Ga South,Greater Accra,Use linked ID,Use instead,GH-AA-00423,,"Staff, EC C010201A, G6 p. 8, Places",merge into another place,The names and locations support a link to Galilea (130 m apart). Retain both source IDs.
+GH-AA-00425,Staff basis,Gyatoman,Ga South,Greater Accra,No alert,,,,"Staff, GNM 11675576",keep,Retain the staff choice for Ga South. Additional documentary confirmation is limited.
+GH-AA-00426,Supported,Jei Krodua,Ga South,Greater Accra,Check pin,,,Gyeikrodua | Jeikrodrua | Jeikrodua,"GAS, GS1",rename,The assembly lists Jei-Krodua. Retain the staff spelling.
+GH-AA-00427,Supported,Hobor,Ga South,Greater Accra,No alert,,,,"Staff, EC C011901A, G6 p. 8",keep,A polling site in Ga South uses “Hobor”.
+GH-AA-00428,Supported,Honi,Ga South,Greater Accra,No alert,,,Honi Adawroma | Huni,"Staff, G6 p. 80",keep,A district publication for Ga South uses “Honi”.
+GH-AA-00429,Staff basis,Honiakyem,Ga South,Greater Accra,No alert,,,Honiachim | Honiatsim | Honiuchim,"Staff, GNM 2300360",keep,Retain the staff choice for Ga South. Additional documentary confirmation is limited.
+GH-AA-00430,Staff basis,Honise,Ga South,Greater Accra,No alert,,,Honi Seh,"Staff, GNM 2300359, NG",keep,Retain the staff choice for Ga South. A nearby historical record also uses this name.
+GH-AA-00431,Outside region,Kasoa,Awutu Senya East,Central,Exclude,,,kaswa | odouponkupehe | Oduponkpehe,"GNM 2296458, HD, MF 207, KAS",wrong district,Kasoa is the capital of Awutu Senya East. Exclude it from Greater Accra and retain the ID for Central Region.
+GH-AA-00432,Provisional,Katakaman,Ga South,Greater Accra,Local check,,,,"Staff, GNM 11675580",not sure,Confirm local usage of Katakaman with a current road or landmark in Ga South.
+GH-AA-00433,Supported,Kokrobite,Ga South,Greater Accra,Check pin,,,Kokrobitas | Krokrobeti | Krokrobite,"Staff, G6 p. 13",keep,A district publication for Ga South uses “Kokrobite”. Verify the street because the map differs.
+GH-AA-00434,Supported,Krokohwe,Ga South,Greater Accra,No alert,,,Kolokowhe,"Staff, EC C011806A",rename,A polling site in Ga South uses “Krokohwe”. Use the staff spelling and retain Kolokowhe as an alias.
+GH-AA-00435,Supported,Konkon,Ga South,Greater Accra,No alert,,,,"Staff, EC C011204",keep,A polling site in Ga South uses “Konkon”.
+GH-AA-00436,Check locally,Koteaku,Ga South,Greater Accra,Hold pin,,,Akotuaku,"Staff, GNM 2305091",not sure,Check Akotuaku and Akwetiako against the local landmark.
+GH-AA-00437,Outside region,Kpormetey,Awutu Senya East,Central,Exclude,,,,"OSM n12734111606@1, HD, MF 207",wrong district,The map and staff assessment place this point in Central. Keep its ID outside the Greater Accra search list. Confirm the boundary before reassignment.
+GH-AA-00438,Supported,Kurabi,Ga South,Greater Accra,No alert,,,Obusumasi | Obosomase,"Staff, EC C010703",keep,Keep the staff locality and add the school spelling Obosomase. Ask for the local name before routing.
+GH-AA-00439,Supported,Kwame Anum,Ga South,Greater Accra,No alert,,,Kwamianum,"Staff, EC C011804A, GS4 p. 14",rename,A polling site in Ga South uses “Kwame Anum”. Use the staff spelling and retain Kwamianum as an alias.
+GH-AA-00440,Staff basis,Kweku Panfo,Ga South,Greater Accra,No alert,,,Oshija,"Staff, GNM 11675457",keep,Retain the staff choice for Ga South. Additional documentary confirmation is limited.
+GH-AA-00441,Supported,Maampehia,Ga South,Greater Accra,No alert,,,Mampehia | Mmapehia,"Staff, EC C010705",keep,The school also uses Mmapehia. Keep both forms.
+GH-AA-00442,Check locally,Mandela,Weija-Gbawe,Greater Accra,Hold pin,,,,"EC C020401A, HD, Staff",not sure,The polling list places Mandela–New Weija under Weija-Gbawe. The staff note gives Ga South. Confirm the nearest street.
+GH-AA-00443,Supported,Fante Mayera,Ga South,Greater Accra,No alert,,,Mayera,"GS1, EC C010905A",rename,The assembly uses Fante Mayera. The unqualified Mayera in Ga West is separate.
+GH-AA-00444,Supported,New Aplaku,Ga South,Greater Accra,Check pin,,,Block Factory,"Staff, EC C010309A",keep,A polling site in Ga South uses “New Aplaku”. Verify the street because the map differs.
+GH-AA-00445,Check locally,New Weija,Weija-Gbawe,Greater Accra,Hold pin,,,,"EC C020301A, HD, NW",not sure,The polling record and HD indicate Weija-Gbawe. A study and staff note give Ga South. Request the specific street.
+GH-AA-00446,Supported,Ngleshie Amanfro,Ga South,Greater Accra,Check pin,,,Amanfrom | Amanfro,"Staff, EC C010101, G6 p. 4",keep,A polling site in Ga South uses “Ngleshie Amanfro”. Verify the street because the map differs.
+GH-AA-00447,Provisional,Ningoman,Ga South,Greater Accra,Local check,,,,"Staff, GNM 11675579",not sure,Confirm local usage of Ningoman with a current road or landmark in Ga South.
+GH-AA-00448,Supported,Nsuobri,Ga South,Greater Accra,No alert,,,Nsobri,"Staff, EC C010701",rename,A polling site in Ga South uses “Nsuobri”. Use the staff spelling and retain Nsobri as an alias.
+GH-AA-00449,Outside region,Nyanyano,Gomoa East,Central,Exclude,,,Nyanyanu | Nianyano | Niayano | Ninyano,"GNM 2296786, HD, MF 211, EC B090901A",wrong district,The map and GeoNames region place this point in Central. Keep its ID outside the Greater Accra search list.
+GH-AA-00450,Supported,Obakrowa,Ga South,Greater Accra,No alert,,,Obakrowe,"Staff, EC C011805A",rename,A polling site in Ga South uses “Obakrowa”. Use the staff spelling and retain Obakrowe as an alias.
+GH-AA-00451,Staff basis,Obeman,Ga South,Greater Accra,No alert,,,,"Staff, GNM 11675578",keep,Retain the staff choice for Ga South. Additional documentary confirmation is limited.
+GH-AA-00452,Check locally,Obiliakua,Awutu Senya West,Central,Hold pin,,,,"GNM, HD, EC C011001",not sure,The older point is in Central. The Ga South school uses Obeliakwa. Check each approach before linking.
+GH-AA-00453,Check locally,Obeliakwa,Ga South,Greater Accra,Hold pin,,,Obiliakua,"EC C011001, GNM",not sure,Verify which pin serves Obeliakwa school. The two points are 3.58 km apart and the regional codes conflict.
+GH-AA-00454,Provisional,Obudakyire,Ga South,Greater Accra,Local check,,,,"Staff, GNM 11675577",not sure,Confirm local usage of Obudakyire with a current road or landmark in Ga South.
+GH-AA-00455,Supported,Obom,Ga South,Greater Accra,No alert,,,Obuom,"Staff, EC C011201, G6 p. 9",rename,A polling site in Ga South uses “Obom”. Use the staff spelling and retain Obuom as an alias.
+GH-AA-00456,Supported,Odenke,Ga South,Greater Accra,No alert,,,Odenki | Odenkey,GS2,keep,An assembly visit names Odenkey. Retain Odenke with the variant.
+GH-AA-00457,Outside region,Ofrajato,Awutu Senya West,Central,Exclude,,,,"GNM 2296432, HD, MF 204",wrong district,The map and GeoNames region place this point in Central. Keep its ID outside the Greater Accra search list.
+GH-AA-00458,Check locally,Oklu,Ga South,Greater Accra,Hold pin,,,,"Staff, GNM 11675601",not sure,Distinguish Oklu from Oklu Nkwanta and check the approach road.
+GH-AA-00459,Supported,Okoman,Ga South,Greater Accra,No alert,,,,"Staff, EC C011707A",keep,A polling site in Ga South uses “Okoman”.
+GH-AA-00460,Check locally,Okwabinabetinso,Ga South,Greater Accra,Hold pin,,,,"Staff, GNM 2296350",not sure,Ask whether this is a separate settlement near Abetinso.
+GH-AA-00461,Supported,Omankope,Ga South,Greater Accra,Check pin,,,,"Staff, EC C010207A",keep,A polling site in Ga South uses “Omankope”. Verify the street because the map differs.
+GH-AA-00462,Staff basis,Onyawonso,Ga South,Greater Accra,No alert,,,,"Staff, GNM 11675602",keep,Retain the staff choice for Ga South. Additional documentary confirmation is limited.
+GH-AA-00463,Supported,Oshiyie,Ga South,Greater Accra,Check pin,,,Oshien,"Staff, EC C010509A, G6 p. 11",keep,A polling site in Ga South uses “Oshiyie”. Verify the street because the map differs.
+GH-AA-00464,Staff basis,Otaten,Ga South,Greater Accra,No alert,,,,"Staff, GNM 11675455",keep,Retain the staff choice for Ga South. Additional documentary confirmation is limited.
+GH-AA-00465,Outside region,Pantampo,Awutu Senya East,Central,Exclude,,,Pantampa,"GNM 2296109, HD, MF 207",wrong district,The map and GeoNames region place this point in Central. Keep its ID outside the Greater Accra search list.
+GH-AA-00466,Provisional,Sampa Valley,Weija-Gbawe,Greater Accra,Check pin,,,,"Staff, HD",not sure,Check the current boundary and a street in Sampa Valley before switching the district.
+GH-AA-00467,Supported,Tebu,Ga South,Greater Accra,No alert,,,,"Staff, G6 p. 96",keep,A district publication for Ga South uses “Tebu”.
+GH-AA-00468,Supported,Tenbibian,Ga South,Greater Accra,No alert,,,,"Staff, EC C011103",keep,A polling site in Ga South uses “Tenbibian”.
+GH-AA-00469,Staff basis,Tokusemitsigani,Ga South,Greater Accra,Check pin,,,Tokuse | Tokusee,"Staff, GNM 2294490, NG",keep,Retain the staff choice for Ga South. Check the district against the street.
+GH-AA-00470,Supported,Tomefa,Ga South,Greater Accra,Check pin,,,,"Staff, EC C010209, GS4 p. 10",keep,A polling site in Ga South uses “Tomefa”. Verify the street because the map differs.
+GH-AA-00471,Outside region,Topiasi,Awutu Senya West,Central,Exclude,,,Topiase,"GNM 2294450, HD, MF 204",wrong district,The map and GeoNames region place this point in Central. Keep its ID outside the Greater Accra search list.
+GH-AA-00472,Supported,Tuba,Ga South,Greater Accra,Check pin,,,Tubakrom,"Staff, EC C010401A, G6 p. 8",keep,A polling site in Ga South uses “Tuba”. Verify the street because the map differs.
+GH-AA-00473,Outside region,Yamoa,Awutu Senya West,Central,Exclude,,,,"GNM 11675583, HD, MF 204",wrong district,The map and GeoNames region place this point in Central. Keep its ID outside the Greater Accra search list.
+GH-AA-00474,Supported,Abehenease,Ga West,Greater Accra,No alert,,,Abehinasi,"EC C051101A, GW p. 342",keep,A polling site in Ga West uses “Abehenease”.
+GH-AA-00475,Outside region,Ablefu,Upper West Akim,Eastern,Exclude,,,,"GNM 2306360, HD, MF 175",wrong district,The map and GeoNames region place this point in Eastern. Keep its ID outside the Greater Accra search list. Confirm the boundary before reassignment. Check the shared point.
+GH-AA-00476,Provisional,Abochiman,Ga West,Greater Accra,Local check,,,,"NG, GNM 2306293, HD",not sure,A nearby historical point uses “Abochiman”. Confirm present usage and an access landmark in Ga West.
+GH-AA-00477,Provisional,Adaman,Ga West,Greater Accra,Local check,,,Ademan,"GNM 11675618, HD",not sure,The point lies within Ga West. Check whether residents use “Adaman” today and obtain a nearby landmark.
+GH-AA-00478,Supported,Adjen Kotoku,Ga West,Greater Accra,No alert,,,Adzen Kotoku | Adzenkotoku | Ajenkotoku | Ajerkotuku,F6 p. 27,keep,A district publication for Ga West uses “Adjen Kotoku”.
+GH-AA-00479,Outside region,Adukwajo,Nsawam Adoagyiri,Eastern,Exclude,,,Adu Kwadzo,"GNM 2305767, HD, MF 152",wrong district,The map and GeoNames region place this point in Eastern. Keep its ID outside the Greater Accra search list. Confirm the boundary before reassignment.
+GH-AA-00480,Supported,Adusa,Ga West,Greater Accra,Check pin,,,Adusu,"EC C050206A, F6 p. 100",keep,A polling site in Ga West uses “Adusa”. Verify the street because the map differs.
+GH-AA-00481,Supported,Afuaman,Ga West,Greater Accra,No alert,,,,EC C051713A,keep,A polling site in Ga West uses “Afuaman”.
+GH-AA-00482,Supported,Agbon Number One,Ga West,Greater Accra,Check pin,,,Agbon | Agbon Number 1,EC C050615A,keep,A polling site in Ga West uses “Agbon”. Preserve both search forms. Verify the street because the map differs.
+GH-AA-00483,Provisional,Aidan,Ga West,Greater Accra,Local check,,,,"NG, GNM 2305382, HD",not sure,A nearby historical point uses “Aidan”. Confirm present usage and an access landmark in Ga West.
+GH-AA-00484,Provisional,Akotoshi,Ga West,Greater Accra,Local check,,,,"NG, GNM 2305098, HD",not sure,A nearby historical point uses “Akotoshi”. Confirm present usage and an access landmark in Ga West.
+GH-AA-00485,Supported,Akotoshie,Ga West,Greater Accra,Check pin,,,,"EC C050901A, GW p. 244",keep,A polling site in Ga West uses “Akotoshie”. Verify the street because the map differs.
+GH-AA-00486,Supported,Akramaman,Ga West,Greater Accra,No alert,,,Akramoman | Akranman,EC C051404A,keep,A polling site in Ga West uses “Akramaman”.
+GH-AA-00487,Check locally,Akweiman,Ga South,Greater Accra,Hold pin,,,,"GAS, GS2, EC C010801",not sure,Ga South lists Akweiman. The original pin and GeoNames indicate Ga West. Check whether this is the school locality.
+GH-AA-00488,Supported,Amasaman,Ga West,Greater Accra,Check pin,,,,"MF 104, F6 p. 7",keep,Amasaman is the seat of Ga West. Prioritise the assembly record when confirming the street.
+GH-AA-00489,Outside region,Ankwadoboro,Nsawam Adoagyiri,Eastern,Exclude,,,,"GNM 2304553, HD, MF 152",wrong district,The map and GeoNames region place this point in Eastern. Keep its ID outside the Greater Accra search list.
+GH-AA-00490,Supported,Ardeyman,Ga West,Greater Accra,No alert,,,,EC C051203A,keep,A polling site in Ga West uses “Ardeyman”.
+GH-AA-00491,Check locally,Ashwenanmo,Ga West,Greater Accra,Hold pin,,,Ashwenanyo,"GNM 2304107, HD",not sure,The draft gives Ga West and the map gives Ga North. Ask for the electoral area or nearest school.
+GH-AA-00492,Provisional,Asuaba,Ga West,Greater Accra,Local check,,,Asuaba Number 2 | Asuaba Number 3,"NG, GNM 2304036, HD",not sure,A nearby historical point uses “Asuaba Number 2”. Confirm present usage and an access landmark in Ga West.
+GH-AA-00493,Outside region,Asuom,Upper West Akim,Eastern,Exclude,,,Asuom Number 1,"GNM 2303941, HD, MF 175",wrong district,The map and GeoNames region place this point in Eastern. Keep its ID outside the Greater Accra search list. Check the shared point.
+GH-AA-00494,Supported,Achiaman,Ga West,Greater Accra,No alert,,,Atsiama | Atsiaman,EC C051105A,rename,Use Achiaman from the school list. Suppress the misleading Ashaiman alias.
+GH-AA-00495,Provisional,Avukorpe,Ga West,Greater Accra,Local check,,,,"OSM n12844114231@1, HD",not sure,The point lies within Ga West. Check whether residents use “Avukorpe” today and obtain a nearby landmark.
+GH-AA-00496,Check locally,Awchioma,Ga West,Greater Accra,Hold pin,,,,"GNM 2303665, HD",not sure,The draft gives Ga West and the map gives Ga North. Ask for the electoral area or nearest school.
+GH-AA-00497,Supported,Ayikai-Doblo,Ga West,Greater Accra,No alert,,,Aikaidoboro | Ayikaidoblo,"EC C051501A, F6 p. 29",keep,A polling site in Ga West uses “Ayikai-Doblo”.
+GH-AA-00498,Provisional,Ayitekoto,Ga West,Greater Accra,Local check,,,,"GNM 11675615, HD",not sure,The point lies within Ga West. Check whether residents use “Ayitekoto” today and obtain a nearby landmark.
+GH-AA-00499,Check locally,Bobomase,Ga West,Greater Accra,Hold pin,,,,"EC C050104, Places",not sure,Confirm Bobomase against Bodomasi and the Bodumase school before linking.
+GH-AA-00500,Provisional,Bodomasi,Ga West,Greater Accra,Check pin,,,,EC C050104,not sure,The school uses Bodumase. Check the approach road against the Bobomase pin.
+GH-AA-00501,Provisional,Botokura,Ga West,Greater Accra,Local check,,,,"GNM 2302645, HD",not sure,The point lies within Ga West. Check whether residents use “Botokura” today and obtain a nearby landmark.
+GH-AA-00502,Provisional,Chwerebuana,Ga West,Greater Accra,Local check,,,,"NG, GNM 2302122, HD",not sure,A nearby historical point uses “Chwerebuana”. Confirm present usage and an access landmark in Ga West.
+GH-AA-00503,Outside region,Chwinto,Nsawam Adoagyiri,Eastern,Exclude,,,,"GNM 2302115, HD, MF 152",wrong district,The map and GeoNames region place this point in Eastern. Keep its ID outside the Greater Accra search list.
+GH-AA-00504,Supported,Dedeiman,Ga West,Greater Accra,Check pin,,,Dedeman,"EC C050105, GW p. 248",keep,A polling site in Ga West uses “Dedeiman”. Verify the street because the map differs.
+GH-AA-00505,Provisional,Doblogonno,Ga West,Greater Accra,Local check,,,Doborogonno,"NG, GNM 2301677, HD",not sure,A nearby historical point uses “Doborogonno”. Confirm present usage and an access landmark in Ga West.
+GH-AA-00506,Outside region,Doboro,Nsawam Adoagyiri,Eastern,Exclude,,,Doboro Dakokurom,"GNM 2301680, HD, MF 152",wrong district,The map and GeoNames region place this point in Eastern. Keep its ID outside the Greater Accra search list. Confirm the boundary before reassignment.
+GH-AA-00507,Check locally,Dome,Ga West,Greater Accra,Hold pin,,,Dom,EC C051201A,not sure,The station match refers to Dome-Sampaman. Verify whether a separate Dome exists near Ardeyman.
+GH-AA-00508,Check locally,Dome Faase,Ga South,Greater Accra,Hold pin,,,Domfaase | Domfase,"GS1, GNM, HD",not sure,Ga South names Domfase. GeoNames and the pin suggest Ga West. Confirm the district before changing it.
+GH-AA-00509,Supported,Dome Sampaman,Ga West,Greater Accra,No alert,,,,EC C051201A,keep,A polling site in Ga West uses “Dome Sampaman”.
+GH-AA-00510,Check locally,Donkorman,Ga West,Greater Accra,Hold pin,,,,"OSM n12844114219@1, HD",not sure,The draft gives Ga West and the map gives Ga North. Ask for the electoral area or nearest school.
+GH-AA-00511,Outside region,Duayeden,Nsawam Adoagyiri,Eastern,Exclude,,,,"GNM 2301463, HD, MF 152",wrong district,The map and GeoNames region place this point in Eastern. Keep its ID outside the Greater Accra search list.
+GH-AA-00512,Provisional,Fanchiniko,Ga West,Greater Accra,Local check,,,,"NG, GNM 2301015, HD",not sure,A nearby historical point uses “Fanchiniko”. Confirm present usage and an access landmark in Ga West.
+GH-AA-00513,Outside region,Fotobi,Nsawam Adoagyiri,Eastern,Exclude,,,,"GNM 2300876, HD, MF 152",wrong district,The map and GeoNames region place this point in Eastern. Keep its ID outside the Greater Accra search list. Confirm the boundary before reassignment.
+GH-AA-00514,Provisional,Gakorpe,Ga West,Greater Accra,Local check,,,,"OSM n12844114232@1, HD",not sure,The point lies within Ga West. Check whether residents use “Gakorpe” today and obtain a nearby landmark.
+GH-AA-00515,Check locally,Gonse,Ga West,Greater Accra,Hold pin,,,,"GNM 2300591, HD",not sure,The draft gives Ga West and the map gives Ga North. Ask for the electoral area or nearest school.
+GH-AA-00516,Supported,Hebron,Ga West,Greater Accra,Check pin,,,Ebron,"EC C050808A, GW p. 116",keep,A polling site in Ga West uses “Hebron”. Verify the street because the map differs.
+GH-AA-00517,Check locally,Katakpo,Ga West,Greater Accra,Hold pin,,,,"GNM 11675645, HD",not sure,The draft gives Ga West and the map gives Ga North. Ask for the electoral area or nearest school.
+GH-AA-00518,Supported,Katapor,Ga West,Greater Accra,Check pin,,,,EC C050101A,keep,A polling site in Ga West uses “Katapor”. Verify the street because the map differs.
+GH-AA-00519,Check locally,Kodwo Goku,Ga West,Greater Accra,Hold pin,,,,"GNM 11675649, HD",not sure,The draft gives Ga West and the map gives Ga North. Ask for the electoral area or nearest school.
+GH-AA-00520,Check locally,Kodwoashon,Ga West,Greater Accra,Hold pin,,,Kodzo Ashon | Kojoashon,"EC C051305A, Places",not sure,Check Kodwoashon against Kojo Ashong before proposing a link. Ask for a nearby school.
+GH-AA-00521,Supported,Kojo Ashong,Ga West,Greater Accra,No alert,,,,"EC C051305A, GW p. 53",keep,A polling site in Ga West uses “Kojo Ashong”.
+GH-AA-00522,Check locally,Kojokrom,Ga West,Greater Accra,Hold pin,,,,"GNM 2299501, HD",not sure,The draft gives Ga West and the map gives Ga North. Ask for the electoral area or nearest school.
+GH-AA-00523,Check locally,Kojoman,Ga South,Greater Accra,Hold pin,,,,"GS1, EC C011304, GNM",not sure,Ga South records a visit to Kojoman. The pin and GeoNames indicate Ga West. Verify the village and road.
+GH-AA-00524,Supported,Koleman,Ga West,Greater Accra,Check pin,,,,GW p. 93,keep,A district publication for Ga West uses “Koleman”. Verify the street because the map differs.
+GH-AA-00525,Provisional,Koteman,Ga West,Greater Accra,Local check,,,,"GNM 11675616, HD",not sure,The point lies within Ga West. Check whether residents use “Koteman” today and obtain a nearby landmark.
+GH-AA-00526,Provisional,Kotoku Newtown,Ga West,Greater Accra,Local check,,,,"OSM n11091390366@1, HD",not sure,The point lies within Ga West. Check whether residents use “Kotoku Newtown” today and obtain a nearby landmark.
+GH-AA-00527,Provisional,Kudamakope,Ga West,Greater Accra,Local check,,,,"GNM 11675614, HD",not sure,The point lies within Ga West. Check whether residents use “Kudamakope” today and obtain a nearby landmark.
+GH-AA-00528,Supported,Kutunse,Ga West,Greater Accra,Check pin,,,Nkuntunse | Nkotunse | Nkotunsi,"EC C050705A, GW p. 339",keep,Keep the Kutunse spelling for this locality. Confirm the street near the boundary.
+GH-AA-00529,Supported,Kwashiekuma,Ga West,Greater Accra,No alert,,,,"EC C051202A, GW p. 246",keep,A polling site in Ga West uses “Kwashiekuma”.
+GH-AA-00530,Provisional,Kwasikumaman,Ga West,Greater Accra,Local check,,,,"GNM 11675619, HD",not sure,The point lies within Ga West. Check whether residents use “Kwasikumaman” today and obtain a nearby landmark.
+GH-AA-00531,Provisional,Mamomom,Ga West,Greater Accra,Local check,,,,"NG, GNM 2298281, HD",not sure,A nearby historical point uses “Mamomom”. Confirm present usage and an access landmark in Ga West.
+GH-AA-00532,Supported,Manhean,Ga West,Greater Accra,No alert,,,Manhia,"EC C051708A, GW p. 65",keep,A polling site in Ga West uses “Manhean”.
+GH-AA-00533,Supported,Mantsi,Ga West,Greater Accra,Check pin,,,,EC C050404A,keep,A polling site in Ga West uses “Mantsi”. Verify the street because the map differs.
+GH-AA-00534,Supported,Mayera,Ga West,Greater Accra,Check pin,,,Maiyera,"EC C050203A, F6 p. 23",keep,A polling site in Ga West uses “Mayera”. Verify the street because the map differs.
+GH-AA-00535,Supported,Medie,Ga West,Greater Accra,Check pin,,,Midie | Akutase Medie,"F6 p. 7, EC C050801A",keep,The budget and polling list support Medie. Keep Midie as an alias.
+GH-AA-00536,Outside region,Mfojoboating,Upper West Akim,Eastern,Exclude,,,,"GNM 2298027, HD, MF 175",wrong district,The map and GeoNames region place this point in Eastern. Keep its ID outside the Greater Accra search list. Check the shared point.
+GH-AA-00537,Redirect,Medie,Ga West,Greater Accra,Use linked ID,Use instead,GH-AA-00535,,"F6 p. 7, EC C050801A, Places",merge into another place,The names and locations support a link to Medie (138 m apart). Retain both source IDs.
+GH-AA-00538,Supported,Mpehuasem,Ga West,Greater Accra,Check pin,,,,EC C050303A,keep,A polling site in Ga West uses “Mpehuasem”. Verify the street because the map differs.
+GH-AA-00539,Outside region,Nankanso,Upper West Akim,Eastern,Exclude,,,,"GNM 2297568, HD, MF 175",wrong district,The map and GeoNames region place this point in Eastern. Keep its ID outside the Greater Accra search list. Confirm the boundary before reassignment.
+GH-AA-00540,Provisional,Nii Aboman,Ga West,Greater Accra,Local check,,,,"GNM 11675617, HD",not sure,The point lies within Ga West. Check whether residents use “Nii Aboman” today and obtain a nearby landmark.
+GH-AA-00541,Redirect,Kutunse,Ga West,Greater Accra,Use linked ID,Use instead,GH-AA-00528,,"EC C050705A, GW p. 339, Places",merge into another place,The names and locations support a link to Kutunse (10 m apart). Retain both source IDs.
+GH-AA-00542,Outside region,Nsaki,Akuapem South,Eastern,Exclude,,,,"GNM 2297151, HD, MF 174",wrong district,The map and GeoNames region place this point in Eastern. Keep its ID outside the Greater Accra search list. Confirm the boundary before reassignment.
+GH-AA-00543,Supported,Nsakina,Ga West,Greater Accra,No alert,,,Nsakyina,"EC C051605A, F6 p. 23",rename,The polling list uses the draft alias Nsakina. Keep the earlier spelling for lookup.
+GH-AA-00544,Supported,Obeyeyie,Ga West,Greater Accra,No alert,,,Obeyie,"EC C051503A, F6 p. 100",keep,A polling site in Ga West uses “Obeyeyie”.
+GH-AA-00545,Redirect,Obeyeyie,Ga West,Greater Accra,Use linked ID,Use instead,GH-AA-00544,,"EC C051503A, F6 p. 100, Places",merge into another place,The names and locations support a link to Obeyeyie (36 m apart). Retain both source IDs.
+GH-AA-00546,Provisional,Obokwasi,Ga West,Greater Accra,Local check,,,Obokwashi,"NG, GNM 2296646, HD",not sure,A nearby historical point uses “Obokwashi”. Confirm present usage and an access landmark in Ga West.
+GH-AA-00547,Check locally,Obuasi,Ga West,Greater Accra,Hold pin,,,,"GNM 2296607, HD",not sure,The draft gives Ga West and the map gives Ga North. Ask for the electoral area or nearest school.
+GH-AA-00548,Check locally,Ochirekumfo,Akuapem South,Eastern,Hold pin,,,Gyantomfo Kurom,"GNM, HD, EC C050106",not sure,The point indicates Eastern Region. Check the Otsirikomfo school in Ga West before changing the jurisdiction.
+GH-AA-00549,Supported,Oduman,Ga West,Greater Accra,No alert,,,,"EC C051610A, GW p. 73",keep,A polling site in Ga West uses “Oduman”.
+GH-AA-00550,Supported,Oduntia,Ga West,Greater Accra,No alert,,,,"EC C051303A, GW p. 272",keep,A polling site in Ga West uses “Oduntia”.
+GH-AA-00551,Provisional,Oklu,Ga West,Greater Accra,Local check,,,,"NG, GNM 2296375, HD",not sure,A nearby historical point uses “Oklu”. Confirm present usage and an access landmark in Ga West.
+GH-AA-00552,Check locally,Okushibiade,Ga West,Greater Accra,Hold pin,,,,"AKR, EC C051402A",not sure,The assembly lists Okushibiade separately from Akramaman. Confirm the school and access road.
+GH-AA-00553,Check locally,Okushibiade,Ga West,Greater Accra,Hold pin,,,Okushibiadi,"AKR, EC C051402A and C051404A",not sure,Near the Akramaman point despite distinct schools. Verify which point belongs to Okushibiade.
+GH-AA-00554,Provisional,Onibi,Ga West,Greater Accra,Local check,,,Onibie,"NG, GNM 2296320, HD",not sure,A nearby historical point uses “Onibi”. Confirm present usage and an access landmark in Ga West.
+GH-AA-00555,Supported,Onyansana,Ga West,Greater Accra,No alert,,,Onyansanaa | Onyasena,"EC C051301A, F6 p. 29",keep,A polling site in Ga West uses “Onyansana”.
+GH-AA-00556,Provisional,Opa,Ga West,Greater Accra,Local check,,,,"NG, GNM 2296300, HD",not sure,A nearby historical point uses “Opa”. Confirm present usage and an access landmark in Ga West.
+GH-AA-00557,Supported,Oshiuman,Ga West,Greater Accra,No alert,,,,EC C051603A,keep,A polling site in Ga West uses “Oshiuman”.
+GH-AA-00558,Supported,Osofoman,Ga West,Greater Accra,Check pin,,,,GW p. 95,keep,A district publication for Ga West uses “Osofoman”. Verify the street because the map differs.
+GH-AA-00559,Supported,Otaomina,Ga West,Greater Accra,Check pin,,,,"EC C050301, GW p. 93",keep,A polling site in Ga West uses “Otaomina”. Verify the street because the map differs.
+GH-AA-00560,Supported,Otuaplem,Ga West,Greater Accra,No alert,,,Otuaple,"EC C051304, GW p. 272",rename,The polling list uses the draft alias Otuaplem. Keep the earlier spelling for lookup.
+GH-AA-00561,Outside region,Oyinso,Nsawam Adoagyiri,Eastern,Exclude,,,,"GNM 2296194, HD, MF 152",wrong district,The map and GeoNames region place this point in Eastern. Keep its ID outside the Greater Accra search list. Confirm the boundary before reassignment.
+GH-AA-00562,Supported,Papase,Ga West,Greater Accra,No alert,,,Papasi,"EC C050907A, GW p. 273",rename,The polling list uses the draft alias Papase. Keep the earlier spelling for lookup.
+GH-AA-00563,Supported,Pobiman,Ga West,Greater Accra,Check pin,,,Pobi-Asaawa,"EC C050701A, GW p. 65",keep,A polling site in Ga West uses “Pobiman”. Verify the street because the map differs.
+GH-AA-00564,Outside region,Salam,Upper West Akim,Eastern,Exclude,,,,"GNM 2295683, HD, MF 175",wrong district,The map and GeoNames region place this point in Eastern. Keep its ID outside the Greater Accra search list. Confirm the boundary before reassignment. Check the shared point.
+GH-AA-00565,Supported,Samsam,Ga West,Greater Accra,Check pin,,,Sansame,"EC C050302, F6 p. 7",keep,A polling site in Ga West uses “Samsam”. Verify the street because the map differs.
+GH-AA-00566,Check locally,Samsam Odumase,Ga West,Greater Accra,Hold pin,,,,"OSM n12844114221@1, HD",not sure,The draft gives Ga West and the map gives Ga North. Ask for the electoral area or nearest school.
+GH-AA-00567,Redirect,Sarpeiman,Ga West,Greater Accra,Use linked ID,Use instead,GH-AA-00568,,"EC C050607A, GW p. 65, Places",merge into another place,The names and locations support a link to Sarpeiman (185 m apart). Retain both source IDs.
+GH-AA-00568,Supported,Sarpeiman,Ga West,Greater Accra,Check pin,,,Sapeman,"EC C050607A, GW p. 65",keep,A polling site in Ga West uses “Sarpeiman”. Verify the street because the map differs.
+GH-AA-00569,Check locally,Shikpantele,Ga West,Greater Accra,Hold pin,,,,"GNM 11675650, HD",not sure,The draft gives Ga West and the map gives Ga North. Ask for the electoral area or nearest school.
+GH-AA-00570,Provisional,Tipai,Ga West,Greater Accra,Local check,,,,"NG, GNM 2294560, HD",not sure,A nearby historical point uses “Tipai”. Confirm present usage and an access landmark in Ga West.
+GH-AA-00571,Check locally,Toman,Ga West,Greater Accra,Hold pin,,,,"GNM 11675641, HD",not sure,The draft gives Ga West and the map gives Ga North. Ask for the electoral area or nearest school.
+GH-AA-00572,Check locally,Torman,Ga West,Greater Accra,Hold pin,,,,"OSM n12844114230@1, HD",not sure,The draft gives Ga West and the map gives Ga North. Ask for the electoral area or nearest school.
+GH-AA-00573,Check locally,Treba,Ga West,Greater Accra,Hold pin,,,,"OSM n9795538600@1, HD",not sure,The draft gives Ga West and the map gives Ga North. Ask for the electoral area or nearest school.
+GH-AA-00574,Check locally,Wiriman,Ga West,Greater Accra,Hold pin,,,,"GNM 2294029, HD",not sure,The draft gives Ga West and the map gives Ga North. Ask for the electoral area or nearest school.
+GH-AA-00575,Supported,Yahoman,Ga West,Greater Accra,No alert,,,Yaawoman,EC C051401A,rename,The polling list uses the draft alias Yahoman. Keep the earlier spelling for lookup.
+GH-AA-00576,Area or landmark,Accra,Korle Klottey,Greater Accra,Ask for detail,,,a ke la | Aakra | Aakrá | ACC | Acra | akara | akeula | Akkr | Akkra | Akkrae | akra | Akrao | akura | Nkran | xak kra,"MF 101, Staff",keep,Use Accra as a city heading. The existing point is only a city reference. Ask for a suburb before assigning a district.
+GH-AA-00577,Supported,Adabraka,Korle Klottey,Greater Accra,Check pin,,,,"Staff, EC C190115A, KZ p. 8",keep,A polling site in Korle-Klottey uses “Adabraka”.
+GH-AA-00578,Supported,Asylum Down,Korle Klottey,Greater Accra,No alert,,,,"Staff, EC C190613",keep,A polling site in Korle-Klottey uses “Asylum Down”.
+GH-AA-00579,Area or landmark,Black Star Square,Korle Klottey,Greater Accra,Ask for detail,,,Independence Square,"Staff, Places",keep,Use Black Star Square as a landmark and request a gate or street.
+GH-AA-00580,Redirect,Osu,Korle Klottey,Greater Accra,Use linked ID,Use instead,GH-AA-00584,,"Staff, OSU, Places",merge into another place,Use Osu for neighbourhood searches. Ask whether the customer specifically means the castle.
+GH-AA-00581,Staff basis,East Ridge,Korle Klottey,Greater Accra,No alert,,,,"Staff, GNM 8469579",keep,Retain the staff choice for Korle-Klottey. Additional documentary confirmation is limited.
+GH-AA-00582,Staff basis,Ministerial Area,Korle Klottey,Greater Accra,No alert,,,Ministries,"Staff, GNM 8456976",keep,Retain the staff choice for Korle-Klottey. Additional documentary confirmation is limited.
+GH-AA-00583,Supported,North Ridge,Korle Klottey,Greater Accra,No alert,,,,"Staff, EC C190618A, KZ p. 10",keep,A polling site in Korle-Klottey uses “North Ridge”.
+GH-AA-00584,Supported,Osu,Korle Klottey,Greater Accra,No alert,,,Christiansborg,"Staff, EC C190809A",keep,A polling site in Korle-Klottey uses “Osu”.
+GH-AA-00585,Supported,Ridge,Korle Klottey,Greater Accra,No alert,,,,"Staff, EC C191118A, KZ p. 10",keep,A polling site in Korle-Klottey uses “Ridge”.
+GH-AA-00586,Supported,Ringway Estates,Korle Klottey,Greater Accra,No alert,,,Ringway Estate,"Staff, EC C191113",keep,A polling site in Korle-Klottey uses “Ringway Estates”.
+GH-AA-00587,Supported,Tudu,Korle Klottey,Greater Accra,Check pin,,,,"Staff, EC C190513A, KZ p. 10",keep,A polling site in Korle-Klottey uses “Tudu”. Verify the street because the map differs.
+GH-AA-00588,Staff basis,West Ridge,Korle Klottey,Greater Accra,No alert,,,,"Staff, GNM 8469580",keep,Retain the staff choice for Korle-Klottey. Additional documentary confirmation is limited.
+GH-AA-00589,Check locally,Adamorobe,Akuapem South,Eastern,Hold pin,,,Adamrobe,"ADA, K2, EC E092102B",not sure,Both Akuapem South and Kpone Katamanso refer to Adamorobe. Confirm the regional boundary and road before any move.
+GH-AA-00590,Check locally,Afianya,Kpone Katamanso,Greater Accra,Hold pin,,,,"Places, N6",not sure,Check this Afianya point against Afienya in Ningo-Prampram. Retain both IDs pending identification.
+GH-AA-00591,Outside region,Akrubi,Akuapem South,Eastern,Exclude,,,,"GNM 2305021, HD, MF 174",wrong district,The map and GeoNames region place this point in Eastern. Keep its ID outside the Greater Accra search list. Confirm the boundary before reassignment.
+GH-AA-00592,Check locally,Akwani,Kpone Katamanso,Greater Accra,Shared point,,,,"GNM 2304946, Places",not sure,The pin is shared with Saduasi. Obtain a separate landmark or an explicit confirmation that the names are aliases.
+GH-AA-00593,Supported,Appolonia,Kpone Katamanso,Greater Accra,No alert,,,Apolonia,K6 p. 8,keep,A district publication for Kpone-Katamanso uses “Appolonia”.
+GH-AA-00594,Check locally,Awuku,Kpone Katamanso,Greater Accra,Hold pin,,,,"GNM 2303630, GR, NG",not sure,The nearest settlement grid cell is over 500 m away. Ask for a road or landmark in Awuku. A grid gap alone cannot rule out a village.
+GH-AA-00595,Supported,Bethlehem,Kpone Katamanso,Greater Accra,No alert,,,,"EC C251201, K6 p. 79",keep,A polling site in Kpone-Katamanso uses “Bethlehem”.
+GH-AA-00596,Provisional,Tema Community 24,Kpone Katamanso,Greater Accra,Check pin,,,Community 24,"Places, HD",not sure,Qualify Community 24 with Tema in search. Check the municipal boundary and numbered street.
+GH-AA-00597,Provisional,East Legon Hills,Kpone Katamanso,Greater Accra,Local check,,,,"OSM n8196274245@1, HD",not sure,The point lies within Kpone-Katamanso. Check whether residents use “East Legon Hills” today and obtain a nearby landmark.
+GH-AA-00598,Supported,Freetown,Kpone Katamanso,Greater Accra,No alert,,,,EC C251301A,keep,A polling site in Kpone-Katamanso uses “Freetown”.
+GH-AA-00599,Supported,Gbetsile,Kpone Katamanso,Greater Accra,No alert,,,,K6 p. 10,keep,A district publication for Kpone-Katamanso uses “Gbetsile”.
+GH-AA-00600,Supported,Gonten,Kpone Katamanso,Greater Accra,No alert,,,,"EC C250203, K6 p. 15",keep,A polling site in Kpone-Katamanso uses “Gonten”.
+GH-AA-00601,Provisional,Kakasunaka No.1,Kpone Katamanso,Greater Accra,Local check,,,,"OSM n6118526408@2, HD",not sure,The point lies within Kpone-Katamanso. Check whether residents use “Kakasunaka No.1” today and obtain a nearby landmark.
+GH-AA-00602,Supported,Katamanso,Kpone Katamanso,Greater Accra,No alert,,,,"EC C250601A, K6 p. 1",keep,A polling site in Kpone-Katamanso uses “Katamanso”.
+GH-AA-00603,Provisional,Kobekro No.1,Kpone Katamanso,Greater Accra,Local check,,,,"OSM n12844790370@1, HD",not sure,The point lies within Kpone-Katamanso. Check whether residents use “Kobekro No.1” today and obtain a nearby landmark.
+GH-AA-00604,Provisional,Kobekro No.2,Kpone Katamanso,Greater Accra,Local check,,,,"OSM n12844790368@1, HD",not sure,The point lies within Kpone-Katamanso. Check whether residents use “Kobekro No.2” today and obtain a nearby landmark.
+GH-AA-00605,Supported,Kpone,Kpone Katamanso,Greater Accra,No alert,,,Poni,"EC C251411A, K6 p. 1",keep,A polling site in Kpone-Katamanso uses “Kpone”.
+GH-AA-00606,Supported,Kpone Bawaleshie,Kpone Katamanso,Greater Accra,No alert,,,Bawalishi | Kpone Bawalishi,K6 p. 10,keep,A district publication for Kpone-Katamanso uses “Kpone Bawaleshie”.
+GH-AA-00607,Check locally,Kpose,Kpone Katamanso,Greater Accra,Hold pin,,,,"Places, HD",not sure,Confirm Kpose separately from the nearby Kposi point before combining the names.
+GH-AA-00608,Check locally,Kposi,Kpone Katamanso,Greater Accra,Hold pin,,,,"Places, HD",not sure,Verify whether Kposi has a different approach from Kpose.
+GH-AA-00609,Supported,Kubekro,Kpone Katamanso,Greater Accra,No alert,,,,"EC C250803A, K6 p. 61",keep,A polling site in Kpone-Katamanso uses “Kubekro”.
+GH-AA-00610,Supported,Malejor,Kpone Katamanso,Greater Accra,Check pin,,,,K2 p. 88,keep,A district publication for Kpone-Katamanso uses “Malejor”. Verify the street because the map differs.
+GH-AA-00611,Check locally,Malijaw,Adenta,Greater Accra,Hold pin,,,,"K2, GNM",not sure,Check Maijaw and Malejor against this point before deciding on the name or district.
+GH-AA-00612,Provisional,Manchiman,Kpone Katamanso,Greater Accra,Local check,,,,"NG, GNM 2298252, HD",not sure,A nearby historical point uses “Manchiman”. Confirm present usage and an access landmark in Kpone-Katamanso.
+GH-AA-00613,Supported,Mensah Bar,Kpone Katamanso,Greater Accra,No alert,,,,K2 p. 93,keep,A district publication for Kpone-Katamanso uses “Mensah Bar”.
+GH-AA-00614,Provisional,Mlichakpo,Kpone Katamanso,Greater Accra,Local check,,,Milichakpo,"NG, GNM 2297974, HD",not sure,A nearby historical point uses “Milichakpo”. Confirm present usage and an access landmark in Kpone-Katamanso.
+GH-AA-00615,Supported,Nanoman,Kpone Katamanso,Greater Accra,No alert,,,Nganoman,K6 p. 61,keep,A district publication for Kpone-Katamanso uses “Nanoman”.
+GH-AA-00616,Provisional,Obeye,Kpone Katamanso,Greater Accra,Local check,,,,"NG, GNM 2296684, HD",not sure,A nearby historical point uses “Obeye”. Confirm present usage and an access landmark in Kpone-Katamanso.
+GH-AA-00617,Provisional,Okusubiri,Kpone Katamanso,Greater Accra,Local check,,,,"NG, GNM 2296354, HD",not sure,A nearby historical point uses “Okusubiri”. Confirm present usage and an access landmark in Kpone-Katamanso.
+GH-AA-00618,Provisional,Old Seduase,Kpone Katamanso,Greater Accra,Local check,,,,"OSM n12844790360@1, HD",not sure,The point lies within Kpone-Katamanso. Check whether residents use “Old Seduase” today and obtain a nearby landmark.
+GH-AA-00619,Supported,Oyibi,Kpone Katamanso,Greater Accra,No alert,,,,"EC C250101, K6 p. 10",keep,A polling site in Kpone-Katamanso uses “Oyibi”.
+GH-AA-00620,Check locally,Saduasi,Kpone Katamanso,Greater Accra,Shared point,,,,"GNM 2295741, Places",not sure,The pin is shared with Akwani. Obtain a separate landmark or an explicit confirmation that the names are aliases.
+GH-AA-00621,Provisional,Saki,Kpone Katamanso,Greater Accra,Local check,,,Nmlitsakpo,EC C251401A,not sure,The electoral site uses Ataa Saki. Check whether the shorter Saki refers to the same community.
+GH-AA-00622,Supported,Santeo,Kpone Katamanso,Greater Accra,No alert,,,,"EC C250701A, K2 p. 62",keep,A polling site in Kpone-Katamanso uses “Santeo”.
+GH-AA-00623,Supported,Sasabi,Kpone Katamanso,Greater Accra,No alert,,,Sasaabi,"EC C250113A, K2 p. 156",keep,A polling site in Kpone-Katamanso uses “Sasabi”.
+GH-AA-00624,Supported,Sebrepor,Kpone Katamanso,Greater Accra,Check pin,,,,"EC C251305, K6 p. 100",keep,A polling site in Kpone-Katamanso uses “Sebrepor”. Verify the street because the map differs.
+GH-AA-00625,Supported,Seduase,Kpone Katamanso,Greater Accra,No alert,,,,"EC C250201A, K6 p. 10",keep,A polling site in Kpone-Katamanso uses “Seduase”.
+GH-AA-00626,Provisional,Silehu,Kpone Katamanso,Greater Accra,Local check,,,Serehu,"NG, GNM 2295322, HD",not sure,A nearby historical point uses “Serehu”. Confirm present usage and an access landmark in Kpone-Katamanso.
+GH-AA-00627,Supported,Tulaku,Kpone Katamanso,Greater Accra,Check pin,,,,K2 p. 105,keep,A district publication for Kpone-Katamanso uses “Tulaku”.
+GH-AA-00628,Supported,Zenu,Kpone Katamanso,Greater Accra,No alert,,,,"EC C250901A, K6 p. 8",keep,A polling site in Kpone-Katamanso uses “Zenu”.
+GH-AA-00629,Check locally,Ablekuma,Krowor,Greater Accra,Hold pin,,,,"AO p. 2, Staff",not sure,Verify a Krowor landmark. Do not default to Ablekuma in Ga Central.
+GH-AA-00630,Staff basis,Addogonno,Krowor,Greater Accra,No alert,,,,"Staff, GNM 8456996",keep,Retain the staff choice for Krowor. Additional documentary confirmation is limited.
+GH-AA-00631,Supported,Buade,Krowor,Greater Accra,No alert,,,,"Staff, EC C220909A",keep,A polling site in Krowor uses “Buade”.
+GH-AA-00632,Supported,Greda Estate,Ledzokuku,Greater Accra,Check pin,,,Greda Estates,"GRE, EC C211210B",wrong district,The electoral record places Greda Estate in Ledzokuku.
+GH-AA-00633,Supported,Nungua,Krowor,Greater Accra,No alert,,,Nungoa | Nungwa,"Staff, EC C220101, KM p. 5",keep,A polling site in Krowor uses “Nungua”.
+GH-AA-00634,Staff basis,Nungua Old Town,Krowor,Greater Accra,Hold pin,,,,"Staff, HD, GB",keep,"Retain the Old Town name within Nungua, but replace the coastal point before use. Ask for the bus stop."
+GH-AA-00635,Supported,Okpoi Gonno,Krowor,Greater Accra,Check pin,,,,"Staff, EC C221212A, KM p. 8",keep,A polling site in Krowor uses “Okpoi Gonno”. Verify the street because the map differs.
+GH-AA-00636,Staff basis,Police Residential Quarters,Krowor,Greater Accra,No alert,,,Police Residential Quaters,"Staff, OSM n3985385157@3",rename,Retain the staff correction and keep the earlier spelling. Additional documentary confirmation is limited.
+GH-AA-00637,Supported,Spintex,Krowor,Greater Accra,Check pin,,,Spintex Road,"Staff, EC C221213, KM p. 6",keep,A polling site in Krowor uses “Spintex”.
+GH-AA-00638,Supported,Adiembra,La Dade-Kotopon,Greater Accra,No alert,,,,"Staff, LA p. 5",keep,A district publication for La-Dade-Kotopon uses “Adiembra”.
+GH-AA-00639,Supported,Adobetor,La Dade-Kotopon,Greater Accra,No alert,,,,"Staff, LA p. 5",keep,A district publication for La-Dade-Kotopon uses “Adobetor”.
+GH-AA-00640,Supported,Airport City,La Dade-Kotopon,Greater Accra,No alert,,,,"Staff, EC C201027",keep,A polling site in La-Dade-Kotopon uses “Airport City”.
+GH-AA-00641,Supported,Apapa,La Dade-Kotopon,Greater Accra,No alert,,,Apaapa,"EC C200715, Staff",keep,The electoral list uses Apaapa at La. Preserve both local spellings.
+GH-AA-00642,Supported,Burma Camp,La Dade-Kotopon,Greater Accra,No alert,,,Giffard Camp,"Staff, EC C201001, LA p. 5",keep,A polling site in La-Dade-Kotopon uses “Burma Camp”.
+GH-AA-00643,Supported,Cantonments,La Dade-Kotopon,Greater Accra,No alert,,,,"Staff, EC C200901, LA p. 13",keep,A polling site in La-Dade-Kotopon uses “Cantonments”.
+GH-AA-00644,Staff basis,Juba Villas,La Dade-Kotopon,Greater Accra,No alert,,,,"Staff, OSM n372581036@6",keep,Retain the staff choice for La-Dade-Kotopon. Additional documentary confirmation is limited.
+GH-AA-00645,Supported,Kaajaanor,La Dade-Kotopon,Greater Accra,No alert,,,Kaadzaano,"Staff, LA p. 5",keep,A district publication for La-Dade-Kotopon uses “Kaajaanor”.
+GH-AA-00646,Supported,La,La Dade-Kotopon,Greater Accra,No alert,,,Labadi | Labardi,"MF 116, Staff",keep,La is the district seat. Keep Labadi as a search spelling.
+GH-AA-00647,Check locally,Labadi Villas,La Dade-Kotopon,Greater Accra,Hold pin,,,,"Staff, OSM n6041010496@1",not sure,Confirm the estate and gate near East Cantonments.
+GH-AA-00648,Supported,Labone,La Dade-Kotopon,Greater Accra,No alert,,,,"Staff, EC C200807A, LA p. 5",keep,A polling site in La-Dade-Kotopon uses “Labone”.
+GH-AA-00649,Supported,North Labone Estate,La Dade-Kotopon,Greater Accra,No alert,,,North Labone,"EC C200801, Staff",keep,Use the estate name with North Labone as an alternate. Confirm the entrance.
+GH-AA-00650,Supported,Nyaniba Estates,La Dade-Kotopon,Greater Accra,No alert,,,,"Staff, LA p. 18",keep,A district publication for La-Dade-Kotopon uses “Nyaniba Estates”.
+GH-AA-00651,Supported,South La Estates,La Dade-Kotopon,Greater Accra,No alert,,,South La Estate,"Staff, EC C200204A",keep,A polling site in La-Dade-Kotopon uses “South La Estate”. Preserve both search forms.
+GH-AA-00652,Supported,Trade Fair,La Dade-Kotopon,Greater Accra,No alert,,,Trade Center,"Staff, EC C200614, LA p. 82",rename,A polling site in La-Dade-Kotopon uses “Trade Fair”. Use the staff spelling and retain Trade Center as an alias.
+GH-AA-00653,Supported,Tse-Addo,La Dade-Kotopon,Greater Accra,No alert,,,Tsado | Tseaddo,"Staff, EC C200625, LA p. 5",keep,A polling site in La-Dade-Kotopon uses “Tse-Addo”.
+GH-AA-00654,Supported,Aboman,La Nkwantanang Madina,Greater Accra,No alert,,,,"Staff, AO p. 2",keep,A district publication for La-Nkwantanang-Madina uses “Aboman”.
+GH-AA-00655,Supported,Adenta West,La Nkwantanang Madina,Greater Accra,No alert,,,,"Staff, LM p. 15",keep,A district publication for La-Nkwantanang-Madina uses “Adenta West”.
+GH-AA-00656,Supported,Adoteiman,La Nkwantanang Madina,Greater Accra,No alert,,,,"Staff, EC C070105A",keep,A polling site in La-Nkwantanang-Madina uses “Adoteiman”.
+GH-AA-00657,Check locally,Amanfrokoo,La Nkwantanang Madina,Greater Accra,Hold pin,,,,"Staff, OSM n12846824508@1",not sure,Check the street on the Adentan and La Nkwantanang Madina boundary.
+GH-AA-00658,Staff basis,Ampomah Village,La Nkwantanang Madina,Greater Accra,No alert,,,,"Staff, OSM n12846838894@1",keep,Retain the staff choice for La-Nkwantanang-Madina. Additional documentary confirmation is limited.
+GH-AA-00659,Supported,Ashiyie,La Nkwantanang Madina,Greater Accra,No alert,,,,"Staff, AO p. 2",keep,A district publication for La-Nkwantanang-Madina uses “Ashiyie”.
+GH-AA-00660,Outside region,Bribon,Akuapem South,Eastern,Exclude,,,,"GNM 2302580, HD, MF 174",wrong district,The map and GeoNames region place this point in Eastern. Keep its ID outside the Greater Accra search list.
+GH-AA-00661,Supported,Danfa,La Nkwantanang Madina,Greater Accra,No alert,,,Damfa,"Staff, EC C070101A, LM p. 5",keep,A polling site in La-Nkwantanang-Madina uses “Danfa”.
+GH-AA-00662,Staff basis,Kplenkoo,La Nkwantanang Madina,Greater Accra,No alert,,,,"Staff, OSM n12846824509@1",keep,Retain the staff choice for La-Nkwantanang-Madina. Additional documentary confirmation is limited.
+GH-AA-00663,Supported,Kweiman,La Nkwantanang Madina,Greater Accra,No alert,,,Kwaman | Kweman,"Staff, EC C070203A, LM p. 104",keep,A polling site in La-Nkwantanang-Madina uses “Kweiman”.
+GH-AA-00664,Check locally,Lateman,Ga East,Greater Accra,Hold pin,,,,"GNM, HD",not sure,GeoNames suggests Ga East and the polygon differs. Check the electoral area and local road.
+GH-AA-00665,Supported,Madina Zongo,La Nkwantanang Madina,Greater Accra,No alert,,,,"Staff, EC C070805A",keep,A polling site in La-Nkwantanang-Madina uses “Madina Zongo”.
+GH-AA-00666,Staff basis,New Kweiman,La Nkwantanang Madina,Greater Accra,No alert,,,,"Staff, OSM n12846824510@1",keep,Retain the staff choice for La-Nkwantanang-Madina. Additional documentary confirmation is limited.
+GH-AA-00667,Supported,Nkwantanang,La Nkwantanang Madina,Greater Accra,No alert,,,Gwantenang | Nkwantanan,"Staff, EC C071401A, LM p. 1",keep,A polling site in La-Nkwantanang-Madina uses “Nkwantanang”.
+GH-AA-00668,Supported,North Legon,La Nkwantanang Madina,Greater Accra,No alert,,,,"Staff, LM p. 4",keep,A district publication for La-Nkwantanang-Madina uses “North Legon”.
+GH-AA-00669,Staff basis,Nyamekrom,La Nkwantanang Madina,Greater Accra,No alert,,,,"Staff, OSM n12846824506@1",keep,Retain the staff choice for La-Nkwantanang-Madina. Additional documentary confirmation is limited.
+GH-AA-00670,Staff basis,Oshiyie,La Nkwantanang Madina,Greater Accra,No alert,,,Ashieye,"Staff, GNM 2296266, NG",keep,Retain the staff choice for La-Nkwantanang-Madina. A nearby historical record also uses this name.
+GH-AA-00671,Supported,Otinibi,La Nkwantanang Madina,Greater Accra,No alert,,,,"Staff, EC C070107A, LM p. 5",keep,A polling site in La-Nkwantanang-Madina uses “Otinibi”.
+GH-AA-00672,Supported,Owusu Ansah,La Nkwantanang Madina,Greater Accra,No alert,,,,"Staff, EC C070303A",keep,A polling site in La-Nkwantanang-Madina uses “Owusu Ansah”.
+GH-AA-00673,Supported,Oyarifa,La Nkwantanang Madina,Greater Accra,No alert,,,Oyamfa | Oyauifa,"Staff, EC C070301A, LM p. 4",keep,A polling site in La-Nkwantanang-Madina uses “Oyarifa”.
+GH-AA-00674,Supported,Pantang,La Nkwantanang Madina,Greater Accra,No alert,,,Pantan,"Staff, EC C070501A, LM p. 5",keep,A polling site in La-Nkwantanang-Madina uses “Pantang”.
+GH-AA-00675,Outside region,Peduase,Akuapem South,Eastern,Exclude,,,,"GNM 2296037, HD, MF 174",wrong district,The map and GeoNames region place this point in Eastern. Keep its ID outside the Greater Accra search list.
+GH-AA-00676,Supported,Redco,La Nkwantanang Madina,Greater Accra,No alert,,,,"Staff, EC C070801A, AO p. 2",keep,A polling site in La-Nkwantanang-Madina uses “Redco”.
+GH-AA-00677,Supported,Ritz,La Nkwantanang Madina,Greater Accra,No alert,,,,"Staff, EC C071501A",keep,A polling site in La-Nkwantanang-Madina uses “Ritz”.
+GH-AA-00678,Supported,Teiman,La Nkwantanang Madina,Greater Accra,No alert,,,,"Staff, EC C070401A, LM p. 5",keep,A polling site in La-Nkwantanang-Madina uses “Teiman”.
+GH-AA-00679,Supported,Airport Hills,Ledzokuku,Greater Accra,Check pin,,,Airport Hills Residential Area,"Staff, LE2 p. 6",keep,A district publication for Ledzokuku uses “Airport Hills”. Verify the street because the map differs.
+GH-AA-00680,Area or landmark,Augustinesborg,Ledzokuku,Greater Accra,Ask for detail,,,,Staff,keep,Retain the historic fort name as a Teshie landmark. Ask for the actual destination.
+GH-AA-00681,Supported,East Airport,Ledzokuku,Greater Accra,No alert,,,,"Staff, EC C210353",keep,A polling site in Ledzokuku uses “East Airport”.
+GH-AA-00682,Check locally,Industrial Area,Ledzokuku,Greater Accra,Hold pin,,,,Staff,not sure,Industrial Area is too broad. Ask for a company and the nearest Spintex junction.
+GH-AA-00683,Supported,Martey Tsuru,Ledzokuku,Greater Accra,Check pin,,,,"Staff, EC C210329A, LE2 p. 10",keep,A polling site in Ledzokuku uses “Martey Tsuru”. Verify the street because the map differs.
+GH-AA-00684,Supported,Teshie,Ledzokuku,Greater Accra,No alert,,,Tassi | Teshhi | Teshi Old Town,"Staff, EC C210103A, LE2 p. 4",keep,A polling site in Ledzokuku uses “Teshie”.
+GH-AA-00685,Check locally,Teshie Manheam,Ledzokuku,Greater Accra,Hold pin,,,,"Staff, GNM 8456997",not sure,Confirm whether the Teshie Manheam label is still used near Greda Estate.
+GH-AA-00686,Supported,Teshie Nungua Estates,Ledzokuku,Greater Accra,No alert,,,,"Staff, EC C210907",keep,A polling site in Ledzokuku uses “Teshie Nungua Estates”.
+GH-AA-00687,Supported,Teshie Zongo,Ledzokuku,Greater Accra,No alert,,,,"Staff, EC C211117A, LE2 p. 10",keep,A polling site in Ledzokuku uses “Teshie Zongo”.
+GH-AA-00688,Supported,Abekope,Ningo-Prampram,Greater Accra,No alert,,,,N6 p. 78,keep,A district publication for Ningo-Prampram uses “Abekope”.
+GH-AA-00689,Supported,Abia,Ningo-Prampram,Greater Accra,No alert,,,,EC C291106A,keep,A polling site in Ningo-Prampram uses “Abia”.
+GH-AA-00690,Supported,Afienya,Ningo-Prampram,Greater Accra,No alert,,,,"EC C290301A, N6 p. 4",keep,A polling site in Ningo-Prampram uses “Afienya”.
+GH-AA-00691,Supported,Ahwiam,Ningo-Prampram,Greater Accra,No alert,,,Ahwhiam | Anhwiam | Ankwiam,"EC C291901A, N6 p. 79",rename,The polling list uses the draft alias Ahwiam. Keep the earlier spelling for lookup.
+GH-AA-00692,Supported,Amanakpo,Ningo-Prampram,Greater Accra,No alert,,,Amlakpo | Amwonapu,"EC C291602A, N6 p. 9",keep,A polling site in Ningo-Prampram uses “Amanakpo”.
+GH-AA-00693,Check locally,Aplalu,Ningo-Prampram,Greater Accra,Hold pin,,,Aplabu,"GNM 2304325, GR, NG",not sure,The nearest settlement grid cell is over 500 m away. Ask for a road or landmark in Aplalu. A grid gap alone cannot rule out a village.
+GH-AA-00694,Supported,Ayetepa,Ningo-Prampram,Greater Accra,No alert,,,Ayeetepa,EC C292004A,rename,The school uses Ayetepa. Retain the original spelling and confirm the separate Ayitepa point.
+GH-AA-00695,Check locally,Ayitepa,Ningo-Prampram,Greater Accra,Hold pin,,,,"EC C292004A, Places",not sure,Confirm whether Ayitepa has its own landmark or is a spelling of the nearby school locality.
+GH-AA-00696,Check locally,Bogwabo,Ningo-Prampram,Greater Accra,Hold pin,,,,"BOG, GNM, HD",not sure,Confirm whether there is a second Bogwabo outside the documented school locality.
+GH-AA-00697,Provisional,Buaku,Ningo-Prampram,Greater Accra,Local check,,,,"NG, GNM 2302523, HD",not sure,A nearby historical point uses “Buaku”. Confirm present usage and an access landmark in Ningo-Prampram.
+GH-AA-00698,Provisional,Buerko,Ningo-Prampram,Greater Accra,Local check,,,,"OSM n12862503789@1, HD",not sure,The point lies within Ningo-Prampram. Check whether residents use “Buerko” today and obtain a nearby landmark.
+GH-AA-00699,Provisional,Casilda Estate,Ningo-Prampram,Greater Accra,Local check,,,,"OSM w1192458361@1, HD",not sure,The point lies within Ningo-Prampram. Check whether residents use “Casilda Estate” today and obtain a nearby landmark.
+GH-AA-00700,Check locally,Tema Community 25,Ningo-Prampram,Greater Accra,Hold pin,,,Community 25,"HD, Places",not sure,Check the exact location of Community 25 against the Kpone and Ningo-Prampram boundary.
+GH-AA-00701,Supported,Dawa,Ningo-Prampram,Greater Accra,No alert,,,,"EC C292201, N6 p. 4",keep,A polling site in Ningo-Prampram uses “Dawa”.
+GH-AA-00702,Supported,Dawhenya,Ningo-Prampram,Greater Accra,No alert,,,Dawhwenya | Dorwenya,"EC C290505A, N6 p. 9",keep,A polling site in Ningo-Prampram uses “Dawhenya”.
+GH-AA-00703,Provisional,Dawsi,Ningo-Prampram,Greater Accra,Local check,,,,"NG, GNM 2301914, HD",not sure,A nearby historical point uses “Dawsi”. Confirm present usage and an access landmark in Ningo-Prampram.
+GH-AA-00704,Check locally,Hanya,Ningo-Prampram,Greater Accra,Shared point,,,Ahanya,"GNM 2300456, Places",not sure,The pin is shared with Osiokpo. Obtain a separate landmark or an explicit confirmation that the names are aliases.
+GH-AA-00705,Provisional,Jenahaw,Ningo-Prampram,Greater Accra,Local check,,,Jenawhaw,"NG, GNM 2300141, HD",not sure,A nearby historical point uses “Jenahaw”. Confirm present usage and an access landmark in Ningo-Prampram.
+GH-AA-00706,Provisional,Katamansu No.1,Ningo-Prampram,Greater Accra,Local check,,,,"OSM n10578388923@1, HD",not sure,The point lies within Ningo-Prampram. Check whether residents use “Katamansu No.1” today and obtain a nearby landmark.
+GH-AA-00707,Supported,Kofikope,Ningo-Prampram,Greater Accra,No alert,,,,EC C290306A,keep,A polling site in Ningo-Prampram uses “Kofikope”.
+GH-AA-00708,Provisional,Kopodaw,Ningo-Prampram,Greater Accra,Local check,,,Kopodoo,"NG, GNM 2299331, HD",not sure,A nearby historical point uses “Kopodaw”. Confirm present usage and an access landmark in Ningo-Prampram.
+GH-AA-00709,Provisional,Kpanchedaw,Ningo-Prampram,Greater Accra,Local check,,,Kpatsedor | Panchedaw,"NG, GNM 2299237, HD",not sure,A nearby historical point uses “Kpanchedaw”. Confirm present usage and an access landmark in Ningo-Prampram.
+GH-AA-00710,Provisional,Kpochun,Ningo-Prampram,Greater Accra,Local check,,,Pochun,"NG, GNM 2299164, HD",not sure,A nearby historical point uses “Kpochun”. Confirm present usage and an access landmark in Ningo-Prampram.
+GH-AA-00711,Supported,Kpongunor,Ningo-Prampram,Greater Accra,No alert,,,Kponguner | Kponguno | Ponguno,EC C292003A,rename,The polling list uses the draft alias Kpongunor. Keep the earlier spelling for lookup.
+GH-AA-00712,Provisional,Larkpleku,Ningo-Prampram,Greater Accra,Local check,,,,"OSM n9535103927@1, HD",not sure,The point lies within Ningo-Prampram. Check whether residents use “Larkpleku” today and obtain a nearby landmark.
+GH-AA-00713,Supported,Lekpongunor,Ningo-Prampram,Greater Accra,No alert,,,Lekpoguno | Lekponguno | Leponguno,"EC C292101A, N6 p. 11",keep,A polling site in Ningo-Prampram uses “Lekpongunor”.
+GH-AA-00714,Supported,Lotsubuer,Ningo-Prampram,Greater Accra,No alert,,,,EC C292007A,keep,A polling site in Ningo-Prampram uses “Lotsubuer”.
+GH-AA-00715,Check locally,Lower Town,Ningo-Prampram,Greater Accra,Hold pin,,,,Places,not sure,Lower Town needs a parent settlement and landmark. Ask which community in Ningo-Prampram is meant.
+GH-AA-00716,Provisional,Luchubwe,Ningo-Prampram,Greater Accra,Local check,,,,"NG, GNM 2298360, HD",not sure,A nearby historical point uses “Luchubwe”. Confirm present usage and an access landmark in Ningo-Prampram.
+GH-AA-00717,Provisional,Makuche,Ningo-Prampram,Greater Accra,Local check,,,,"NG, GNM 2298308, HD",not sure,A nearby historical point uses “Makuche”. Confirm present usage and an access landmark in Ningo-Prampram.
+GH-AA-00718,Supported,Mataheko,Ningo-Prampram,Greater Accra,No alert,,,,"EC C290406A, N6 p. 9",keep,A polling site in Ningo-Prampram uses “Mataheko”.
+GH-AA-00719,Provisional,Milichakpo,Ningo-Prampram,Greater Accra,Local check,,,,"NG, GNM 2298008, HD",not sure,A nearby historical point uses “Milichakpo”. Confirm present usage and an access landmark in Ningo-Prampram.
+GH-AA-00720,Supported,Minya,Ningo-Prampram,Greater Accra,No alert,,,,"EC C292203, N6 p. 78",keep,A polling site in Ningo-Prampram uses “Minya”.
+GH-AA-00721,Supported,Miotso,Ningo-Prampram,Greater Accra,No alert,,,Miocho,"EC C290606, N6 p. 13",rename,The polling list uses the draft alias Miotso. Keep the earlier spelling for lookup.
+GH-AA-00722,Supported,Mobole,Ningo-Prampram,Greater Accra,No alert,,,Moboli,"EC C290201A, N6 p. 20",keep,A polling site in Ningo-Prampram uses “Mobole”.
+GH-AA-00723,Supported,Mangotsonya,Ningo-Prampram,Greater Accra,No alert,,,Mongochonya | Mangochonya,EC C290101,rename,The polling list uses the draft alias Mangotsonya. Keep the earlier spelling for lookup.
+GH-AA-00724,Provisional,New Abelekuma,Ningo-Prampram,Greater Accra,Local check,,,,"OSM n6093211191@2, HD",not sure,The point lies within Ningo-Prampram. Check whether residents use “New Abelekuma” today and obtain a nearby landmark.
+GH-AA-00725,Supported,New Dawhenya,Ningo-Prampram,Greater Accra,No alert,,,,EC C290501A,keep,A polling site in Ningo-Prampram uses “New Dawhenya”.
+GH-AA-00726,Supported,New Jerusalem,Ningo-Prampram,Greater Accra,No alert,,,,EC C290310A,keep,A polling site in Ningo-Prampram uses “New Jerusalem”.
+GH-AA-00727,Supported,New Ningo,Ningo-Prampram,Greater Accra,No alert,,,New Nigo | New Nugo | New Nungo,"EC C291301A, N6 p. 16",keep,A polling site in Ningo-Prampram uses “New Ningo”.
+GH-AA-00728,Provisional,Nopendaw,Ningo-Prampram,Greater Accra,Local check,,,,"NG, GNM 2297173, HD",not sure,A nearby historical point uses “Nopendaw”. Confirm present usage and an access landmark in Ningo-Prampram.
+GH-AA-00729,Provisional,Numwepu,Ningo-Prampram,Greater Accra,Local check,,,,"NG, GNM 2296971, HD",not sure,A nearby historical point uses “Numwepu”. Confirm present usage and an access landmark in Ningo-Prampram.
+GH-AA-00730,Supported,Nyigbenya,Ningo-Prampram,Greater Accra,No alert,,,,"EC C291501A, N6 p. 11",keep,A polling site in Ningo-Prampram uses “Nyigbenya”.
+GH-AA-00731,Provisional,Ochebleku,Ningo-Prampram,Greater Accra,Local check,,,,"NG, GNM 2296584, HD",not sure,A nearby historical point uses “Ochebleku”. Confirm present usage and an access landmark in Ningo-Prampram.
+GH-AA-00732,Provisional,Okyibleku,Ningo-Prampram,Greater Accra,Local check,,,,"OSM n12844790359@1, HD",not sure,The point lies within Ningo-Prampram. Check whether residents use “Okyibleku” today and obtain a nearby landmark.
+GH-AA-00733,Check locally,Old Ningo,Ningo-Prampram,Greater Accra,Hold pin,,,,"NEW, HD",not sure,The coastal town is documented. Check this inland location before combining the two records.
+GH-AA-00734,Supported,Old Ningo,Ningo-Prampram,Greater Accra,No alert,,,Great Ningo | Old Nigo | Old Nugo | Old Nungo | Staryj Nigo,"NEW, HD",keep,Prefer this coastal location for Old Ningo. Check the inland point independently.
+GH-AA-00735,Supported,Omankope,Ningo-Prampram,Greater Accra,No alert,,,Omainkope,EC C292102A,rename,The polling list uses the draft alias Omankope. Keep the earlier spelling for lookup.
+GH-AA-00736,Check locally,Osiokpo,Ningo-Prampram,Greater Accra,Shared point,,,Osiedu,"GNM 2296262, Places",not sure,The pin is shared with Hanya. Obtain a separate landmark or an explicit confirmation that the names are aliases.
+GH-AA-00737,Supported,Prampram,Ningo-Prampram,Greater Accra,No alert,,,brambram | Prampram kuro mu nsem | pu la mu pu lan | puramupuramu,"EC C290801, N6 p. 1",keep,A polling site in Ningo-Prampram uses “Prampram”.
+GH-AA-00738,Provisional,Sagreme,Ningo-Prampram,Greater Accra,Local check,,,Sagremi,"NG, GNM 2295728, HD",not sure,A nearby historical point uses “Sagreme”. Confirm present usage and an access landmark in Ningo-Prampram.
+GH-AA-00739,Check locally,Sege,Ningo-Prampram,Greater Accra,Hold pin,,,,"AW2, EC C300301, Places",not sure,"Confirm whether this refers to Ahlakposisi, Nakonkope or another Sege. Compare GH-AA-00233 and GH-AA-00236."
+GH-AA-00740,Provisional,Sohapa,Ningo-Prampram,Greater Accra,Local check,,,Suapa,"NG, GNM 2295254, HD",not sure,A nearby historical point uses “Sohapa”. Confirm present usage and an access landmark in Ningo-Prampram.
+GH-AA-00741,Check locally,Some,Ningo-Prampram,Greater Accra,Hold pin,,,,GNM,not sure,The ordinary word Some in a report cannot corroborate a village. Obtain the preferred spelling and a landmark.
+GH-AA-00742,Provisional,Somewayo,Ningo-Prampram,Greater Accra,Local check,,,Some Wayu,"NG, GNM 2295230, HD",not sure,A nearby historical point uses “Some Wayu”. Confirm present usage and an access landmark in Ningo-Prampram.
+GH-AA-00743,Provisional,Sugbaniate,Ningo-Prampram,Greater Accra,Local check,,,Sugbanyate,"NG, GNM 2295077, HD",not sure,A nearby historical point uses “Sugbaniate”. Confirm present usage and an access landmark in Ningo-Prampram.
+GH-AA-00744,Provisional,Tekpanya,Ningo-Prampram,Greater Accra,Local check,,,Tepany | Tepanya,"NG, GNM 2294705, HD",not sure,A nearby historical point uses “Tekpanya”. Confirm present usage and an access landmark in Ningo-Prampram.
+GH-AA-00745,Check locally,Tenkpobo,Ningo-Prampram,Greater Accra,Hold pin,,,,"HD, GB",not sure,Off the mapped land. Ask for a road or landing point and a new pin.
+GH-AA-00746,Provisional,Tetewayo,Ningo-Prampram,Greater Accra,Local check,,,,"NG, GNM 2294646, HD",not sure,A nearby historical point uses “Tetewayo”. Confirm present usage and an access landmark in Ningo-Prampram.
+GH-AA-00747,Supported,Tsopoli,Ningo-Prampram,Greater Accra,No alert,,,,N6 p. 13,keep,A district publication for Ningo-Prampram uses “Tsopoli”.
+GH-AA-00748,Check locally,Upper Town,Ningo-Prampram,Greater Accra,Hold pin,,,,Places,not sure,Upper Town needs a parent settlement and landmark. Ask which community in Ningo-Prampram is meant.
+GH-AA-00749,Supported,Abeka,Okaikwei North,Greater Accra,No alert,,,,"Staff, EC C150204A, ON p. 19",keep,A polling site in Okaikwei North uses “Abeka”.
+GH-AA-00750,Supported,Abofu,Okaikwei North,Greater Accra,No alert,,,,"Staff, EC C151013, ON p. 6",keep,A polling site in Okaikwei North uses “Abofu”.
+GH-AA-00751,Supported,Achimota,Okaikwei North,Greater Accra,No alert,,,Achimota Village,"Staff, EC C150821A, ON p. 6",keep,A polling site in Okaikwei North uses “Achimota”.
+GH-AA-00752,Staff basis,Achimota Forest,Okaikwei North,Greater Accra,No alert,,,,"Staff, GNM 8541922",keep,Retain the staff choice for Okaikwei North. Additional documentary confirmation is limited.
+GH-AA-00753,Supported,Akweteyman,Okaikwei North,Greater Accra,No alert,,,Akweteman,"Staff, EC C150801, ON p. 6",keep,A polling site in Okaikwei North uses “Akweteman”. Preserve both search forms.
+GH-AA-00754,Supported,Anumle,Okaikwei North,Greater Accra,Check pin,,,Anunmle,"Staff, EC C151106A, ON p. 6",keep,A polling site in Okaikwei North uses “Anumle”.
+GH-AA-00755,Supported,Apenkwa,Okaikwei North,Greater Accra,No alert,,,,"Staff, EC C150101A, ON p. 6",keep,A polling site in Okaikwei North uses “Apenkwa”.
+GH-AA-00756,Check locally,Ayido,Okaikwei North,Greater Accra,Hold pin,,,,"Staff, GNM 2303580",not sure,Check Ayido Village against the Legon boundary before assigning the district.
+GH-AA-00757,Supported,Christian Village,Okaikwei North,Greater Accra,No alert,,,Christians Village,"Staff, EC C151111A, ON p. 107",keep,A polling site in Okaikwei North uses “Christian Village”.
+GH-AA-00758,Check locally,Green Hill,Okaikwei North,Greater Accra,Hold pin,,,,"Staff, OSM n2152138374@1",not sure,Confirm the exact GIMPA entrance and whether the district is Okaikwei North or Ayawaso West.
+GH-AA-00759,Supported,Kisseman,Okaikwei North,Greater Accra,No alert,,,,"Staff, EC C151107A, ON p. 22",keep,A polling site in Okaikwei North uses “Kisseman”.
+GH-AA-00760,Supported,Lapaz,Okaikwei North,Greater Accra,No alert,,,,"Staff, EC C150201, ON p. 25",keep,A polling site in Okaikwei North uses “Lapaz”.
+GH-AA-00761,Check locally,Nasalat,Okaikwei North,Greater Accra,Hold pin,,,,Staff,not sure,Confirm the Nasalat name near Kisseman. Suppress the generic Zongo alias.
+GH-AA-00762,Check locally,New Achimota,Okaikwei North,Greater Accra,Hold pin,,,,"EC C060735A, Staff",not sure,Ga East polling sites use New Achimota. The draft gives Okaikwei North. Confirm which side of Mile 7 is intended.
+GH-AA-00763,Staff basis,New Fadama,Okaikwei North,Greater Accra,Check pin,,,New Fadema,"Staff, GNM 8457012",keep,Retain the staff choice for Okaikwei North. Additional documentary confirmation is limited.
+GH-AA-00764,Supported,Nii Boi Town,Okaikwei North,Greater Accra,No alert,,,,"Staff, ON p. 15",keep,A district publication for Okaikwei North uses “Nii Boi Town”.
+GH-AA-00765,Check locally,Nyamekye,Okaikwei North,Greater Accra,Hold pin,,,,"EC C160201, Staff",not sure,Ask whether this is the Darkuman electoral locality or a different junction nearer Lapaz.
+GH-AA-00766,Staff basis,Oko,Okaikwei North,Greater Accra,No alert,,,Okoman,"Staff, GNM 2296374",keep,Retain the staff choice for Okaikwei North. Additional documentary confirmation is limited.
+GH-AA-00767,Supported,Tesano,Okaikwei North,Greater Accra,No alert,,,Tesano Estates,"Staff, EC C150106A, ON p. 25",keep,A polling site in Okaikwei North uses “Tesano”.
+GH-AA-00768,Redirect,Westland,Ayawaso West,Greater Accra,Use linked ID,Use instead,GH-AA-00769,,"Staff, WES, EC C110908, Places",merge into another place,Use Westland and keep West Legon and West Legon Residential as alternate search names.
+GH-AA-00769,Supported,Westland,Ayawaso West,Greater Accra,Check pin,,,West Legon Residential | West Legon,"WES, EC C110908",wrong district,Ayawaso West identifies West Legon with Westland. Retain both spellings and verify the point.
+GH-AA-00770,Check locally,Ablevenia,Shai-Osudoku,Greater Accra,Hold pin,,,Abuvelnya,"GNM 2306357, HD",not sure,Confirm the side of the mapped boundary and the road serving Ablevenia.
+GH-AA-00771,Provisional,Abominya,Shai-Osudoku,Greater Accra,Local check,,,,"NG, GNM 2306252, HD",not sure,A nearby historical point uses “Abominya”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00772,Provisional,Adapwi,Shai-Osudoku,Greater Accra,Local check,,,,"NG, GNM 2305947, HD",not sure,A nearby historical point uses “Adapwi”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00773,Supported,Adumanya,Shai-Osudoku,Greater Accra,No alert,,,,"EC C280601A, S2 p. 32",keep,A polling site in Shai-Osudoku uses “Adumanya”.
+GH-AA-00774,Provisional,Agawtaw,Shai-Osudoku,Greater Accra,Local check,,,Agorto,"NG, GNM 2305617, HD",not sure,A nearby historical point uses “Agawtaw”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00775,Outside region,Agbetipo,North Tongu,Volta,Exclude,,,Agbetipo Villages,"GNM 2305592, HD, MF 141",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00776,Outside region,Agbleviem,North Tongu,Volta,Exclude,,,,"GNM 2305583, HD, MF 141",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00777,Supported,Agomeda,Shai-Osudoku,Greater Accra,No alert,,,"Agameda | Agomeda, Dangme West","EC C280701, SO p. 9",keep,A polling site in Shai-Osudoku uses “Agomeda”.
+GH-AA-00778,Check locally,Ajaikope,Shai-Osudoku,Greater Accra,Hold pin,,,,"GNM 2305334, GR, NG",not sure,The nearest settlement grid cell is over 500 m away. Ask for a road or landmark in Ajaikope. A grid gap alone cannot rule out a village.
+GH-AA-00779,Provisional,Ajakope,Shai-Osudoku,Greater Accra,Local check,,,,"NG, GNM 2305331, HD",not sure,A nearby historical point uses “Ajakope”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00780,Outside region,Akawli,Yilo Krobo,Eastern,Exclude,,,Akorley Kwatse,"GNM 2305187, HD, MF 164",wrong district,The map and GeoNames region place this point in Eastern. Keep its ID outside the Greater Accra search list.
+GH-AA-00781,Provisional,Akuffupanya,Shai-Osudoku,Greater Accra,Local check,,,,"OSM n2162647072@2, HD",not sure,The point lies within Shai-Osudoku. Check whether residents use “Akuffupanya” today and obtain a nearby landmark.
+GH-AA-00782,Outside region,Akwangi,North Tongu,Volta,Exclude,,,Akwanga,"GNM 2304947, HD, MF 141",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list. Confirm the boundary before reassignment.
+GH-AA-00783,Check locally,Amanfro,Shai-Osudoku,Greater Accra,Hold pin,,,,"Places, HD",not sure,Two Amanfro points share the district. Confirm the approach road and a distinguishing community.
+GH-AA-00784,Check locally,Amanfro,Shai-Osudoku,Greater Accra,Hold pin,,,,"Places, HD",not sure,Keep separate from the other Amanfro point until a local landmark confirms the relationship.
+GH-AA-00785,Provisional,Amechekope,Shai-Osudoku,Greater Accra,Local check,,,,"NG, GNM 2304798, HD",not sure,A nearby historical point uses “Amechekope”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00786,Check locally,Apasakope,Shai-Osudoku,Greater Accra,Hold pin,,,Apasa Korpe,"GNM, HD, GR",not sure,HD and GeoNames support Shai-Osudoku despite the draft edge flag. Obtain a better point given the settlement grid gap.
+GH-AA-00787,Supported,Apinya,Shai-Osudoku,Greater Accra,No alert,,,,SO p. 12,keep,A district publication for Shai-Osudoku uses “Apinya”.
+GH-AA-00788,Redirect,Asebi,Shai-Osudoku,Greater Accra,Use linked ID,Use instead,GH-AA-00789,,"EC C281001, SO p. 64, Places",merge into another place,The names and locations support a link to Asebi (149 m apart). Retain both source IDs.
+GH-AA-00789,Supported,Asebi,Shai-Osudoku,Greater Accra,No alert,,,Asabe | Asobe,"EC C281001, SO p. 64",keep,A polling site in Shai-Osudoku uses “Asebi”.
+GH-AA-00790,Check locally,Ashimi,Shai-Osudoku,Greater Accra,Shared point,,,Ashinu | Asime Korpe,"GNM 2304109, Places",not sure,The pin is shared with Numuchu. Obtain a separate landmark or an explicit confirmation that the names are aliases.
+GH-AA-00791,Supported,Asutsuare,Shai-Osudoku,Greater Accra,No alert,,,Asuchuali,"EC C280802, SO p. 6",keep,A polling site in Shai-Osudoku uses “Asutsuare”.
+GH-AA-00792,Provisional,Atawtrobenya,Shai-Osudoku,Greater Accra,Local check,,,,"NG, GNM 2303881, HD",not sure,A nearby historical point uses “Atawtrobenya”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00793,Supported,Atsavanya,Shai-Osudoku,Greater Accra,No alert,,,,"EC C282103, S2 p. 42",keep,A polling site in Shai-Osudoku uses “Atsavanya”.
+GH-AA-00794,Supported,Avapo,Shai-Osudoku,Greater Accra,No alert,,,Avakpo,S2 p. 42,keep,A district publication for Shai-Osudoku uses “Avakpo”. Preserve both search forms.
+GH-AA-00795,Provisional,Awatonya,Shai-Osudoku,Greater Accra,Local check,,,,"NG, GNM 2303671, HD",not sure,A nearby historical point uses “Awatonya”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00796,Supported,Ayikuma,Shai-Osudoku,Greater Accra,No alert,,,Aiyikuma,"EC C280602, SO p. 6",keep,A polling site in Shai-Osudoku uses “Ayikuma”.
+GH-AA-00797,Provisional,Beretum,Shai-Osudoku,Greater Accra,Local check,,,,"NG, GNM 2303120, HD",not sure,A nearby historical point uses “Beretum”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00798,Outside region,Blonya,North Tongu,Volta,Exclude,,,,"GNM 2302936, HD, MF 141",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list. Confirm the boundary before reassignment.
+GH-AA-00799,Supported,Bogwabo,Shai-Osudoku,Greater Accra,Check pin,,,,BOG,keep,The school gives the Bogwabo address on the Dodowa–Afienya road. Check the other point separately.
+GH-AA-00800,Outside region,Bokpo,North Tongu,Volta,Exclude,,,,"GNM 2302838, HD, MF 141",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list. Confirm the boundary before reassignment. Check the shared point.
+GH-AA-00801,Check locally,Bundase,Shai-Osudoku,Greater Accra,Hold pin,,,,"OSM n12862503788@1, HD",not sure,The draft gives Shai-Osudoku and the map gives Ningo Prampram. Ask for the electoral area or nearest school.
+GH-AA-00802,Provisional,Chomina,Shai-Osudoku,Greater Accra,Local check,,,,"NG, GNM 2302156, HD",not sure,A nearby historical point uses “Chomina”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00803,Provisional,Chondawnya,Shai-Osudoku,Greater Accra,Local check,,,Chomdonya | Tsondo Nya,"NG, GNM 2302154, HD",not sure,A nearby historical point uses “Chondawnya”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00804,Check locally,Chuana,Shai-Osudoku,Greater Accra,Shared point,,,,"GNM 2302145, Places",not sure,The pin is shared with Mankese. Obtain a separate landmark or an explicit confirmation that the names are aliases.
+GH-AA-00805,Provisional,Chunkpo,Shai-Osudoku,Greater Accra,Local check,,,,"NG, GNM 2302127, HD",not sure,A nearby historical point uses “Chunkpo”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00806,Supported,Dormeliam,Shai-Osudoku,Greater Accra,Check pin,,,Dawmelan,"EC C282102, S2 p. 14",rename,The polling list uses the draft alias Dormeliam. Keep the earlier spelling for lookup.
+GH-AA-00807,Provisional,Dedenya,Shai-Osudoku,Greater Accra,Local check,,,,"OSM n12862523457@1, HD",not sure,The point lies within Shai-Osudoku. Check whether residents use “Dedenya” today and obtain a nearby landmark.
+GH-AA-00808,Provisional,Dedukope,Shai-Osudoku,Greater Accra,Local check,,,Dedu Korpe,"NG, GNM 2301864, HD",not sure,A nearby historical point uses “Dedu Korpe”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00809,Supported,Dodowa,Shai-Osudoku,Greater Accra,No alert,,,,"EC C280201A, SO p. 2",keep,A polling site in Shai-Osudoku uses “Dodowa”.
+GH-AA-00810,Supported,Doryumu,Shai-Osudoku,Greater Accra,No alert,,,Doyum,"EC C281002, SO p. 9",keep,A polling site in Shai-Osudoku uses “Doryumu”.
+GH-AA-00811,Provisional,Dufo,Shai-Osudoku,Greater Accra,Check pin,,,Dufor,EC C281901,not sure,Duffor school is listed in Shai-Osudoku. Verify the crossing and spelling separately from New Dufo.
+GH-AA-00812,Check locally,Fawkpi,Shai-Osudoku,Greater Accra,Hold pin,,,,"GNM 2300994, GR, NG",not sure,The nearest settlement grid cell is over 500 m away. Ask for a road or landmark in Fawkpi. A grid gap alone cannot rule out a village.
+GH-AA-00813,Supported,Fiakonya,Shai-Osudoku,Greater Accra,No alert,,,,"EC C280106A, SO p. 65",keep,A polling site in Shai-Osudoku uses “Fiakonya”.
+GH-AA-00814,Provisional,Gbogbojiri,Shai-Osudoku,Greater Accra,Local check,,,Gbogbodziri,"NG, GNM 2300687, HD",not sure,A nearby historical point uses “Gbogbodziri”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00815,Supported,Gigedokum,Shai-Osudoku,Greater Accra,No alert,,,Gigiduku,"EC C280904, S2 p. 26",rename,The polling list uses the draft alias Gigedokum. Keep the earlier spelling for lookup.
+GH-AA-00816,Outside region,Hedohekumi,North Tongu,Volta,Exclude,,,,"GNM 2300431, HD, MF 141",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list. Confirm the boundary before reassignment. Check the shared point.
+GH-AA-00817,Provisional,Hwapa,Shai-Osudoku,Greater Accra,Local check,,,,"NG, GNM 2300319, HD",not sure,A nearby historical point uses “Hwapa”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00818,Check locally,Janbakope,Shai-Osudoku,Greater Accra,Shared point,,,,"GNM 2300213, Places",not sure,The pin is shared with Trakunkope. Obtain a separate landmark or an explicit confirmation that the names are aliases.
+GH-AA-00819,Provisional,Jawpanya,Shai-Osudoku,Greater Accra,Local check,,,,"NG, GNM 2300170, HD",not sure,A nearby historical point uses “Jawpanya”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00820,Provisional,Jopo,Shai-Osudoku,Greater Accra,Local check,,,Dzokpo,"NG, GNM 2300034, HD",not sure,A nearby historical point uses “Dzokpo”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00821,Provisional,Jugajikope,Shai-Osudoku,Greater Accra,Local check,,,,"NG, GNM 2300015, HD",not sure,A nearby historical point uses “Jugajikope”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00822,Outside region,Kabuteti,North Tongu,Volta,Exclude,,,,"GNM 2299955, HD, MF 141",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00823,Provisional,Kajanya,Shai-Osudoku,Greater Accra,Check pin,,,Kajonya,"NG, GNM 2299908, HD",not sure,A nearby historical point uses “Kajanya”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00824,Supported,Kasunya,Shai-Osudoku,Greater Accra,No alert,,,,"EC C281702A, SO p. 13",keep,A polling site in Shai-Osudoku uses “Kasunya”.
+GH-AA-00825,Supported,Kewum,Shai-Osudoku,Greater Accra,No alert,,,Keyumi,EC C281904,rename,The polling list uses the draft alias Kewum. Keep the earlier spelling for lookup.
+GH-AA-00826,Provisional,Klebwenya,Shai-Osudoku,Greater Accra,Local check,,,Klebusey,"GNM 2299608, HD",not sure,The point lies within Shai-Osudoku. Check whether residents use “Klebwenya” today and obtain a nearby landmark.
+GH-AA-00827,Outside region,Klodosukofe,North Tongu,Volta,Exclude,,,Klodosukorpe,"GNM 2299600, HD, MF 141",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00828,Supported,Kodiabe,Shai-Osudoku,Greater Accra,No alert,,,Kotabebi | Mahem | Se,SO p. 10,keep,A district publication for Shai-Osudoku uses “Kodiabe”.
+GH-AA-00829,Provisional,Kojokope,Shai-Osudoku,Greater Accra,Local check,,,,"NG, GNM 2299503, HD",not sure,A nearby historical point uses “Kojokope”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00830,Check locally,Kotiyim,Shai-Osudoku,Greater Accra,Hold pin,,,,"GNM 2299296, GR, NG",not sure,The nearest settlement grid cell is over 500 m away. Ask for a road or landmark in Kotiyim. A grid gap alone cannot rule out a village.
+GH-AA-00831,Provisional,Kotoko,Shai-Osudoku,Greater Accra,Local check,,,,"NG, GNM 2299287, HD",not sure,A nearby historical point uses “Kotoko”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00832,Provisional,Kpeigbaw,Shai-Osudoku,Greater Accra,Local check,,,,"NG, GNM 2299203, HD",not sure,A nearby historical point uses “Kpeigbaw”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00833,Outside region,Kwasivi,North Tongu,Volta,Exclude,,,,"GNM 2298589, HD, MF 141",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00834,Provisional,Lanaw,Shai-Osudoku,Greater Accra,Local check,,,,"NG, GNM 2298472, HD",not sure,A nearby historical point uses “Lanaw”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00835,Outside region,Larteh Kubeasi,Akuapem North,Eastern,Exclude,,,,"GNM 2298448, HD, MF 151",wrong district,The map and GeoNames region place this point in Eastern. Keep its ID outside the Greater Accra search list.
+GH-AA-00836,Provisional,Lawlawvaw,Shai-Osudoku,Greater Accra,Local check,,,,"NG, GNM 2298430, HD",not sure,A nearby historical point uses “Lawlawvaw”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00837,Provisional,Lomen,Shai-Osudoku,Greater Accra,Local check,,,Lomen Settlements,"GNM 2298381, HD",not sure,The point lies within Shai-Osudoku. Check whether residents use “Lomen” today and obtain a nearby landmark.
+GH-AA-00838,Outside region,Lota,North Tongu,Volta,Exclude,,,,"GNM 2298372, HD, MF 141",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list. Confirm the boundary before reassignment.
+GH-AA-00839,Check locally,Luepunya,Shai-Osudoku,Greater Accra,Hold pin,,,,Places,not sure,"Check Luepunya, Luponya and Lupunya with local school names before proposing a link."
+GH-AA-00840,Supported,Luom,Shai-Osudoku,Greater Accra,No alert,,,Luum,"EC C281202, SO p. 64",keep,A polling site in Shai-Osudoku uses “Luom”.
+GH-AA-00841,Check locally,Luponya,Shai-Osudoku,Greater Accra,Hold pin,,,Agbeko Korpe | Lukpenya,Places,not sure,Confirm this road independently from Luepunya and Lupunya.
+GH-AA-00842,Check locally,Lupunya,Shai-Osudoku,Greater Accra,Hold pin,,,,Places,not sure,Confirm this point independently from Luponya and Luepunya.
+GH-AA-00843,Check locally,Mangochunia,Shai-Osudoku,Greater Accra,Hold pin,,,,"GNM 2298226, HD",not sure,Confirm the side of the mapped boundary and the road serving Mangochunia.
+GH-AA-00844,Check locally,Manhaim,Shai-Osudoku,Greater Accra,Shared point,,,Manhem,"GNM 2298220, Places",not sure,The pin is shared with Obetenya. Obtain a separate landmark or an explicit confirmation that the names are aliases.
+GH-AA-00845,Check locally,Mankese,Shai-Osudoku,Greater Accra,Shared point,,,,"GNM 2298206, Places",not sure,The pin is shared with Chuana. Obtain a separate landmark or an explicit confirmation that the names are aliases.
+GH-AA-00846,Supported,Manya-Jorpanya,Shai-Osudoku,Greater Accra,No alert,,,,"EC C281104A, S2 p. 46",keep,A polling site in Shai-Osudoku uses “Manya-Jorpanya”.
+GH-AA-00847,Check locally,Memonya,Shai-Osudoku,Greater Accra,Hold pin,,,,"HD, Places",not sure,Point close to Tokpo and the border. Request the bank or access road.
+GH-AA-00848,Provisional,Muete,Shai-Osudoku,Greater Accra,Local check,,,,"NG, GNM 2297816, HD",not sure,A nearby historical point uses “Muete”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00849,Outside region,New Dufo,North Tongu,Volta,Exclude,,,Duffo | Duffor Kome,"GNM 2297439, HD, MF 141",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00850,Provisional,Niechokunia,Shai-Osudoku,Greater Accra,Local check,,,,"NG, GNM 2297390, HD",not sure,A nearby historical point uses “Niechokunia”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00851,Provisional,Ningo Kope,Shai-Osudoku,Greater Accra,Local check,,,,"OSM n12862523456@1, HD",not sure,The point lies within Shai-Osudoku. Check whether residents use “Ningo Kope” today and obtain a nearby landmark.
+GH-AA-00852,Check locally,Numuchu,Shai-Osudoku,Greater Accra,Shared point,,,Numutsu,"GNM 2296972, Places",not sure,The pin is shared with Ashimi. Obtain a separate landmark or an explicit confirmation that the names are aliases.
+GH-AA-00853,Supported,Nyapienya,Shai-Osudoku,Greater Accra,No alert,,,,SO p. 64,keep,A district publication for Shai-Osudoku uses “Nyapienya”.
+GH-AA-00854,Check locally,Nyem,Shai-Osudoku,Greater Accra,Hold pin,,,,"GNM 2296760, HD",not sure,Confirm the side of the mapped boundary and the road serving Nyem.
+GH-AA-00855,Check locally,Obetenya,Shai-Osudoku,Greater Accra,Shared point,,,,"GNM 2296685, Places",not sure,The pin is shared with Manhaim. Obtain a separate landmark or an explicit confirmation that the names are aliases.
+GH-AA-00856,Supported,Odumase,Shai-Osudoku,Greater Accra,No alert,,,Odumasi,"EC C280508A, S2 p. 33",keep,A polling site in Shai-Osudoku uses “Odumase”.
+GH-AA-00857,Check locally,Odumsi,Shai-Osudoku,Greater Accra,Hold pin,,,,EC C280104,not sure,Check whether the Odumse school serves this point or a separate locality.
+GH-AA-00858,Provisional,Ohieduku,Shai-Osudoku,Greater Accra,Local check,,,,"NG, GNM 2296394, HD",not sure,A nearby historical point uses “Ohieduku”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00859,Supported,Osuwem,Shai-Osudoku,Greater Accra,No alert,,,Osudoku,"EC C281301, SO p. 6",keep,A polling site in Shai-Osudoku uses “Osuwem”.
+GH-AA-00860,Provisional,Pehuasi,Shai-Osudoku,Greater Accra,Local check,,,Pebuasi,"NG, GNM 2296035, HD",not sure,A nearby historical point uses “Pebuasi”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00861,Check locally,Pena,Shai-Osudoku,Greater Accra,Shared point,,,Pena Korpe,"GNM 2296019, Places",not sure,"The pin is shared with Techuchi, Teti. Obtain a separate landmark or an explicit confirmation that the names are aliases."
+GH-AA-00862,Check locally,Pochuenu,Shai-Osudoku,Greater Accra,Hold pin,,,,"GNM 2295921, GR, NG",not sure,The nearest settlement grid cell is over 500 m away. Ask for a road or landmark in Pochuenu. A grid gap alone cannot rule out a village.
+GH-AA-00863,Outside region,Sonukofe,North Tongu,Volta,Exclude,,,Sonukorpe,"GNM 2295221, HD, MF 141",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00864,Provisional,Takpe,Shai-Osudoku,Greater Accra,Local check,,,,"NG, GNM 2294905, HD",not sure,A nearby historical point uses “Takpe”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00865,Check locally,Tawdum,Shai-Osudoku,Greater Accra,Hold pin,,,,"GNM 2294759, GR, NG",not sure,The nearest settlement grid cell is over 500 m away. Ask for a road or landmark in Tawdum. A grid gap alone cannot rule out a village.
+GH-AA-00866,Check locally,Techuchi,Shai-Osudoku,Greater Accra,Shared point,,,,"GNM 2294721, Places",not sure,"The pin is shared with Pena, Teti. Obtain a separate landmark or an explicit confirmation that the names are aliases."
+GH-AA-00867,Check locally,Teti,Shai-Osudoku,Greater Accra,Shared point,,,,"GNM 2294644, Places",not sure,"The pin is shared with Pena, Techuchi. Obtain a separate landmark or an explicit confirmation that the names are aliases."
+GH-AA-00868,Check locally,Tokpo,Shai-Osudoku,Greater Accra,Hold pin,,,,"TKP, EC C281604, GNM",not sure,Shai-Osudoku has a resettlement site at Tokpo. The pin and GeoNames indicate North Tongu. Confirm the actual site.
+GH-AA-00869,Check locally,Trakunkope,Shai-Osudoku,Greater Accra,Shared point,,,,"GNM 2294419, Places",not sure,The pin is shared with Janbakope. Obtain a separate landmark or an explicit confirmation that the names are aliases.
+GH-AA-00870,Provisional,Trayunya,Shai-Osudoku,Greater Accra,Local check,,,Treeyonya,"NG, GNM 2294414, HD",not sure,A nearby historical point uses “Trayunya”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00871,Outside region,Vesekpo,North Tongu,Volta,Exclude,,,,"GNM 2294259, HD, MF 141",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00872,Supported,Volivo,Shai-Osudoku,Greater Accra,No alert,,,Volivo Gbesedom,"EC C281902, SO p. 13",keep,A polling site in Shai-Osudoku uses “Volivo”.
+GH-AA-00873,Outside region,Volo,North Tongu,Volta,Exclude,,,,"GNM 2294238, HD, MF 141, EC D092901",wrong district,The map and GeoNames region place this point in Volta. Keep its ID outside the Greater Accra search list.
+GH-AA-00874,Supported,Wedokum,Shai-Osudoku,Greater Accra,No alert,,,Widokom,"EC C280502A, SO p. 64",keep,A polling site in Shai-Osudoku uses “Wedokum”.
+GH-AA-00875,Redirect,Wedokum,Shai-Osudoku,Greater Accra,Use linked ID,Use instead,GH-AA-00874,,"EC C280502A, SO p. 64, Places",merge into another place,The names and locations support a link to Wedokum (23 m apart). Retain both source IDs.
+GH-AA-00876,Provisional,Yopwe,Shai-Osudoku,Greater Accra,Local check,,,,"NG, GNM 2293744, HD",not sure,A nearby historical point uses “Yopwe”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00877,Provisional,Yukunya,Shai-Osudoku,Greater Accra,Local check,,,,"NG, GNM 2293725, HD",not sure,A nearby historical point uses “Yukunya”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00878,Check locally,Zanidaw,Shai-Osudoku,Greater Accra,Hold pin,,,Zanidor,"GNM 2293686, GR",not sure,The nearest settlement grid cell is over 500 m away. Ask for a road or landmark in Zanidaw. A grid gap alone cannot rule out a village.
+GH-AA-00879,Provisional,Ziapon,Shai-Osudoku,Greater Accra,Local check,,,,"NG, GNM 2293655, HD",not sure,A nearby historical point uses “Ziapon”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00880,Provisional,Zipanya,Shai-Osudoku,Greater Accra,Local check,,,Zianya,"NG, GNM 2293631, HD",not sure,A nearby historical point uses “Zianya”. Confirm present usage and an access landmark in Shai-Osudoku.
+GH-AA-00881,Provisional,Ayigbe Town (Tema),Tema Metro,Greater Accra,Local check,,,Ayigbe Town,Places,not sure,Use Tema to distinguish this neighbourhood from other Ayigbe Town locations. Confirm a street.
+GH-AA-00882,Supported,Bankuman,Tema Metro,Greater Accra,No alert,,,,"EC C230801, T6 p. 8",keep,A polling site in Tema uses “Bankuman”.
+GH-AA-00883,Supported,Tema Community 1,Tema Metro,Greater Accra,No alert,,,Community 1,T5 p. 67,rename,The Tema plan identifies this numbered community. Use the city prefix to make the label unambiguous.
+GH-AA-00884,Supported,Tema Community 10,Tema Metro,Greater Accra,No alert,,,Community 10,T5 p. 67,rename,The Tema plan identifies this numbered community. Use the city prefix to make the label unambiguous.
+GH-AA-00885,Supported,Tema Community 11,Tema Metro,Greater Accra,No alert,,,Community 11,T5 p. 67,rename,The Tema plan identifies this numbered community. Use the city prefix to make the label unambiguous.
+GH-AA-00886,Supported,Tema Community 12,Tema Metro,Greater Accra,Check pin,,,Community 12,T5 p. 67,rename,The Tema plan identifies this numbered community. Use the city prefix to make the label unambiguous.
+GH-AA-00887,Supported,Tema Community 2,Tema West,Greater Accra,Check pin,,,Community 2,"TW6 p. 4, MF 406, EC C240103A",wrong district,Community 2 is the seat of Tema West. Retain the Tema prefix for search.
+GH-AA-00888,Redirect,Tema Community 3,Tema West,Greater Accra,Use linked ID,Use instead,GH-AA-00928,,"EC C240207B, Places",merge into another place,Same numbered community. Use the qualified entry for Tema Community 3 and preserve both IDs.
+GH-AA-00889,Supported,Tema Community 4,Tema Metro,Greater Accra,No alert,,,Community 4 | Tema Community Four,T5 p. 56,rename,The Tema plan identifies this numbered community. Use the city prefix to make the label unambiguous.
+GH-AA-00890,Area or landmark,"Tema Community 4, Kaiser Flats",Tema Metro,Greater Accra,Ask for detail,Part of,GH-AA-00889,Community 4 Kaiser Flat,T5 p. 56,rename,Keep under Community 4. Ask for the block and flat.
+GH-AA-00891,Area or landmark,"Tema Community 4, Segico Flats",Tema Metro,Greater Accra,Ask for detail,Part of,GH-AA-00889,Community 4 Segico Flats,T5 p. 56,rename,Confirm the estate name and ask for the block and flat in Community 4.
+GH-AA-00892,Supported,Tema Community 5,Tema West,Greater Accra,Check pin,,,Community 5,"TW6, EC C240405",wrong district,The municipality names Community 5 and its schools. Retain the Tema prefix.
+GH-AA-00893,Supported,Tema Community 6,Tema Metro,Greater Accra,No alert,,,Community 6,T5 p. 67,rename,The Tema plan identifies this numbered community. Use the city prefix to make the label unambiguous.
+GH-AA-00894,Supported,Tema Community 7,Tema Metro,Greater Accra,No alert,,,Community 7 | Tema Community Seven,T5 p. 67,rename,The Tema plan identifies this numbered community. Use the city prefix to make the label unambiguous.
+GH-AA-00895,Supported,Tema Community 8,Tema Metro,Greater Accra,No alert,,,Community 8,T5 p. 67,rename,The Tema plan identifies this numbered community. Use the city prefix to make the label unambiguous.
+GH-AA-00896,Supported,Tema Community 9,Tema Metro,Greater Accra,No alert,,,Community 9,T5 p. 67,rename,The Tema plan identifies this numbered community. Use the city prefix to make the label unambiguous.
+GH-AA-00897,Check locally,Obenyade,Tema Metro,Greater Accra,Hold pin,,,,Places,not sure,Verify the name with a Tema Newtown landmark and access road.
+GH-AA-00898,Area or landmark,Tema Port,Tema Metro,Greater Accra,Ask for detail,,,Ports & Harbour,T6,rename,"Use Tema Port as a landmark. Ask for a terminal, office or gate."
+GH-AA-00899,Check locally,SSNIT Flats,Tema Metro,Greater Accra,Hold pin,,,,T6 p. 6,not sure,"The budget refers to flats at the Community 3 boundary. Request the estate, block and street."
+GH-AA-00900,Area or landmark,Tema,Tema Metro,Greater Accra,Ask for detail,,,te ma | Tehma | Temma | the ma | tma | tmh | Toma | tyma,MF 105,keep,Use Tema as a city heading. Ask for a community number or suburb.
+GH-AA-00901,Redirect,Tema Community 12,Tema Metro,Greater Accra,Use linked ID,Use instead,GH-AA-00886,,"T5 p. 67, Places",merge into another place,Same numbered community. Use the qualified entry for Tema Community 12 and preserve both IDs.
+GH-AA-00902,Redirect,Tema Community 2,Tema West,Greater Accra,Use linked ID,Use instead,GH-AA-00887,,"TW6 p. 4, MF 406, EC C240103A, Places",merge into another place,Same numbered community. Use the qualified entry for Tema Community 2 and preserve both IDs.
+GH-AA-00903,Redirect,Tema Community 4,Tema Metro,Greater Accra,Use linked ID,Use instead,GH-AA-00889,,"T5 p. 56, Places",merge into another place,Same numbered community. Use the qualified entry for Tema Community 4 and preserve both IDs.
+GH-AA-00904,Redirect,Tema Community 7,Tema Metro,Greater Accra,Use linked ID,Use instead,GH-AA-00894,,"T5 p. 67, Places",merge into another place,Same numbered community. Use the qualified entry for Tema Community 7 and preserve both IDs.
+GH-AA-00905,Supported,Tema New Town,Tema Metro,Greater Accra,No alert,,,Tema Newtown | Tema Manhean,"T5 p. 25, EC C230413A",rename,Keep Tema New Town and Tema Manhean as search forms.
+GH-AA-00906,Check locally,Valco Estates,Tema Metro,Greater Accra,Hold pin,,,,"T5 p. 67, HD",not sure,Check the estate gate near Community 12. The point falls on the Tema West side of the HD map.
+GH-AA-00907,Supported,Adjei Kojo,Tema West,Greater Accra,No alert,,,Adjei Kodzo | Agyei Kojo,"Staff, EC C241101A, TW6 p. 9",keep,A polling site in Tema West uses “Adjei Kojo”.
+GH-AA-00908,Staff basis,Agblesia,Tema West,Greater Accra,No alert,,,,"Staff, GNM 2305587, NG",keep,Retain the staff choice for Tema West. A nearby historical record also uses this name.
+GH-AA-00909,Staff basis,Asokrochona,Tema West,Greater Accra,Check pin,,,,"Staff, GNM 2304055, NG",keep,Retain the staff choice for Tema West. Check the district against the street.
+GH-AA-00910,Staff basis,Asoprotwona,Tema West,Greater Accra,No alert,,,,"Staff, OSM n12862616071@1",keep,Retain the staff choice for Tema West. Additional documentary confirmation is limited.
+GH-AA-00911,Supported,Baatsona,Tema West,Greater Accra,No alert,,,,"Staff, TW6 p. 9",keep,A district publication for Tema West uses “Baatsona”.
+GH-AA-00912,Supported,Tema Community 13,Tema West,Greater Accra,No alert,,,Community 13,TW p. 17,rename,Tema West shows the numbered community on its map. Use the full name and request a street.
+GH-AA-00913,Supported,Tema Community 14,Tema West,Greater Accra,No alert,,,Community 14,TW p. 17,rename,Tema West shows the numbered community on its map. Use the full name and request a street.
+GH-AA-00914,Supported,Tema Community 15,Tema West,Greater Accra,No alert,,,Community 15,TW p. 17,rename,Tema West shows the numbered community on its map. Use the full name and request a street.
+GH-AA-00915,Supported,Tema Community 16,Tema West,Greater Accra,No alert,,,Community 16,TW p. 17,rename,Tema West shows the numbered community on its map. Use the full name and request a street.
+GH-AA-00916,Supported,Tema Community 17,Tema West,Greater Accra,No alert,,,Community 17,TW p. 17,rename,Tema West shows the numbered community on its map. Use the full name and request a street.
+GH-AA-00917,Supported,Tema Community 18,Tema West,Greater Accra,No alert,,,Community 18,"TW p. 17, TW6 p. 107",rename,Tema West shows the numbered community on its map. Use the full name and request a street.
+GH-AA-00918,Supported,Tema Community 19,Tema West,Greater Accra,No alert,,,Community 19,TW p. 17,rename,Tema West shows the numbered community on its map. Use the full name and request a street.
+GH-AA-00919,Supported,Tema Community 20,Tema West,Greater Accra,No alert,,,Community 20,TW p. 17,rename,Tema West shows the numbered community on its map. Use the full name and request a street.
+GH-AA-00920,Supported,Kanewu,Tema West,Greater Accra,No alert,,,,"Staff, TW6 p. 14",keep,A district publication for Tema West uses “Kanewu”.
+GH-AA-00921,Supported,Klagon,Tema West,Greater Accra,No alert,,,,"Staff, TW6 p. 12",keep,A district publication for Tema West uses “Klagon”.
+GH-AA-00922,Staff basis,Kwasiman,Tema West,Greater Accra,No alert,,,,"Staff, OSM n12862616072@1",keep,Retain the staff choice for Tema West. Additional documentary confirmation is limited.
+GH-AA-00923,Staff basis,Kwedonu,Tema West,Greater Accra,No alert,,,,"Staff, GNM 2298566, NG",keep,Retain the staff choice for Tema West. A nearby historical record also uses this name.
+GH-AA-00924,Supported,Lashibi (Tema West),Tema West,Greater Accra,No alert,,,,"TW6, EC C240909A",rename,Keep this Tema West Lashibi separate from Lashibi near Ashaiman.
+GH-AA-00925,Check locally,Owiawosro,Tema West,Greater Accra,Hold pin,,,,"HD, GB",not sure,The supplied point is off the mapped land. Request a landmark and replacement coordinate.
+GH-AA-00926,Staff basis,Regimanuel Gray Estate,Tema West,Greater Accra,No alert,,,,"Staff, OSM n6604479310@2",keep,Retain the staff choice for Tema West. Additional documentary confirmation is limited.
+GH-AA-00927,Supported,Sakumono,Tema West,Greater Accra,No alert,,,Sakumona | Sakumono Estates,"Staff, EC C240601, TW6 p. 9",keep,A polling site in Tema West uses “Sakumono”.
+GH-AA-00928,Supported,Tema Community 3,Tema West,Greater Accra,Check pin,,,Community 3,EC C240207B,keep,The electoral list puts Community 3 under Tema West.
+GH-AA-00929,Supported,Chokome,Weija-Gbawe,Greater Accra,No alert,,,Tsokome,"Staff, W6 p. 45",keep,A district publication for Weija-Gbawe uses “Tsokome”. Preserve both search forms.
+GH-AA-00930,Supported,Faana,Ga South,Greater Accra,Check pin,,,Fadziemohe | Fajiemohe,"FAA, GNM",wrong district,Ga South lists Faana. Confirm the access road given the polygon difference.
+GH-AA-00931,Supported,Gbawe,Weija-Gbawe,Greater Accra,No alert,,,,"Staff, EC C020901, W6 p. 1",keep,A polling site in Weija-Gbawe uses “Gbawe”.
+GH-AA-00932,Supported,Jaman,Weija-Gbawe,Greater Accra,No alert,,,Dzauman | Janman,"Staff, W6 p. 6",keep,A district publication for Weija-Gbawe uses “Janman”. Preserve both search forms.
+GH-AA-00933,Staff basis,Kle,Weija-Gbawe,Greater Accra,No alert,,,,"Staff, GNM 11675659",keep,Retain the staff choice for Weija-Gbawe. Additional documentary confirmation is limited.
+GH-AA-00934,Supported,Mallam Kokroko,Weija-Gbawe,Greater Accra,Check pin,Part of,GH-AA-00935,Kokroko,"EC C020708, W6 p. 8",rename,Keep Mallam Kokroko as a searchable subarea. A school and park make it useful for deliveries.
+GH-AA-00935,Supported,Mallam,Weija-Gbawe,Greater Accra,Check pin,,,Malam,"Staff, EC C020701, W6 p. 7",keep,A polling site in Weija-Gbawe uses “Mallam”.
+GH-AA-00936,Area or landmark,Mallam Borla,Weija-Gbawe,Greater Accra,Ask for detail,Part of,GH-AA-00935,,Staff,keep,Staff describe a specific area within Mallam. Retain the label and ask for an exact drop-off.
+GH-AA-00937,Supported,McCarthy Hill,Weija-Gbawe,Greater Accra,No alert,,,,"Staff, EC C021301A, W6 p. 9",keep,A polling site in Weija-Gbawe uses “McCarthy Hill”.
+GH-AA-00938,Supported,Mendskrom,Weija-Gbawe,Greater Accra,No alert,,,,"Staff, EC C021401A",keep,A polling site in Weija-Gbawe uses “Mendskrom”.
+GH-AA-00939,Supported,New Gbawe,Weija-Gbawe,Greater Accra,No alert,,,,"Staff, EC C021201A",keep,A polling site in Weija-Gbawe uses “New Gbawe”.
+GH-AA-00940,Supported,New Tetegu,Weija-Gbawe,Greater Accra,No alert,,,New Tetegbu | New Teteogbu,EC C020601A and C020606A,rename,The election list distinguishes New Tetegu from Old Tetegu in Weija-Gbawe.
+GH-AA-00941,Supported,Oblogo,Weija-Gbawe,Greater Accra,No alert,,,Obologo,"Staff, EC C020501A, W6 p. 51",keep,A polling site in Weija-Gbawe uses “Oblogo”.
+GH-AA-00942,Staff basis,Pambros Salt Ponds,Weija-Gbawe,Greater Accra,No alert,,,,"Staff, GNM 2300195",keep,Retain the staff choice for Weija-Gbawe. Additional documentary confirmation is limited.
+GH-AA-00943,Staff basis,Pambros Village,Weija-Gbawe,Greater Accra,No alert,,,,"Staff, OSM n12827953047@1",keep,Retain the staff choice for Weija-Gbawe. Additional documentary confirmation is limited.
+GH-AA-00944,Staff basis,Sakumo,Weija-Gbawe,Greater Accra,No alert,,,,"Staff, GNM 11675661, NG",keep,Retain the staff choice for Weija-Gbawe. A nearby historical record also uses this name.
+GH-AA-00945,Staff basis,Shiayena,Weija-Gbawe,Greater Accra,No alert,,,,"Staff, GNM 2295375, NG",keep,Retain the staff choice for Weija-Gbawe. A nearby historical record also uses this name.
+GH-AA-00946,Supported,Tetegu,Weija-Gbawe,Greater Accra,No alert,,,Tete Ogbu | Tetegbu | Teteogbu,EC C020602A and C020601A,keep,Keep the general Tetegu name and junction. New Tetegu has a distinct entry.
+GH-AA-00947,Supported,Tsokomey,Ga South,Greater Accra,Check pin,,,,"GS4, EC C010304A",wrong district,The Ga South budget and polling records identify Tsokomey. Confirm the road because of the boundary discrepancy.
+GH-AA-00948,Supported,Weija,Weija-Gbawe,Greater Accra,No alert,,,Weidza,"Staff, EC C020101A, W6 p. 1",keep,A polling site in Weija-Gbawe uses “Weija”.
+GH-AA-00949,Supported,Wiaboman,Weija-Gbawe,Greater Accra,No alert,,,,"Staff, EC C021404A, W6 p. 6",keep,A polling site in Weija-Gbawe uses “Wiaboman”.
+GH-AA-00950,Staff basis,Wiejoshi,Weija-Gbawe,Greater Accra,No alert,,,,"Staff, GNM 11675658",keep,Retain the staff choice for Weija-Gbawe. Additional documentary confirmation is limited.

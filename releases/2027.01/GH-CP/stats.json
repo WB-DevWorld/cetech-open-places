@@ -1,0 +1,25 @@
+{
+  "region": "GH-CP",
+  "raw_records": {
+    "osm": 982,
+    "geonames": 1450,
+    "dr5hn": 12
+  },
+  "places": 2064,
+  "by_kind": {
+    "town": 1444,
+    "village": 439,
+    "suburb": 27,
+    "hamlet": 146,
+    "neighbourhood": 8
+  },
+  "by_source_count": {
+    "1": 1722,
+    "2": 331,
+    "3": 11
+  },
+  "possible_duplicates": 22,
+  "fuzzy_merges": 63,
+  "no_district": 0,
+  "checklist": {}
+}

@@ -1,0 +1,23 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+GH-CP-00738,Adiembra,Assin South District,GH-CP-00581,Adiembra,Assin Central Municipal District,5.27
+GH-CP-01203,Esikuma,Gomoa East District,GH-CP-01293,Esikuma,Gomoa West District,4.41
+GH-CP-01021,Fawomanye,Cape Coast Metropolitan District,GH-CP-00057,Fawomanye,Abura/Asebu/Kwamankese District,4.22
+GH-CP-00107,Patoako,Abura/Asebu/Kwamankese District,GH-CP-01510,Patoako,Mfantsiman Municipal District,4.27
+GH-CP-00950,Brayenda,Awutu Senya West District,GH-CP-00162,Brayenda,Agona East District,2.75
+GH-CP-00855,Nyamebekyere,Assin South District,GH-CP-00859,Nyamibechire,Assin South District,3.43
+GH-CP-01649,Techikrom,Twifo Atti Morkwa District,GH-CP-01650,Techikrom,Twifo Atti Morkwa District,2.76
+GH-CP-01160,Aboansa,Gomoa East District,GH-CP-00912,Aboansa,Awutu Senya West District,2.62
+GH-CP-01160,Aboansa,Gomoa East District,GH-CP-01161,Aboansa,Gomoa East District,3.71
+GH-CP-00912,Aboansa,Awutu Senya West District,GH-CP-01161,Aboansa,Gomoa East District,2.62
+GH-CP-00636,Anwienso,Assin North District,GH-CP-00637,Anwienso,Assin North District,4.81
+GH-CP-00671,Chuanka,Assin North District,GH-CP-00602,Chuanka,Assin Central Municipal District,3.76
+GH-CP-01570,Damang,Twifo Atti Morkwa District,GH-CP-01571,Damang,Twifo Atti Morkwa District,3.47
+GH-CP-01994,Isakakurom,Upper Denkyira West District,GH-CP-01995,Isakakurom,Upper Denkyira West District,4.73
+GH-CP-01872,Kyerenkum,Upper Denkyira East Municipal District,GH-CP-01598,Kyerenkum,Twifo Atti Morkwa District,4.88
+GH-CP-00236,Nfahia,Agona East District,GH-CP-00237,Nfahia,Agona East District,2.61
+GH-CP-00695,Ninchiso,Assin North District,GH-CP-00696,Ninchiso,Assin North District,5.19
+GH-CP-00611,Nuenua,Assin Central Municipal District,GH-CP-00612,Nuenua,Assin Central Municipal District,3.71
+GH-CP-01894,Nyamebekyere,Upper Denkyira East Municipal District,GH-CP-01895,Nyamebekyere,Upper Denkyira East Municipal District,5.7
+GH-CP-00253,Oboyabo,Agona East District,GH-CP-00254,Oboyabo,Agona East District,3.71
+GH-AA-00457,Ofrajato,Awutu Senya West District,GH-CP-00981,Ofrajato,Awutu Senya West District,3.15
+GH-CP-01644,Suhienso,Twifo Atti Morkwa District,GH-CP-01645,Suhienso,Twifo Atti Morkwa District,4.14

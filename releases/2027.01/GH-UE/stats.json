@@ -1,0 +1,24 @@
+{
+  "region": "GH-UE",
+  "raw_records": {
+    "osm": 162,
+    "geonames": 733,
+    "dr5hn": 3
+  },
+  "places": 801,
+  "by_kind": {
+    "town": 726,
+    "village": 31,
+    "suburb": 19,
+    "hamlet": 25
+  },
+  "by_source_count": {
+    "1": 718,
+    "2": 80,
+    "3": 3
+  },
+  "possible_duplicates": 16,
+  "fuzzy_merges": 16,
+  "no_district": 0,
+  "checklist": {}
+}
