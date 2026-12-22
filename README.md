@@ -59,7 +59,9 @@ shopper's country).
 `regions/<region>/` holds what people decided, applied on every build so no answer is lost:
 `decisions.csv` (staff answers), `aliases.csv`, `placement.csv` (staff put a place in a region or district the boundaries disagree with), `additions.csv` (places staff added),
 `research.csv` (documentary checks: aliases, evidence keys, pin advice; it never overrides staff
-and never confirms a place on its own), `references.csv` (what the evidence keys point to),
+and never confirms a place on its own; a place named in a current official document in its own assembly
+becomes `supported`, district or boundary questions become `needs_check`), `references.csv` (what the evidence
+keys point to; `regions/references.csv` is the national list),
 `proposed.csv` (candidates waiting for a staff yes; not in the release), `review_notes.csv`.
 
 ## Automatic updates
@@ -88,6 +90,9 @@ python pipeline/import_review_sheet.py --region GH-AH --out regions/ --private-n
     --staff Name1,Name2 --sheet sheet-1.xlsx --sheet sheet-2.xlsx
 # research workbook with a 'Reviewed places' tab:
 python pipeline/import_research.py --workbook research.xlsx --region GH-AH --out regions/
+# national research register (all regions at once, one CSV):
+python pipeline/import_national_research.py --master National_Location_Master.csv --out regions/ \
+    --skip GH-AA --references National_Research_References.csv
 pytest -q
 # optional: --checklist FILE (one name per line) in build_draft.py,
 # and check_districts.py --checklist FILE.csv to compare a district list against open data

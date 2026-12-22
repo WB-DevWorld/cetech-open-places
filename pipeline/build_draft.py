@@ -303,7 +303,17 @@ def read_rows(folder_root, name):
     return out
 
 
-RESEARCH_STATUS = {"Supported": "supported"}
+RESEARCH_STATUS = {"Supported": "supported", "Document-supported name": "supported"}
+RESEARCH_CHECK = ("Check locally", "Outside region", "Redirect", "District review", "Boundary review")
+
+
+def research_status(d):
+    """Status a research row gives a draft place. A current official document naming the place in
+    its own assembly makes it 'supported', unless the researcher held or excluded the pin."""
+    a = d.get("assessment")
+    if a == "Document-supported name" and d.get("pin_action") in ("Hold pin", "Exclude", "Use linked ID"):
+        return "needs_check"
+    return RESEARCH_STATUS.get(a, "needs_check" if a in RESEARCH_CHECK else "draft")
 CC = "GH"   # country being built; set from --country
 FORCED = {}  # (source, source_id) -> region, from regions/*/placement.csv (staff overrule a boundary)
 
@@ -329,8 +339,7 @@ def apply_staff(places, region, root, districts, reg, issued):
         if d.get("linked_id") and d["linked_id"] != p["place_id"]:
             p["linked_id"] = d["linked_id"]
         if p["status"] == "draft":
-            p["status"] = RESEARCH_STATUS.get(d.get("assessment"), "needs_check" if d.get("assessment") in
-                                              ("Check locally", "Outside region", "Redirect") else "draft")
+            p["status"] = research_status(d)
     for d in read_rows(root, "placement.csv"):
         p = byid.get(d["place_id"])
         if p and d.get("district"):

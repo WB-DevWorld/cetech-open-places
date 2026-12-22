@@ -95,3 +95,12 @@ def test_placement_sets_district(tmp_path):
     ps = [place("GH-AA-00071", "South Industrial Area", district="Accra Metropolitan District")]
     b.apply_staff(ps, "GH-AA", str(root), [{"name": "Accra Metropolitan District"}, {"name": "Ablekuma Central Municipal District"}], {}, set())
     assert ps[0]["district"] == "Ablekuma Central Municipal District"
+
+
+def test_research_status():
+    from build_draft import research_status
+    assert research_status({"assessment": "Document-supported name", "pin_action": "No map alert"}) == "supported"
+    assert research_status({"assessment": "Document-supported name", "pin_action": "Hold pin"}) == "needs_check"
+    assert research_status({"assessment": "District review", "pin_action": "Hold pin"}) == "needs_check"
+    assert research_status({"assessment": "Provisional", "pin_action": "No map alert"}) == "draft"
+    assert research_status({"assessment": "Supported", "pin_action": "Hold pin"}) == "supported"
