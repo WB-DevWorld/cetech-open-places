@@ -1,1 +1,236 @@
 place_id,name,change,detail
+GH-AF-00001,Abidjan,status changed,draft -> supported
+GH-AF-00012,Adenkyekye,status changed,draft -> needs_check
+GH-AF-00020,Ahenkro,status changed,draft -> supported
+GH-AF-00023,Akrodie,status changed,draft -> supported
+GH-AF-00029,Ampenkro,status changed,draft -> supported
+GH-AF-00032,Angomasu,status changed,draft -> needs_check
+GH-AF-00036,Anwianwia,status changed,draft -> supported
+GH-AF-00050,Asumura,status changed,draft -> supported
+GH-AF-00051,Asunafo North,status changed,draft -> supported
+GH-AF-00054,Atom,status changed,draft -> supported
+GH-AF-00059,Aworokrom,status changed,draft -> supported
+GH-AF-00060,Ayomso,status changed,draft -> supported
+GH-AF-00065,Bedabour,status changed,draft -> supported
+GH-AF-00069,Betoda,status changed,draft -> needs_check
+GH-AF-00075,Bobkrom,status changed,draft -> supported
+GH-AF-00079,Bonkuni,status changed,draft -> supported
+GH-AF-00090,Dechem,status changed,draft -> supported
+GH-AF-00091,Domeabra,status changed,draft -> supported
+GH-AF-00093,Dominase,status changed,draft -> supported
+GH-AF-00096,Driverkrom,status changed,draft -> supported
+GH-AF-00097,Duase,status changed,draft -> supported
+GH-AF-00106,Fawohoyeden,status changed,draft -> supported
+GH-AF-00107,Fianko,status changed,draft -> supported
+GH-AF-00109,Gawja,status changed,draft -> needs_check
+GH-AF-00112,Goaso,status changed,draft -> supported
+GH-AF-00113,Goroso,status changed,draft -> needs_check
+GH-AF-00117,Gyasikrom,status changed,draft -> supported
+GH-AF-00120,Jerusalem,status changed,draft -> supported
+GH-AF-00125,Kasapin,status changed,draft -> supported
+GH-AF-00126,Kaseruku,status changed,draft -> needs_check
+GH-AF-00130,Kobnabiakrom,status changed,draft -> needs_check
+GH-AF-00139,Kofimirekrom,status changed,draft -> supported
+GH-AF-00143,Kokofu,status changed,draft -> supported
+GH-AF-00144,Kokofu,status changed,draft -> supported
+GH-AF-00148,Kumaho,status changed,draft -> supported
+GH-AF-00152,Kwadwo Addaikrom,status changed,draft -> supported
+GH-AF-00168,Manukrom,status changed,draft -> supported
+GH-AF-00171,Mim,status changed,draft -> needs_check
+GH-AF-00177,Mpamase No.1,status changed,draft -> needs_check
+GH-AF-00182,Nkrankrom,status changed,draft -> supported
+GH-AF-00187,Nyamebekyere,status changed,draft -> supported
+GH-AF-00191,Nyankomagokrom,status changed,draft -> supported
+GH-AF-00197,Oseikrom,status changed,draft -> needs_check
+GH-AF-00203,Peterkrom,status changed,draft -> supported
+GH-AF-00208,Sisakrom,status changed,draft -> needs_check
+GH-AF-00209,Suntreso,status changed,draft -> supported
+GH-AF-00214,Tipokrom,status changed,draft -> supported
+GH-AF-00216,Tweneboakrom,status changed,draft -> supported
+GH-AF-00219,Wam,status changed,draft -> needs_check
+GH-AF-00226,1000 Acre,status changed,draft -> supported
+GH-AF-00235,Abuom,status changed,draft -> supported
+GH-AF-00245,Adwumam,status changed,draft -> supported
+GH-AF-00247,Afodowa No.1,status changed,draft -> needs_check
+GH-AF-00251,Agyeikrom,status changed,draft -> supported
+GH-AF-00263,Alavanyo,status changed,draft -> supported
+GH-AF-00270,Anibirikrom Number One,status changed,draft -> needs_check
+GH-AF-00277,Anum,status changed,draft -> supported
+GH-AF-00278,Anwiam,status changed,draft -> supported
+GH-AF-00279,Anwiaso,status changed,draft -> supported
+GH-AF-00285,Asawenso,status changed,draft -> supported
+GH-AF-00286,Asempanaye,status changed,draft -> supported
+GH-AF-00290,Asufufuo,status changed,draft -> supported
+GH-AF-00292,Asunafo South,status changed,draft -> supported
+GH-AF-00300,Atotrom,status changed,draft -> needs_check
+GH-AF-00304,Baafikrom,status changed,draft -> needs_check
+GH-AF-00306,Bepoase,status changed,draft -> supported
+GH-AF-00307,Beposo,status changed,draft -> supported
+GH-AF-00321,Bontoso,status changed,draft -> needs_check
+GH-AF-00327,Dantano,status changed,draft -> supported
+GH-AF-00330,Denyase,status changed,draft -> supported
+GH-AF-00333,Dodowa,status changed,draft -> supported
+GH-AF-00335,Domeabra,status changed,draft -> supported
+GH-AF-00336,Domeabra,status changed,draft -> supported
+GH-AF-00342,Donkorkrom,status changed,draft -> supported
+GH-AF-00359,Kamirekrom,status changed,draft -> supported
+GH-AF-00368,Kojoabasikrom,status changed,draft -> needs_check
+GH-AF-00370,Kokooso,status changed,draft -> supported
+GH-AF-00371,Kokooso Number One,status changed,draft -> needs_check
+GH-AF-00376,Kukuom,status changed,draft -> supported
+GH-AF-00398,Kwamensahkrom,status changed,draft -> needs_check
+GH-AF-00399,Kwapong,status changed,draft -> supported
+GH-AF-00405,Manhyia,status changed,draft -> supported
+GH-AF-00406,Manhyia,status changed,draft -> supported
+GH-AF-00407,Manhyia,status changed,draft -> supported
+GH-AF-00411,Mem,status changed,draft -> needs_check
+GH-AF-00415,Mfrekurom Number One,status changed,draft -> needs_check
+GH-AF-00419,Motopenso,status changed,draft -> supported
+GH-AF-00433,Nkawie,status changed,draft -> supported
+GH-AF-00434,Nkawie,status changed,draft -> supported
+GH-AF-00439,Norbekaw,status changed,draft -> needs_check
+GH-AF-00443,Ntonso,status changed,draft -> supported
+GH-AF-00447,Nyamebekyere,status changed,draft -> supported
+GH-AF-00448,Nyamebekyere,status changed,draft -> supported
+GH-AF-00449,Nyamebekyere,status changed,draft -> supported
+GH-AF-00450,Nyamebekyere,status changed,draft -> supported
+GH-AF-00451,Nyamebekyere,status changed,draft -> supported
+GH-AF-00452,Nyamebekyere,status changed,draft -> supported
+GH-AF-00453,Nyamebekyere,status changed,draft -> supported
+GH-AF-00459,Nyinakaw,status changed,draft -> needs_check
+GH-AF-00469,Onwe,status changed,draft -> supported
+GH-AF-00474,Oppongkrom,status changed,draft -> supported
+GH-AF-00476,Osei krom,status changed,draft -> supported
+GH-AF-00477,Oseikrom,status changed,draft -> supported
+GH-AF-00478,Oseikurom Number One,status changed,draft -> needs_check
+GH-AF-00481,Pafo,status changed,draft -> supported
+GH-AF-00482,Pafo Nkwanta,status changed,draft -> supported
+GH-AF-00487,Quarters,status changed,draft -> needs_check
+GH-AF-00488,Sakyikrom,status changed,draft -> supported
+GH-AF-00489,Sankore,status changed,draft -> supported
+GH-AF-00498,Suntireso,status changed,draft -> needs_check
+GH-AF-00499,Tanoso,status changed,draft -> supported
+GH-AF-00500,Tanoso,status changed,draft -> supported
+GH-AF-00509,Yank Ye Number One,status changed,draft -> needs_check
+GH-AF-00518,Aboagyaa,status changed,draft -> supported
+GH-AF-00523,Adukrom,status changed,draft -> supported
+GH-AF-00526,Agrave,status changed,draft -> supported
+GH-AF-00528,Ahafo,status changed,draft -> supported
+GH-AF-00539,Asamang,status changed,draft -> supported
+GH-AF-00550,Biaso,status changed,draft -> supported
+GH-AF-00552,Bogyampa,status changed,draft -> supported
+GH-AF-00560,Gambia No. 1,status changed,draft -> supported
+GH-AF-00561,Gambia No. 2,status changed,draft -> supported
+GH-AF-00563,Gambia Number One,status changed,draft -> needs_check
+GH-AF-00565,Goa-Abawdiem,status changed,draft -> needs_check
+GH-AF-00566,Goam,status changed,draft -> needs_check
+GH-AF-00568,Goatifi,status changed,draft -> supported
+GH-AF-00570,Gyedu,status changed,draft -> supported
+GH-AF-00574,Kensere,status changed,draft -> supported
+GH-AF-00577,Kenyase Number One,status changed,draft -> supported
+GH-AF-00578,Kenyasi,status changed,draft -> supported
+GH-AF-00580,Kenyasi No.1,status changed,draft -> needs_check
+GH-AF-00584,Koforidua,status changed,draft -> supported
+GH-AF-00588,Kwabenafo,status changed,draft -> supported
+GH-AF-00594,Kwadwokurom,status changed,draft -> needs_check
+GH-AF-00596,Kwahu,status changed,draft -> supported
+GH-AF-00618,Nkrankrom,status changed,draft -> supported
+GH-AF-00620,Nsuta,status changed,draft -> supported
+GH-AF-00621,Ntotroso,status changed,draft -> supported
+GH-AF-00635,Twebiri,status changed,draft -> needs_check
+GH-AF-00636,Wamahinso,status changed,draft -> supported
+GH-AF-00644,Yaw Owusukrom,status changed,draft -> supported
+GH-AF-00656,Acherensua,status changed,draft -> needs_check
+GH-AF-00665,Amanfrom,status changed,draft -> supported
+GH-AF-00668,Anunum,status changed,draft -> supported
+GH-AF-00674,Asanfenasi,status changed,draft -> needs_check
+GH-AF-00680,Asutifi South,status changed,draft -> supported
+GH-AF-00703,Dunkwa,status changed,draft -> needs_check
+GH-AF-00717,Hwidiem,status changed,draft -> supported
+GH-AF-00722,Keniago,status changed,draft -> needs_check
+GH-AF-00723,Kojoboamponkrom,status changed,draft -> needs_check
+GH-AF-00728,Konkontreso,status changed,draft -> supported
+GH-AF-00738,Kwakunuma,status changed,draft -> supported
+GH-AF-00749,Mankesim,status changed,draft -> supported
+GH-AF-00750,Mehame,status changed,draft -> supported
+GH-AF-00759,Nkaseim,status changed,draft -> supported
+GH-AF-00760,Nkrankrom,status changed,draft -> supported
+GH-AF-00768,Nyami,status changed,draft -> needs_check
+GH-AF-00777,Ohiatua,status changed,draft -> supported
+GH-AF-00783,Owusukrom,status changed,draft -> supported
+GH-AF-00798,Subinso,status changed,draft -> needs_check
+GH-AF-00800,Subiriso,status changed,draft -> supported
+GH-AF-00803,Tenso,status changed,draft -> supported
+GH-AF-00805,Timbabi Number One,status changed,draft -> needs_check
+GH-AF-00808,Twabidi Number One,status changed,draft -> needs_check
+GH-AF-00811,Wuramumuso,status changed,draft -> supported
+GH-AF-00820,Adrobaa,status changed,draft -> supported
+GH-AF-00831,Apesika,status changed,draft -> supported
+GH-AF-00835,Asuadee,status changed,draft -> supported
+GH-AF-00836,Asukese,status changed,draft -> supported
+GH-AF-00839,Atonsu,status changed,draft -> supported
+GH-AF-00842,Bechem,status changed,draft -> supported
+GH-AF-00844,Binkyem,status changed,draft -> supported
+GH-AF-00845,Bisi,status changed,draft -> supported
+GH-AF-00846,Boaso,status changed,draft -> supported
+GH-AF-00847,Boaso Number One,status changed,draft -> needs_check
+GH-AF-00848,Bomaa,status changed,draft -> supported
+GH-AF-00849,Bommoden,status changed,draft -> supported
+GH-AF-00852,Bredi,status changed,draft -> supported
+GH-AF-00853,Bredi,status changed,draft -> supported
+GH-AF-00854,Buokrukruwa,status changed,draft -> supported
+GH-AF-00855,Campso,status changed,draft -> supported
+GH-AF-00858,Duayaw Nkwanta,status changed,draft -> supported
+GH-AF-00860,Dwenase,status changed,draft -> supported
+GH-AF-00862,Gyaakye,status changed,draft -> supported
+GH-AF-00866,Koforidua,status changed,draft -> supported
+GH-AF-00867,Kofotwere,status changed,draft -> needs_check
+GH-AF-00872,Kwasuagya,status changed,draft -> supported
+GH-AF-00874,Mankranho,status changed,draft -> supported
+GH-AF-00878,Nkatiakurom Number One,status changed,draft -> needs_check
+GH-AF-00881,Nkwantabisa,status changed,draft -> supported
+GH-AF-00882,Nsuapemkrom,status changed,draft -> supported
+GH-AF-00883,Nsuapim,status changed,draft -> supported
+GH-AF-00884,Nyancherenasi,status changed,draft -> needs_check
+GH-AF-00885,Onwe,status changed,draft -> supported
+GH-AF-00890,Subompang,status changed,draft -> needs_check
+GH-AF-00891,Subriso,status changed,draft -> supported
+GH-AF-00892,Subriso No.1,status changed,draft -> supported
+GH-AF-00894,Susuanho,status changed,draft -> supported
+GH-AF-00895,Susuanso,status changed,draft -> supported
+GH-AF-00896,Tano North,status changed,draft -> supported
+GH-AF-00898,Tanokrom,status changed,draft -> supported
+GH-AF-00900,Tanoso,status changed,draft -> supported
+GH-AF-00902,Terchire,status changed,draft -> supported
+GH-AF-00903,Twabidi,status changed,draft -> supported
+GH-AF-00905,Yamfo,status changed,draft -> supported
+GH-AF-00909,Yawmensa,status changed,draft -> needs_check
+GH-AF-00912,Adaa,status changed,draft -> supported
+GH-AF-00921,Ankaase,status changed,draft -> supported
+GH-AF-00922,Asikasu,status changed,draft -> supported
+GH-AF-00924,Asuboi,status changed,draft -> supported
+GH-AF-00929,Bechem,status changed,draft -> supported
+GH-AF-00933,Boagya,status changed,draft -> needs_check
+GH-AF-00934,Bofoaka,status changed,draft -> supported
+GH-AF-00937,Breme,status changed,draft -> supported
+GH-AF-00938,Brosankro,status changed,draft -> supported
+GH-AF-00939,Derma,status changed,draft -> needs_check
+GH-AF-00942,Dwomo,status changed,draft -> supported
+GH-AF-00950,Kwasu,status changed,draft -> supported
+GH-AF-00952,Kyebi,status changed,draft -> supported
+GH-AF-00953,Mansin,status changed,draft -> supported
+GH-AF-00955,Mawaninso,status changed,draft -> supported
+GH-AF-00958,New Brosankro,status changed,draft -> supported
+GH-AF-00960,Ninkyininkyi,status changed,draft -> supported
+GH-AF-00962,Nmiadom,status changed,draft -> needs_check
+GH-AF-00964,Nyamebeye,status changed,draft -> supported
+GH-AF-00966,Nyinasua,status changed,draft -> supported
+GH-AF-00967,Ohianimguase,status changed,draft -> supported
+GH-AF-00968,Onwe Nkwanta,status changed,draft -> supported
+GH-AF-00974,Subriso,status changed,draft -> supported
+GH-AF-00976,Techimantia,status changed,draft -> supported
+GH-AF-00978,Tuagyankrom,status changed,draft -> supported
+GH-AF-00979,Tweapease,status changed,draft -> supported
+GH-AF-00980,Wayekrom,status changed,draft -> supported
+GH-AF-00982,Wusuesua,status changed,draft -> needs_check
+GH-AF-00983,Yaw Kyekyew,status changed,draft -> supported

@@ -1,1 +1,643 @@
 place_id,name,change,detail
+GH-CP-00001,Abaka,status changed,draft -> supported
+GH-CP-00002,Abakrampa,status changed,draft -> supported
+GH-CP-00003,Aboase,status changed,draft -> supported
+GH-CP-00004,Abuenu,status changed,draft -> supported
+GH-CP-00005,Abura Dunkwa,status changed,draft -> supported
+GH-CP-00006,Abura Gyabankrom,status changed,draft -> needs_check
+GH-CP-00011,Ahomfie,status changed,draft -> supported
+GH-CP-00014,Akonoma,status changed,draft -> supported
+GH-CP-00017,Amanporo,status changed,draft -> needs_check
+GH-CP-00019,Amosima,status changed,draft -> supported
+GH-CP-00021,Ansafona,status changed,draft -> supported
+GH-CP-00024,Apewosika,status changed,draft -> supported
+GH-CP-00025,Asebu,status changed,draft -> supported
+GH-CP-00026,Asebu Ekroful,status changed,draft -> supported
+GH-CP-00029,Asomdwee,status changed,draft -> supported
+GH-CP-00030,Asuansi,status changed,draft -> supported
+GH-CP-00032,Ayeldu,status changed,draft -> supported
+GH-CP-00033,Bando,status changed,draft -> supported
+GH-CP-00034,Batanyaa,status changed,draft -> needs_check
+GH-CP-00035,Bentsigua,status changed,draft -> supported
+GH-CP-00039,Brafoyaw,status changed,draft -> supported
+GH-CP-00041,Brebia,status changed,draft -> supported
+GH-CP-00042,Brenyi,status changed,draft -> supported
+GH-CP-00044,Edumfa,status changed,draft -> supported
+GH-CP-00045,Egotsia Kokodo,status changed,draft -> needs_check
+GH-CP-00049,Ekaonidamfo,status changed,draft -> needs_check
+GH-CP-00050,Empiro,status changed,draft -> supported
+GH-CP-00052,Esamang,status changed,draft -> needs_check
+GH-CP-00054,Essandokrom,status changed,draft -> supported
+GH-CP-00058,Gyandokrom,status changed,draft -> needs_check
+GH-CP-00061,Katakyiase,status changed,draft -> supported
+GH-CP-00064,Kwadoegya,status changed,draft -> supported
+GH-CP-00066,Kwaman,status changed,draft -> supported
+GH-CP-00067,Kwekutu,status changed,draft -> supported
+GH-CP-00072,Mangoasi Ekuto,status changed,draft -> needs_check
+GH-CP-00074,Moree,status changed,draft -> supported
+GH-CP-00075,Mpeseduadze,status changed,draft -> needs_check
+GH-CP-00078,Musunkwa,status changed,draft -> supported
+GH-CP-00079,New Ebu,status changed,draft -> supported
+GH-CP-00080,New Odonase,status changed,draft -> supported
+GH-CP-00081,Nkana,status changed,draft -> needs_check
+GH-CP-00084,Nyamedom,status changed,draft -> supported
+GH-CP-00086,Nyanfeku Ekroful,status changed,draft -> needs_check
+GH-CP-00089,Obohen,status changed,draft -> supported
+GH-CP-00091,Obokor,status changed,draft -> supported
+GH-CP-00092,Obokor,status changed,draft -> supported
+GH-CP-00096,Odumase,status changed,draft -> supported
+GH-CP-00101,Okyiriku,status changed,draft -> supported
+GH-CP-00102,Old Ebu,status changed,draft -> supported
+GH-CP-00103,Old Odonase,status changed,draft -> supported
+GH-CP-00105,Papagya,status changed,draft -> supported
+GH-CP-00106,Pataase,status changed,draft -> needs_check
+GH-CP-00107,Patoako,status changed,draft -> supported
+GH-CP-00108,Patuakwa,status changed,draft -> needs_check
+GH-CP-00109,Pra Ewusi,status changed,draft -> supported
+GH-CP-00110,Putubiw,status changed,draft -> supported
+GH-CP-00117,Tetikasum,status changed,draft -> needs_check
+GH-CP-00118,Tsetsekasum,status changed,draft -> supported
+GH-CP-00119,Tuakwa,status changed,draft -> supported
+GH-CP-00124,Achemfo,status changed,draft -> needs_check
+GH-CP-00131,Agona Nsaba,status changed,draft -> supported
+GH-CP-00136,Akwakwaa,status changed,draft -> supported
+GH-CP-00141,Ansakwa,status changed,draft -> needs_check
+GH-CP-00142,Apreweti,status changed,draft -> needs_check
+GH-CP-00144,Asafo,status changed,draft -> supported
+GH-CP-00148,Ashenawuru,status changed,draft -> needs_check
+GH-CP-00149,Asuboi,status changed,draft -> needs_check
+GH-CP-00150,Asumen,status changed,draft -> needs_check
+GH-CP-00154,Bebianiha,status changed,draft -> needs_check
+GH-CP-00157,Bintumkrom,status changed,draft -> needs_check
+GH-CP-00161,Bowamoden,status changed,draft -> needs_check
+GH-CP-00170,Duakwa,status changed,draft -> supported
+GH-CP-00179,Fawomanye,status changed,draft -> supported
+GH-CP-00181,Gyesikrom,status changed,draft -> needs_check
+GH-CP-00183,Janakura,status changed,draft -> needs_check
+GH-CP-00188,Kobinagurakrom,status changed,draft -> needs_check
+GH-CP-00192,Kofikum,status changed,draft -> supported
+GH-CP-00196,Kokwaado,status changed,draft -> supported
+GH-CP-00213,Kwansakrom,status changed,draft -> supported
+GH-CP-00214,Kwanyako,status changed,draft -> supported
+GH-CP-00219,Kwesi Kumkwaa,status changed,draft -> supported
+GH-CP-00223,Mangoase,status changed,draft -> supported
+GH-CP-00224,Mankrong,status changed,draft -> supported
+GH-CP-00225,Mankrong Nkwanta,status changed,draft -> supported
+GH-CP-00227,Mansofo,status changed,draft -> supported
+GH-CP-00229,Mensakrom,status changed,draft -> supported
+GH-CP-00235,Nantifa,status changed,draft -> supported
+GH-CP-00238,Nfata,status changed,draft -> needs_check
+GH-CP-00240,Nkunkumso,status changed,draft -> needs_check
+GH-CP-00241,Nsaba,status changed,draft -> supported
+GH-CP-00249,Nyinasin,status changed,draft -> needs_check
+GH-CP-00257,Obrachire,status changed,draft -> needs_check
+GH-CP-00261,Ofaso,status changed,draft -> needs_check
+GH-CP-00262,Ofebri,status changed,draft -> needs_check
+GH-CP-00265,Okaikrom,status changed,draft -> supported
+GH-CP-00266,Oketsew,status changed,draft -> supported
+GH-CP-00269,Onumabo,status changed,draft -> needs_check
+GH-CP-00274,Osuankwa,status changed,draft -> needs_check
+GH-CP-00276,Osubinso,status changed,draft -> needs_check
+GH-CP-00281,Prabunso,status changed,draft -> needs_check
+GH-CP-00283,Sakwa,status changed,draft -> needs_check
+GH-CP-00285,Sasakwaa,status changed,draft -> supported
+GH-CP-00294,Topiase No.1,status changed,draft -> needs_check
+GH-CP-00297,Abodom,status changed,draft -> supported
+GH-CP-00302,Agona Swedru,status changed,draft -> supported
+GH-CP-00304,Ahamadonko,status changed,draft -> supported
+GH-CP-00318,Bebianiha,status changed,draft -> supported
+GH-CP-00320,Bobikuma,status changed,draft -> supported
+GH-CP-00321,Boifi,status changed,draft -> needs_check
+GH-CP-00331,Esuabra,status changed,draft -> supported
+GH-CP-00332,James,status changed,draft -> supported
+GH-CP-00336,Kwaman,status changed,draft -> supported
+GH-CP-00343,Nkran,status changed,draft -> supported
+GH-CP-00344,Nkranfo,status changed,draft -> supported
+GH-CP-00345,Nkum,status changed,draft -> supported
+GH-CP-00346,Nkwanta,status changed,draft -> supported
+GH-CP-00348,Nkwanta 8,status changed,draft -> needs_check
+GH-CP-00349,Nsuansa 2,status changed,draft -> needs_check
+GH-CP-00350,Nsubirim,status changed,draft -> needs_check
+GH-CP-00352,Nyakrom,status changed,draft -> supported
+GH-CP-00355,Odomu,status changed,draft -> supported
+GH-CP-00357,Oforomase,status changed,draft -> needs_check
+GH-CP-00360,Otabilkrom,status changed,draft -> supported
+GH-CP-00371,Abaasa,status changed,draft -> supported
+GH-CP-00372,Abaka,status changed,draft -> supported
+GH-CP-00378,Abowinum,status changed,draft -> supported
+GH-CP-00379,Abrofoa,status changed,draft -> supported
+GH-CP-00385,Ajumako,status changed,draft -> supported
+GH-CP-00387,Aku,status changed,draft -> needs_check
+GH-CP-00388,Akwamasi,status changed,draft -> needs_check
+GH-CP-00390,Amia,status changed,draft -> supported
+GH-CP-00391,Ampia Ajumako,status changed,draft -> supported
+GH-CP-00392,Anamosi,status changed,draft -> needs_check
+GH-CP-00394,Ankukrom,status changed,draft -> supported
+GH-CP-00395,Anomabo,status changed,draft -> supported
+GH-CP-00402,Aworodo,status changed,draft -> supported
+GH-CP-00404,Baa,status changed,draft -> needs_check
+GH-CP-00405,Badukrom,status changed,draft -> supported
+GH-CP-00408,Bekoso,status changed,draft -> supported
+GH-CP-00415,Danko,status changed,draft -> needs_check
+GH-CP-00416,Dawurampong,status changed,draft -> needs_check
+GH-CP-00417,Denchinua,status changed,draft -> needs_check
+GH-CP-00418,Denkyedua,status changed,draft -> supported
+GH-CP-00422,Ekukrom,status changed,draft -> supported
+GH-CP-00423,Ekwamase,status changed,draft -> supported
+GH-CP-00424,Entumbil,status changed,draft -> supported
+GH-CP-00425,Enyan Apaa,status changed,draft -> supported
+GH-CP-00426,Enyan Denkyira,status changed,draft -> supported
+GH-CP-00427,Enyan Maim,status changed,draft -> supported
+GH-CP-00431,Eshiem,status changed,draft -> supported
+GH-CP-00433,Esiam,status changed,draft -> supported
+GH-CP-00434,Esikado,status changed,draft -> supported
+GH-CP-00436,Etsi Sonkwa,status changed,draft -> supported
+GH-CP-00437,Fawomanye,status changed,draft -> supported
+GH-CP-00440,Hamakwa,status changed,draft -> needs_check
+GH-CP-00441,Ibum,status changed,draft -> needs_check
+GH-CP-00446,Kokoben,status changed,draft -> supported
+GH-CP-00447,Kram,status changed,draft -> needs_check
+GH-CP-00449,Kumasi,status changed,draft -> supported
+GH-CP-00453,Mando,status changed,draft -> supported
+GH-CP-00461,Nyamebekyere,status changed,draft -> supported
+GH-CP-00462,Nyamebekyere,status changed,draft -> supported
+GH-CP-00468,Ochiso,status changed,draft -> supported
+GH-CP-00469,Odumasi,status changed,draft -> needs_check
+GH-CP-00475,Onwane,status changed,draft -> supported
+GH-CP-00483,Techiman,status changed,draft -> supported
+GH-CP-00484,Abomanso,status changed,draft -> needs_check
+GH-CP-00487,Akroma,status changed,draft -> supported
+GH-CP-00489,Amoakwa,status changed,draft -> needs_check
+GH-CP-00493,Asaman,status changed,draft -> needs_check
+GH-CP-00497,Asikuma,status changed,draft -> supported
+GH-CP-00503,Benin,status changed,draft -> supported
+GH-CP-00507,Breman Amanfopong,status changed,draft -> needs_check
+GH-CP-00511,Breman Asikuma,status changed,draft -> supported
+GH-CP-00514,Breman Bedum,status changed,draft -> supported
+GH-CP-00516,Breman Brakwa,status changed,draft -> supported
+GH-CP-00518,Breman Jamra,status changed,draft -> supported
+GH-CP-00522,Butu,status changed,draft -> needs_check
+GH-CP-00529,Edumenu,status changed,draft -> supported
+GH-CP-00530,Ejuman,status changed,draft -> needs_check
+GH-CP-00534,Faman,status changed,draft -> needs_check
+GH-CP-00540,Kuntanase,status changed,draft -> supported
+GH-CP-00541,Kwanopado,status changed,draft -> needs_check
+GH-CP-00542,Mahamiti No. 1,status changed,draft -> needs_check
+GH-CP-00550,Nuadan,status changed,draft -> needs_check
+GH-CP-00552,Obasi,status changed,draft -> needs_check
+GH-CP-00554,Obronikrom,status changed,draft -> needs_check
+GH-CP-00557,Odoben,status changed,draft -> supported
+GH-CP-00558,Odumase,status changed,draft -> supported
+GH-CP-00563,Ohiumasi,status changed,draft -> needs_check
+GH-CP-00567,Orubaw,status changed,draft -> needs_check
+GH-CP-00569,Paprawchi,status changed,draft -> needs_check
+GH-CP-00575,Suponso,status changed,draft -> supported
+GH-CP-00576,Supunso,status changed,draft -> supported
+GH-CP-00578,Wasabiampa,status changed,draft -> supported
+GH-CP-00581,Adiembra,status changed,draft -> supported
+GH-CP-00582,Ahojo,status changed,draft -> needs_check
+GH-CP-00585,Akropong,status changed,draft -> supported
+GH-CP-00587,Anpeni,status changed,draft -> needs_check
+GH-CP-00589,Assin Akropong,status changed,draft -> supported
+GH-CP-00593,Assin Fosu,status changed,draft -> supported
+GH-CP-00594,Assin Juaso,status changed,draft -> supported
+GH-CP-00595,Assin Nyankomase,status changed,draft -> needs_check
+GH-CP-00597,Atonsu,status changed,draft -> supported
+GH-CP-00601,Chinsa,status changed,draft -> needs_check
+GH-CP-00603,Domenasi,status changed,draft -> needs_check
+GH-CP-00606,Foso,status changed,draft -> supported
+GH-CP-00609,Juaso,status changed,draft -> supported
+GH-CP-00612,Nuenua,status changed,draft -> needs_check
+GH-CP-00615,Sato,status changed,draft -> needs_check
+GH-CP-00617,Wurakese,status changed,draft -> supported
+GH-CP-00620,Achiano,status changed,draft -> supported
+GH-CP-00625,Afedaeye,status changed,draft -> needs_check
+GH-CP-00630,Akonfudi,status changed,draft -> supported
+GH-CP-00633,Akwanhyiamu Number One,status changed,draft -> needs_check
+GH-CP-00635,Anweansu,status changed,draft -> supported
+GH-CP-00636,Anwienso,status changed,draft -> needs_check
+GH-CP-00642,Assin Akyiano,status changed,draft -> supported
+GH-CP-00646,Assin Bereku,status changed,draft -> supported
+GH-CP-00649,Assin Endwa,status changed,draft -> supported
+GH-CP-00650,Assin Kushea,status changed,draft -> supported
+GH-CP-00652,Assin Praso,status changed,draft -> supported
+GH-CP-00661,Bosomase,status changed,draft -> needs_check
+GH-CP-00693,Mimibriba,status changed,draft -> needs_check
+GH-CP-00694,Nimanda,status changed,draft -> supported
+GH-CP-00708,Sabina,status changed,draft -> supported
+GH-CP-00730,Aboabo Camp,status changed,draft -> supported
+GH-CP-00733,Achiasi,status changed,draft -> needs_check
+GH-CP-00734,Achisa,status changed,draft -> needs_check
+GH-CP-00735,Adadeentam No.1,status changed,draft -> needs_check
+GH-CP-00738,Adiembra,status changed,draft -> supported
+GH-CP-00739,Adubiase,status changed,draft -> supported
+GH-CP-00743,Ahaohu,status changed,draft -> needs_check
+GH-CP-00748,Akokobenumsu,status changed,draft -> needs_check
+GH-CP-00750,Akrofuom,status changed,draft -> supported
+GH-CP-00755,Ano,status changed,draft -> needs_check
+GH-CP-00757,Asamankese,status changed,draft -> supported
+GH-CP-00758,Asano,status changed,draft -> supported
+GH-CP-00760,Assin Andoe,status changed,draft -> supported
+GH-CP-00762,Assin Anyinabrim,status changed,draft -> needs_check
+GH-CP-00765,Assin Besease,status changed,draft -> supported
+GH-CP-00766,Assin Bosomadwie,status changed,draft -> needs_check
+GH-CP-00768,Assin Darmang,status changed,draft -> supported
+GH-CP-00769,Assin Domeabra,status changed,draft -> supported
+GH-CP-00771,Assin Kumasi,status changed,draft -> supported
+GH-CP-00774,Assin Kyinaso,status changed,draft -> supported
+GH-CP-00775,Assin Manso,status changed,draft -> needs_check
+GH-CP-00777,Assin Nkran,status changed,draft -> supported
+GH-CP-00778,Assin Nsuta,status changed,draft -> supported
+GH-CP-00780,Assin Odumase,status changed,draft -> needs_check
+GH-CP-00786,Ayewase,status changed,draft -> needs_check
+GH-CP-00789,Bepoakaw,status changed,draft -> needs_check
+GH-CP-00791,Beyeden,status changed,draft -> supported
+GH-CP-00797,Dadieso,status changed,draft -> supported
+GH-CP-00802,Domeabra,status changed,draft -> supported
+GH-CP-00806,Eduanim,status changed,draft -> needs_check
+GH-CP-00812,Froduayie,status changed,draft -> needs_check
+GH-CP-00813,Fwenyami,status changed,draft -> needs_check
+GH-CP-00814,Gyinabodie,status changed,draft -> supported
+GH-CP-00816,Hasowodze,status changed,draft -> supported
+GH-CP-00821,Jakai,status changed,draft -> supported
+GH-CP-00822,Kayensiri,status changed,draft -> needs_check
+GH-CP-00829,Kruwa,status changed,draft -> supported
+GH-CP-00833,Kwasama No.1,status changed,draft -> needs_check
+GH-CP-00836,Kyekyewere,status changed,draft -> supported
+GH-CP-00839,Mereadan,status changed,draft -> needs_check
+GH-CP-00841,Mibuamihu,status changed,draft -> needs_check
+GH-CP-00842,Minyinasi,status changed,draft -> needs_check
+GH-CP-00846,Muawanu,status changed,draft -> needs_check
+GH-CP-00851,Nsuaem Kyekyewere,status changed,draft -> supported
+GH-CP-00852,Nsuta,status changed,draft -> supported
+GH-CP-00853,Nsuta,status changed,draft -> supported
+GH-CP-00854,Nyamebebu,status changed,draft -> supported
+GH-CP-00855,Nyamebekyere,status changed,draft -> supported
+GH-CP-00856,Nyamibechere,status changed,draft -> needs_check
+GH-CP-00862,Nyankumasi Ahenkro,status changed,draft -> supported
+GH-CP-00864,Ochiso,status changed,draft -> supported
+GH-CP-00865,Oda,status changed,draft -> needs_check
+GH-CP-00867,Odumanim,status changed,draft -> supported
+GH-CP-00868,Ongwa,status changed,draft -> supported
+GH-CP-00872,Papiasi,status changed,draft -> needs_check
+GH-CP-00873,Sawudadiem,status changed,draft -> needs_check
+GH-CP-00887,Abro Nkwanta,status changed,draft -> needs_check
+GH-CP-00888,Achibiasi,status changed,draft -> needs_check
+GH-CP-00891,Akweley,status changed,draft -> supported
+GH-CP-00901,Misrenyame,status changed,draft -> needs_check
+GH-CP-00902,Odupongkpehe,status changed,draft -> supported
+GH-CP-00903,Ofaakor,status changed,draft -> supported
+GH-CP-00904,Oklu Nkwanta,status changed,draft -> supported
+GH-CP-00905,Opeikuma,status changed,draft -> supported
+GH-CP-00906,Papase No.2,status changed,draft -> needs_check
+GH-CP-00907,Papase Number Two,status changed,draft -> needs_check
+GH-CP-00910,Zakari Kope,status changed,draft -> needs_check
+GH-CP-00914,Adawukwao,status changed,draft -> supported
+GH-CP-00915,Adembra,status changed,draft -> needs_check
+GH-CP-00921,Akrampa,status changed,draft -> supported
+GH-CP-00922,Akropong,status changed,draft -> supported
+GH-CP-00924,Akufful Krodua,status changed,draft -> supported
+GH-CP-00929,Anim Akubrifa,status changed,draft -> supported
+GH-CP-00935,Awutu Breku,status changed,draft -> supported
+GH-CP-00937,Awutu Mfafo,status changed,draft -> supported
+GH-CP-00938,Awutu Okwabina,status changed,draft -> supported
+GH-CP-00939,Ayensuako,status changed,draft -> supported
+GH-CP-00940,Ayiresu,status changed,draft -> supported
+GH-CP-00942,Bawjiase,status changed,draft -> supported
+GH-CP-00946,Bontrase,status changed,draft -> supported
+GH-CP-00947,Bosomabena,status changed,draft -> supported
+GH-CP-00953,Dankwakrom,status changed,draft -> supported
+GH-CP-00955,Ehuntem,status changed,draft -> supported
+GH-CP-00957,Fianko,status changed,draft -> supported
+GH-CP-00964,Kwawoanopoado,status changed,draft -> needs_check
+GH-CP-00966,Loye,status changed,draft -> supported
+GH-CP-00967,Mangoase,status changed,draft -> supported
+GH-CP-00971,Mfadwen,status changed,draft -> supported
+GH-CP-00973,Oboankyiwnwi,status changed,draft -> needs_check
+GH-CP-00975,Obrayeko,status changed,draft -> supported
+GH-CP-00977,Odotom,status changed,draft -> supported
+GH-CP-00978,Ofadaa,status changed,draft -> supported
+GH-CP-00979,Ofadjator,status changed,draft -> supported
+GH-CP-00980,Ofaso,status changed,draft -> supported
+GH-CP-00981,Ofrajato,status changed,draft -> needs_check
+GH-CP-00982,Okwampa,status changed,draft -> supported
+GH-CP-00987,Oworatia,status changed,draft -> needs_check
+GH-CP-00988,Papaase No.1,status changed,draft -> supported
+GH-CP-00989,Papase Number One,status changed,draft -> supported
+GH-CP-00990,Penim,status changed,draft -> supported
+GH-CP-00991,Samsamso,status changed,draft -> supported
+GH-CP-00996,Adisadel,status changed,draft -> supported
+GH-CP-01000,Akwakrom,status changed,draft -> supported
+GH-CP-01005,Ankaful,status changed,draft -> supported
+GH-CP-01006,Ansapetu,status changed,draft -> supported
+GH-CP-01007,Antem,status changed,draft -> supported
+GH-CP-01009,Apewosika,status changed,draft -> supported
+GH-CP-01011,Brabedze,status changed,draft -> supported
+GH-CP-01012,Brimsu,status changed,draft -> supported
+GH-CP-01013,Cape Coast,status changed,draft -> supported
+GH-CP-01015,Dehia,status changed,draft -> supported
+GH-CP-01016,Duakor,status changed,draft -> supported
+GH-CP-01019,Efutu,status changed,draft -> supported
+GH-CP-01020,Ekon,status changed,draft -> supported
+GH-CP-01023,Kakumdo,status changed,draft -> supported
+GH-CP-01025,Koforidua,status changed,draft -> supported
+GH-CP-01031,Mpeasem,status changed,draft -> supported
+GH-CP-01032,Nkanfoa,status changed,draft -> supported
+GH-CP-01034,Nyinasin,status changed,draft -> supported
+GH-CP-01035,Ola,status changed,draft -> needs_check
+GH-CP-01036,Pedu,status changed,draft -> supported
+GH-CP-01039,Sorofu,status changed,draft -> needs_check
+GH-CP-01042,Asamaniba,status changed,draft -> needs_check
+GH-CP-01043,Asubonpanyin,status changed,draft -> needs_check
+GH-CP-01045,Ateitu,status changed,draft -> supported
+GH-CP-01046,Atekyedo,status changed,draft -> supported
+GH-CP-01047,Gyahadze,status changed,draft -> supported
+GH-CP-01048,Gyangyanadze,status changed,draft -> supported
+GH-CP-01055,Old Town,status changed,draft -> needs_check
+GH-CP-01056,Sankor,status changed,draft -> supported
+GH-CP-01057,Silver Krom,status changed,draft -> supported
+GH-CP-01060,Warabeba,status changed,draft -> supported
+GH-CP-01061,Winneba,status changed,draft -> supported
+GH-CP-01064,Aboano,status changed,draft -> supported
+GH-CP-01065,Abor,status changed,draft -> supported
+GH-CP-01068,Adansi,status changed,draft -> supported
+GH-CP-01072,Akwakrom,status changed,draft -> supported
+GH-CP-01075,Anumenchen,status changed,draft -> needs_check
+GH-CP-01076,Arkra,status changed,draft -> supported
+GH-CP-01077,Asaafa,status changed,draft -> supported
+GH-CP-01079,Asokwa,status changed,draft -> supported
+GH-CP-01082,Atwa,status changed,draft -> supported
+GH-CP-01086,Bojwanu,status changed,draft -> needs_check
+GH-CP-01087,Ebiram,status changed,draft -> supported
+GH-CP-01089,Ebuakwa,status changed,draft -> supported
+GH-CP-01095,Ekompoano,status changed,draft -> needs_check
+GH-CP-01096,Ekotsi,status changed,draft -> supported
+GH-CP-01097,Ekrawfo,status changed,draft -> supported
+GH-CP-01105,Ekumfi Swedru,status changed,draft -> supported
+GH-CP-01109,Essarkyir,status changed,draft -> supported
+GH-CP-01114,Immuna,status changed,draft -> needs_check
+GH-CP-01115,Jabinkwa,status changed,draft -> needs_check
+GH-CP-01118,Mbroboto,status changed,draft -> supported
+GH-CP-01120,Nanabin,status changed,draft -> supported
+GH-CP-01121,Odukwa,status changed,draft -> needs_check
+GH-CP-01122,Okantade,status changed,draft -> needs_check
+GH-CP-01123,Okwakwa,status changed,draft -> needs_check
+GH-CP-01130,Suani,status changed,draft -> needs_check
+GH-CP-01131,Suprudo,status changed,draft -> supported
+GH-CP-01132,Swedru,status changed,draft -> supported
+GH-CP-01142,Bidwadzi,status changed,draft -> needs_check
+GH-CP-01149,Jukwa,status changed,draft -> supported
+GH-CP-01150,Mankoadze,status changed,draft -> needs_check
+GH-CP-01152,Munianu,status changed,draft -> needs_check
+GH-CP-01158,Abakwa,status changed,draft -> needs_check
+GH-CP-01169,Akotsi,status changed,draft -> supported
+GH-CP-01170,Akramang,status changed,draft -> supported
+GH-CP-01180,Apra,status changed,draft -> supported
+GH-CP-01184,Atakwa,status changed,draft -> needs_check
+GH-CP-01185,Awomberew,status changed,draft -> needs_check
+GH-CP-01193,Buduburam,status changed,draft -> supported
+GH-CP-01206,Fete,status changed,draft -> needs_check
+GH-CP-01207,Fete Kraba,status changed,draft -> needs_check
+GH-CP-01218,Gomoa Dominase,status changed,draft -> supported
+GH-CP-01229,Kakraba Down,status changed,draft -> supported
+GH-CP-01240,Mampong,status changed,draft -> supported
+GH-CP-01245,Nkwantanang,status changed,draft -> supported
+GH-CP-01249,Nyanyano Kakraba,status changed,draft -> supported
+GH-CP-01256,Ojobi,status changed,draft -> supported
+GH-CP-01261,Potsin,status changed,draft -> supported
+GH-CP-01270,Ada,status changed,draft -> needs_check
+GH-CP-01271,Adaa,status changed,draft -> supported
+GH-CP-01272,Adam,status changed,draft -> supported
+GH-CP-01274,Akropong,status changed,draft -> supported
+GH-CP-01277,Asempayin,status changed,draft -> supported
+GH-CP-01278,Asomanku,status changed,draft -> needs_check
+GH-CP-01285,Dawurampong,status changed,draft -> supported
+GH-CP-01287,Debiso,status changed,draft -> supported
+GH-CP-01289,Dunkwa,status changed,draft -> supported
+GH-CP-01290,Ebiramkwa,status changed,draft -> needs_check
+GH-CP-01291,Enyeme,status changed,draft -> supported
+GH-CP-01292,Eshiem,status changed,draft -> supported
+GH-CP-01293,Esikuma,status changed,draft -> needs_check
+GH-CP-01295,Fomena,status changed,draft -> supported
+GH-CP-01296,Gomoa Abamkrom,status changed,draft -> supported
+GH-CP-01300,Gomoa Antseadze,status changed,draft -> supported
+GH-CP-01301,Gomoa Assin,status changed,draft -> supported
+GH-CP-01305,Gomoa Dawurampong,status changed,draft -> supported
+GH-CP-01308,Gomoa Eshiem,status changed,draft -> supported
+GH-CP-01320,Hwida,status changed,draft -> supported
+GH-CP-01321,Jaimanhu,status changed,draft -> needs_check
+GH-CP-01322,Koforidua,status changed,draft -> supported
+GH-CP-01323,Kokofu,status changed,draft -> supported
+GH-CP-01324,Kumasi,status changed,draft -> supported
+GH-CP-01326,Mampong,status changed,draft -> supported
+GH-CP-01327,Mankesim,status changed,draft -> supported
+GH-CP-01328,Manso,status changed,draft -> supported
+GH-CP-01329,Mozano,status changed,draft -> supported
+GH-CP-01330,Mumford,status changed,draft -> supported
+GH-CP-01331,Ngyiresi,status changed,draft -> supported
+GH-CP-01334,Obiri,status changed,draft -> supported
+GH-CP-01335,Odina,status changed,draft -> supported
+GH-CP-01339,Ohua,status changed,draft -> supported
+GH-CP-01340,Okwawu,status changed,draft -> supported
+GH-CP-01342,Pinanko,status changed,draft -> supported
+GH-CP-01344,Techiman,status changed,draft -> supported
+GH-CP-01346,Abakanu,status changed,draft -> needs_check
+GH-CP-01355,Abrem Agona,status changed,draft -> supported
+GH-CP-01357,Abreshia,status changed,draft -> supported
+GH-CP-01366,Ampenyi,status changed,draft -> supported
+GH-CP-01376,Atekyemu Number Three,status changed,draft -> needs_check
+GH-CP-01379,Ayensudo,status changed,draft -> supported
+GH-CP-01381,Bantuma,status changed,draft -> needs_check
+GH-CP-01395,Dutch Komenda,status changed,draft -> supported
+GH-CP-01400,Eguafo,status changed,draft -> supported
+GH-CP-01401,Elmina,status changed,draft -> supported
+GH-CP-01406,Esiam,status changed,draft -> supported
+GH-CP-01407,Essaman,status changed,draft -> needs_check
+GH-CP-01408,Gwira,status changed,draft -> needs_check
+GH-CP-01409,Gwira Achinum,status changed,draft -> needs_check
+GH-CP-01410,Hiawa,status changed,draft -> needs_check
+GH-CP-01416,Komenda,status changed,draft -> supported
+GH-CP-01436,Ntsirimang,status changed,draft -> needs_check
+GH-CP-01440,Pehi,status changed,draft -> needs_check
+GH-CP-01443,Sefwi,status changed,draft -> supported
+GH-CP-01447,Wibame,status changed,draft -> needs_check
+GH-CP-01452,Abandze,status changed,draft -> supported
+GH-CP-01453,Abeadze Dominase,status changed,draft -> supported
+GH-CP-01455,Abonko,status changed,draft -> supported
+GH-CP-01457,Afrangua,status changed,draft -> needs_check
+GH-CP-01460,Akoanso,status changed,draft -> supported
+GH-CP-01462,Akropong,status changed,draft -> supported
+GH-CP-01466,Ankaful,status changed,draft -> supported
+GH-CP-01471,Asafora,status changed,draft -> needs_check
+GH-CP-01473,Baifikrom,status changed,draft -> supported
+GH-CP-01474,Biriwa,status changed,draft -> supported
+GH-CP-01476,Chiakaw,status changed,draft -> needs_check
+GH-CP-01479,Egyaa No.1,status changed,draft -> supported
+GH-CP-01480,Egyaa No.2,status changed,draft -> supported
+GH-CP-01481,Egyirfa,status changed,draft -> supported
+GH-CP-01482,Eja,status changed,draft -> needs_check
+GH-CP-01483,Ejaa,status changed,draft -> needs_check
+GH-CP-01485,Ewusi,status changed,draft -> needs_check
+GH-CP-01486,Fomena,status changed,draft -> supported
+GH-CP-01488,Great Kromanti Low Town,status changed,draft -> needs_check
+GH-CP-01493,Kormantse,status changed,draft -> supported
+GH-CP-01495,Krofu,status changed,draft -> supported
+GH-CP-01496,Kuntu,status changed,draft -> supported
+GH-CP-01501,Mankessim,status changed,draft -> supported
+GH-CP-01504,Nkwantakesedo,status changed,draft -> supported
+GH-CP-01506,Oboadze,status changed,draft -> supported
+GH-CP-01512,Saltpond,status changed,draft -> supported
+GH-CP-01515,Yamoransa,status changed,draft -> supported
+GH-CP-01516,Yebuakwa,status changed,draft -> needs_check
+GH-CP-01518,Aboabo,status changed,draft -> supported
+GH-CP-01520,Aboso,status changed,draft -> supported
+GH-CP-01527,Afosua,status changed,draft -> supported
+GH-CP-01528,Agave,status changed,draft -> supported
+GH-CP-01530,Agona,status changed,draft -> supported
+GH-CP-01533,Aiyim,status changed,draft -> needs_check
+GH-CP-01537,Akweikrom,status changed,draft -> supported
+GH-CP-01542,Anyinam,status changed,draft -> needs_check
+GH-CP-01544,Asamoakrom,status changed,draft -> supported
+GH-CP-01546,Assin Foso,status changed,draft -> needs_check
+GH-CP-01549,Awawom,status changed,draft -> needs_check
+GH-CP-01553,Ayaase,status changed,draft -> supported
+GH-CP-01557,Bepobeng,status changed,draft -> supported
+GH-CP-01560,Bimponso,status changed,draft -> supported
+GH-CP-01563,Buokwadjo,status changed,draft -> needs_check
+GH-CP-01568,Chwapiasi,status changed,draft -> needs_check
+GH-CP-01572,Dankwakurom,status changed,draft -> needs_check
+GH-CP-01575,Dokodoko,status changed,draft -> supported
+GH-CP-01576,Dominasi,status changed,draft -> needs_check
+GH-CP-01580,Foso,status changed,draft -> needs_check
+GH-CP-01584,Kayireku,status changed,draft -> supported
+GH-CP-01589,Kojokrom,status changed,draft -> needs_check
+GH-CP-01592,Kusiakrom,status changed,draft -> needs_check
+GH-CP-01599,Mampoma,status changed,draft -> supported
+GH-CP-01605,Mintaso,status changed,draft -> supported
+GH-CP-01610,Mokwa,status changed,draft -> needs_check
+GH-CP-01612,Moseaso,status changed,draft -> supported
+GH-CP-01618,Ntafrewaso,status changed,draft -> supported
+GH-CP-01620,Nuamakrom,status changed,draft -> supported
+GH-CP-01622,Nyamedema,status changed,draft -> needs_check
+GH-CP-01625,Nyinesi,status changed,draft -> needs_check
+GH-CP-01629,Okrakrom,status changed,draft -> needs_check
+GH-CP-01631,Omandemro,status changed,draft -> needs_check
+GH-CP-01632,Oseneagya,status changed,draft -> needs_check
+GH-CP-01633,Otuano Camp,status changed,draft -> supported
+GH-CP-01639,Quarters,status changed,draft -> needs_check
+GH-CP-01641,Sebenso,status changed,draft -> supported
+GH-CP-01642,Subriso,status changed,draft -> supported
+GH-CP-01643,Subriso,status changed,draft -> supported
+GH-CP-01645,Suhienso,status changed,draft -> needs_check
+GH-CP-01655,Tufoi,status changed,draft -> supported
+GH-CP-01656,Twifo Agona,status changed,draft -> supported
+GH-CP-01666,Twifo Praso,status changed,draft -> supported
+GH-CP-01668,Wamaso,status changed,draft -> supported
+GH-CP-01675,Yao Kwantikrom,status changed,draft -> needs_check
+GH-CP-01678,Abodo,status changed,draft -> supported
+GH-CP-01679,Abrafo,status changed,draft -> supported
+GH-CP-01682,Achiase,status changed,draft -> supported
+GH-CP-01684,Afiaso,status changed,draft -> supported
+GH-CP-01687,Akrofrom,status changed,draft -> needs_check
+GH-CP-01690,Akwesijankrom,status changed,draft -> needs_check
+GH-CP-01700,Ampenkro,status changed,draft -> supported
+GH-CP-01701,Amuza,status changed,draft -> supported
+GH-CP-01702,Ankaako,status changed,draft -> supported
+GH-CP-01712,Atwereboanda,status changed,draft -> supported
+GH-CP-01715,Ayebiahwɛ,status changed,draft -> needs_check
+GH-CP-01717,Ayedwe,status changed,draft -> supported
+GH-CP-01722,Bobi,status changed,draft -> supported
+GH-CP-01723,Bremang,status changed,draft -> supported
+GH-CP-01725,Bukruso,status changed,draft -> supported
+GH-CP-01732,Frami,status changed,draft -> supported
+GH-CP-01733,Gyankobo,status changed,draft -> supported
+GH-CP-01738,Jukwa,status changed,draft -> supported
+GH-CP-01741,Kofijaberakrom,status changed,draft -> needs_check
+GH-CP-01742,Krobo,status changed,draft -> supported
+GH-CP-01745,Kwamoano,status changed,draft -> supported
+GH-CP-01753,Mfoum,status changed,draft -> supported
+GH-CP-01761,Nsuaem,status changed,draft -> supported
+GH-CP-01762,Nsuntem,status changed,draft -> supported
+GH-CP-01763,Nyame Bekyere,status changed,draft -> supported
+GH-CP-01764,Nyameani,status changed,draft -> supported
+GH-CP-01765,Nyamebekyere,status changed,draft -> supported
+GH-CP-01767,Nyamibechere,status changed,draft -> needs_check
+GH-CP-01774,Odumasi,status changed,draft -> needs_check
+GH-CP-01777,Paaso,status changed,draft -> supported
+GH-CP-01781,Shed,status changed,draft -> supported
+GH-CP-01787,Tafredjoa,status changed,draft -> supported
+GH-CP-01789,Tawiankwanta,status changed,draft -> supported
+GH-CP-01792,Twifo Hemang,status changed,draft -> supported
+GH-CP-01794,Watreso,status changed,draft -> supported
+GH-CP-01795,Wawase,status changed,draft -> supported
+GH-CP-01806,Adahumasi,status changed,draft -> needs_check
+GH-CP-01809,Agyimpoma,status changed,draft -> supported
+GH-CP-01810,Ajankamado,status changed,draft -> needs_check
+GH-CP-01819,Akropong,status changed,draft -> supported
+GH-CP-01823,Amoafo,status changed,draft -> supported
+GH-CP-01824,Amusiaso,status changed,draft -> needs_check
+GH-CP-01830,Asikuma,status changed,draft -> supported
+GH-CP-01833,Atechem,status changed,draft -> supported
+GH-CP-01835,Babianeha,status changed,draft -> supported
+GH-CP-01837,Badowa Number One,status changed,draft -> needs_check
+GH-CP-01838,Bebianiha,status changed,draft -> supported
+GH-CP-01840,Besiasi,status changed,draft -> needs_check
+GH-CP-01842,Buabin,status changed,draft -> supported
+GH-CP-01843,Buabinso,status changed,draft -> supported
+GH-CP-01849,Dunkwa-on-Offin,status changed,draft -> supported
+GH-CP-01851,Esaase,status changed,draft -> supported
+GH-CP-01854,Foso,status changed,draft -> supported
+GH-CP-01857,Imbraim,status changed,draft -> supported
+GH-CP-01858,Impenkuro,status changed,draft -> needs_check
+GH-CP-01864,Kontokrom,status changed,draft -> supported
+GH-CP-01870,Kwekunsiakrom,status changed,draft -> needs_check
+GH-CP-01871,Kyekyewere,status changed,draft -> supported
+GH-CP-01880,Mfuom,status changed,draft -> supported
+GH-CP-01884,NA,status changed,draft -> needs_check
+GH-CP-01893,Nyamebekyere,status changed,draft -> supported
+GH-CP-01894,Nyamebekyere,status changed,draft -> supported
+GH-CP-01895,Nyamebekyere,status changed,draft -> supported
+GH-CP-01898,Nzima,status changed,draft -> supported
+GH-CP-01905,Oponso,status changed,draft -> supported
+GH-CP-01912,Praprababida Number One,status changed,draft -> needs_check
+GH-CP-01915,Sobroso,status changed,draft -> supported
+GH-CP-01916,Subriso,status changed,draft -> supported
+GH-CP-01917,Sunkwa,status changed,draft -> supported
+GH-CP-01920,Tuatam,status changed,draft -> needs_check
+GH-CP-01924,Zion,status changed,draft -> supported
+GH-CP-01925,Zion Camp,status changed,draft -> supported
+GH-CP-01926,Zion Number Two,status changed,draft -> supported
+GH-CP-01927,Aboaboso,status changed,draft -> supported
+GH-CP-01928,Abora,status changed,draft -> supported
+GH-CP-01930,Adaboi,status changed,draft -> supported
+GH-CP-01931,Adeade,status changed,draft -> supported
+GH-CP-01934,Afiefiso,status changed,draft -> supported
+GH-CP-01935,Agona,status changed,draft -> supported
+GH-CP-01936,Agona Port,status changed,draft -> supported
+GH-CP-01939,Akankasi,status changed,draft -> needs_check
+GH-CP-01940,Akrofuom,status changed,draft -> supported
+GH-CP-01941,Akwaboso,status changed,draft -> supported
+GH-CP-01943,Ameyaw,status changed,draft -> supported
+GH-CP-01944,Amoaman,status changed,draft -> supported
+GH-CP-01945,Amobaka,status changed,draft -> supported
+GH-CP-01951,Anwianwia,status changed,draft -> supported
+GH-CP-01955,Ayanfuri,status changed,draft -> supported
+GH-CP-01959,Besease,status changed,draft -> supported
+GH-CP-01962,Betenase,status changed,draft -> supported
+GH-CP-01963,Bethlehem,status changed,draft -> supported
+GH-CP-01972,Dankwakrom,status changed,draft -> supported
+GH-CP-01975,Diaso,status changed,draft -> supported
+GH-CP-01981,Dominase,status changed,draft -> supported
+GH-CP-01990,Feteso,status changed,draft -> needs_check
+GH-CP-01992,Fobinso,status changed,draft -> supported
+GH-CP-01997,Jameso Nkwanta,status changed,draft -> needs_check
+GH-CP-01999,Kofiamakrom,status changed,draft -> needs_check
+GH-CP-02009,Maudaso,status changed,draft -> supported
+GH-CP-02010,Mawbonyo,status changed,draft -> needs_check
+GH-CP-02015,Mpeasem,status changed,draft -> supported
+GH-CP-02025,Nkotumso,status changed,draft -> supported
+GH-CP-02027,Nkroful,status changed,draft -> supported
+GH-CP-02032,Ntom,status changed,draft -> supported
+GH-CP-02040,Oda,status changed,draft -> needs_check
+GH-CP-02050,Subin,status changed,draft -> supported
+GH-CP-02053,Treposo,status changed,draft -> supported
