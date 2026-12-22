@@ -2,12 +2,12 @@
   "region": "GH-TV",
   "raw_records": {
     "osm": 387,
-    "geonames": 1353,
+    "geonames": 1356,
     "dr5hn": 8
   },
-  "places": 1587,
+  "places": 1590,
   "by_kind": {
-    "town": 1347,
+    "town": 1350,
     "village": 182,
     "hamlet": 31,
     "suburb": 24,
@@ -15,7 +15,7 @@
   },
   "by_source_count": {
     "2": 125,
-    "1": 1454,
+    "1": 1457,
     "3": 8
   },
   "possible_duplicates": 22,

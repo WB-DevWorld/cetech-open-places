@@ -2,12 +2,12 @@
   "region": "GH-AA",
   "raw_records": {
     "osm": 528,
-    "geonames": 604,
+    "geonames": 602,
     "dr5hn": 14
   },
-  "places": 888,
+  "places": 886,
   "by_kind": {
-    "town": 495,
+    "town": 493,
     "suburb": 229,
     "neighbourhood": 76,
     "village": 65,
@@ -16,7 +16,7 @@
   },
   "by_source_count": {
     "2": 217,
-    "1": 658,
+    "1": 656,
     "3": 13
   },
   "possible_duplicates": 13,

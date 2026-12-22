@@ -4,7 +4,7 @@ An open, cleaned list of places for delivery: countries, regions, districts, tow
 suburbs and neighbourhoods, starting with Ghana (Greater Accra first). Built from open
 sources, checked by CETECH staff, and published so other sellers can use it.
 
-Status: **release 2027.02**, in `releases/current/`. 160,037 places in 7 countries:
+Status: **release 2026-12-22**, in `releases/current/`. Releases are named by build date from now on; the two builds of 21 December 2026 were labelled 2027.01 and 2027.02. 160,037 places in 7 countries:
 
 | Country | Places | Review |
 |---|---|---|
@@ -57,7 +57,7 @@ shopper's country).
 - `<region>/changes.csv`: what changed since the previous release
 
 `regions/<region>/` holds what people decided, applied on every build so no answer is lost:
-`decisions.csv` (staff answers), `aliases.csv`, `additions.csv` (places staff added),
+`decisions.csv` (staff answers), `aliases.csv`, `placement.csv` (staff put a place in a region or district the boundaries disagree with), `additions.csv` (places staff added),
 `research.csv` (documentary checks: aliases, evidence keys, pin advice; it never overrides staff
 and never confirms a place on its own), `references.csv` (what the evidence keys point to),
 `proposed.csv` (candidates waiting for a staff yes; not in the release), `review_notes.csv`.
@@ -75,7 +75,7 @@ and never confirms a place on its own), `references.csv` (what the evidence keys
 ```
 pip install -r requirements.txt
 python pipeline/fetch_sources.py --country GH --overture-release 2026-12-16.0 --data data/GH
-pipeline/refresh.sh 2027.03 2027-01-21.0            # all countries, or list some: ... GH NG
+pipeline/refresh.sh 2027-01-25 2027-01-21.0            # all countries, or list some: ... GH NG
 # or step by step for one country:
 python pipeline/build_draft.py --country GH --data data/ --region all \
     --registry releases/current/id_registry_GH.csv --decisions regions/ --out out/GH

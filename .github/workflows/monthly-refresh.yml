@@ -29,7 +29,7 @@ jobs:
           REL=$(curl -s "https://overturemaps-us-west-2.s3.us-west-2.amazonaws.com/?list-type=2&prefix=release/&delimiter=/" \
                 | grep -o '<Prefix>release/[^<]*' | sed 's|<Prefix>release/||; s|/$||' | sort | tail -1)
           echo "release=$REL" >> "$GITHUB_OUTPUT"
-          echo "version=$(date -u +%Y.%m)" >> "$GITHUB_OUTPUT"
+          echo "version=$(date -u +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
       - name: Rebuild
         id: build
         run: |

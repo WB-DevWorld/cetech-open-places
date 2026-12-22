@@ -58,7 +58,7 @@ GH-AA-00056,keep,,,CETECH staff,2026-12-21
 GH-AA-00057,keep,,,CETECH staff,2026-12-21
 GH-AA-00058,wrong district,,"administratively, Kokompe (often referred to as Darkuman-Kokompe) is primarily under the Ablekuma North Municipal Assembly rather than the Accra Metropolitan District, though older records and some mapping databases still group it with Accra Metropolis.",CETECH staff,2026-12-21
 GH-AA-00059,keep,,,CETECH staff,2026-12-21
-GH-AA-00060,merge into another place,,merge with Korle Bu,CETECH staff,2026-12-21
+GH-AA-00060,keep,,Final review: Keep under Accra’s Ablekuma South sub-metro. Ask for a gate or department at the hospital.,CETECH final review,2026-12-22
 GH-AA-00061,keep,,,CETECH staff,2026-12-21
 GH-AA-00062,keep,,,CETECH staff,2026-12-21
 GH-AA-00063,keep,,,CETECH staff,2026-12-21
@@ -66,14 +66,14 @@ GH-AA-00064,keep,,,CETECH staff,2026-12-21
 GH-AA-00065,keep,,,CETECH staff,2026-12-21
 GH-AA-00066,keep,,,CETECH staff,2026-12-21
 GH-AA-00067,keep,,,CETECH staff,2026-12-21
-GH-AA-00068,keep,,"On 14 May 2025, the Accra Metropolitan Assembly published a report in which the New Mamprobi Assembly Member identified Old Dansoman among the communities in his electoral area.",CETECH staff,2026-12-21
+GH-AA-00068,keep,,Final review: Dansoman is in Ablekuma West. Verify the old-town label and access landmark.,CETECH final review,2026-12-22
 GH-AA-00069,keep,,,CETECH staff,2026-12-21
 GH-AA-00070,keep,,,CETECH staff,2026-12-21
-GH-AA-00071,wrong district,,The Ablekuma Central Municipal Assembly's official 2023 budget explicitly lists South Industrial Area among its main communities.,CETECH staff,2026-12-21
-GH-AA-00072,keep,,,CETECH staff,2026-12-21
+GH-AA-00071,keep,,Final review: Retain the staff choice for Accra. Check the district against the street.,CETECH final review,2026-12-22
+GH-AA-00072,keep,,"Final review: South Tesano is most likely within Accra Metropolitan District (Okaikoi South Sub-Metro). Recent AMA and Electoral Commission records support this classification, although conflicting records exist regarding nearby areas in Okaikwei North.",CETECH final review,2026-12-22
 GH-AA-00073,keep,,,CETECH staff,2026-12-21
 GH-AA-00074,keep,,,CETECH staff,2026-12-21
-GH-AA-00075,keep,,"from the Ghana Statistical Service, which explicitly lists Lartebiokorshie (Zoti) as a locality in Ablekuma Central Municipal District.",CETECH staff,2026-12-21
+GH-AA-00075,wrong district,,Final review: Ga South District. Wiaboman is generally not in the Accra Metropolitan District—it is associated with the Ga South Municipal Assembly in the Greater Accra Region.,CETECH final review,2026-12-22
 GH-AA-00076,keep,,,CETECH staff,2026-12-21
 GH-AA-00077,,,,CETECH staff,2026-12-21
 GH-AA-00078,,,,CETECH staff,2026-12-21
@@ -544,18 +544,18 @@ GH-AA-00767,keep,,Also called Tesano Estates.,CETECH staff,2026-12-21
 GH-AA-00768,merge into another place,,"Same as Westland (GH-AA-00769), also called West Legon.",CETECH staff,2026-12-21
 GH-AA-00769,wrong district,,Ayawaso West Municipal District; Westland electoral area (West Legon).,CETECH staff,2026-12-21
 GH-AA-00770,not sure,,"online cross-check only. Old map name; nearby Abuvienu is in North Tongu, but the exact match is unclear.",CETECH staff,2026-12-21
-GH-AA-00771,keep,,Published field record names Apese Abominya at nearly the same location.,CETECH staff,2026-12-21
+GH-AA-00771,keep,,"Final review: Abominya is a rural community within Shai-Osudoku District, also known as Apese or Abuminya. Academic research conducted in 2004 and 2016 confirms its location and alternative names. Ghana News Agency reports from 2022, Electoral Commission records from 2024, and news reports from 2026 confirm that Apese remains an active community along the Dodowa–Somanya Road.",CETECH final review,2026-12-22
 GH-AA-00772,not sure,,Old map entry near Volivo; confirm current name and district.,CETECH staff,2026-12-21
 GH-AA-00773,keep,,Confirmed in Electoral Commission records.,CETECH staff,2026-12-21
-GH-AA-00774,rename,Agortor,Electoral Commission uses Agortor; Agorto is also listed as an alias.,CETECH staff,2026-12-21
-GH-AA-00775,not sure,,Pin is outside the district; check whether this is Agbetikpo in North Tongu.,CETECH staff,2026-12-21
+GH-AA-00774,keep,,"Final review: Agawtaw, also known as Agorto or Agortor, is an active rural community within Shai-Osudoku District. Electoral Commission records from 2024, health facility records from 2025, and the district’s 2026 Composite Budget confirm its administrative classification. Recognized landmarks include Agortor L/A Primary School and Agortor CHPS Compound.",CETECH final review,2026-12-22
+GH-AA-00775,wrong district,,"Final review: North Tongu District. Agbetipo (also known as Agbetikpo) is located in North Tongu District, Volta Region, not Shai-Osudoku District. GeoNames, Electoral Commission records and North Tongu District Assembly records support this classification. Although some sources associate it with Shai-Osudoku, no separate settlement in Greater Accra has been verified.",CETECH final review,2026-12-22
 GH-AA-00776,wrong district,,"North Tongu District, Volta Region; mapped location is outside Shai-Osudoku.",CETECH staff,2026-12-21
 GH-AA-00777,keep,,Confirmed in Electoral Commission and district records.,CETECH staff,2026-12-21
 GH-AA-00778,not sure,,Old mapped village; check that Ajaikope is separate from Ajakope.,CETECH staff,2026-12-21
 GH-AA-00779,not sure,,Old mapped village; check current name and distinction from Ajaikope.,CETECH staff,2026-12-21
 GH-AA-00780,wrong district,,"Yilo Krobo Municipal District, Eastern Region; maps and local address agree.",CETECH staff,2026-12-21
-GH-AA-00781,keep,,Listed in Ghana Statistical Service census locality records.,CETECH staff,2026-12-21
-GH-AA-00782,not sure,,Old map entry near the Volta boundary; confirm current district and spelling.,CETECH staff,2026-12-21
+GH-AA-00781,keep,,"Final review: Akuffupanya is a recognised community in Shai-Osudoku District, Greater Accra Region, confirmed by Ghana Statistical Service census records and official district maps. The 2010 census recorded 1,026 residents. It is located approximately 4.5 km west of Osuwem. Present-day local usage of the name remains unverified.",CETECH final review,2026-12-22
+GH-AA-00782,wrong district,,"Final review: North Tongu District. Akwangi is most reliably classified under North Tongu District, Volta Region, rather than Shai-Osudoku District, Greater Accra Region.",CETECH final review,2026-12-22
 GH-AA-00783,not sure,,"Census lists Amanfro, but there are two separate pins; confirm this one locally.",CETECH staff,2026-12-21
 GH-AA-00784,not sure,,Second Amanfro pin; about 8 km from the other entry. Confirm locally.,CETECH staff,2026-12-21
 GH-AA-00785,not sure,,Only older map records found near Hwapa; confirm current village name.,CETECH staff,2026-12-21
@@ -567,36 +567,36 @@ GH-AA-00790,not sure,,"Flood and official maps mention Ashimi, but it shares a p
 GH-AA-00791,keep,,Confirmed in district and Electoral Commission records.,CETECH staff,2026-12-21
 GH-AA-00792,not sure,,Atrobinya is reported near Kewum; confirm that this older name refers to it.,CETECH staff,2026-12-21
 GH-AA-00793,keep,,Confirmed in census and Electoral Commission records.,CETECH staff,2026-12-21
-GH-AA-00794,rename,Avakpo,District Assembly and University of Ghana use Avakpo.,CETECH staff,2026-12-21
+GH-AA-00794,rename,Avakpo,Final review: Shai-Osudoku District Assembly publications from 2020 and 2025 consistently use Avakpo rather than Avapo. GeoNames confirms both spellings refer to the same locality.,CETECH final review,2026-12-22
 GH-AA-00795,not sure,,Old map entry near Atsavanya; confirm whether these are separate villages.,CETECH staff,2026-12-21
 GH-AA-00796,keep,,Confirmed in district and Electoral Commission records.,CETECH staff,2026-12-21
-GH-AA-00797,keep,,Old district hospital and local maps use Beretum; Bletum is another spelling.,CETECH staff,2026-12-21
-GH-AA-00798,not sure,,"2024 flood study lists Blonya in Shai-Osudoku, but the pin is outside the boundary.",CETECH staff,2026-12-21
+GH-AA-00797,keep,,"Final review: Beretum is located in Shai-Osudoku District, Greater Accra Region. The 2024 Electoral Commission records, Ghana News Agency reports and township maps support Bletum as the preferred contemporary name. Beretum is the name that appears on Mapcarta, GeoNames and GeoView, while Bletum is the name used in electoral records and local community reports",CETECH final review,2026-12-22
+GH-AA-00798,wrong district,,"Final review: North Tongu District. Blonya is generally listed in the North Tongu District of the Volta Region, not the Shai-Osudoku District in the Greater Accra Region.",CETECH final review,2026-12-22
 GH-AA-00799,keep,,School address confirms Bogwabo in Shai-Osudoku; check other Bogwabo pin separately.,CETECH staff,2026-12-21
-GH-AA-00800,not sure,,Map sources place Bokpo in North Tongu; shares a pin with Hedohekumi. Confirm boundary.,CETECH staff,2026-12-21
-GH-AA-00801,keep,,District map includes Bundase.,CETECH staff,2026-12-21
+GH-AA-00800,wrong district,,"Final review: North Tongu District. Bokpo is in the North Tongu District of Ghana's Volta Region, not the Shai-Osudoku District in the Greater Accra Region. [1, 2]",CETECH final review,2026-12-22
+GH-AA-00801,keep,,"Final review: The 2021 GIS boundary dataset places Bundase within Shai-Osudoku, although GSS 2010 census records assign it to Ningo-Prampram. Retain provisionally pending official boundary confirmation.",CETECH final review,2026-12-22
 GH-AA-00802,not sure,,Old mapped locality near Ayikuma; no reliable current name found.,CETECH staff,2026-12-21
 GH-AA-00803,not sure,,Old name near Asutsuare Junction; confirm current spelling and settlement.,CETECH staff,2026-12-21
 GH-AA-00804,not sure,,Shares the same mapped pin as Mankese; confirm separate place or alias.,CETECH staff,2026-12-21
 GH-AA-00805,not sure,,Old mapped locality near the Volta; confirm current name.,CETECH staff,2026-12-21
 GH-AA-00806,rename,Dormeliam,Electoral Commission and Kpong irrigation records use Dormeliam.,CETECH staff,2026-12-21
-GH-AA-00807,keep,,Listed in Ghana Statistical Service census locality records.,CETECH staff,2026-12-21
+GH-AA-00807,keep,,"Final review: Dedenya remains in active use, supported by recent school records, property listings and digital maps. Retain the name. Dedenya D/A Basic School is a recognised local landmark.",CETECH final review,2026-12-22
 GH-AA-00808,not sure,,North Tongu records list Dedukope; confirm whether this pin is that same village.,CETECH staff,2026-12-21
 GH-AA-00809,keep,,District capital; confirmed by Assembly and Electoral Commission.,CETECH staff,2026-12-21
 GH-AA-00810,keep,,Confirmed in district and Electoral Commission records.,CETECH staff,2026-12-21
 GH-AA-00811,not sure,,"Duffor is listed in Shai-Osudoku, but Dufo maps point to North Tongu; check exact village.",CETECH staff,2026-12-21
-GH-AA-00812,keep,,Fawkpi is named in a field study and flood report for the area.,CETECH staff,2026-12-21
+GH-AA-00812,keep,,Final review: A 2024 academic study and a 2022 field mapping exercise confirm Fawkpi in Shai-Osudoku. Retain the name despite the settlement grid gap. Nearby landmarks include Nyapienya and Nyabia Lagoon.,CETECH final review,2026-12-22
 GH-AA-00813,keep,,2024 Electoral Commission lists DC Primary School Fiakonya.,CETECH staff,2026-12-21
 GH-AA-00814,not sure,,Older study map and gazetteer mention it; confirm current name locally.,CETECH staff,2026-12-21
 GH-AA-00815,rename,Gigedokum,District Assembly uses Gigedokum on its road notice.,CETECH staff,2026-12-21
-GH-AA-00816,not sure,,Shares the same mapped pin as Bokpo; confirm separate place or alias.,CETECH staff,2026-12-21
-GH-AA-00817,keep,,Census uses Hwapa; Electoral Commission also uses Huapa.,CETECH staff,2026-12-21
+GH-AA-00816,wrong district,,"Final review: North Tongu District. GIS boundary verification confirms Hedohekumi in North Tongu District, Volta Region. Exclude its ID from the Greater Accra search list. It shares coordinates with Bokpo, but retain separate IDs until their relationship is verified.",CETECH final review,2026-12-22
+GH-AA-00817,rename,Huapa,"Final review: Recent assembly budgets, electoral records and school records use Huapa, while census records and digital maps use Hwapa. Adopt Huapa as the primary name and retain Hwapa as a searchable alias. Huapa D/A Basic School is a verified local landmark.",CETECH final review,2026-12-22
 GH-AA-00818,not sure,,Shares the same mapped pin as Trakunkope; confirm separate place or alias.,CETECH staff,2026-12-21
 GH-AA-00819,not sure,,Old map entry near Doryumu; confirm current village name.,CETECH staff,2026-12-21
 GH-AA-00820,not sure,,Old name Dzokpo/Jopo; check if it matches Djorkpo or another village.,CETECH staff,2026-12-21
 GH-AA-00821,not sure,,Old mapped locality near the Volta; confirm current village name.,CETECH staff,2026-12-21
-GH-AA-00822,not sure,,Maps also place Kabuteti in North Tongu; confirm the district boundary.,CETECH staff,2026-12-21
-GH-AA-00823,rename,Kadjanya,"World Bank, Assembly and University of Ghana use Kadjanya; check boundary pin.",CETECH staff,2026-12-21
+GH-AA-00822,wrong district,,"Final review: North Tongu District. Kabuteti is listed in the North Tongu District of Ghana's Volta Region, not in the Shai-Osudoku District of the Greater Accra Region.",CETECH final review,2026-12-22
+GH-AA-00823,keep,,"Final review: Retain Kajanya as the primary mapped name. Add Kadjanya, Kadzanya and Kajonya as searchable alternatives supported by administrative, electoral and gazetteer records. Kadjanya CHPS Compound is a recognised local landmark.",CETECH final review,2026-12-22
 GH-AA-00824,keep,,Confirmed in mapped settlement and district records.,CETECH staff,2026-12-21
 GH-AA-00825,rename,Kewum,District Assembly and local reporting use Kewum.,CETECH staff,2026-12-21
 GH-AA-00826,not sure,,May be related to Klebusi or Klebenya; confirm current name before merging.,CETECH staff,2026-12-21
@@ -604,10 +604,10 @@ GH-AA-00827,wrong district,,"North Tongu District, Volta Region; matching map pi
 GH-AA-00828,keep,,Kodiabe is used in the official district map and census; Kordiabe is also used.,CETECH staff,2026-12-21
 GH-AA-00829,not sure,,North Tongu plan also names Kojokope; confirm which district this pin belongs to.,CETECH staff,2026-12-21
 GH-AA-00830,not sure,,Old mapped locality near the Volta; no reliable current name found.,CETECH staff,2026-12-21
-GH-AA-00831,keep,,Kotoko appears in Electoral Commission electoral area records.,CETECH staff,2026-12-21
+GH-AA-00831,keep,,Final review: GIS verification confirms Kotoko within Shai-Osudoku. Retain the mapped name and existing ID. Kortorkor and Kortokor as alternatives,CETECH final review,2026-12-22
 GH-AA-00832,not sure,,Only old map references found; confirm current village name.,CETECH staff,2026-12-21
 GH-AA-00833,wrong district,,"North Tongu District, Volta Region; mapped location is across the boundary.",CETECH staff,2026-12-21
-GH-AA-00834,rename,Lanor,Electoral Commission lists Lanor; irrigation records also use Lanor.,CETECH staff,2026-12-21
+GH-AA-00834,rename,Lanor,"Final review: Rename Lanaw to Lanor, consistent with recent District Assembly, Electoral Commission and traditional council records. Retain Lanaw as a searchable alternative. Lanor Junction and Lanor Presbyterian Church are recognised local landmarks.",CETECH final review,2026-12-22
 GH-AA-00835,wrong district,,"Akuapim North Municipal District, Eastern Region; part of Larteh.",CETECH staff,2026-12-21
 GH-AA-00836,not sure,,"Lorlorvor appears in district records, but match to this older spelling is not confirmed.",CETECH staff,2026-12-21
 GH-AA-00837,not sure,,Irrigation records name Lomen Creek; confirm whether Lomen is also a settlement.,CETECH staff,2026-12-21
@@ -615,16 +615,16 @@ GH-AA-00838,wrong district,,"North Tongu District, Volta Region; local reporting
 GH-AA-00839,not sure,,Old mapped village; confirm current name and whether related to Lupunya.,CETECH staff,2026-12-21
 GH-AA-00840,keep,,Luom is listed in Electoral Commission and district records.,CETECH staff,2026-12-21
 GH-AA-00841,not sure,,Also called Lukpenya/Agbeko Korpe; confirm current name and separate location.,CETECH staff,2026-12-21
-GH-AA-00842,keep,,University of Ghana study map also names Lupunya in this area.,CETECH staff,2026-12-21
+GH-AA-00842,keep,,Final review: GIS verification confirms Lupunya within Shai-Osudoku. It has a distinct geographic ID and coordinates from Luponya and Luepunya.,CETECH final review,2026-12-22
 GH-AA-00843,not sure,,Older mapped name; confirm current settlement name.,CETECH staff,2026-12-21
 GH-AA-00844,not sure,,Shares the same mapped pin as Obetenya; confirm separate place or alias.,CETECH staff,2026-12-21
 GH-AA-00845,not sure,,Shares the same mapped pin as Chuana; confirm separate place or alias.,CETECH staff,2026-12-21
 GH-AA-00846,keep,,Recognised community in district area records.,CETECH staff,2026-12-21
 GH-AA-00847,not sure,,Pin is on the district boundary; confirm current name and district.,CETECH staff,2026-12-21
-GH-AA-00848,keep,,2024 Eastern Corridor resettlement report lists Muete in Shai-Osudoku.,CETECH staff,2026-12-21
+GH-AA-00848,keep,,"Final review: Muete is confirmed as a community in Shai-Osudoku by GeoNames and the 2024 Eastern Corridor Road project report. Electoral Commission records use Moueter. Retain Muete as the primary name and Moueter as an alternative, distinguishing the settlement from the nearby Muete peak.",CETECH final review,2026-12-22
 GH-AA-00849,wrong district,,"North Tongu District, Volta Region; mapped New Dufo pin is outside Shai-Osudoku.",CETECH staff,2026-12-21
 GH-AA-00850,not sure,,Only older map references found; confirm current settlement name.,CETECH staff,2026-12-21
-GH-AA-00851,keep,,Listed in Ghana Statistical Service census locality records.,CETECH staff,2026-12-21
+GH-AA-00851,keep,,"Final review: Ningo Kope is confirmed by OpenStreetMap, Ghana Statistical Service district mapping and the 2026 Shai-Osudoku Composite Budget. Retain Ningo Kope as the primary name and Ningo-Kope as an alternative. Nearby landmarks include Agomeda and Lawlawvaw Hill.",CETECH final review,2026-12-22
 GH-AA-00852,not sure,,Shares the same mapped pin as Ashimi; confirm separate place or alias.,CETECH staff,2026-12-21
 GH-AA-00853,keep,,World Bank project and water project records use Nyapienya.,CETECH staff,2026-12-21
 GH-AA-00854,not sure,,Old mapped locality near Agomeda; confirm current name.,CETECH staff,2026-12-21
@@ -637,23 +637,23 @@ GH-AA-00860,not sure,,Only old mapped name near Asutsuare; confirm current spell
 GH-AA-00861,not sure,,Shares the same mapped pin as Techuchi and Teti; check separate settlement.,CETECH staff,2026-12-21
 GH-AA-00862,not sure,,Old mapped name near Klebwenya; confirm current name and separate place.,CETECH staff,2026-12-21
 GH-AA-00863,wrong district,,"North Tongu District, Volta Region; matching map pin is outside Shai-Osudoku.",CETECH staff,2026-12-21
-GH-AA-00864,keep,,University of Ghana study map names Takpe near Asutsuare.,CETECH staff,2026-12-21
+GH-AA-00864,keep,,"Final review: Takpe is documented in GeoNames, Mapcarta and a map reproduced in University of Ghana research.",CETECH final review,2026-12-22
 GH-AA-00865,not sure,,Older map uses Tawdum; research map uses Tawduh. Confirm present spelling.,CETECH staff,2026-12-21
 GH-AA-00866,not sure,,Shares the same mapped pin as Pena and Teti; check separate settlement.,CETECH staff,2026-12-21
 GH-AA-00867,not sure,,Shares the same mapped pin as Pena and Techuchi; check separate settlement.,CETECH staff,2026-12-21
-GH-AA-00868,keep,,District Assembly reports Tokpo in Shai-Osudoku; confirm boundary pin.,CETECH staff,2026-12-21
+GH-AA-00868,keep,,"Final review: Tokpo is confirmed by official assembly, electoral and healthcare records as an active community in Shai-Osudoku",CETECH final review,2026-12-22
 GH-AA-00869,not sure,,Shares the same mapped pin as Janbakope; confirm separate place or alias.,CETECH staff,2026-12-21
 GH-AA-00870,not sure,,Old mapped name near Luom; confirm current spelling and location.,CETECH staff,2026-12-21
-GH-AA-00871,not sure,,Pin is outside Shai-Osudoku near New Dufo; confirm exact district and name.,CETECH staff,2026-12-21
+GH-AA-00871,wrong district,,"Final review: North Tongu District. Vesekpo is in the North Tongu District of Ghana's Volta Region, not in the Shai-Osudoku District (which is in the Greater Accra Region).",CETECH final review,2026-12-22
 GH-AA-00872,keep,,Confirmed by district records and 2025 Volivo bridge study.,CETECH staff,2026-12-21
 GH-AA-00873,wrong district,,"North Tongu District, Volta Region; confirmed in local reporting and electoral records.",CETECH staff,2026-12-21
 GH-AA-00874,keep,,Electoral Commission uses Wedokum; retain as main record.,CETECH staff,2026-12-21
 GH-AA-00875,merge into another place,,Merge into Wedokum (GH-AA-00874); spelling variant and pins about 20 m apart.,CETECH staff,2026-12-21
 GH-AA-00876,not sure,,Old map uses Yopwe; research map uses Yopre. Confirm current spelling.,CETECH staff,2026-12-21
 GH-AA-00877,not sure,,Older mapped name; confirm current spelling and place.,CETECH staff,2026-12-21
-GH-AA-00878,rename,Zanidor,Graphic reporting uses Zanidor near Asutsuare Junction; also listed as alias.,CETECH staff,2026-12-21
+GH-AA-00878,keep,,Final review: retain Zanidaw as the primary name for map-search compatibility. Zanidor as an alternative,CETECH final review,2026-12-22
 GH-AA-00879,not sure,,Old mapped locality near Dodowa; confirm current name.,CETECH staff,2026-12-21
-GH-AA-00880,keep,,University of Ghana study map also names Zipanya.,CETECH staff,2026-12-21
+GH-AA-00880,keep,,Final review: Retain Zipanya as the primary name and Zianya as an alternative. Nearby reference landmarks include Kotiyim and Nyabia Lagoon. Present-day residential status requires local confirmation.,CETECH final review,2026-12-22
 GH-AA-00907,keep,,,CETECH staff,2026-12-21
 GH-AA-00908,keep,,,CETECH staff,2026-12-21
 GH-AA-00909,keep,,,CETECH staff,2026-12-21
