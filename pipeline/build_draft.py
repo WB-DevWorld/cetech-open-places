@@ -115,7 +115,7 @@ def load_districts(data, region):
 def load_overture(data, region):
     out = []
     for r in pq.read_table(os.path.join(data, f"ov_{CC.lower()}_division.parquet")).to_pylist():
-        if r["region"] != region or r["subtype"] not in ("locality", "macrohood", "neighborhood", "microhood"):
+        if FORCED.get(("overture", r["id"]), r["region"]) != region or r["subtype"] not in ("locality", "macrohood", "neighborhood", "microhood"):
             continue
         g = wkb.loads(r["geometry"]) if isinstance(r["geometry"], (bytes, bytearray)) else r["geometry"]
         p = g.representative_point()
@@ -147,7 +147,7 @@ def load_geonames(data, region, shapes):
                 continue
             lat, lon = float(c[4]), float(c[5])
             # the region polygon decides, not GeoNames' admin code, which still uses the old 10 regions for some places
-            if region_of(lon, lat, shapes) != region:
+            if (FORCED.get(("geonames", c[0])) or region_of(lon, lat, shapes)) != region:
                 continue
             alts = {a for a in c[3].split(",") if a and latin(a) and not a.startswith("http")}
             out.append({"src": "geonames", "src_id": c[0], "name": c[1], "alts": alts | {c[2]},
@@ -159,7 +159,7 @@ def load_geonames(data, region, shapes):
 def load_dr5hn(data, region):
     out = []
     for c in json.load(open(os.path.join(data, "dr5hn", f"{CC.lower()}_cities.json"), encoding="utf-8")):
-        if f"{CC}-" + (c["state_code"] or "") != region:
+        if FORCED.get(("dr5hn", str(c["id"])), f"{CC}-" + (c["state_code"] or "")) != region:
             continue
         out.append({"src": "dr5hn", "src_id": str(c["id"]), "name": c["name"], "alts": {c.get("native") or c["name"]},
                     "kind": "town", "lat": float(c["latitude"]), "lon": float(c["longitude"]), "wikidata": c.get("wikiDataId")})
@@ -305,6 +305,7 @@ def read_rows(folder_root, name):
 
 RESEARCH_STATUS = {"Supported": "supported"}
 CC = "GH"   # country being built; set from --country
+FORCED = {}  # (source, source_id) -> region, from regions/*/placement.csv (staff overrule a boundary)
 
 
 def apply_staff(places, region, root, districts, reg, issued):
@@ -330,6 +331,13 @@ def apply_staff(places, region, root, districts, reg, issued):
         if p["status"] == "draft":
             p["status"] = RESEARCH_STATUS.get(d.get("assessment"), "needs_check" if d.get("assessment") in
                                               ("Check locally", "Outside region", "Redirect") else "draft")
+    for d in read_rows(root, "placement.csv"):
+        p = byid.get(d["place_id"])
+        if p and d.get("district"):
+            nd = find_district(d["district"], districts)
+            if nd:
+                p["district"], p["district_check"] = nd, "set by staff (placement.csv)"
+                log.append((p["place_id"], p["name"], f"placed in {nd} by staff"))
     for d in read_rows(root, "aliases.csv"):
         if d["place_id"] in byid:
             add_aliases(byid[d["place_id"]], [d["alias"]])
@@ -458,6 +466,13 @@ def main():
         for row in csv.DictReader(open(path, encoding="utf-8")):
             reg[(row["source"], row["source_id"])] = row["place_id"]
     issued = set()
+    # placement.csv: staff put a place in a region/district the boundaries disagree with
+    by_pid = collections.defaultdict(list)
+    for (src, sid), pid in reg.items():
+        by_pid[pid].append((src, sid))
+    for d in read_rows(a.decisions, "placement.csv"):
+        for key in by_pid.get(d["place_id"], []):
+            FORCED[key] = d["region"]
     for region in regions:
         build_region(a, region, shapes, os.path.join(a.out, region) if a.region == "all" else a.out, reg, issued)
     os.makedirs(a.out, exist_ok=True)

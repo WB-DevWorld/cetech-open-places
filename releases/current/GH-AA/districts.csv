@@ -2,7 +2,7 @@ name,region,overture_id,osm_id,wikidata,place_count
 Ablekuma Central Municipal District,GH-AA,70edf326-8b79-41cf-95fc-a6095748feba,r12759090@8,Q105200499,15
 Ablekuma North Municipal District,GH-AA,19239deb-22da-4a9e-b748-1dc2317f221b,r12759091@6,Q55566711,17
 Ablekuma West Municipal District,GH-AA,bd7c3f00-733e-4449-b5ab-82fcfdca6f37,r12759092@7,Q55566755,12
-Accra Metropolitan District,GH-AA,cf6d3a73-ad29-4c10-8507-dcedd8ba77a6,r1991850@21,Q284556,34
+Accra Metropolitan District,GH-AA,cf6d3a73-ad29-4c10-8507-dcedd8ba77a6,r1991850@21,Q284556,33
 Ada East District,GH-AA,861a452c-7244-42b0-8fed-9028ed6a9556,r1991853@8,Q48797786,74
 Ada West District,GH-AA,0543ac8a-3fe3-4408-884a-b2942f0451d0,r12757781@5,Q48797790,78
 Adenta Municipal District,GH-AA,726b0cf6-a6a6-4676-abf8-6bfa8eaa1f9e,r1991851@8,Q4682311,20
@@ -14,7 +14,7 @@ Ayawaso West Municipal District,GH-AA,7015d94c-8985-42c0-95e7-e0f47caf1cbf,r1275
 Ga Central Municipal District,GH-AA,6811baf4-529b-43a9-ad4e-cee9f72a8688,r12758448@7,Q16733530,14
 Ga East Municipal District,GH-AA,e1f62d92-991c-41b7-8422-0523ce91b0ba,r1991855@9,Q2553691,26
 Ga North Municipal District,GH-AA,1a5e5be4-03dd-4f8b-961e-88d2e6b159da,r12758444@5,Q65121877,22
-Ga South Municipal District,GH-AA,2a4c1b46-0a67-450f-8b73-62de950d14be,r12758445@5,Q5515198,66
+Ga South Municipal District,GH-AA,2a4c1b46-0a67-450f-8b73-62de950d14be,r12758445@5,Q5515198,67
 Ga West Municipal District,GH-AA,b1f70b1c-14a3-4408-a4ad-839786f7eabe,r1991856@16,Q2553740,90
 Korle-Klottey Municipal District,GH-AA,e633a3dc-3861-4ecd-9ade-505f573a3447,r12759085@4,Q106638846,13
 Kpone-Katamanso Municipal District,GH-AA,73ed1153-f165-4de7-9f07-156b2bbf6c17,r12758450@6,Q48810279,39
@@ -24,7 +24,7 @@ La-Nkwantanang-Madina Municipal District,GH-AA,59a5a4ce-f7a4-46d2-85a2-f63b43558
 Ledzokuku Municipal District,GH-AA,323109c7-a345-4ca1-905f-3996473e0f25,r1991857@7,Q105163439,10
 Ningo-Prampram District,GH-AA,4f84a0b5-d72b-4f09-983c-ed32d26edc3b,r12757780@6,Q48810296,61
 Okaikwei North Municipal District,GH-AA,83e16690-93e2-4fad-b3e2-946e47a5aa4c,r12759088@8,Q106638847,21
-Shai-Osudoku District,GH-AA,5eb416f8-4f96-4aa2-8a3f-32c8ed581e01,r1991854@7,Q2304316,94
+Shai-Osudoku District,GH-AA,5eb416f8-4f96-4aa2-8a3f-32c8ed581e01,r1991854@7,Q2304316,92
 Tema Metropolitan District,GH-AA,3a70158d-c52d-4d84-a4df-395a28d7c0c0,r1991858@5,Q2723511,27
 Tema West Municipal District,GH-AA,3d24ea7b-5f05-40a1-a914-6b236be373cb,r12758446@2,Q55568451,22
 Weija-Gbawe Municipal District,GH-AA,11770835-eba8-4e1d-b5ad-570580b5180e,r1991809@14,Q106817704,22

@@ -86,3 +86,12 @@ def test_diff():
            "B": {"place_id": "B", "name": "Ridge", "district": "x", "status": "draft", "lat": "", "lon": "", "kind": "suburb"}}
     kinds = sorted(c[2] for c in d.diff(old, new))
     assert kinds == ["added", "district changed", "moved", "status changed"]
+
+
+def test_placement_sets_district(tmp_path):
+    root = tmp_path / "regions"
+    write(str(root / "GH-AA" / "placement.csv"), [
+        {"place_id": "GH-AA-00071", "region": "GH-AA", "district": "Ablekuma Central", "notes": "", "reviewed_by": "s", "reviewed_at": ""}])
+    ps = [place("GH-AA-00071", "South Industrial Area", district="Accra Metropolitan District")]
+    b.apply_staff(ps, "GH-AA", str(root), [{"name": "Accra Metropolitan District"}, {"name": "Ablekuma Central Municipal District"}], {}, set())
+    assert ps[0]["district"] == "Ablekuma Central Municipal District"

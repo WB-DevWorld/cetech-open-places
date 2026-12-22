@@ -1,4 +1,12 @@
 place_id,name,change,detail
-GH-AA-00953,Kwame Nkrumah Circle,added,"landmark, Ayawaso Central Municipal District"
-GH-AA-00954,Okaishie,added,"suburb, Accra Metropolitan District"
-GH-AA-00955,South Shiashie,added,"neighbourhood, Ayawaso West Municipal District"
+GH-AA-00060,Korle Bu Hospital,status changed,merged -> confirmed
+GH-AA-00075,Wiaboman,district changed,Accra Metropolitan District -> Ga South Municipal District
+GH-AA-00774,Agawtaw,renamed,Agortor -> Agawtaw
+GH-AA-00782,Akwangi,moved to another region,GH-TV
+GH-AA-00800,Bokpo,moved to another region,GH-TV
+GH-AA-00816,Hedohekumi,moved to another region,GH-TV
+GH-AA-00817,Huapa,renamed,Hwapa -> Huapa
+GH-AA-00822,Kabuteti,moved to another region,GH-TV
+GH-AA-00823,Kajanya,added,"town, Shai-Osudoku District"
+GH-AA-00868,Tokpo,added,"town, Shai-Osudoku District"
+GH-AA-00878,Zanidaw,renamed,Zanidor -> Zanidaw
