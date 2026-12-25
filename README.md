@@ -55,6 +55,11 @@ shopper's country).
   status, `merged_into`, `linked_id`, `pin_check`, evidence keys, source IDs, licences)
 - `<region>/districts.csv`, `possible_duplicates.csv`, `stats.json`
 - `<region>/changes.csv`: what changed since the previous release
+- `packs/GH.zip`: the Ghana list as one file, which the CETECH WooCommerce Delivery Engine installs
+
+The pack holds confirmed, supported, draft and needs_check places, each with its status. Drafts are in it
+because Accra and Tema are still drafts, and Tamale, Ho, Sunyani and Wa still have an open question; a shop
+without them would be of no use. The columns are described in `pipeline/make_plugin_pack.py`.
 
 `regions/<region>/` holds what people decided, applied on every build so no answer is lost:
 `decisions.csv` (staff answers), `aliases.csv`, `placement.csv` (staff put a place in a region or district the boundaries disagree with), `additions.csv` (places staff added),
@@ -83,6 +88,7 @@ python pipeline/build_draft.py --country GH --data data/ --region all \
     --registry releases/current/id_registry_GH.csv --decisions regions/ --out out/GH
 python pipeline/make_release.py --build out/GH --version 2027.03 --dir-name current \
     --notes-name RELEASE-GH.md --previous releases/current --out releases/
+python pipeline/make_plugin_pack.py --release releases/current --country GH   # packs/GH.zip, after every release
 python pipeline/make_review_sheet.py --draft out/GH-AH --xlsx out/ashanti-review.xlsx
 
 # when a review sheet comes back (one or more copies):
