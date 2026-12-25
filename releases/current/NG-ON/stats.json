@@ -3,16 +3,16 @@
   "raw_records": {
     "osm": 225,
     "geonames": 1255,
-    "dr5hn": 25
+    "dr5hn": 26
   },
-  "places": 1273,
+  "places": 1274,
   "by_kind": {
-    "town": 1261,
+    "town": 1262,
     "village": 11,
     "neighbourhood": 1
   },
   "by_source_count": {
-    "1": 1067,
+    "1": 1068,
     "2": 200,
     "3": 6
   },

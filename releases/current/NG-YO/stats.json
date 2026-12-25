@@ -3,17 +3,17 @@
   "raw_records": {
     "osm": 409,
     "geonames": 969,
-    "dr5hn": 26
+    "dr5hn": 27
   },
-  "places": 1147,
+  "places": 1148,
   "by_kind": {
-    "town": 1131,
+    "town": 1132,
     "village": 14,
     "hamlet": 2
   },
   "by_source_count": {
     "2": 219,
-    "1": 915,
+    "1": 916,
     "3": 13
   },
   "possible_duplicates": 31,
