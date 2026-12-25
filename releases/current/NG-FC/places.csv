@@ -1,6 +1,6 @@
 place_id,name,aliases,kind,district,district_check,region,lat,lon,coord_source,sources,source_count,merge_notes,overture_id,osm_id,geonames_id,dr5hn_id,wikidata,population,licences,status,merged_into,linked_id,confirmed_by,confirmed_at,pin_check,research,evidence,staff_notes
 NG-FC-00001,Abaji,,town,Abaji,,NG-FC,8.473783,6.944018,osm,"osm,geonames",2,,1fb38385-104d-4159-b666-6fd7c5f83602,n3615288382@1,2353104,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,
-NG-FC-00002,Abaji,,town,Abaji,,NG-FC,8.84,6.819,dr5hn,dr5hn,1,,,,,174204,,,ODbL-1.0 (dr5hn),draft,,,,,,,,
+NG-FC-00002,Abaji,,town,Abaji,,NG-FC,8.84,6.819,dr5hn,dr5hn,1,,,,,174204,Q1053237,,ODbL-1.0 (dr5hn),draft,,,,,,,,
 NG-FC-00003,Abuja,Abudzha | Tufa,town,Abaji,,NG-FC,9.25,6.933333,osm,"osm,geonames",2,,b57a553b-94fd-4e31-ac7f-5893681c6546,n501367834@2,2352777,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,
 NG-FC-00004,Agena,,town,Abaji,,NG-FC,8.51549,6.8959,geonames,geonames,1,,,,2351929,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,
 NG-FC-00005,Akori,,town,Abaji,,NG-FC,8.46051,6.82833,geonames,geonames,1,,,,2350976,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,
@@ -273,7 +273,7 @@ NG-FC-00271,Yangoji,,town,Kwali,,NG-FC,8.77792,6.99258,geonames,geonames,1,,,,23
 NG-FC-00272,Yebu,,town,Kwali,,NG-FC,8.68399,7.09341,geonames,geonames,1,,,,2318197,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,
 NG-FC-00273,Abuja,a bu gu | a bu jia | Abodza | Abodža | Abouja | Abuca | Abudz | Abudza | Abudzha | Abudża | Abudž | Abudža | Abugia | Abugo | Abuya | Abuzha | Abuĝo | ABV | abwja | Ampouza | apuja | xabu ca,town,Municipal Area Council,,NG-FC,9.064331,7.489297,osm,"osm,geonames,dr5hn",3,,476f4150-0f91-4331-865a-21e8602001f6,n31203257@46,2352778,76749,Q3787,2690000,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames); ODbL-1.0 (dr5hn),draft,,,,,,,,
 NG-FC-00274,Abuja Eagle Square,,neighbourhood,Municipal Area Council,,NG-FC,9.060947,7.499816,osm,osm,1,,a8ef4b35-815f-4eb6-93af-6377883270ce,w44158551@5,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,
-NG-FC-00275,Abuja Municipal,,town,Municipal Area Council,,NG-FC,8.882,7.418,dr5hn,dr5hn,1,,,,,174210,,,ODbL-1.0 (dr5hn),draft,,,,,,,,
+NG-FC-00275,Abuja Municipal,,town,Municipal Area Council,,NG-FC,8.882,7.418,dr5hn,dr5hn,1,,,,,174210,Q28468899,,ODbL-1.0 (dr5hn),draft,,,,,,,,
 NG-FC-00276,Alita,,town,Municipal Area Council,,NG-FC,8.99028,7.40715,geonames,geonames,1,,,,12513526,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,
 NG-FC-00277,Anguwan Bako,AnguwanBako,town,Municipal Area Council,,NG-FC,8.9505,7.43869,geonames,geonames,1,,,,12513506,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,
 NG-FC-00278,Anguwan-Lafia,,town,Municipal Area Council,,NG-FC,8.94979,7.4488,geonames,geonames,1,,,,12513553,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,

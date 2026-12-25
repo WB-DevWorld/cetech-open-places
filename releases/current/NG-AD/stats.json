@@ -3,16 +3,16 @@
   "raw_records": {
     "osm": 499,
     "geonames": 4491,
-    "dr5hn": 26
+    "dr5hn": 27
   },
-  "places": 4511,
+  "places": 4512,
   "by_kind": {
-    "town": 4487,
+    "town": 4488,
     "village": 23,
     "hamlet": 1
   },
   "by_source_count": {
-    "1": 4049,
+    "1": 4050,
     "2": 454,
     "3": 8
   },
