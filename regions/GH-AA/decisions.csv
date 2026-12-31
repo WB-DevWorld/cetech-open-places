@@ -450,7 +450,7 @@ GH-AA-00470,keep,,Assembly CHPS project and EC confirm Tomefa.,CETECH staff,2026
 GH-AA-00471,wrong district,,"Awutu Senya West District, Central Region; current maps place Topiasi outside Ga South.",CETECH staff,2026-12-21
 GH-AA-00472,keep,,Assembly market and local hospital confirm Tuba.,CETECH staff,2026-12-21
 GH-AA-00473,wrong district,,"Awutu Senya West District, Central Region; World Bank water project lists Yamoa and pin is outside Ga South.",CETECH staff,2026-12-21
-GH-AA-00576,not sure,,"Online review. Accra is the city, not one suburb. Confirm how city names should be handled.",CETECH staff,2026-12-21
+GH-AA-00576,keep,,"The city, and the town shown above its areas, such as Osu and East Legon. The pin is only the middle of the city.",CETECH staff,2026-12-31
 GH-AA-00577,keep,,,CETECH staff,2026-12-21
 GH-AA-00578,keep,,,CETECH staff,2026-12-21
 GH-AA-00579,not sure,,"Landmark near Accra Sports Stadium, not a suburb. Confirm if it should be a separate delivery area.",CETECH staff,2026-12-21

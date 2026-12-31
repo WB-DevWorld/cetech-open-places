@@ -6,7 +6,7 @@ Shops show confirmed and supported places by default. Every place_id stays valid
 
 | Region | Places | confirmed | supported | draft | needs_check | merged | rejected | Changes since previous |
 |---|---|---|---|---|---|---|---|---|
-| GH-AA | 886 | 449 | 145 | 137 | 140 | 14 | 1 | 1 renamed, 4 status changed |
+| GH-AA | 886 | 450 | 145 | 136 | 140 | 14 | 1 | 1 renamed, 5 status changed |
 | GH-AF | 984 | 0 | 182 | 749 | 53 | 0 | 0 | 235 status changed |
 | GH-AH | 4151 | 0 | 899 | 2488 | 764 | 0 | 0 | 1663 status changed |
 | GH-BE | 679 | 0 | 257 | 352 | 70 | 0 | 0 | 327 status changed |

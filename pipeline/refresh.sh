@@ -16,6 +16,7 @@ for CC in $COUNTRIES; do
   python pipeline/make_release.py --build "$WORK/build/$CC" --version "$VERSION" --dir-name current \
       --notes-name "RELEASE-$CC.md" --previous "$WORK/previous" --out releases > /dev/null
 done
-# The file shops install, for countries that have one. VERSION is shared, so it is always rebuilt.
-python pipeline/make_plugin_pack.py --release releases/current --country GH
+# The region table, the old IDs, and one file per country. VERSION is shared, so all are always rebuilt.
+python pipeline/make_tables.py --release releases/current --previous "$WORK/previous"
+python pipeline/make_plugin_pack.py --release releases/current
 python pipeline/release_gate.py releases/current

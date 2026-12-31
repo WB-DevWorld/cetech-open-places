@@ -2,5 +2,6 @@ place_id,name,change,detail
 GH-AA-00330,North Dzorwulu,renamed,North Dzorwolu -> North Dzorwulu
 GH-AA-00371,Paraku Estate,status changed,needs_check -> confirmed
 GH-AA-00372,Parakuo Estate,status changed,needs_check -> confirmed
+GH-AA-00576,Accra,status changed,draft -> confirmed
 GH-AA-00682,Industrial Area,status changed,needs_check -> rejected
 GH-AA-00756,Ayido,status changed,needs_check -> confirmed

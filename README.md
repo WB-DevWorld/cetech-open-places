@@ -4,11 +4,11 @@ An open, cleaned list of places for delivery: countries, regions, districts, tow
 suburbs and neighbourhoods, starting with Ghana (Greater Accra first). Built from open
 sources, checked by CETECH staff, and published so other sellers can use it.
 
-Status: **release 2026-12-22**, in `releases/current/`. Releases are named by build date from now on; the two builds of 21 December 2026 were labelled 2027.01 and 2027.02. 160,037 places in 7 countries:
+Status: **release 2026-12-31**, in `releases/current/`. Releases are named by build date from now on; the two builds of 21 December 2026 were labelled 2027.01 and 2027.02. 160,037 places in 7 countries:
 
 | Country | Places | Review |
 |---|---|---|
-| Ghana (16 regions) | 21,257 | Greater Accra reviewed by CETECH staff (443 confirmed, 145 supported); other regions are drafts |
+| Ghana (16 regions) | 21,257 | Greater Accra reviewed by CETECH staff (450 confirmed, 145 supported); other regions are drafts |
 | Nigeria | 70,726 | open-source draft |
 | Senegal | 16,609 | open-source draft |
 | Benin | 15,871 | open-source draft |
@@ -55,19 +55,29 @@ shopper's country).
   status, `merged_into`, `linked_id`, `pin_check`, evidence keys, source IDs, licences)
 - `<region>/districts.csv`, `possible_duplicates.csv`, `stats.json`
 - `<region>/changes.csv`: what changed since the previous release
-- `packs/GH.zip`: the Ghana list as one file, which the CETECH WooCommerce Delivery Engine installs
+- `packs/<CC>.zip`: each country's list as one file. The CETECH WooCommerce Delivery Engine installs `GH.zip`. The
+  files of the six other countries hold drafts only
+- `regions.csv`: the code and name of every region, also old ones that must stay readable, such as Brong-Ahafo
+- `old_ids.csv`: every ID that is no longer offered, with the ID to use now. It is empty where no place takes over
 
-The pack holds confirmed, supported, draft and needs_check places, each with its status. Drafts are in it
-because Accra and Tema are still drafts, and Tamale, Ho, Sunyani and Wa still have an open question; a shop
-without them would be of no use. The columns are described in `pipeline/make_plugin_pack.py`.
+How to keep a place on an order or an address: [docs/ADDRESS-RULES.md](docs/ADDRESS-RULES.md).
+
+The Ghana pack holds confirmed, supported, draft and needs_check places, each with its status. Drafts are in it
+because Tema and many other towns are still drafts, and Tamale, Ho, Sunyani and Wa still have an open question; a shop
+without them would be of no use. The columns are described in `pipeline/make_plugin_pack.py`. The last one, new on 31 December 2026, is the town above an area, such as
+Accra for Osu. It is empty where nobody has checked it. New columns only ever come at the end.
 
 `regions/<region>/` holds what people decided, applied on every build so no answer is lost:
 `decisions.csv` (staff answers), `aliases.csv`, `placement.csv` (staff put a place in a region or district the boundaries disagree with), `additions.csv` (places staff added),
+`towns.csv` (the town above an area, as people checked it),
 `research.csv` (documentary checks: aliases, evidence keys, pin advice; it never overrides staff
 and never confirms a place on its own; a place named in a current official document in its own assembly
 becomes `supported`, district or boundary questions become `needs_check`), `references.csv` (what the evidence
 keys point to; `regions/references.csv` is the national list),
 `proposed.csv` (candidates waiting for a staff yes; not in the release), `review_notes.csv`.
+
+`regions/regions.csv` is where region names are kept. A changed spelling is announced before it happens.
+Burkina Faso went from 13 to 17 regions, with new names, in July 2025; our list still has the 13 old ones.
 
 ## Automatic updates
 
@@ -88,7 +98,8 @@ python pipeline/build_draft.py --country GH --data data/ --region all \
     --registry releases/current/id_registry_GH.csv --decisions regions/ --out out/GH
 python pipeline/make_release.py --build out/GH --version 2027.03 --dir-name current \
     --notes-name RELEASE-GH.md --previous releases/current --out releases/
-python pipeline/make_plugin_pack.py --release releases/current --country GH   # packs/GH.zip, after every release
+python pipeline/make_tables.py --release releases/current --previous OLD_RELEASE_FOLDER   # regions.csv, old_ids.csv
+python pipeline/make_plugin_pack.py --release releases/current   # packs/<CC>.zip, after every release
 python pipeline/make_review_sheet.py --draft out/GH-AH --xlsx out/ashanti-review.xlsx
 
 # when a review sheet comes back (one or more copies):
