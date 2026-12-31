@@ -1,4 +1,4 @@
-# Release 2026-12-23
+# Release 2026-12-31
 
 Statuses: confirmed (checked by CETECH staff), supported (a named public record backs it, no staff check yet),
 draft (open sources only), needs_check (a question is open), merged (use merged_into), rejected (not a real place).
@@ -6,7 +6,7 @@ Shops show confirmed and supported places by default. Every place_id stays valid
 
 | Region | Places | confirmed | supported | draft | needs_check | merged | rejected | Changes since previous |
 |---|---|---|---|---|---|---|---|---|
-| GH-AA | 886 | 446 | 145 | 137 | 144 | 14 | 0 | no changes |
+| GH-AA | 886 | 449 | 145 | 137 | 140 | 14 | 1 | 1 renamed, 4 status changed |
 | GH-AF | 984 | 0 | 182 | 749 | 53 | 0 | 0 | 235 status changed |
 | GH-AH | 4151 | 0 | 899 | 2488 | 764 | 0 | 0 | 1663 status changed |
 | GH-BE | 679 | 0 | 257 | 352 | 70 | 0 | 0 | 327 status changed |
