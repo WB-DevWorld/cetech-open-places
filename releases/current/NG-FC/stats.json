@@ -13,11 +13,11 @@
     "suburb": 23
   },
   "by_source_count": {
-    "2": 55,
-    "1": 424,
-    "3": 9
+    "3": 11,
+    "2": 53,
+    "1": 424
   },
-  "possible_duplicates": 15,
+  "possible_duplicates": 14,
   "fuzzy_merges": 3,
   "no_district": 0,
   "checklist": {}
