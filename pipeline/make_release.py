@@ -37,6 +37,7 @@ def main():
              "Statuses: confirmed (checked by CETECH staff), supported (a named public record backs it, no staff check yet),",
              "draft (open sources only), needs_check (a question is open), merged (use merged_into), rejected (not a real place).",
              "Shops show confirmed and supported places by default. Every place_id stays valid for old orders.", "",
+             "Places with a date in left_sources were not in the map sources of that release. They are kept and wait for a check.", "",
              "| Region | Places | " + " | ".join(STATUSES) + " | Changes since previous |",
              "|---|---|" + "---|" * len(STATUSES) + "---|"]
     regions = sorted(r for r in os.listdir(a.build) if os.path.isdir(os.path.join(a.build, r)))
@@ -48,6 +49,9 @@ def main():
         src, out = os.path.join(a.build, region), os.path.join(dst, region)
         os.makedirs(out, exist_ok=True)
         rows = list(csv.DictReader(open(os.path.join(src, "places.csv"), encoding="utf-8")))
+        for r in rows:
+            if r.get("left_sources") == "new":
+                r["left_sources"] = a.version
         cols = [c for c in rows[0] if c not in DROP]
         with open(os.path.join(out, "places.csv"), "w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, cols, extrasaction="ignore"); w.writeheader(); w.writerows(rows)

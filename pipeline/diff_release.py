@@ -34,6 +34,8 @@ def diff(old, new, move_km=0.5):
             out.append((pid, n["name"], "added", f"{n['kind']}, {n['district'] or 'no district'}")); continue
         if not n:
             out.append((pid, o["name"], "gone from sources", "keep or retire: may be used by zones or orders")); continue
+        if n.get("left_sources") and not o.get("left_sources"):
+            out.append((pid, n["name"], "not in the sources", f"kept and marked for checking, {n.get('status')}"))
         if o["name"] != n["name"]:
             out.append((pid, n["name"], "renamed", f"{o['name']} -> {n['name']}"))
         if o["district"] != n["district"]:

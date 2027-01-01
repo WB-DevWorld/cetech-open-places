@@ -11,7 +11,7 @@ checklist is a plain list of names that staff verify; it is never a data source.
 Usage:
   python build_draft.py --data DIR --region GH-AA --out DIR
 """
-import argparse, csv, gzip, json, math, re, unicodedata, collections, os
+import argparse, csv, glob, gzip, json, math, re, unicodedata, collections, os
 import pyarrow.parquet as pq
 from shapely import wkb
 from shapely.geometry import Point
@@ -315,6 +315,7 @@ def research_status(d):
         return "needs_check"
     return RESEARCH_STATUS.get(a, "needs_check" if a in RESEARCH_CHECK else "draft")
 CC = "GH"   # country being built; set from --country
+PREVIOUS = {}  # place_id -> row of the previous release, from --previous
 FORCED = {}  # (source, source_id) -> region, from regions/*/placement.csv (staff overrule a boundary)
 
 
@@ -461,10 +462,13 @@ def main():
     ap.add_argument("--registry", nargs="*", default=[],
                     help="existing id_registry.csv file(s) (keeps IDs stable between runs, across all regions)")
     ap.add_argument("--decisions", help="folder with <region>/decisions.csv and <region>/additions.csv from staff review")
+    ap.add_argument("--previous", help="folder of the previous release: a place that is no longer in the sources is kept "
+                                       "from it and marked for checking (only with --region all)")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
     global CC
     CC = a.country.upper()
+    PREVIOUS.update(load_previous(a.previous, CC))
 
     shapes = load_region_shapes(a.data)
     regions = sorted(shapes) if a.region == "all" else [a.region]
@@ -482,8 +486,12 @@ def main():
     for d in read_rows(a.decisions, "placement.csv"):
         for key in by_pid.get(d["place_id"], []):
             FORCED[key] = d["region"]
+    # First every region gets its places and IDs, then what is missing is kept: a place may have moved region.
+    built = {region: collect_region(a, region, shapes, reg, issued) for region in regions}
+    left = left_the_sources(PREVIOUS, issued, reg) if a.region == "all" else {}
     for region in regions:
-        build_region(a, region, shapes, os.path.join(a.out, region) if a.region == "all" else a.out, reg, issued)
+        write_region(a, region, os.path.join(a.out, region) if a.region == "all" else a.out, reg, issued,
+                     built[region], left.get(region, []))
     os.makedirs(a.out, exist_ok=True)
     with open(os.path.join(a.out, f"id_registry_{CC}.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f); w.writerow(["source", "source_id", "place_id"])
@@ -491,12 +499,47 @@ def main():
             w.writerow([src, sid, pid])
 
 
+def load_previous(folder, cc):
+    """Rows of the previous release, and the IDs of its old_ids.csv (without a row), by place_id."""
+    out = {}
+    if folder:
+        old = os.path.join(folder, "old_ids.csv")
+        if os.path.exists(old):
+            out.update({r["old_id"]: None for r in csv.DictReader(open(old, encoding="utf-8")) if r["old_id"].startswith(cc + "-")})
+        for path in glob.glob(os.path.join(folder, f"{cc}-*", "places.csv")):
+            out.update({r["place_id"]: r for r in csv.DictReader(open(path, encoding="utf-8"))})
+    return out
+
+
+SOURCE_COLUMNS = (("overture_id", "overture"), ("geonames_id", "geonames"), ("dr5hn_id", "dr5hn"))
+
+
+def left_the_sources(previous, issued, reg):
+    """region -> places of the previous release that this build did not find. They are kept, never dropped:
+    an order may use them. A source ID that now belongs to another place is taken off, and that place
+    becomes the linked_id: often it is the same place twice, which a person decides."""
+    added = {pid for (src, _), pid in reg.items() if src == "cetech"}   # staff additions come from additions.csv
+    out = collections.defaultdict(list)
+    for pid, row in sorted(previous.items()):
+        if not row or pid in issued or pid in added:
+            continue
+        p = dict(row, source_count=int(row.get("source_count") or 0), left_sources=row.get("left_sources") or "new")
+        holders = {reg.get((src, i), pid) for col, src in SOURCE_COLUMNS for i in (row.get(col) or "").split(";") if i} - {pid}
+        p["holder"] = min(holders) if holders else row.get("linked_id") or ""
+        for col, src in SOURCE_COLUMNS:
+            p[col] = ";".join(i for i in (row.get(col) or "").split(";") if i and reg.get((src, i), pid) == pid)
+        out[row["region"]].append(p)
+    return out
+
+
 def next_number(reg, region):
-    nums = [int(v.rsplit("-", 1)[1]) for v in reg.values() if v.startswith(region + "-")]
+    """The next free number. Numbers of earlier places count too, so that no ID is ever given out twice."""
+    nums = [int(v.rsplit("-", 1)[1]) for v in {*reg.values(), *PREVIOUS} if v.startswith(region + "-")]
     return max(nums + [0]) + 1
 
 
-def build_region(a, region, shapes, outdir, reg, issued):
+def collect_region(a, region, shapes, reg, issued):
+    """The places of one region, found in the sources, each with its ID."""
     districts, _ = load_districts(a.data, region)
     tree = STRtree([d["geom"] for d in districts])
     recs = load_overture(a.data, region) + load_geonames(a.data, region, shapes) + load_dr5hn(a.data, region)
@@ -511,7 +554,7 @@ def build_region(a, region, shapes, outdir, reg, issued):
     places.sort(key=lambda p: (p["district"] or "~", norm(p["name"])))
     for p in places:
         pid = None
-        for col, src in (("overture_id", "overture"), ("geonames_id", "geonames"), ("dr5hn_id", "dr5hn")):
+        for col, src in SOURCE_COLUMNS:
             for sid in filter(None, p[col].split(";")):
                 cand = reg.get((src, sid))
                 if cand and cand not in issued:
@@ -520,10 +563,15 @@ def build_region(a, region, shapes, outdir, reg, issued):
             pid = f"{region}-{nxt:05d}"; nxt += 1
         issued.add(pid)
         p["place_id"] = pid
-        for col, src in (("overture_id", "overture"), ("geonames_id", "geonames"), ("dr5hn_id", "dr5hn")):
+        for col, src in SOURCE_COLUMNS:
             for sid in filter(None, p[col].split(";")):
                 reg[(src, sid)] = pid
+    return districts, raw_counts, flags, places
 
+
+def write_region(a, region, outdir, reg, issued, built, left):
+    """Add the kept places, apply what people decided, and write the files of one region."""
+    districts, raw_counts, flags, places = built
     # checklist: names staff want confirmed; matched only by name inside the region
     checklist = []
     if a.checklist and a.region != "all":
@@ -556,8 +604,10 @@ def build_region(a, region, shapes, outdir, reg, issued):
             "source_count", "on_checklist", "merge_notes", "overture_id", "osm_id", "geonames_id", "dr5hn_id",
             "wikidata", "population", "licences", "status", "merged_into", "linked_id", "confirmed_by", "confirmed_at",
             "pin_check", "research", "evidence",
-            "staff_decision", "staff_name_fix", "staff_notes"]
+            "staff_decision", "staff_name_fix", "staff_notes", "left_sources"]
+    places += left
     for p in places:
+        p.setdefault("left_sources", "")
         p["region"] = region
         p["on_checklist"] = "; ".join(p.pop("_on_checklist", []))
         p["status"] = "draft"
@@ -569,6 +619,10 @@ def build_region(a, region, shapes, outdir, reg, issued):
         if log:
             with open(os.path.join(outdir, "staff_decisions_log.csv"), "w", newline="", encoding="utf-8") as f:
                 w = csv.writer(f); w.writerow(["place_id", "name", "result"]); w.writerows(log)
+    for p in left:
+        p["linked_id"] = p["linked_id"] or p["holder"]
+        if p["status"] == "draft":
+            p["status"] = "needs_check"
     with open(os.path.join(outdir, "places.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, cols, extrasaction="ignore"); w.writeheader(); w.writerows(places)
     with open(os.path.join(outdir, "districts.csv"), "w", newline="", encoding="utf-8") as f:
