@@ -12,7 +12,7 @@ for CC in $COUNTRIES; do
   python pipeline/fetch_sources.py --country "$CC" --overture-release "$OVERTURE" --data "$WORK/data/$CC"
   REG=""
   [ -f "$WORK/previous/id_registry_$CC.csv" ] && REG="--registry $WORK/previous/id_registry_$CC.csv"
-  python pipeline/build_draft.py --country "$CC" --data "$WORK/data/$CC" --region all $REG --decisions regions --out "$WORK/build/$CC" > /dev/null
+  python pipeline/build_draft.py --country "$CC" --data "$WORK/data/$CC" --region all $REG --previous "$WORK/previous" --decisions regions --out "$WORK/build/$CC" > /dev/null
   python pipeline/make_release.py --build "$WORK/build/$CC" --version "$VERSION" --dir-name current \
       --notes-name "RELEASE-$CC.md" --previous "$WORK/previous" --out releases > /dev/null
 done

@@ -84,8 +84,11 @@ Burkina Faso went from 13 to 17 regions, with new names, in July 2025; our list 
 - **tests** (every push and PR): unit tests, plus a check that every release file parses and all IDs are unique.
 - **monthly refresh** (25th of each month, or run by hand): fetches the newest Overture, GeoNames and dr5hn data,
   rebuilds every country, re-applies `regions/`, runs the tests and opens a pull request. It merges on its own
-  only when `pipeline/release_gate.py` passes: IDs unique, no place gone from the sources, and under 5% renames or
+  only when `pipeline/release_gate.py` passes: IDs unique, no checked place gone from the sources, and under 5% renames or
   region moves per region. Anything else waits for a person.
+- **A place that leaves the map sources is kept.** `left_sources` in `places.csv` holds the release in which that was
+  first seen, and a draft becomes `needs_check`. `linked_id` names the
+  place that has its source record now, if there is one; often the two are the same. Staff then decide in `decisions.csv`: keep, merge, or not a real place.
 
 ## Pipeline
 

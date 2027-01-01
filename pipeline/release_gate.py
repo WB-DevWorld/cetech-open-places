@@ -2,7 +2,9 @@
 
 Passes (exit 0) when, in every region: place_ids are unique across the release, no
 confirmed or supported place disappeared, and fewer than 5% of places changed name or
-moved to another region. Otherwise exits 1 and prints why, so the pull request waits for a person.
+moved to another region. A place that left the sources is kept and marked (left_sources); a person
+has to look when a confirmed or supported one is among them, or more than 5 and over 1% of a region
+at once, which points to a broken download. Otherwise exits 1 and prints why, so the pull request waits for a person.
 
 Usage: python release_gate.py releases/current
 """
@@ -21,6 +23,14 @@ def main(folder):
         region = os.path.basename(os.path.dirname(f))
         gone = [c for c in ch if c["change"] == "gone from sources"]
         risky = [c for c in ch if c["change"] in ("renamed", "moved to another region")]
+        left = [c for c in ch if c["change"] == "not in the sources"]
+        checked = [c for c in left if c["detail"].endswith(("confirmed", "supported"))]
+        if checked:
+            problems.append(f"{region}: {len(checked)} checked places are not in the sources any more (kept; look at them)")
+        if len(left) > max(5, 0.01 * len(rows)):
+            problems.append(f"{region}: {len(left)} places are not in the sources any more out of {len(rows)} (kept; is a download broken?)")
+        if left:
+            print(f"Note: {region} keeps {len(left)} places that are not in the sources: " + ", ".join(c["place_id"] + " " + c["name"] for c in left[:20]))
         if len(risky) > 0.05 * len(rows):
             problems.append(f"{region}: {len(risky)} renames or region moves out of {len(rows)} places")
         if gone:
