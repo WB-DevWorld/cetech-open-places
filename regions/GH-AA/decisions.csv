@@ -328,7 +328,7 @@ GH-AA-00326,keep,,,CETECH staff,2026-12-21
 GH-AA-00327,keep,,,CETECH staff,2026-12-21
 GH-AA-00328,keep,,,CETECH staff,2026-12-21
 GH-AA-00329,merge into another place,,"Mepeasm (commonly spelled Mempeasem, and also listed as Mpehuasem) is in the Ayawaso West Municipal District",CETECH staff,2026-12-21
-GH-AA-00330,keep,,,CETECH staff,2026-12-21
+GH-AA-00330,rename,North Dzorwulu,Also written North Dzorwolu and North Dzorwulu Residential Area.,CETECH staff,2026-12-31
 GH-AA-00331,keep,,,CETECH staff,2026-12-21
 GH-AA-00332,keep,,,CETECH staff,2026-12-21
 GH-AA-00333,keep,,,CETECH staff,2026-12-21
@@ -369,8 +369,8 @@ GH-AA-00367,keep,,,CETECH staff,2026-12-21
 GH-AA-00368,rename,Kponkpo,"Also spelled Kpomkpo, near Abokobi.",CETECH staff,2026-12-21
 GH-AA-00369,keep,,,CETECH staff,2026-12-21
 GH-AA-00370,keep,,,CETECH staff,2026-12-21
-GH-AA-00371,not sure,,The map shows Parakuo Estate (GH-AA-00372) about 9 km away. Not sure if both names are correct.,CETECH staff,2026-12-21
-GH-AA-00372,not sure,,The map shows Paraku Estate (GH-AA-00371) about 9 km away. Not sure if both names are correct.,CETECH staff,2026-12-21
+GH-AA-00371,keep,,A different place from Parakuo Estate (GH-AA-00372). Never join the two.,CETECH staff,2026-12-31
+GH-AA-00372,keep,,Written Parakuo Estate. A different place from Paraku Estate (GH-AA-00371). Never join the two.,CETECH staff,2026-12-31
 GH-AA-00373,keep,,Also called Dome Pillar 2.,CETECH staff,2026-12-21
 GH-AA-00374,not sure,,Same map location as Akokome (GH-AA-00356). Not sure if they are the same place.,CETECH staff,2026-12-21
 GH-AA-00375,rename,Sesemi,Also spelled Sessemi.,CETECH staff,2026-12-21
@@ -450,7 +450,7 @@ GH-AA-00470,keep,,Assembly CHPS project and EC confirm Tomefa.,CETECH staff,2026
 GH-AA-00471,wrong district,,"Awutu Senya West District, Central Region; current maps place Topiasi outside Ga South.",CETECH staff,2026-12-21
 GH-AA-00472,keep,,Assembly market and local hospital confirm Tuba.,CETECH staff,2026-12-21
 GH-AA-00473,wrong district,,"Awutu Senya West District, Central Region; World Bank water project lists Yamoa and pin is outside Ga South.",CETECH staff,2026-12-21
-GH-AA-00576,not sure,,"Online review. Accra is the city, not one suburb. Confirm how city names should be handled.",CETECH staff,2026-12-21
+GH-AA-00576,keep,,"The city, and the town shown above its areas, such as Osu and East Legon. The pin is only the middle of the city.",CETECH staff,2026-12-31
 GH-AA-00577,keep,,,CETECH staff,2026-12-21
 GH-AA-00578,keep,,,CETECH staff,2026-12-21
 GH-AA-00579,not sure,,"Landmark near Accra Sports Stadium, not a suburb. Confirm if it should be a separate delivery area.",CETECH staff,2026-12-21
@@ -516,7 +516,7 @@ GH-AA-00678,keep,,,CETECH staff,2026-12-21
 GH-AA-00679,keep,,Online review. Confirmed in the Ledzokuku municipal budget.,CETECH staff,2026-12-21
 GH-AA-00680,not sure,,Historical fort name in Teshie. Not confirmed as a separate delivery area.,CETECH staff,2026-12-21
 GH-AA-00681,keep,,Recognised by the Ledzokuku Municipal Assembly.,CETECH staff,2026-12-21
-GH-AA-00682,not sure,,"Near the Spintex area, but the name is too general. Confirm the exact industrial area and district.",CETECH staff,2026-12-21
+GH-AA-00682,not a real place,,Nobody uses this name for a place near East Legon Hills. The real ones are North Industrial Area (GH-AA-00065) and South Industrial Area (GH-AA-00071).,CETECH staff,2026-12-31
 GH-AA-00683,keep,,,CETECH staff,2026-12-21
 GH-AA-00684,keep,,,CETECH staff,2026-12-21
 GH-AA-00685,not sure,,Near Teshie and Greda Estate. Confirm whether people still use this name.,CETECH staff,2026-12-21
@@ -529,7 +529,7 @@ GH-AA-00752,keep,,Forest reserve area; listed by the Assembly.,CETECH staff,2026
 GH-AA-00753,keep,,Also spelt Akweteman.,CETECH staff,2026-12-21
 GH-AA-00754,keep,,Recognised electoral area near Kisseman.,CETECH staff,2026-12-21
 GH-AA-00755,keep,,Recognised electoral area.,CETECH staff,2026-12-21
-GH-AA-00756,not sure,,Ayido Village near Legon is real; exact district needs local confirmation.,CETECH staff,2026-12-21
+GH-AA-00756,keep,,People use the name. Ayido Village near Legon is real; exact district still needs local confirmation.,CETECH staff,2026-12-31
 GH-AA-00757,keep,,Near Kisseman. Separate from Sowutuom Lomnava (GH-AA-00390).,CETECH staff,2026-12-21
 GH-AA-00758,not sure,,Also spelt Greenhill; GIMPA area. Confirm the Okaikwei North/Ayawaso West boundary.,CETECH staff,2026-12-21
 GH-AA-00759,keep,,Also spelt Keseman.,CETECH staff,2026-12-21
