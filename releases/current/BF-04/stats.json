@@ -3,7 +3,7 @@
   "raw_records": {
     "osm": 506,
     "geonames": 756,
-    "dr5hn": 7
+    "dr5hn": 3
   },
   "places": 1130,
   "by_kind": {
@@ -14,8 +14,7 @@
   },
   "by_source_count": {
     "1": 1026,
-    "2": 100,
-    "3": 4
+    "2": 104
   },
   "possible_duplicates": 53,
   "fuzzy_merges": 17,
