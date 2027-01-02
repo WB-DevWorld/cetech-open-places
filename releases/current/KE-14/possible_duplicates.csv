@@ -1,40 +1,40 @@
-place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
-KE-14-00109,Kilifi,Kilifi North,KE-14-00110,Kilifi,Kilifi North,4.23
-KE-14-00393,Arabuko,Malindi,KE-14-00394,Arabuko,Malindi,3.92
-KE-14-00508,Bania,Rabai,KE-14-00509,Banya,Rabai,0.01
-KE-14-00100,Barane,Kilifi North,KE-14-00101,Barani,Kilifi North,0.01
-KE-14-00185,Bukatwavi,Magarini,KE-14-00186,Bukotwavi,Magarini,2.77
-KE-14-00005,Dambale,Ganze,KE-14-00015,Jambole,Ganze,0.32
-KE-14-00201,Fundisa,Magarini,KE-14-00202,Fundisa,Magarini,3.7
-KE-14-00201,Fundisa,Magarini,KE-14-00312,Mbonea,Magarini,0.01
-KE-14-00103,Gede,Kilifi North,KE-14-00104,Gedi,Kilifi North,0.0
-KE-14-00058,Giriama,Kaloleni,KE-14-00059,Giryama,Kaloleni,2.51
-KE-14-00216,Hawe Wanje,Magarini,KE-14-00218,HaweWanje,Magarini,4.24
-KE-14-00221,Kabelengani,Magarini,KE-14-00410,Kabelengani,Malindi,3.17
-KE-14-00105,Kadzinuni,Kilifi North,KE-14-00147,Kadzinuni,Kilifi South,2.59
-KE-14-00228,Kaembekaesha,Magarini,KE-14-00253,Kiembekesha,Magarini,0.02
-KE-14-00418,Kalia Papo B,Malindi,KE-14-00420,Kaliapapo B,Malindi,4.06
-KE-14-00063,Kayafungo,Kaloleni,KE-14-00065,Kayafungu,Kaloleni,3.7
-KE-14-00065,Kayafungu,Kaloleni,KE-14-00064,Kayafungo,Kaloleni,5.56
-KE-14-00151,Kijipwa,Kilifi South,KE-14-00152,Kijipwa,Kilifi South,2.69
-KE-14-00066,Kinane,Kaloleni,KE-14-00068,Kinani,Kaloleni,0.0
-KE-14-00069,Kinarane,Kaloleni,KE-14-00070,Kinarani,Kaloleni,0.0
-KE-14-00154,Kirwilu,Kilifi South,KE-14-00155,Kirwitu,Kilifi South,0.0
-KE-14-00154,Kirwilu,Kilifi South,KE-14-00156,Kuruwetu,Kilifi South,0.0
-KE-14-00154,Kirwilu,Kilifi South,KE-14-00157,Kurwitu,Kilifi South,0.0
-KE-14-00270,Kwa Mwagandi Village,Magarini,KE-14-00271,Kwa Mwagandi village,Magarini,3.15
-KE-14-00029,Makwara,Ganze,KE-14-00044,Mwakwala,Ganze,0.0
-KE-14-00295,Marereni,Magarini,KE-14-00296,Marereni,Magarini,2.59
-KE-14-00302,Matolani,Magarini,KE-14-00303,Matolani,Magarini,3.46
-KE-14-00081,Matsavini,Kaloleni,KE-14-00082,Mazabini,Kaloleni,0.0
-KE-14-00307,Mazijini,Magarini,KE-14-00325,Mizijini,Magarini,0.0
-KE-14-00309,Mbogolo,Magarini,KE-14-00310,Mbogolo,Magarini,2.99
-KE-14-00083,Mbongo,Kaloleni,KE-14-00035,Mbongo,Ganze,4.15
-KE-14-00317,Mguruleni,Magarini,KE-14-00318,Mguruleni,Magarini,2.72
-KE-14-00530,Misageni,Rabai,KE-14-00531,Mitsajeni,Rabai,0.02
-KE-14-00351,Mwanza,Magarini,KE-14-00352,Mwanza,Magarini,4.56
-KE-14-00542,Ribe,Rabai,KE-14-00543,Ribe Mission,Rabai,0.0
-KE-14-00364,Ropi,Magarini,KE-14-00365,Ropi,Magarini,4.04
-KE-14-00049,Selaloni,Ganze,KE-14-00051,Silaloni,Ganze,0.15
-KE-14-00098,Vinagoni,Kaloleni,KE-14-00099,Viragoni,Kaloleni,0.0
-KE-14-00387,Vugulani,Magarini,KE-14-00388,Vugulani,Magarini,4.22
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart,listed_apart_by
+KE-14-00109,Kilifi,Kilifi North,KE-14-00110,Kilifi,Kilifi North,4.23,geonames
+KE-14-00393,Arabuko,Malindi,KE-14-00394,Arabuko,Malindi,3.92,osm
+KE-14-00508,Bania,Rabai,KE-14-00509,Banya,Rabai,0.01,osm
+KE-14-00100,Barane,Kilifi North,KE-14-00101,Barani,Kilifi North,0.01,osm
+KE-14-00185,Bukatwavi,Magarini,KE-14-00186,Bukotwavi,Magarini,2.77,
+KE-14-00005,Dambale,Ganze,KE-14-00015,Jambole,Ganze,0.32,osm
+KE-14-00201,Fundisa,Magarini,KE-14-00202,Fundisa,Magarini,3.7,"geonames,osm"
+KE-14-00201,Fundisa,Magarini,KE-14-00312,Mbonea,Magarini,0.01,osm
+KE-14-00103,Gede,Kilifi North,KE-14-00104,Gedi,Kilifi North,0.0,osm
+KE-14-00058,Giriama,Kaloleni,KE-14-00059,Giryama,Kaloleni,2.51,
+KE-14-00216,Hawe Wanje,Magarini,KE-14-00218,HaweWanje,Magarini,4.24,osm
+KE-14-00221,Kabelengani,Magarini,KE-14-00410,Kabelengani,Malindi,3.17,osm
+KE-14-00105,Kadzinuni,Kilifi North,KE-14-00147,Kadzinuni,Kilifi South,2.59,
+KE-14-00228,Kaembekaesha,Magarini,KE-14-00253,Kiembekesha,Magarini,0.02,osm
+KE-14-00418,Kalia Papo B,Malindi,KE-14-00420,Kaliapapo B,Malindi,4.06,osm
+KE-14-00063,Kayafungo,Kaloleni,KE-14-00065,Kayafungu,Kaloleni,3.7,"geonames,osm"
+KE-14-00065,Kayafungu,Kaloleni,KE-14-00064,Kayafungo,Kaloleni,5.56,geonames
+KE-14-00151,Kijipwa,Kilifi South,KE-14-00152,Kijipwa,Kilifi South,2.69,
+KE-14-00066,Kinane,Kaloleni,KE-14-00068,Kinani,Kaloleni,0.0,osm
+KE-14-00069,Kinarane,Kaloleni,KE-14-00070,Kinarani,Kaloleni,0.0,osm
+KE-14-00154,Kirwilu,Kilifi South,KE-14-00155,Kirwitu,Kilifi South,0.0,osm
+KE-14-00154,Kirwilu,Kilifi South,KE-14-00156,Kuruwetu,Kilifi South,0.0,osm
+KE-14-00154,Kirwilu,Kilifi South,KE-14-00157,Kurwitu,Kilifi South,0.0,osm
+KE-14-00270,Kwa Mwagandi Village,Magarini,KE-14-00271,Kwa Mwagandi village,Magarini,3.15,osm
+KE-14-00029,Makwara,Ganze,KE-14-00044,Mwakwala,Ganze,0.0,osm
+KE-14-00295,Marereni,Magarini,KE-14-00296,Marereni,Magarini,2.59,osm
+KE-14-00302,Matolani,Magarini,KE-14-00303,Matolani,Magarini,3.46,
+KE-14-00081,Matsavini,Kaloleni,KE-14-00082,Mazabini,Kaloleni,0.0,osm
+KE-14-00307,Mazijini,Magarini,KE-14-00325,Mizijini,Magarini,0.0,osm
+KE-14-00309,Mbogolo,Magarini,KE-14-00310,Mbogolo,Magarini,2.99,osm
+KE-14-00083,Mbongo,Kaloleni,KE-14-00035,Mbongo,Ganze,4.15,"geonames,osm"
+KE-14-00317,Mguruleni,Magarini,KE-14-00318,Mguruleni,Magarini,2.72,osm
+KE-14-00530,Misageni,Rabai,KE-14-00531,Mitsajeni,Rabai,0.02,osm
+KE-14-00351,Mwanza,Magarini,KE-14-00352,Mwanza,Magarini,4.56,osm
+KE-14-00542,Ribe,Rabai,KE-14-00543,Ribe Mission,Rabai,0.0,osm
+KE-14-00364,Ropi,Magarini,KE-14-00365,Ropi,Magarini,4.04,osm
+KE-14-00049,Selaloni,Ganze,KE-14-00051,Silaloni,Ganze,0.15,osm
+KE-14-00098,Vinagoni,Kaloleni,KE-14-00099,Viragoni,Kaloleni,0.0,osm
+KE-14-00387,Vugulani,Magarini,KE-14-00388,Vugulani,Magarini,4.22,osm

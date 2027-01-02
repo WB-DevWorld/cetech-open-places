@@ -1,9 +1,9 @@
-place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
-KE-30-00416,Benhard,Westlands,KE-30-00417,Bernard,Westlands,0.72
-KE-30-00366,Kamulu,Njiru,KE-30-00367,Kamulu,Njiru,2.69
-KE-30-00148,Kariobangi,Kasarani,KE-30-00149,Kariobangi North,Kasarani,0.66
-KE-30-00015,Kawangware,Dagoretti,KE-30-00016,Kawangware,Dagoretti,1.13
-KE-30-00493,Upper Hill,Westlands,KE-30-00494,Upper Hill Estate,Westlands,2.89
-KE-30-00446,Kianda,Westlands,KE-30-00192,Kianda,Kibra,5.17
-KE-30-00075,Mukuru Kwa Njenga,Embakasi,KE-30-00076,Mukuru kwa njenga,Embakasi,2.56
-KE-30-00034,Ruthimitu,Dagoretti,KE-30-00035,Ruthimitu,Dagoretti,4.18
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart,listed_apart_by
+KE-30-00416,Benhard,Westlands,KE-30-00417,Bernard,Westlands,0.72,
+KE-30-00366,Kamulu,Njiru,KE-30-00367,Kamulu,Njiru,2.69,
+KE-30-00148,Kariobangi,Kasarani,KE-30-00149,Kariobangi North,Kasarani,0.66,osm
+KE-30-00015,Kawangware,Dagoretti,KE-30-00016,Kawangware,Dagoretti,1.13,
+KE-30-00493,Upper Hill,Westlands,KE-30-00494,Upper Hill Estate,Westlands,2.89,
+KE-30-00446,Kianda,Westlands,KE-30-00192,Kianda,Kibra,5.17,osm
+KE-30-00075,Mukuru Kwa Njenga,Embakasi,KE-30-00076,Mukuru kwa njenga,Embakasi,2.56,
+KE-30-00034,Ruthimitu,Dagoretti,KE-30-00035,Ruthimitu,Dagoretti,4.18,

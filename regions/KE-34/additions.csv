@@ -1,0 +1,6 @@
+name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
+Esise,Borabu,-0.81179,35.039956,Ward of this name on OpenStreetMap; the position is the middle of the ward,Source comparison (not staff-checked),2027-01-02,suburb,,osm,ODbL-1.0 (OpenStreetMap via Overture),,supported,Check pin,IEBC ward
+Bokeira,Nyamira North,-0.452611,34.991082,Ward of this name on OpenStreetMap; the position is the middle of the ward,Source comparison (not staff-checked),2027-01-02,suburb,,osm,ODbL-1.0 (OpenStreetMap via Overture),,supported,Check pin,IEBC ward
+Bomwagamo,Nyamira North,-0.514308,34.95039,Ward of this name on OpenStreetMap; the position is the middle of the ward,Source comparison (not staff-checked),2027-01-02,suburb,,osm,ODbL-1.0 (OpenStreetMap via Overture),,supported,Check pin,IEBC ward
+Bogichora,Nyamira South,-0.588,34.915532,Ward of this name on OpenStreetMap; the position is the middle of the ward,Source comparison (not staff-checked),2027-01-02,suburb,,osm,ODbL-1.0 (OpenStreetMap via Overture),,supported,Check pin,IEBC ward
+Bonyamatuta,Nyamira South,-0.60921,34.951343,Ward of this name on OpenStreetMap; the position is the middle of the ward,Source comparison (not staff-checked),2027-01-02,suburb,,osm,ODbL-1.0 (OpenStreetMap via Overture),,supported,Check pin,IEBC ward

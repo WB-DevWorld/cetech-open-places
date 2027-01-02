@@ -44,7 +44,16 @@ def test_rough_position_only_with_one_neighbour():
     assert pairs(a, c) == [("A", "B")]
     assert pairs(a, c, place("C", "Egor", 4.97)) == []
     assert pairs(a, {**c, "district": "E"}) == []
-    assert pairs({**a, "sources": "geonames"}, c) == []
+    far = {**c, "lat": 5.05}                                                    # 5.6 km
+    assert pairs(a, far) == [("A", "B")] and pairs({**a, "sources": "geonames"}, far) == []
+
+
+def test_each_map_has_the_name_once():
+    a, c = place("A", "Gwarta", sources="geonames"), place("B", "Gwarta", 5.03, sources="osm,dr5hn")
+    assert pairs(a, c) == [("A", "B")]
+    assert pairs(a, {**c, "sources": "osm,geonames"}) == []                            # one source knows both
+    assert pairs(a, c, place("C", "Gwarta", 5.08, sources="dr5hn", district="E")) == []  # a third one is near
+    assert pairs(a, {**c, "lat": 5.06}) == [] and pairs(a, {**c, "district": "E"}) == []
 
 
 def test_numbers_keep_places_apart_in_the_newer_countries():

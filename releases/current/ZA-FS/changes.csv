@@ -1,0 +1,289 @@
+place_id,name,change,detail
+ZA-FS-00004,Brent Park,status changed,draft -> supported
+ZA-FS-00005,Carolina,status changed,draft -> supported
+ZA-FS-00007,Clydesdale,status changed,draft -> supported
+ZA-FS-00010,Cornelia,status changed,draft -> supported
+ZA-FS-00012,Deneysville,status changed,draft -> supported
+ZA-FS-00015,Frankfort,status changed,draft -> supported
+ZA-FS-00017,Gelukwaarts,status changed,draft -> supported
+ZA-FS-00018,Goedgedacht,status changed,draft -> supported
+ZA-FS-00023,Heilbron,status changed,draft -> supported
+ZA-FS-00024,Heuningspruit,status changed,draft -> supported
+ZA-FS-00025,Hunterville,status changed,draft -> supported
+ZA-FS-00026,Industria,status changed,draft -> supported
+ZA-FS-00030,Koppies,status changed,draft -> supported
+ZA-FS-00032,Kragbron,status changed,draft -> supported
+ZA-FS-00034,Kroonheuwel,status changed,draft -> supported
+ZA-FS-00035,Kroonstad,status changed,draft -> supported
+ZA-FS-00037,KwaKwatsi,status changed,draft -> supported
+ZA-FS-00049,Maokeng,status changed,draft -> supported
+ZA-FS-00051,Metsimaholo,status changed,draft -> supported
+ZA-FS-00074,Mokwallo,status changed,draft -> supported
+ZA-FS-00102,Namahadi,status changed,draft -> supported
+ZA-FS-00124,Noordhoek,status changed,draft -> supported
+ZA-FS-00126,Oranjeville,status changed,draft -> supported
+ZA-FS-00129,Panorama,status changed,draft -> supported
+ZA-FS-00130,Parys,status changed,draft -> supported
+ZA-FS-00131,Phiritona,status changed,draft -> supported
+ZA-FS-00133,Pomona,status changed,draft -> supported
+ZA-FS-00134,Qalabotjha,status changed,draft -> supported
+ZA-FS-00135,Rammulotsi,status changed,draft -> supported
+ZA-FS-00144,Roodia,status changed,draft -> supported
+ZA-FS-00145,Sandersville,status changed,draft -> supported
+ZA-FS-00146,Sasolburg,status changed,draft -> supported
+ZA-FS-00151,Steynsrus,status changed,draft -> supported
+ZA-FS-00153,Suidrand,status changed,draft -> supported
+ZA-FS-00154,Sunnyside,status changed,draft -> supported
+ZA-FS-00157,Tumahole,status changed,draft -> supported
+ZA-FS-00158,Tweeling,status changed,draft -> supported
+ZA-FS-00161,Vaalpark,status changed,draft -> supported
+ZA-FS-00165,Viljoenskroon,status changed,draft -> supported
+ZA-FS-00166,Villiers,status changed,draft -> supported
+ZA-FS-00168,Vredefort,status changed,draft -> supported
+ZA-FS-00175,Wilgenhof,status changed,draft -> supported
+ZA-FS-00177,Zamdela,status changed,draft -> supported
+ZA-FS-00178,Allanridge,status changed,draft -> supported
+ZA-FS-00182,Bedelia,status changed,draft -> supported
+ZA-FS-00186,Boshof,status changed,draft -> supported
+ZA-FS-00187,Bothaville,status changed,draft -> supported
+ZA-FS-00189,Bronville,status changed,draft -> supported
+ZA-FS-00191,Dagbreek,status changed,draft -> supported
+ZA-FS-00192,Dealesville,status changed,draft -> supported
+ZA-FS-00193,Doorn,status changed,draft -> supported
+ZA-FS-00196,Flamingo Park,status changed,draft -> supported
+ZA-FS-00198,Glen Harmony,status changed,draft -> supported
+ZA-FS-00201,Hennenman,status changed,draft -> supported
+ZA-FS-00202,Hertzogville,status changed,draft -> supported
+ZA-FS-00203,Hoopstad,status changed,draft -> supported
+ZA-FS-00206,Jan Cilliers Park,status changed,draft -> supported
+ZA-FS-00207,Jim Fouche Park,status changed,draft -> supported
+ZA-FS-00209,Kareehof,status changed,draft -> supported
+ZA-FS-00210,Kgotsong,status changed,draft -> supported
+ZA-FS-00211,Kitty,status changed,draft -> supported
+ZA-FS-00216,Kutlwanong,status changed,draft -> supported
+ZA-FS-00217,Kutlwanong,status changed,draft -> merged
+ZA-FS-00218,Lake View,status changed,draft -> supported
+ZA-FS-00222,Lusaka,status changed,draft -> supported
+ZA-FS-00223,Makeleketla,status changed,draft -> supported
+ZA-FS-00225,Malebogo,status changed,draft -> supported
+ZA-FS-00227,Masilo,status changed,draft -> supported
+ZA-FS-00274,Meloding,status changed,draft -> supported
+ZA-FS-00275,Merriespruit,status changed,draft -> supported
+ZA-FS-00276,Meyerhof,status changed,draft -> supported
+ZA-FS-00293,Naudeville,status changed,draft -> supported
+ZA-FS-00296,Nyakallong,status changed,draft -> supported
+ZA-FS-00297,Odendaalsrus,status changed,draft -> supported
+ZA-FS-00307,Reitz Park,status changed,draft -> supported
+ZA-FS-00308,Rheeder Park,status changed,draft -> supported
+ZA-FS-00309,Riebeeckstad,status changed,draft -> supported
+ZA-FS-00311,Ross Kent North,status changed,draft -> supported
+ZA-FS-00313,Saaiplaas,status changed,draft -> supported
+ZA-FS-00315,Sandania,status changed,draft -> supported
+ZA-FS-00316,Seemeeu Park,status changed,draft -> supported
+ZA-FS-00320,St Helena,status changed,draft -> supported
+ZA-FS-00323,Thabong,status changed,draft -> merged
+ZA-FS-00325,Theunissen,status changed,draft -> supported
+ZA-FS-00340,Ventersburg,status changed,draft -> supported
+ZA-FS-00341,Verkeerdevlei,status changed,draft -> supported
+ZA-FS-00345,Voorspoed,status changed,draft -> supported
+ZA-FS-00349,Wesselsbron,status changed,draft -> supported
+ZA-FS-00351,Winburg,status changed,draft -> supported
+ZA-FS-00353,Winnie Mandela (Brandfort),status changed,draft -> supported
+ZA-FS-00358,Arboretum,status changed,draft -> supported
+ZA-FS-00361,Bain’s Vlei,status changed,draft -> supported
+ZA-FS-00362,Bainsvlei,status changed,draft -> supported
+ZA-FS-00364,Batho,status changed,draft -> supported
+ZA-FS-00365,Bayswater,status changed,draft -> supported
+ZA-FS-00366,Berlin,status changed,draft -> supported
+ZA-FS-00370,Bloemanda,status changed,draft -> supported
+ZA-FS-00372,Bloemfontein,status changed,draft -> supported
+ZA-FS-00377,Bloemspruit,status changed,draft -> supported
+ZA-FS-00382,Bochabela,status changed,draft -> supported
+ZA-FS-00419,Brandwag,status changed,draft -> supported
+ZA-FS-00421,Buitesig,status changed,draft -> supported
+ZA-FS-00422,Bultfontein,status changed,draft -> supported
+ZA-FS-00430,Chris Hani,status changed,draft -> supported
+ZA-FS-00435,Cornelia,status changed,draft -> supported
+ZA-FS-00439,Dan Pienaar,status changed,draft -> supported
+ZA-FS-00442,De Brug,status changed,draft -> supported
+ZA-FS-00457,Fauna,status changed,draft -> supported
+ZA-FS-00459,Ferreira,status changed,draft -> supported
+ZA-FS-00460,Fichardtpark,status changed,draft -> supported
+ZA-FS-00461,Fleurdal,status changed,draft -> supported
+ZA-FS-00464,Gardenia Park,status changed,draft -> supported
+ZA-FS-00465,Generaal de Wet,status changed,draft -> supported
+ZA-FS-00467,Glen,status changed,draft -> supported
+ZA-FS-00469,Grasslands,status changed,draft -> supported
+ZA-FS-00472,Grootvlei,status changed,draft -> supported
+ZA-FS-00474,Hamilton,status changed,draft -> supported
+ZA-FS-00481,Heidedal,status changed,draft -> supported
+ZA-FS-00482,Heidedal,status changed,draft -> supported
+ZA-FS-00484,Helikonhoogte,status changed,draft -> supported
+ZA-FS-00485,Heuwelsig,status changed,draft -> supported
+ZA-FS-00488,Hillsboro,status changed,draft -> supported
+ZA-FS-00489,Hilton,status changed,draft -> supported
+ZA-FS-00495,Hospitaalpark,status changed,draft -> supported
+ZA-FS-00500,Joe Slovo,status changed,draft -> supported
+ZA-FS-00503,Kagisanong,status changed,draft -> supported
+ZA-FS-00509,Kildare,status changed,draft -> supported
+ZA-FS-00519,Kwaggafontein,status changed,draft -> supported
+ZA-FS-00521,Lakeview,status changed,draft -> supported
+ZA-FS-00522,Langenhovenpark,status changed,draft -> supported
+ZA-FS-00529,Lourierpark,status changed,draft -> supported
+ZA-FS-00620,Noordhoek,status changed,draft -> supported
+ZA-FS-00629,Oranjesig,status changed,draft -> supported
+ZA-FS-00637,Pellissier,status changed,draft -> supported
+ZA-FS-00638,Pentagonpark,status changed,draft -> supported
+ZA-FS-00640,Phahameng,status changed,draft -> supported
+ZA-FS-00657,Rocklands,status changed,draft -> supported
+ZA-FS-00658,Rodenbeck,status changed,draft -> supported
+ZA-FS-00674,Selosesha,status changed,draft -> supported
+ZA-FS-00706,Tempe,status changed,draft -> supported
+ZA-FS-00708,Thaba Nchu,status changed,draft -> supported
+ZA-FS-00726,Turflaagte,status changed,draft -> supported
+ZA-FS-00727,Turflaagte,status changed,draft -> merged
+ZA-FS-00730,Uitsig,status changed,draft -> supported
+ZA-FS-00731,Universitas,status changed,draft -> supported
+ZA-FS-00739,Waverley,status changed,draft -> supported
+ZA-FS-00742,Westdene,status changed,draft -> supported
+ZA-FS-00745,Wilgehof,status changed,draft -> supported
+ZA-FS-00747,Willows,status changed,draft -> supported
+ZA-FS-00748,Willows,status changed,draft -> supported
+ZA-FS-00753,Woodlands,status changed,draft -> supported
+ZA-FS-00766,Arlington,status changed,draft -> supported
+ZA-FS-00767,Bakenpark,status changed,draft -> supported
+ZA-FS-00771,Bergsig,status changed,draft -> supported
+ZA-FS-00772,Bethlehem,status changed,draft -> supported
+ZA-FS-00774,Bohlokong,status changed,draft -> supported
+ZA-FS-00777,Borwa,status changed,draft -> supported
+ZA-FS-00783,Clarens,status changed,draft -> supported
+ZA-FS-00814,Dipelaneng,status changed,draft -> supported
+ZA-FS-00815,Dithotaneng,status changed,draft -> supported
+ZA-FS-00824,Eureka,status changed,draft -> supported
+ZA-FS-00831,Fouriesburg,status changed,draft -> supported
+ZA-FS-00846,Harrismith,status changed,draft -> supported
+ZA-FS-00849,Hlohlolwane,status changed,draft -> supported
+ZA-FS-00851,Hobhouse,status changed,draft -> supported
+ZA-FS-00853,Jordania,status changed,draft -> supported
+ZA-FS-00858,Kestell,status changed,draft -> supported
+ZA-FS-00859,Kgubetswana,status changed,draft -> supported
+ZA-FS-00866,Kransfontein,status changed,draft -> supported
+ZA-FS-00871,La Provence,status changed,draft -> supported
+ZA-FS-00872,Ladybrand,status changed,draft -> supported
+ZA-FS-00876,Leratswana,status changed,draft -> supported
+ZA-FS-00880,Lindley,status changed,draft -> supported
+ZA-FS-00884,Mahlatswetsa,status changed,draft -> supported
+ZA-FS-00885,Makeneng,status changed,draft -> supported
+ZA-FS-00886,Makhalaneng,status changed,draft -> supported
+ZA-FS-00926,Mamafubedu,status changed,draft -> supported
+ZA-FS-00936,Manyatseng,status changed,draft -> supported
+ZA-FS-00937,Marakong,status changed,draft -> supported
+ZA-FS-00938,Marquard,status changed,draft -> supported
+ZA-FS-00939,Marseilles,status changed,draft -> supported
+ZA-FS-00940,Marseilles,status changed,draft -> merged
+ZA-FS-00942,Masaleng,status changed,draft -> supported
+ZA-FS-00943,Mashaeng,status changed,draft -> supported
+ZA-FS-00944,Matsikeng,status changed,draft -> supported
+ZA-FS-00946,Matwabeng,status changed,draft -> supported
+ZA-FS-00948,Memel,status changed,draft -> supported
+ZA-FS-00949,Meqheleng,status changed,draft -> supported
+ZA-FS-00955,Modderpoort,status changed,draft -> supported
+ZA-FS-00956,Moemaneng,status changed,draft -> supported
+ZA-FS-00957,Monontsha,status changed,draft -> supported
+ZA-FS-00962,Môrelig,status changed,draft -> supported
+ZA-FS-00967,Namahadi,status changed,draft -> supported
+ZA-FS-00987,Panorama,status changed,draft -> supported
+ZA-FS-00988,Paul Roux,status changed,draft -> supported
+ZA-FS-00989,Petrus Steyn,status changed,draft -> supported
+ZA-FS-00990,Petsana,status changed,draft -> supported
+ZA-FS-00993,Phamong,status changed,draft -> supported
+ZA-FS-00994,Phomolong,status changed,draft -> supported
+ZA-FS-01005,Phuthaditjhaba,status changed,draft -> supported
+ZA-FS-01006,Phuthaditjhaba,status changed,draft -> supported
+ZA-FS-01017,Poelong,status changed,draft -> supported
+ZA-FS-01019,Qholaqhwe,status changed,draft -> supported
+ZA-FS-01021,Reitz,status changed,draft -> supported
+ZA-FS-01035,Senekal,status changed,draft -> supported
+ZA-FS-01057,Slabberts,status changed,draft -> supported
+ZA-FS-01066,Swinburne,status changed,draft -> supported
+ZA-FS-01077,Theronville,status changed,draft -> supported
+ZA-FS-01079,Tlholong,status changed,draft -> supported
+ZA-FS-01096,Warden,status changed,draft -> supported
+ZA-FS-01102,Westminster,status changed,draft -> supported
+ZA-FS-01105,Wilgepark,status changed,draft -> supported
+ZA-FS-01109,Zamani,status changed,draft -> supported
+ZA-FS-01145,Bergmanshoogte,status changed,draft -> supported
+ZA-FS-01172,Boesmanskop,status changed,draft -> supported
+ZA-FS-01201,Caledon,status changed,draft -> supported
+ZA-FS-01202,Caledon,status changed,draft -> supported
+ZA-FS-01207,Charlesville,status changed,draft -> supported
+ZA-FS-01209,Cloetespark,status changed,draft -> supported
+ZA-FS-01250,Dewetsdorp,status changed,draft -> supported
+ZA-FS-01253,Diepkloof,status changed,draft -> supported
+ZA-FS-01254,Ditlhake,status changed,draft -> supported
+ZA-FS-01275,Edenburg,status changed,draft -> supported
+ZA-FS-01299,Fauresmith,status changed,draft -> supported
+ZA-FS-01301,Florida,status changed,draft -> supported
+ZA-FS-01304,Frankfort,status changed,draft -> supported
+ZA-FS-01331,Goedemoed,status changed,draft -> supported
+ZA-FS-01361,Hermanus,status changed,draft -> supported
+ZA-FS-01378,Ipopeng,status changed,draft -> supported
+ZA-FS-01379,Itumeleng,status changed,draft -> supported
+ZA-FS-01382,Jagersfontein,status changed,draft -> supported
+ZA-FS-01424,Koffiefontein,status changed,draft -> supported
+ZA-FS-01442,Kraaifontein,status changed,draft -> supported
+ZA-FS-01452,Kuruman,status changed,draft -> supported
+ZA-FS-01472,Lephoi,status changed,draft -> supported
+ZA-FS-01490,Madikgetla,status changed,draft -> supported
+ZA-FS-01499,Maphodi,status changed,draft -> supported
+ZA-FS-01503,Matoporong,status changed,draft -> supported
+ZA-FS-01568,Noordmanville,status changed,draft -> supported
+ZA-FS-01587,Oppermans,status changed,draft -> supported
+ZA-FS-01606,Petrusburg,status changed,draft -> supported
+ZA-FS-01607,Philippolis,status changed,draft -> supported
+ZA-FS-01616,Qibing,status changed,draft -> supported
+ZA-FS-01617,Ratanang,status changed,draft -> supported
+ZA-FS-01621,Reddersburg,status changed,draft -> supported
+ZA-FS-01625,Relebohile,status changed,draft -> supported
+ZA-FS-01677,Saundershoogte,status changed,draft -> supported
+ZA-FS-01694,Smithfield,status changed,draft -> supported
+ZA-FS-01713,Springfontein,status changed,draft -> supported
+ZA-FS-01721,Sterkstroom,status changed,draft -> supported
+ZA-FS-01754,Trompsburg,status changed,draft -> supported
+ZA-FS-01782,Van Stadensrus,status changed,draft -> supported
+ZA-FS-01808,Vryheid,status changed,draft -> supported
+ZA-FS-01814,Waterkloof,status changed,draft -> supported
+ZA-FS-01828,Wepener,status changed,draft -> supported
+ZA-FS-01849,Zastron,status changed,draft -> supported
+ZA-FS-01854,Amelia,added,"neighbourhood, Fezile Dabi District Municipality"
+ZA-FS-01855,Bishop's Bay,added,"neighbourhood, Fezile Dabi District Municipality"
+ZA-FS-01856,Constantia,added,"neighbourhood, Fezile Dabi District Municipality"
+ZA-FS-01857,Constantia Park,added,"neighbourhood, Fezile Dabi District Municipality"
+ZA-FS-01858,Cote De Val,added,"neighbourhood, Fezile Dabi District Municipality"
+ZA-FS-01859,Mafahlaneng,added,"neighbourhood, Fezile Dabi District Municipality"
+ZA-FS-01860,Naledi,added,"neighbourhood, Fezile Dabi District Municipality"
+ZA-FS-01861,Protem,added,"neighbourhood, Fezile Dabi District Municipality"
+ZA-FS-01862,Snake Park,added,"neighbourhood, Fezile Dabi District Municipality"
+ZA-FS-01863,Waterford Golf & River Estate,added,"neighbourhood, Fezile Dabi District Municipality"
+ZA-FS-01864,Phahameng,added,"neighbourhood, Lejweleputswa District Municipality"
+ZA-FS-01865,Phomolong Village,added,"neighbourhood, Lejweleputswa District Municipality"
+ZA-FS-01866,Stilte Park,added,"neighbourhood, Lejweleputswa District Municipality"
+ZA-FS-01867,Tshwaraganang,added,"neighbourhood, Lejweleputswa District Municipality"
+ZA-FS-01868,Botshabelo,added,"neighbourhood, Mangaung Metropolitan Municipality"
+ZA-FS-01869,Freedom Square,added,"neighbourhood, Mangaung Metropolitan Municipality"
+ZA-FS-01870,Opkoms,added,"neighbourhood, Mangaung Metropolitan Municipality"
+ZA-FS-01871,Phomolong,added,"neighbourhood, Mangaung Metropolitan Municipality"
+ZA-FS-01872,Spitskop,added,"neighbourhood, Mangaung Metropolitan Municipality"
+ZA-FS-01873,Vista Park,added,"neighbourhood, Mangaung Metropolitan Municipality"
+ZA-FS-01874,Wild Olive Estate,added,"neighbourhood, Mangaung Metropolitan Municipality"
+ZA-FS-01875,Woodland Hills,added,"neighbourhood, Mangaung Metropolitan Municipality"
+ZA-FS-01876,Woodland Hills Wildlife Estate,added,"neighbourhood, Mangaung Metropolitan Municipality"
+ZA-FS-01877,Egypt,added,"neighbourhood, Thabo Mofutsanyana District Municipality"
+ZA-FS-01878,Fateng Tse Ntsho,added,"neighbourhood, Thabo Mofutsanyana District Municipality"
+ZA-FS-01879,Intabazwe,added,"neighbourhood, Thabo Mofutsanyana District Municipality"
+ZA-FS-01880,Ithoballe South,added,"neighbourhood, Thabo Mofutsanyana District Municipality"
+ZA-FS-01881,Mautse,added,"neighbourhood, Thabo Mofutsanyana District Municipality"
+ZA-FS-01882,Thembalihle,added,"neighbourhood, Thabo Mofutsanyana District Municipality"
+ZA-FS-01883,Tshiame A,added,"neighbourhood, Thabo Mofutsanyana District Municipality"
+ZA-FS-01884,Bolokanang,added,"neighbourhood, Xhariep District Municipality"
+ZA-FS-01885,Kanana,added,"neighbourhood, Xhariep District Municipality"

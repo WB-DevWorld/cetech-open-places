@@ -1,6 +1,570 @@
 place_id,name,change,detail
-NG-JI-00357,Dutse,status changed,draft -> merged
-NG-JI-00550,Guri,status changed,draft -> merged
-NG-JI-00638,Gwiwa,status changed,draft -> merged
-NG-JI-00688,Jahun,status changed,draft -> merged
-NG-JI-01007,Miga,status changed,draft -> merged
+NG-JI-00003,Auyakayi,status changed,draft -> supported
+NG-JI-00004,Auyo,status changed,draft -> supported
+NG-JI-00005,Auyo,status changed,draft -> supported
+NG-JI-00006,Ayama,status changed,draft -> supported
+NG-JI-00007,Ayan,status changed,draft -> supported
+NG-JI-00010,Galdimari,status changed,draft -> supported
+NG-JI-00011,Gamafoi,status changed,draft -> supported
+NG-JI-00012,Gamsarka,status changed,draft -> supported
+NG-JI-00014,Gatafa,status changed,draft -> supported
+NG-JI-00018,Kafur,status changed,draft -> supported
+NG-JI-00025,Tsidir,status changed,draft -> supported
+NG-JI-00026,Unik,status changed,draft -> supported
+NG-JI-00036,Babura,status changed,draft -> supported
+NG-JI-00043,Baruma,status changed,draft -> supported
+NG-JI-00044,Batale,status changed,draft -> supported
+NG-JI-00045,Batali,status changed,draft -> supported
+NG-JI-00062,Dangarkuwa,status changed,draft -> supported
+NG-JI-00063,Dankaba,status changed,draft -> supported
+NG-JI-00065,Dankarda,status changed,draft -> supported
+NG-JI-00072,Dorawa,status changed,draft -> supported
+NG-JI-00073,Dorayi,status changed,draft -> supported
+NG-JI-00074,Dorowa,status changed,draft -> supported
+NG-JI-00075,Duzau,status changed,draft -> supported
+NG-JI-00077,Gagarawa,status changed,draft -> supported
+NG-JI-00079,Gangara,status changed,draft -> supported
+NG-JI-00080,Gangara,status changed,draft -> supported
+NG-JI-00083,Garu,status changed,draft -> supported
+NG-JI-00084,Garu,status changed,draft -> supported
+NG-JI-00087,Gasakoli,status changed,draft -> supported
+NG-JI-00095,Girdo,status changed,draft -> supported
+NG-JI-00096,Gurfai,status changed,draft -> supported
+NG-JI-00099,Haladawa,status changed,draft -> supported
+NG-JI-00101,Hammadi,status changed,draft -> supported
+NG-JI-00103,Insharuwa,status changed,draft -> supported
+NG-JI-00107,Janzomo,status changed,draft -> supported
+NG-JI-00108,Jigawa,status changed,draft -> supported
+NG-JI-00113,Kaffin Rabo,status changed,draft -> supported
+NG-JI-00119,Kankare,status changed,draft -> supported
+NG-JI-00122,Kanya,status changed,draft -> supported
+NG-JI-00123,Kanya Babba,status changed,draft -> supported
+NG-JI-00128,Kayarda,status changed,draft -> supported
+NG-JI-00132,Kuzunzumi,status changed,draft -> supported
+NG-JI-00136,Kwando,status changed,draft -> supported
+NG-JI-00137,Kyambo,status changed,draft -> supported
+NG-JI-00141,Lauya,status changed,draft -> supported
+NG-JI-00144,Maizuwo,status changed,draft -> supported
+NG-JI-00147,Manga,status changed,draft -> supported
+NG-JI-00150,Masko,status changed,draft -> supported
+NG-JI-00155,Mundu,status changed,draft -> supported
+NG-JI-00164,Santarbi,status changed,draft -> supported
+NG-JI-00168,Takwasa,status changed,draft -> supported
+NG-JI-00169,Takwasa,status changed,draft -> supported
+NG-JI-00170,Tasha,status changed,draft -> supported
+NG-JI-00209,Barburam,status changed,draft -> supported
+NG-JI-00210,Batu,status changed,draft -> supported
+NG-JI-00211,Batu,status changed,draft -> supported
+NG-JI-00212,Beguwa,status changed,draft -> supported
+NG-JI-00213,Birniwa,status changed,draft -> supported
+NG-JI-00214,Dangwaleri,status changed,draft -> supported
+NG-JI-00215,Digimsa,status changed,draft -> supported
+NG-JI-00216,Diginsa,status changed,draft -> supported
+NG-JI-00217,Fagi,status changed,draft -> supported
+NG-JI-00218,Fagi,status changed,draft -> supported
+NG-JI-00225,Kachallari,status changed,draft -> supported
+NG-JI-00226,Karanga,status changed,draft -> supported
+NG-JI-00227,Karanga,status changed,draft -> merged
+NG-JI-00229,Kazura,status changed,draft -> supported
+NG-JI-00230,Kazura,status changed,draft -> supported
+NG-JI-00233,Kukawa,status changed,draft -> supported
+NG-JI-00239,Machinamari,status changed,draft -> supported
+NG-JI-00242,Matamu,status changed,draft -> supported
+NG-JI-00245,Nguwa,status changed,draft -> supported
+NG-JI-00247,Tsinkaina,status changed,draft -> supported
+NG-JI-00250,Badungu,status changed,draft -> supported
+NG-JI-00252,Bamaina,status changed,draft -> supported
+NG-JI-00253,Birnin Kudu,status changed,draft -> supported
+NG-JI-00256,Damukashi,status changed,draft -> supported
+NG-JI-00258,Dumus,status changed,draft -> supported
+NG-JI-00259,Gambara,status changed,draft -> supported
+NG-JI-00265,Hambarawa,status changed,draft -> supported
+NG-JI-00268,Jangargari,status changed,draft -> supported
+NG-JI-00269,Jigawa,status changed,draft -> supported
+NG-JI-00271,Kangire,status changed,draft -> supported
+NG-JI-00272,Kantoga,status changed,draft -> supported
+NG-JI-00273,Kiyako,status changed,draft -> supported
+NG-JI-00274,Kufan Gaza,status changed,draft -> supported
+NG-JI-00276,Kwangwara,status changed,draft -> supported
+NG-JI-00277,Kwatai,status changed,draft -> supported
+NG-JI-00280,Lafia,status changed,draft -> supported
+NG-JI-00282,Nasaru,status changed,draft -> supported
+NG-JI-00285,Samamiya,status changed,draft -> supported
+NG-JI-00286,Shungurun,status changed,draft -> supported
+NG-JI-00287,Sundimina,status changed,draft -> supported
+NG-JI-00288,Sundumina,status changed,draft -> supported
+NG-JI-00289,Surko,status changed,draft -> supported
+NG-JI-00292,Unguwar Ya,status changed,draft -> supported
+NG-JI-00293,Warwade,status changed,draft -> supported
+NG-JI-00294,Wurno,status changed,draft -> supported
+NG-JI-00296,Yalwan Damai,status changed,draft -> supported
+NG-JI-00297,Yarma,status changed,draft -> supported
+NG-JI-00298,Zaraina,status changed,draft -> supported
+NG-JI-00301,Abore,status changed,draft -> supported
+NG-JI-00303,Ahoto,status changed,draft -> supported
+NG-JI-00307,Buji,status changed,draft -> supported
+NG-JI-00308,Buji,status changed,draft -> supported
+NG-JI-00309,Chakwama,status changed,draft -> supported
+NG-JI-00313,Danbazau,status changed,draft -> supported
+NG-JI-00318,Falgeri,status changed,draft -> supported
+NG-JI-00320,Gantsa,status changed,draft -> supported
+NG-JI-00321,Giginya Bakwai,status changed,draft -> supported
+NG-JI-00324,Gwadayi,status changed,draft -> supported
+NG-JI-00331,Kawaya,status changed,draft -> supported
+NG-JI-00332,Kukuma,status changed,draft -> supported
+NG-JI-00333,Kukuma,status changed,draft -> supported
+NG-JI-00335,Lelen Kudu,status changed,draft -> supported
+NG-JI-00336,Madabe,status changed,draft -> supported
+NG-JI-00337,Madabe,status changed,draft -> merged
+NG-JI-00338,Madaki,status changed,draft -> supported
+NG-JI-00339,Nahuche,status changed,draft -> supported
+NG-JI-00344,Tukur,status changed,draft -> supported
+NG-JI-00346,Unguwar Maina,status changed,draft -> supported
+NG-JI-00348,Yayarin Tukur,status changed,draft -> supported
+NG-JI-00349,Abaya,status changed,draft -> supported
+NG-JI-00350,Chamo,status changed,draft -> supported
+NG-JI-00351,Chamo,status changed,draft -> supported
+NG-JI-00353,Dundubis,status changed,draft -> supported
+NG-JI-00354,Dundubus,status changed,draft -> supported
+NG-JI-00355,Duru,status changed,draft -> supported
+NG-JI-00356,Duru,status changed,draft -> supported
+NG-JI-00358,Dutse,status changed,draft -> supported
+NG-JI-00360,Isari,status changed,draft -> supported
+NG-JI-00361,Jidawa,status changed,draft -> supported
+NG-JI-00362,Jigawar Tsada,status changed,draft -> supported
+NG-JI-00363,Kacha,status changed,draft -> supported
+NG-JI-00364,Kachi,status changed,draft -> supported
+NG-JI-00365,Karnaya,status changed,draft -> supported
+NG-JI-00366,Karnaya,status changed,draft -> merged
+NG-JI-00367,Kudai,status changed,draft -> supported
+NG-JI-00369,Limawa,status changed,draft -> supported
+NG-JI-00370,Madobi,status changed,draft -> supported
+NG-JI-00373,Sakwaya,status changed,draft -> supported
+NG-JI-00374,Sakwaya,status changed,draft -> supported
+NG-JI-00376,Wangara,status changed,draft -> supported
+NG-JI-00377,Warwade,status changed,draft -> supported
+NG-JI-00378,Wurma,status changed,draft -> supported
+NG-JI-00381,Gagarawa,status changed,draft -> supported
+NG-JI-00382,Gagarawa Gari,status changed,draft -> supported
+NG-JI-00383,Gagarawa Tasha,status changed,draft -> supported
+NG-JI-00385,Garin Chiroma,status changed,draft -> supported
+NG-JI-00388,Kore Balatu,status changed,draft -> supported
+NG-JI-00389,Madaka,status changed,draft -> supported
+NG-JI-00390,Madaka,status changed,draft -> merged
+NG-JI-00391,Mai Aduwa,status changed,draft -> supported
+NG-JI-00393,Maikilili,status changed,draft -> supported
+NG-JI-00394,Maikilili,status changed,draft -> merged
+NG-JI-00395,Medu,status changed,draft -> supported
+NG-JI-00398,Yalawa,status changed,draft -> supported
+NG-JI-00399,Zarada,status changed,draft -> supported
+NG-JI-00401,Ajura,status changed,draft -> supported
+NG-JI-00402,Asayaya,status changed,draft -> supported
+NG-JI-00404,Balalashe,status changed,draft -> supported
+NG-JI-00408,Bata Kashi,status changed,draft -> supported
+NG-JI-00410,Buduru,status changed,draft -> supported
+NG-JI-00421,Danbarage,status changed,draft -> supported
+NG-JI-00422,Dankargo,status changed,draft -> supported
+NG-JI-00424,Doko,status changed,draft -> supported
+NG-JI-00425,Doko,status changed,draft -> supported
+NG-JI-00426,Dorai,status changed,draft -> supported
+NG-JI-00430,Dunguzu,status changed,draft -> supported
+NG-JI-00433,Fankami,status changed,draft -> supported
+NG-JI-00434,Gangara,status changed,draft -> supported
+NG-JI-00435,Garki,status changed,draft -> supported
+NG-JI-00436,Garki,status changed,draft -> supported
+NG-JI-00437,Garki,status changed,draft -> supported
+NG-JI-00438,Gidan Baki,status changed,draft -> supported
+NG-JI-00439,Gidan Gashi,status changed,draft -> supported
+NG-JI-00445,Gwadayawa,status changed,draft -> supported
+NG-JI-00446,Gwarzo,status changed,draft -> supported
+NG-JI-00447,Gwarzo,status changed,draft -> merged
+NG-JI-00450,Jangari,status changed,draft -> supported
+NG-JI-00453,Jirima,status changed,draft -> supported
+NG-JI-00454,Jirima,status changed,draft -> merged
+NG-JI-00455,Kabawa,status changed,draft -> supported
+NG-JI-00458,Kanya,status changed,draft -> supported
+NG-JI-00460,Karangi,status changed,draft -> supported
+NG-JI-00461,Kargo,status changed,draft -> supported
+NG-JI-00462,Kargo,status changed,draft -> merged
+NG-JI-00463,Kashin Ganji,status changed,draft -> supported
+NG-JI-00464,Kekau,status changed,draft -> supported
+NG-JI-00468,Kore,status changed,draft -> supported
+NG-JI-00469,Kore,status changed,draft -> merged
+NG-JI-00471,Kukar Mikiya,status changed,draft -> supported
+NG-JI-00478,Lautai,status changed,draft -> supported
+NG-JI-00482,Makangawa,status changed,draft -> supported
+NG-JI-00487,Matsari,status changed,draft -> supported
+NG-JI-00489,Muku,status changed,draft -> supported
+NG-JI-00490,Muku,status changed,draft -> supported
+NG-JI-00491,Nabanawa,status changed,draft -> supported
+NG-JI-00492,Nasakar,status changed,draft -> supported
+NG-JI-00493,Rafin Marke,status changed,draft -> supported
+NG-JI-00494,Rafin Marke,status changed,draft -> merged
+NG-JI-00499,Siyori,status changed,draft -> supported
+NG-JI-00501,Tagwaye,status changed,draft -> supported
+NG-JI-00502,Tsalle,status changed,draft -> supported
+NG-JI-00509,Unguwar Bako,status changed,draft -> supported
+NG-JI-00516,Zakoki,status changed,draft -> supported
+NG-JI-00517,Zango,status changed,draft -> supported
+NG-JI-00521,Dan Ama,status changed,draft -> supported
+NG-JI-00522,Dantanoma,status changed,draft -> supported
+NG-JI-00523,Galagamma,status changed,draft -> supported
+NG-JI-00524,Garin Gambo,status changed,draft -> supported
+NG-JI-00526,Gusau,status changed,draft -> supported
+NG-JI-00528,Hammado,status changed,draft -> supported
+NG-JI-00530,Kofar Arewa,status changed,draft -> supported
+NG-JI-00531,Kofar Yamma,status changed,draft -> supported
+NG-JI-00534,Zango,status changed,draft -> supported
+NG-JI-00536,Abunabo,status changed,draft -> supported
+NG-JI-00538,Adiyani,status changed,draft -> supported
+NG-JI-00541,Dagana,status changed,draft -> supported
+NG-JI-00542,Dawa,status changed,draft -> supported
+NG-JI-00546,Garbagal,status changed,draft -> supported
+NG-JI-00549,Guri,status changed,draft -> supported
+NG-JI-00551,Kadira,status changed,draft -> supported
+NG-JI-00554,Lafiya,status changed,draft -> supported
+NG-JI-00556,Margadu,status changed,draft -> supported
+NG-JI-00557,Matara Babba,status changed,draft -> supported
+NG-JI-00558,Musari,status changed,draft -> supported
+NG-JI-00566,Basirka,status changed,draft -> supported
+NG-JI-00567,Basirka,status changed,draft -> merged
+NG-JI-00573,Dingaya,status changed,draft -> supported
+NG-JI-00575,Fagam,status changed,draft -> supported
+NG-JI-00576,Farin Dutse,status changed,draft -> supported
+NG-JI-00577,Gadala,status changed,draft -> supported
+NG-JI-00581,Gwaram,status changed,draft -> supported
+NG-JI-00582,Gwaram,status changed,draft -> supported
+NG-JI-00583,Isawa,status changed,draft -> supported
+NG-JI-00586,Jikas,status changed,draft -> supported
+NG-JI-00587,Jingino,status changed,draft -> supported
+NG-JI-00589,Kafin Doki,status changed,draft -> supported
+NG-JI-00590,Kafin Fulani,status changed,draft -> supported
+NG-JI-00591,Kila,status changed,draft -> supported
+NG-JI-00595,Mafudi,status changed,draft -> supported
+NG-JI-00596,Malaji,status changed,draft -> supported
+NG-JI-00599,Maruta,status changed,draft -> supported
+NG-JI-00604,Rabadi,status changed,draft -> supported
+NG-JI-00605,Sabuwar Gwaram,status changed,draft -> supported
+NG-JI-00609,Sara,status changed,draft -> supported
+NG-JI-00610,Sara,status changed,draft -> supported
+NG-JI-00613,Tsangarwa,status changed,draft -> supported
+NG-JI-00614,Tsangarwa,status changed,draft -> merged
+NG-JI-00616,Yarfi,status changed,draft -> supported
+NG-JI-00618,Yelwa,status changed,draft -> supported
+NG-JI-00619,Zandam Nagogo,status changed,draft -> supported
+NG-JI-00620,Zandan,status changed,draft -> supported
+NG-JI-00621,Zandan Nagogo,status changed,draft -> supported
+NG-JI-00623,Agangaro,status changed,draft -> supported
+NG-JI-00624,Buntusu,status changed,draft -> supported
+NG-JI-00626,Dabi,status changed,draft -> supported
+NG-JI-00627,Dadin Sarki,status changed,draft -> supported
+NG-JI-00631,Firji,status changed,draft -> supported
+NG-JI-00634,Gauraye,status changed,draft -> supported
+NG-JI-00636,Guntai,status changed,draft -> supported
+NG-JI-00637,Gwiwa,status changed,draft -> supported
+NG-JI-00639,Indirawa,status changed,draft -> supported
+NG-JI-00643,Korayel,status changed,draft -> supported
+NG-JI-00645,Maraganta,status changed,draft -> supported
+NG-JI-00646,Rorau,status changed,draft -> supported
+NG-JI-00647,Shafe,status changed,draft -> supported
+NG-JI-00648,Tinkishi,status changed,draft -> supported
+NG-JI-00649,Ungwan Darina,status changed,draft -> supported
+NG-JI-00651,Yola,status changed,draft -> supported
+NG-JI-00655,Atafi,status changed,draft -> supported
+NG-JI-00656,Dubantu,status changed,draft -> supported
+NG-JI-00657,Gagulmari,status changed,draft -> supported
+NG-JI-00659,Kasuwar Kofa,status changed,draft -> supported
+NG-JI-00660,Kasuwar Kuda,status changed,draft -> supported
+NG-JI-00661,Majema,status changed,draft -> supported
+NG-JI-00662,Matsaro,status changed,draft -> supported
+NG-JI-00663,Rumfa,status changed,draft -> supported
+NG-JI-00664,Sabon Garu,status changed,draft -> supported
+NG-JI-00665,Yankoli,status changed,draft -> supported
+NG-JI-00666,Yayari,status changed,draft -> supported
+NG-JI-00668,Aujara,status changed,draft -> supported
+NG-JI-00669,Aujara,status changed,draft -> merged
+NG-JI-00672,Darai,status changed,draft -> supported
+NG-JI-00676,Gangawa,status changed,draft -> supported
+NG-JI-00677,Gangawa,status changed,draft -> merged
+NG-JI-00679,Gauza,status changed,draft -> supported
+NG-JI-00680,Gunka,status changed,draft -> supported
+NG-JI-00681,Gunka,status changed,draft -> supported
+NG-JI-00682,Harbo,status changed,draft -> supported
+NG-JI-00683,Harbo Sabuwa,status changed,draft -> supported
+NG-JI-00684,Harbo Tsohuwa,status changed,draft -> supported
+NG-JI-00685,Idanduna,status changed,draft -> supported
+NG-JI-00686,Jabarna,status changed,draft -> supported
+NG-JI-00687,Jahun,status changed,draft -> supported
+NG-JI-00692,Kale,status changed,draft -> supported
+NG-JI-00693,Kale,status changed,draft -> merged
+NG-JI-00694,Kanwa,status changed,draft -> supported
+NG-JI-00695,Magama,status changed,draft -> supported
+NG-JI-00696,Magama,status changed,draft -> supported
+NG-JI-00699,Nahuche,status changed,draft -> supported
+NG-JI-00701,Tazara,status changed,draft -> supported
+NG-JI-00702,Tukuyawa,status changed,draft -> supported
+NG-JI-00703,Tukuyawa,status changed,draft -> supported
+NG-JI-00707,Bulangu,status changed,draft -> supported
+NG-JI-00709,Chiromari,status changed,draft -> supported
+NG-JI-00710,Dumadumi Toka,status changed,draft -> supported
+NG-JI-00713,Gafaya,status changed,draft -> supported
+NG-JI-00721,Kafin Hausa,status changed,draft -> supported
+NG-JI-00727,Majawa,status changed,draft -> supported
+NG-JI-00731,Mezan,status changed,draft -> supported
+NG-JI-00732,Ruba,status changed,draft -> supported
+NG-JI-00734,Tsarawa,status changed,draft -> supported
+NG-JI-00737,Zago,status changed,draft -> supported
+NG-JI-00739,Arbus,status changed,draft -> supported
+NG-JI-00740,Arbus,status changed,draft -> merged
+NG-JI-00741,Askandu,status changed,draft -> supported
+NG-JI-00742,Askandu,status changed,draft -> merged
+NG-JI-00744,Dabuwaran,status changed,draft -> supported
+NG-JI-00745,Dakaiyyawa,status changed,draft -> supported
+NG-JI-00748,Dumbari,status changed,draft -> supported
+NG-JI-00750,Girbobo,status changed,draft -> supported
+NG-JI-00751,Hadin,status changed,draft -> supported
+NG-JI-00752,Hadin,status changed,draft -> merged
+NG-JI-00754,Jarkasa,status changed,draft -> supported
+NG-JI-00755,Kaugama,status changed,draft -> supported
+NG-JI-00756,Kaugama,status changed,draft -> supported
+NG-JI-00761,Marke,status changed,draft -> supported
+NG-JI-00762,Masama,status changed,draft -> supported
+NG-JI-00765,Sharkawa,status changed,draft -> supported
+NG-JI-00767,Turmi,status changed,draft -> supported
+NG-JI-00769,Unguwar Jibrin,status changed,draft -> supported
+NG-JI-00770,Yalo,status changed,draft -> supported
+NG-JI-00771,Yalo,status changed,draft -> merged
+NG-JI-00772,Allai,status changed,draft -> supported
+NG-JI-00773,Baauzini,status changed,draft -> supported
+NG-JI-00774,Ba’auzini,status changed,draft -> merged
+NG-JI-00775,Batsaba,status changed,draft -> supported
+NG-JI-00781,Daba,status changed,draft -> supported
+NG-JI-00782,Dabaza,status changed,draft -> supported
+NG-JI-00785,Dandi,status changed,draft -> supported
+NG-JI-00786,Dandi,status changed,draft -> merged
+NG-JI-00790,Dunguyawa,status changed,draft -> supported
+NG-JI-00793,Fitare,status changed,draft -> supported
+NG-JI-00795,Gada,status changed,draft -> supported
+NG-JI-00799,Gezoji,status changed,draft -> supported
+NG-JI-00807,Kaina,status changed,draft -> supported
+NG-JI-00809,Kanti,status changed,draft -> supported
+NG-JI-00810,Karaftayi,status changed,draft -> supported
+NG-JI-00811,Katsinawa,status changed,draft -> supported
+NG-JI-00812,Kazaure,status changed,draft -> supported
+NG-JI-00813,Kurfi,status changed,draft -> supported
+NG-JI-00814,kwadage,status changed,draft -> supported
+NG-JI-00816,Maigero,status changed,draft -> supported
+NG-JI-00818,Maradawa,status changed,draft -> supported
+NG-JI-00819,Sabaru,status changed,draft -> supported
+NG-JI-00820,Sabaru,status changed,draft -> merged
+NG-JI-00822,Sululu,status changed,draft -> supported
+NG-JI-00823,Tsadoji,status changed,draft -> supported
+NG-JI-00825,Tsagen Barka,status changed,draft -> supported
+NG-JI-00828,Tsallewa,status changed,draft -> supported
+NG-JI-00836,Unguwar Arewa,status changed,draft -> supported
+NG-JI-00837,Unguwar Gabas,status changed,draft -> supported
+NG-JI-00838,Unguwar Yamma,status changed,draft -> supported
+NG-JI-00841,Wuntsila,status changed,draft -> supported
+NG-JI-00849,Zanbarkiya,status changed,draft -> supported
+NG-JI-00851,Baturiya,status changed,draft -> supported
+NG-JI-00852,Bulunchai,status changed,draft -> supported
+NG-JI-00853,Fandum,status changed,draft -> supported
+NG-JI-00854,Gandu,status changed,draft -> supported
+NG-JI-00855,Gayin,status changed,draft -> supported
+NG-JI-00858,Kiri Kasamma,status changed,draft -> supported
+NG-JI-00859,Kiri Kasamma,status changed,draft -> supported
+NG-JI-00861,Madachi,status changed,draft -> supported
+NG-JI-00862,Marma,status changed,draft -> supported
+NG-JI-00867,Tasheguwa,status changed,draft -> supported
+NG-JI-00869,Turabu,status changed,draft -> supported
+NG-JI-00870,Abalago,status changed,draft -> supported
+NG-JI-00871,Andaza,status changed,draft -> supported
+NG-JI-00877,Chiromawa,status changed,draft -> supported
+NG-JI-00878,Damawa,status changed,draft -> supported
+NG-JI-00881,Duhuwa,status changed,draft -> supported
+NG-JI-00884,Fake,status changed,draft -> merged
+NG-JI-00885,Garko,status changed,draft -> supported
+NG-JI-00887,Gurduba,status changed,draft -> supported
+NG-JI-00888,Gwaraji,status changed,draft -> supported
+NG-JI-00895,Karfawa,status changed,draft -> supported
+NG-JI-00896,Katanga,status changed,draft -> supported
+NG-JI-00897,Katuka,status changed,draft -> supported
+NG-JI-00898,Katuka,status changed,draft -> supported
+NG-JI-00899,Kiyawa,status changed,draft -> supported
+NG-JI-00901,Kwanda,status changed,draft -> supported
+NG-JI-00902,Kwanda,status changed,draft -> merged
+NG-JI-00903,Kwara,status changed,draft -> supported
+NG-JI-00904,Kwara,status changed,draft -> supported
+NG-JI-00906,Maje,status changed,draft -> supported
+NG-JI-00911,Shuwarin,status changed,draft -> supported
+NG-JI-00916,Yalwa,status changed,draft -> supported
+NG-JI-00917,Yalwa,status changed,draft -> supported
+NG-JI-00922,Balarabe,status changed,draft -> supported
+NG-JI-00927,Dankumbo,status changed,draft -> supported
+NG-JI-00928,Fulata,status changed,draft -> supported
+NG-JI-00929,Galadi,status changed,draft -> supported
+NG-JI-00930,Gangara,status changed,draft -> supported
+NG-JI-00934,Jajeri,status changed,draft -> supported
+NG-JI-00935,Katika,status changed,draft -> supported
+NG-JI-00938,Kukayasku,status changed,draft -> supported
+NG-JI-00942,Madana,status changed,draft -> supported
+NG-JI-00944,Maigatari,status changed,draft -> supported
+NG-JI-00945,Maigatari,status changed,draft -> supported
+NG-JI-00946,Maigatari Arewa,status changed,draft -> supported
+NG-JI-00947,Maigatari Kudu,status changed,draft -> supported
+NG-JI-00949,Matoya,status changed,draft -> supported
+NG-JI-00952,Takarda,status changed,draft -> supported
+NG-JI-00953,Tarana,status changed,draft -> supported
+NG-JI-00954,Turbus,status changed,draft -> supported
+NG-JI-00960,Akurya,status changed,draft -> supported
+NG-JI-00961,Arki,status changed,draft -> supported
+NG-JI-00962,Arki,status changed,draft -> merged
+NG-JI-00963,Chirawa,status changed,draft -> supported
+NG-JI-00964,Dakido,status changed,draft -> supported
+NG-JI-00966,Dunari,status changed,draft -> supported
+NG-JI-00967,Fateka,status changed,draft -> supported
+NG-JI-00968,Garun Gabas,status changed,draft -> supported
+NG-JI-00973,Mairakumi,status changed,draft -> supported
+NG-JI-00974,Makaddari,status changed,draft -> supported
+NG-JI-00976,Malam Madori,status changed,draft -> supported
+NG-JI-00977,Malam Madori,status changed,draft -> supported
+NG-JI-00978,Malam-Maduri,status changed,draft -> supported
+NG-JI-00981,Shaiya,status changed,draft -> supported
+NG-JI-00985,Tashena,status changed,draft -> supported
+NG-JI-00986,Toni Kutara,status changed,draft -> supported
+NG-JI-00988,Agufa,status changed,draft -> supported
+NG-JI-00990,Dangyatin,status changed,draft -> supported
+NG-JI-00994,Garbo,status changed,draft -> supported
+NG-JI-00997,Gululu,status changed,draft -> supported
+NG-JI-00998,Gwari,status changed,draft -> supported
+NG-JI-00999,Hantsu,status changed,draft -> supported
+NG-JI-01000,Jamaga,status changed,draft -> supported
+NG-JI-01003,Koya,status changed,draft -> supported
+NG-JI-01006,Miga,status changed,draft -> supported
+NG-JI-01009,Sabongari,status changed,draft -> merged
+NG-JI-01012,San Sani,status changed,draft -> supported
+NG-JI-01013,Takalafiya,status changed,draft -> supported
+NG-JI-01016,Tsakuwawa,status changed,draft -> supported
+NG-JI-01017,Yanduna,status changed,draft -> supported
+NG-JI-01018,Zareku,status changed,draft -> supported
+NG-JI-01020,Amaguwa,status changed,draft -> supported
+NG-JI-01021,Badage,status changed,draft -> supported
+NG-JI-01023,Beguwa,status changed,draft -> supported
+NG-JI-01024,Chaichai,status changed,draft -> supported
+NG-JI-01025,Chaichai,status changed,draft -> supported
+NG-JI-01026,Dabi,status changed,draft -> supported
+NG-JI-01027,Dabigel,status changed,draft -> supported
+NG-JI-01031,Dingare,status changed,draft -> supported
+NG-JI-01032,Fachawa,status changed,draft -> supported
+NG-JI-01037,Gasakole,status changed,draft -> supported
+NG-JI-01038,Gerawa,status changed,draft -> supported
+NG-JI-01040,Gidan Maza,status changed,draft -> supported
+NG-JI-01044,Kafin Babushe,status changed,draft -> supported
+NG-JI-01046,Kagadama,status changed,draft -> supported
+NG-JI-01048,Karshi,status changed,draft -> supported
+NG-JI-01049,Karza,status changed,draft -> supported
+NG-JI-01051,Kijawal,status changed,draft -> supported
+NG-JI-01055,Kulluru,status changed,draft -> supported
+NG-JI-01057,Kunkurawa,status changed,draft -> supported
+NG-JI-01059,Kwangi,status changed,draft -> supported
+NG-JI-01061,Kyarama,status changed,draft -> supported
+NG-JI-01063,Margawa,status changed,draft -> supported
+NG-JI-01064,Nisan Marke,status changed,draft -> supported
+NG-JI-01065,Ringim,status changed,draft -> supported
+NG-JI-01067,Sankara,status changed,draft -> supported
+NG-JI-01068,Sankara,status changed,draft -> supported
+NG-JI-01069,Shafar,status changed,draft -> supported
+NG-JI-01070,Sintilmawa,status changed,draft -> supported
+NG-JI-01071,Tofa,status changed,draft -> supported
+NG-JI-01072,Tsaba,status changed,draft -> supported
+NG-JI-01073,Tsabare,status changed,draft -> supported
+NG-JI-01081,Yakasawa,status changed,draft -> supported
+NG-JI-01082,Yan Dutse,status changed,draft -> merged
+NG-JI-01083,Yandutse,status changed,draft -> supported
+NG-JI-01085,Zangon Kanya,status changed,draft -> supported
+NG-JI-01086,Amaryawa,status changed,draft -> supported
+NG-JI-01087,Baragumi,status changed,draft -> supported
+NG-JI-01088,Baragumi,status changed,draft -> supported
+NG-JI-01089,Barinje,status changed,draft -> supported
+NG-JI-01092,Bundu,status changed,draft -> supported
+NG-JI-01094,Dansure,status changed,draft -> supported
+NG-JI-01095,Dogal,status changed,draft -> supported
+NG-JI-01096,Faifaiku,status changed,draft -> supported
+NG-JI-01098,Gidan Dawa,status changed,draft -> supported
+NG-JI-01099,Gora,status changed,draft -> supported
+NG-JI-01102,Kagadama,status changed,draft -> supported
+NG-JI-01104,Kwaita,status changed,draft -> supported
+NG-JI-01106,Makera,status changed,draft -> supported
+NG-JI-01107,Nanumawa,status changed,draft -> supported
+NG-JI-01108,Roni,status changed,draft -> supported
+NG-JI-01109,Roni,status changed,draft -> supported
+NG-JI-01111,Sankau,status changed,draft -> supported
+NG-JI-01115,Tunas,status changed,draft -> supported
+NG-JI-01118,Wuddi,status changed,draft -> supported
+NG-JI-01119,Yanzaki,status changed,draft -> supported
+NG-JI-01120,Yanzaki,status changed,draft -> supported
+NG-JI-01122,Zanguna,status changed,draft -> supported
+NG-JI-01123,Zugai,status changed,draft -> supported
+NG-JI-01124,Zugai,status changed,draft -> supported
+NG-JI-01125,Albasu,status changed,draft -> supported
+NG-JI-01126,Amanga,status changed,draft -> supported
+NG-JI-01129,Dadda,status changed,draft -> supported
+NG-JI-01133,Dan Ladi,status changed,draft -> merged
+NG-JI-01135,Dangwanki,status changed,draft -> supported
+NG-JI-01136,Dankira,status changed,draft -> supported
+NG-JI-01137,Danladi,status changed,draft -> supported
+NG-JI-01139,Danzomo,status changed,draft -> supported
+NG-JI-01142,Jeke,status changed,draft -> supported
+NG-JI-01147,Maifaru,status changed,draft -> supported
+NG-JI-01152,Shabaru,status changed,draft -> supported
+NG-JI-01154,Sule Tankarkar,status changed,draft -> supported
+NG-JI-01155,Sule Tankarkar,status changed,draft -> supported
+NG-JI-01156,Sule-Tankarkar,status changed,draft -> supported
+NG-JI-01157,Takatsaba,status changed,draft -> supported
+NG-JI-01161,Yandamo,status changed,draft -> supported
+NG-JI-01162,Zomo,status changed,draft -> supported
+NG-JI-01163,Ajaura,status changed,draft -> supported
+NG-JI-01164,Ajaura,status changed,draft -> supported
+NG-JI-01165,Asayaya,status changed,draft -> supported
+NG-JI-01166,Bardo,status changed,draft -> supported
+NG-JI-01167,Bidawa,status changed,draft -> supported
+NG-JI-01170,Chikwaikwaiwa,status changed,draft -> supported
+NG-JI-01171,Chukuto,status changed,draft -> supported
+NG-JI-01172,Danzaina,status changed,draft -> supported
+NG-JI-01173,Gilima,status changed,draft -> supported
+NG-JI-01175,Gujungu,status changed,draft -> supported
+NG-JI-01176,Kanya,status changed,draft -> supported
+NG-JI-01178,Kiri,status changed,draft -> supported
+NG-JI-01181,Kwajali,status changed,draft -> supported
+NG-JI-01182,Kwalam,status changed,draft -> supported
+NG-JI-01184,Maje,status changed,draft -> supported
+NG-JI-01185,Majia,status changed,draft -> supported
+NG-JI-01189,Sabon Gari,status changed,draft -> merged
+NG-JI-01190,Taura,status changed,draft -> supported
+NG-JI-01191,Taura,status changed,draft -> supported
+NG-JI-01192,Taura,status changed,draft -> supported
+NG-JI-01197,Achilafiya,status changed,draft -> supported
+NG-JI-01198,Addani,status changed,draft -> supported
+NG-JI-01200,Bandawa,status changed,draft -> supported
+NG-JI-01201,Belas,status changed,draft -> supported
+NG-JI-01204,Dankama,status changed,draft -> supported
+NG-JI-01205,Dankari,status changed,draft -> supported
+NG-JI-01206,Darare,status changed,draft -> supported
+NG-JI-01207,Dawan Gawo,status changed,draft -> supported
+NG-JI-01209,Durbe,status changed,draft -> supported
+NG-JI-01212,Gurjiya,status changed,draft -> supported
+NG-JI-01213,Gwarta,status changed,draft -> supported
+NG-JI-01214,Gwarta,status changed,draft -> merged
+NG-JI-01215,Gwarta Karama,status changed,draft -> supported
+NG-JI-01218,Jeka Fada,status changed,draft -> supported
+NG-JI-01219,Karkarna,status changed,draft -> supported
+NG-JI-01221,Kuda,status changed,draft -> supported
+NG-JI-01223,Kuda Walawa,status changed,draft -> supported
+NG-JI-01224,Kwarin Kalgo,status changed,draft -> supported
+NG-JI-01229,Ringim,status changed,draft -> supported
+NG-JI-01230,Ringim,status changed,draft -> merged
+NG-JI-01231,Ruruma,status changed,draft -> supported
+NG-JI-01234,Shadamai,status changed,draft -> supported
+NG-JI-01236,Unguwar Magaji,status changed,draft -> supported
+NG-JI-01239,Yankwashi,status changed,draft -> supported
+NG-JI-01241,Zungumba,status changed,draft -> supported

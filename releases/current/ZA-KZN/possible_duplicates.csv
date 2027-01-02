@@ -1,37 +1,37 @@
-place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
-ZA-KZN-02079,Durban North,eThekwini Metropolitan Municipality,ZA-KZN-02080,Durban North,eThekwini Metropolitan Municipality,2.71
-ZA-KZN-01531,Ezakheni,Uthukela District Municipality,ZA-KZN-01532,Ezakheni,Uthukela District Municipality,2.74
-ZA-KZN-02511,KwaDukuza,iLembe District Municipality,ZA-KZN-02512,KwaDukuza,iLembe District Municipality,3.66
-ZA-KZN-02320,Mpumalanga,eThekwini Metropolitan Municipality,ZA-KZN-02237,Hammarsdale,eThekwini Metropolitan Municipality,2.96
-ZA-KZN-02354,Pinetown,eThekwini Metropolitan Municipality,ZA-KZN-02355,Pinetown,eThekwini Metropolitan Municipality,2.85
-ZA-KZN-00633,Rietvlei,Sisonke District Municipality,ZA-KZN-00634,Rietvlei,Sisonke District Municipality,2.83
-ZA-KZN-01938,Ulundi,Zululand District Municipality,ZA-KZN-01939,Ulundi,Zululand District Municipality,4.99
-ZA-KZN-02431,Umbogintwini,eThekwini Metropolitan Municipality,ZA-KZN-02203,Ezimbokodweni,eThekwini Metropolitan Municipality,3.97
-ZA-KZN-02646,Umhlali,iLembe District Municipality,ZA-KZN-02647,Umhlali,iLembe District Municipality,2.53
-ZA-KZN-01761,eMondlo,Zululand District Municipality,ZA-KZN-01846,Mondlo,Zululand District Municipality,3.29
-ZA-KZN-02029,Botha's Hill,eThekwini Metropolitan Municipality,ZA-KZN-02030,Botha's Hill,eThekwini Metropolitan Municipality,3.27
-ZA-KZN-01766,Enhlahleni,Zululand District Municipality,ZA-KZN-01767,Enhlahleni,Zululand District Municipality,3.8
-ZA-KZN-01788,Hlobane,Zululand District Municipality,ZA-KZN-01789,Hlobane,Zululand District Municipality,5.88
-ZA-KZN-02255,Isipingo,eThekwini Metropolitan Municipality,ZA-KZN-02256,Isipingo Beach,eThekwini Metropolitan Municipality,2.65
-ZA-KZN-02268,Klaarwater,eThekwini Metropolitan Municipality,ZA-KZN-02269,Klaarwater,eThekwini Metropolitan Municipality,4.65
-ZA-KZN-01825,Mahlabatini,Zululand District Municipality,ZA-KZN-01826,Mahlabatini,Zululand District Municipality,3.98
-ZA-KZN-00100,Nellie Valley,Amajuba District Municipality,ZA-KZN-00101,Nellie Valley,Amajuba District Municipality,4.53
-ZA-KZN-01865,Nkonjeni,Zululand District Municipality,ZA-KZN-01866,Nkonjeni,Zululand District Municipality,3.37
-ZA-KZN-01652,Soms Hoek,Uthukela District Municipality,ZA-KZN-01653,Somshoek,Uthukela District Municipality,5.59
-ZA-KZN-02677,Boston,uMgungundlovu District Municipality,ZA-KZN-02678,Boston,uMgungundlovu District Municipality,5.98
-ZA-KZN-00213,Entumeni,King Cetswayo District Municipality,ZA-KZN-00214,eNtumeni,King Cetswayo District Municipality,3.65
-ZA-KZN-01123,Mseleni,Umkhanyakude District Municipality,ZA-KZN-01124,Mseleni,Umkhanyakude District Municipality,4.8
-ZA-KZN-00354,Ntuthunga,King Cetswayo District Municipality,ZA-KZN-00355,Ntuthunga,King Cetswayo District Municipality,3.67
-ZA-KZN-01525,eNkuthu,Uthukela District Municipality,ZA-KZN-01526,eNkuthu,Uthukela District Municipality,2.99
-ZA-KZN-01273,Hlazakazi,Umzinyathi District Municipality,ZA-KZN-01274,Hlazakazi,Umzinyathi District Municipality,4.15
-ZA-KZN-01300,Luvisi,Umzinyathi District Municipality,ZA-KZN-01301,Luvisi,Umzinyathi District Municipality,3.47
-ZA-KZN-01313,Maphungu,Umzinyathi District Municipality,ZA-KZN-01314,Maphungu,Umzinyathi District Municipality,3.74
-ZA-KZN-01852,Nceceni,Zululand District Municipality,ZA-KZN-01357,Nceceni,Umzinyathi District Municipality,4.16
-ZA-KZN-01420,Silutshana,Umzinyathi District Municipality,ZA-KZN-01421,Silutshana,Umzinyathi District Municipality,3.31
-ZA-KZN-01736,Denny Dalton,Zululand District Municipality,ZA-KZN-01737,Denny Dalton,Zululand District Municipality,3.76
-ZA-KZN-00734,Dududu,Ugu District Municipality,ZA-KZN-00735,Dududu,Ugu District Municipality,3.94
-ZA-KZN-01075,KwaMjiji,Umkhanyakude District Municipality,ZA-KZN-01076,KwaMjiji,Umkhanyakude District Municipality,2.56
-ZA-KZN-01088,KwaSonto,Umkhanyakude District Municipality,ZA-KZN-01089,KwaSonto,Umkhanyakude District Municipality,3.28
-ZA-KZN-01107,Manzibomvu,Umkhanyakude District Municipality,ZA-KZN-01108,Manzibomvu,Umkhanyakude District Municipality,6.0
-ZA-KZN-00599,Mpumulwane,Sisonke District Municipality,ZA-KZN-00600,Mpumulwane,Sisonke District Municipality,3.05
-ZA-KZN-00861,Msinsini,Ugu District Municipality,ZA-KZN-00862,Msinsini,Ugu District Municipality,4.29
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart,listed_apart_by
+ZA-KZN-02079,Durban North,eThekwini Metropolitan Municipality,ZA-KZN-02080,Durban North,eThekwini Metropolitan Municipality,2.71,
+ZA-KZN-01531,Ezakheni,Uthukela District Municipality,ZA-KZN-01532,Ezakheni,Uthukela District Municipality,2.74,
+ZA-KZN-02511,KwaDukuza,iLembe District Municipality,ZA-KZN-02512,KwaDukuza,iLembe District Municipality,3.66,geonames
+ZA-KZN-02320,Mpumalanga,eThekwini Metropolitan Municipality,ZA-KZN-02237,Hammarsdale,eThekwini Metropolitan Municipality,2.96,"geonames,osm"
+ZA-KZN-02354,Pinetown,eThekwini Metropolitan Municipality,ZA-KZN-02355,Pinetown,eThekwini Metropolitan Municipality,2.85,
+ZA-KZN-00633,Rietvlei,Sisonke District Municipality,ZA-KZN-00634,Rietvlei,Sisonke District Municipality,2.83,
+ZA-KZN-01938,Ulundi,Zululand District Municipality,ZA-KZN-01939,Ulundi,Zululand District Municipality,4.99,
+ZA-KZN-02431,Umbogintwini,eThekwini Metropolitan Municipality,ZA-KZN-02203,Ezimbokodweni,eThekwini Metropolitan Municipality,3.97,geonames
+ZA-KZN-02646,Umhlali,iLembe District Municipality,ZA-KZN-02647,Umhlali,iLembe District Municipality,2.53,geonames
+ZA-KZN-01761,eMondlo,Zululand District Municipality,ZA-KZN-01846,Mondlo,Zululand District Municipality,3.29,osm
+ZA-KZN-02029,Botha's Hill,eThekwini Metropolitan Municipality,ZA-KZN-02030,Botha's Hill,eThekwini Metropolitan Municipality,3.27,"geonames,osm"
+ZA-KZN-01766,Enhlahleni,Zululand District Municipality,ZA-KZN-01767,Enhlahleni,Zululand District Municipality,3.8,osm
+ZA-KZN-01788,Hlobane,Zululand District Municipality,ZA-KZN-01789,Hlobane,Zululand District Municipality,5.88,osm
+ZA-KZN-02255,Isipingo,eThekwini Metropolitan Municipality,ZA-KZN-02256,Isipingo Beach,eThekwini Metropolitan Municipality,2.65,"geonames,osm"
+ZA-KZN-02268,Klaarwater,eThekwini Metropolitan Municipality,ZA-KZN-02269,Klaarwater,eThekwini Metropolitan Municipality,4.65,
+ZA-KZN-01825,Mahlabatini,Zululand District Municipality,ZA-KZN-01826,Mahlabatini,Zululand District Municipality,3.98,
+ZA-KZN-00100,Nellie Valley,Amajuba District Municipality,ZA-KZN-00101,Nellie Valley,Amajuba District Municipality,4.53,osm
+ZA-KZN-01865,Nkonjeni,Zululand District Municipality,ZA-KZN-01866,Nkonjeni,Zululand District Municipality,3.37,
+ZA-KZN-01652,Soms Hoek,Uthukela District Municipality,ZA-KZN-01653,Somshoek,Uthukela District Municipality,5.59,osm
+ZA-KZN-02677,Boston,uMgungundlovu District Municipality,ZA-KZN-02678,Boston,uMgungundlovu District Municipality,5.98,
+ZA-KZN-00213,Entumeni,King Cetswayo District Municipality,ZA-KZN-00214,eNtumeni,King Cetswayo District Municipality,3.65,osm
+ZA-KZN-01123,Mseleni,Umkhanyakude District Municipality,ZA-KZN-01124,Mseleni,Umkhanyakude District Municipality,4.8,
+ZA-KZN-00354,Ntuthunga,King Cetswayo District Municipality,ZA-KZN-00355,Ntuthunga,King Cetswayo District Municipality,3.67,
+ZA-KZN-01525,eNkuthu,Uthukela District Municipality,ZA-KZN-01526,eNkuthu,Uthukela District Municipality,2.99,
+ZA-KZN-01273,Hlazakazi,Umzinyathi District Municipality,ZA-KZN-01274,Hlazakazi,Umzinyathi District Municipality,4.15,
+ZA-KZN-01300,Luvisi,Umzinyathi District Municipality,ZA-KZN-01301,Luvisi,Umzinyathi District Municipality,3.47,
+ZA-KZN-01313,Maphungu,Umzinyathi District Municipality,ZA-KZN-01314,Maphungu,Umzinyathi District Municipality,3.74,
+ZA-KZN-01852,Nceceni,Zululand District Municipality,ZA-KZN-01357,Nceceni,Umzinyathi District Municipality,4.16,
+ZA-KZN-01420,Silutshana,Umzinyathi District Municipality,ZA-KZN-01421,Silutshana,Umzinyathi District Municipality,3.31,
+ZA-KZN-01736,Denny Dalton,Zululand District Municipality,ZA-KZN-01737,Denny Dalton,Zululand District Municipality,3.76,geonames
+ZA-KZN-00734,Dududu,Ugu District Municipality,ZA-KZN-00735,Dududu,Ugu District Municipality,3.94,geonames
+ZA-KZN-01075,KwaMjiji,Umkhanyakude District Municipality,ZA-KZN-01076,KwaMjiji,Umkhanyakude District Municipality,2.56,geonames
+ZA-KZN-01088,KwaSonto,Umkhanyakude District Municipality,ZA-KZN-01089,KwaSonto,Umkhanyakude District Municipality,3.28,geonames
+ZA-KZN-01107,Manzibomvu,Umkhanyakude District Municipality,ZA-KZN-01108,Manzibomvu,Umkhanyakude District Municipality,6.0,geonames
+ZA-KZN-00599,Mpumulwane,Sisonke District Municipality,ZA-KZN-00600,Mpumulwane,Sisonke District Municipality,3.05,geonames
+ZA-KZN-00861,Msinsini,Ugu District Municipality,ZA-KZN-00862,Msinsini,Ugu District Municipality,4.29,geonames

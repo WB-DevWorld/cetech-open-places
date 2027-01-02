@@ -1,0 +1,95 @@
+place_id,name,change,detail
+KE-04-00045,Bukoma,status changed,draft -> supported
+KE-04-00047,Bulemia,status changed,draft -> supported
+KE-04-00050,Bulwani,status changed,draft -> supported
+KE-04-00085,Hakati,status changed,draft -> supported
+KE-04-00107,Khajula,status changed,draft -> supported
+KE-04-00163,Mau Mau,status changed,draft -> supported
+KE-04-00174,Mudembi,status changed,draft -> supported
+KE-04-00205,Mundere,status changed,draft -> supported
+KE-04-00246,Obaro,status changed,draft -> supported
+KE-04-00253,Port Victoria,status changed,draft -> supported
+KE-04-00255,Rudacho,status changed,draft -> supported
+KE-04-00257,Rukala,status changed,draft -> supported
+KE-04-00261,Sango,status changed,draft -> supported
+KE-04-00277,Sigomere,status changed,draft -> supported
+KE-04-00287,Sisenye,status changed,draft -> supported
+KE-04-00296,Buhuyi,status changed,draft -> supported
+KE-04-00298,Bumala,status changed,draft -> supported
+KE-04-00300,Burinda,status changed,draft -> supported
+KE-04-00301,Butula,status changed,draft -> supported
+KE-04-00302,Bwaliro,status changed,draft -> supported
+KE-04-00303,Lugulu,status changed,draft -> supported
+KE-04-00306,Tingolo,status changed,draft -> supported
+KE-04-00309,Bugeng'i,status changed,draft -> supported
+KE-04-00313,Igero,status changed,draft -> supported
+KE-04-00318,Lumino,status changed,draft -> merged
+KE-04-00320,Matayos,status changed,draft -> supported
+KE-04-00323,Mundika,status changed,draft -> supported
+KE-04-00326,Nasewa,status changed,draft -> supported
+KE-04-00330,Sikoma,status changed,draft -> merged
+KE-04-00334,Buyofu,status changed,draft -> supported
+KE-04-00338,Igara,status changed,draft -> supported
+KE-04-00339,Kaliwa,status changed,draft -> supported
+KE-04-00343,Khwirale,status changed,draft -> supported
+KE-04-00344,Kisoko,status changed,draft -> supported
+KE-04-00346,Mabunge,status changed,draft -> supported
+KE-04-00347,Madende,status changed,draft -> supported
+KE-04-00349,Malanga,status changed,draft -> supported
+KE-04-00354,Mungatsi,status changed,draft -> supported
+KE-04-00355,Musokoto,status changed,draft -> supported
+KE-04-00356,Nambale,status changed,draft -> supported
+KE-04-00358,Sibembe,status changed,draft -> supported
+KE-04-00360,Sikinga,status changed,draft -> supported
+KE-04-00361,Bukiri,status changed,draft -> supported
+KE-04-00364,Lwanda,status changed,draft -> supported
+KE-04-00370,Nangina,status changed,draft -> supported
+KE-04-00372,Sigalame,status changed,draft -> supported
+KE-04-00380,Amagoro,status changed,draft -> supported
+KE-04-00382,Awata,status changed,draft -> supported
+KE-04-00384,Chamasiri,status changed,draft -> supported
+KE-04-00385,Changara,status changed,draft -> supported
+KE-04-00386,Chelelemuk,status changed,draft -> supported
+KE-04-00387,Gakalet,status changed,draft -> supported
+KE-04-00389,Jairos,status changed,draft -> supported
+KE-04-00390,Kajei,status changed,draft -> supported
+KE-04-00395,Kocholya,status changed,draft -> supported
+KE-04-00397,Kolait,status changed,draft -> supported
+KE-04-00398,Kolanya,status changed,draft -> supported
+KE-04-00400,Malaba,status changed,draft -> supported
+KE-04-00403,Mwari,status changed,draft -> supported
+KE-04-00410,Aciit,status changed,draft -> supported
+KE-04-00411,Adungosi,status changed,draft -> supported
+KE-04-00414,Akites,status changed,draft -> supported
+KE-04-00415,Akites,status changed,draft -> supported
+KE-04-00416,Akoreet,status changed,draft -> supported
+KE-04-00418,Alupe,status changed,draft -> supported
+KE-04-00420,Amongura,status changed,draft -> supported
+KE-04-00421,Amukura,status changed,draft -> supported
+KE-04-00422,Angorom,status changed,draft -> supported
+KE-04-00423,Apegei,status changed,draft -> supported
+KE-04-00425,Apokor,status changed,draft -> supported
+KE-04-00427,Asinge,status changed,draft -> merged
+KE-04-00429,Aterait,status changed,draft -> supported
+KE-04-00431,Busia,status changed,draft -> supported
+KE-04-00442,Kwangamur,status changed,draft -> merged
+KE-04-00448,Ochude,status changed,draft -> supported
+KE-04-00449,Odioi,status changed,draft -> supported
+KE-04-00451,Otimong,status changed,draft -> supported
+KE-04-00454,Elugulu,added,"suburb, Butula"
+KE-04-00455,Kingandole,added,"suburb, Butula"
+KE-04-00456,Marachi Central,added,"suburb, Butula"
+KE-04-00457,Marachi East,added,"suburb, Butula"
+KE-04-00458,Marachi North,added,"suburb, Butula"
+KE-04-00459,Marachi West,added,"suburb, Butula"
+KE-04-00460,Busibwabo,added,"suburb, Matayos"
+KE-04-00461,Mayenje,added,"suburb, Matayos"
+KE-04-00462,Bukhayo Central,added,"suburb, Nambale"
+KE-04-00463,Bukhayo East,added,"suburb, Nambale"
+KE-04-00464,Ageng'a Nanguba,added,"suburb, Samia"
+KE-04-00465,Bwiri,added,"suburb, Samia"
+KE-04-00466,Ang'urai East,added,"suburb, Teso North"
+KE-04-00467,Ang'urai North,added,"suburb, Teso North"
+KE-04-00468,Ang'urai South,added,"suburb, Teso North"
+KE-04-00469,Chakol North,added,"suburb, Teso South"
+KE-04-00470,Chakol South,added,"suburb, Teso South"

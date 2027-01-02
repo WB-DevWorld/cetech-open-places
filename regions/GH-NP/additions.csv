@@ -1,0 +1,11 @@
+name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
+Bukob,Saboba District,9.84552,0.272704,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Gbadigbam,Saboba District,9.711791,0.246946,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Jagridangbando,Saboba District,9.885752,0.227552,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Mulpido,Saboba District,9.903435,0.213699,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+N-Nalog,Saboba District,9.636755,0.248623,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Nabual,Saboba District,9.711502,0.237717,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Sangli No.2,Saboba District,9.821508,0.300446,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Sanguli Labaldo,Saboba District,9.814637,0.290191,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Tingban,Saboba District,9.832278,0.25688,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Tingban NO.2,Saboba District,9.829981,0.280789,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,

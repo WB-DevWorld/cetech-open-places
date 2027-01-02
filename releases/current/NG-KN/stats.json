@@ -5,16 +5,16 @@
     "geonames": 1284,
     "dr5hn": 46
   },
-  "places": 3098,
+  "places": 3100,
   "by_kind": {
     "town": 1617,
     "village": 1357,
-    "neighbourhood": 42,
+    "neighbourhood": 44,
     "suburb": 82
   },
   "by_source_count": {
     "2": 637,
-    "1": 2454,
+    "1": 2456,
     "3": 7
   },
   "possible_duplicates": 115,

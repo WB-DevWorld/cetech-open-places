@@ -1,5 +1,867 @@
 place_id,name,change,detail
-NG-BO-01345,Chibok,status changed,draft -> merged
-NG-BO-02005,Gubio,status changed,needs_check -> merged
-NG-BO-03906,Konduga,status changed,needs_check -> merged
-NG-BO-04568,Mafa,status changed,needs_check -> merged
+NG-BO-00002,Abadam,status changed,draft -> supported
+NG-BO-00003,Abadam,status changed,draft -> supported
+NG-BO-00016,Arege,status changed,draft -> supported
+NG-BO-00017,Arege,status changed,draft -> supported
+NG-BO-00026,Banowa,status changed,draft -> supported
+NG-BO-00027,Banowa,status changed,draft -> supported
+NG-BO-00085,Foguwa,status changed,draft -> supported
+NG-BO-00111,Ituwa,status changed,draft -> supported
+NG-BO-00112,Jabullam,status changed,draft -> supported
+NG-BO-00130,Kessa'A,status changed,draft -> supported
+NG-BO-00156,Mallam Fatori,status changed,draft -> supported
+NG-BO-00160,Malum Kaunari,status changed,draft -> supported
+NG-BO-00170,Metele,status changed,draft -> supported
+NG-BO-00173,Musugun,status changed,draft -> supported
+NG-BO-00210,Yawa,status changed,draft -> merged
+NG-BO-00211,Yawa-Kura,status changed,draft -> supported
+NG-BO-00214,Yowa,status changed,draft -> supported
+NG-BO-00220,Askira,status changed,draft -> supported
+NG-BO-00221,Askira East,status changed,draft -> supported
+NG-BO-00244,Dille,status changed,draft -> supported
+NG-BO-00245,Dille Huyim,status changed,draft -> supported
+NG-BO-00253,Garambal,status changed,draft -> supported
+NG-BO-00260,Giwa Higi,status changed,draft -> supported
+NG-BO-00281,Jumbulum,status changed,draft -> supported
+NG-BO-00287,Kelle,status changed,draft -> supported
+NG-BO-00314,Kwang,status changed,draft -> supported
+NG-BO-00319,Lassa,status changed,draft -> supported
+NG-BO-00339,Moussa,status changed,draft -> supported
+NG-BO-00344,Mungum,status changed,draft -> supported
+NG-BO-00345,Mussa,status changed,draft -> supported
+NG-BO-00346,Ngohi,status changed,draft -> supported
+NG-BO-00347,Ngulde,status changed,draft -> supported
+NG-BO-00364,Pubagu,status changed,draft -> supported
+NG-BO-00365,Pumpum,status changed,draft -> supported
+NG-BO-00368,Ribadu,status changed,draft -> supported
+NG-BO-00383,Tampul,status changed,draft -> supported
+NG-BO-00395,Wamdeo Giwi,status changed,draft -> supported
+NG-BO-00397,Wasada,status changed,draft -> supported
+NG-BO-00415,Abbaram,status changed,draft -> supported
+NG-BO-00421,Amchaka,status changed,draft -> supported
+NG-BO-00422,Andara,status changed,draft -> supported
+NG-BO-00428,Banki,status changed,draft -> supported
+NG-BO-00429,Banki,status changed,draft -> supported
+NG-BO-00435,Barkari,status changed,draft -> supported
+NG-BO-00440,Bigoro,status changed,draft -> supported
+NG-BO-00444,Bogomari,status changed,draft -> supported
+NG-BO-00452,Buduwa,status changed,draft -> supported
+NG-BO-00458,Bula Bulin,status changed,draft -> supported
+NG-BO-00459,Bula Bundibe,status changed,draft -> supported
+NG-BO-00492,Burari,status changed,draft -> supported
+NG-BO-00493,Burari,status changed,draft -> supported
+NG-BO-00498,Chongolo,status changed,draft -> supported
+NG-BO-00512,Dipchari,status changed,draft -> supported
+NG-BO-00517,Dukje,status changed,draft -> supported
+NG-BO-00518,Durbe,status changed,draft -> supported
+NG-BO-00527,Garji,status changed,draft -> supported
+NG-BO-00534,Goni Kurmi,status changed,draft -> supported
+NG-BO-00535,Goniri,status changed,draft -> supported
+NG-BO-00536,Goniri,status changed,draft -> supported
+NG-BO-00537,Goniri,status changed,draft -> supported
+NG-BO-00542,Gulumba,status changed,draft -> supported
+NG-BO-00547,Jabbari,status changed,draft -> supported
+NG-BO-00553,Jaudiri,status changed,draft -> supported
+NG-BO-00562,Kagilmari,status changed,draft -> supported
+NG-BO-00563,Kajeri,status changed,draft -> supported
+NG-BO-00571,Kasugula,status changed,draft -> supported
+NG-BO-00575,Kircha,status changed,draft -> supported
+NG-BO-00582,Kote Kura,status changed,draft -> supported
+NG-BO-00584,Kotembe,status changed,draft -> supported
+NG-BO-00587,Kumshe,status changed,draft -> supported
+NG-BO-00588,Kumshe,status changed,draft -> supported
+NG-BO-00602,Mabaraka,status changed,draft -> supported
+NG-BO-00605,Mairamri,status changed,draft -> supported
+NG-BO-00606,Mairamri,status changed,draft -> supported
+NG-BO-00608,Makintari,status changed,draft -> supported
+NG-BO-00627,Mbuliya,status changed,draft -> supported
+NG-BO-00639,Nasawa,status changed,draft -> supported
+NG-BO-00645,Nduguno,status changed,draft -> supported
+NG-BO-00648,Ngubdori,status changed,draft -> supported
+NG-BO-00652,Saleri,status changed,draft -> supported
+NG-BO-00655,Shehuri,status changed,draft -> supported
+NG-BO-00658,Siraja,status changed,draft -> supported
+NG-BO-00661,Tangalanga,status changed,draft -> supported
+NG-BO-00668,Walasa,status changed,draft -> supported
+NG-BO-00671,Wulba,status changed,draft -> supported
+NG-BO-00683,Zala Kura,status changed,draft -> supported
+NG-BO-00684,Zangeri,status changed,draft -> supported
+NG-BO-00685,Zaramiri,status changed,draft -> supported
+NG-BO-00696,Balbaya,status changed,draft -> supported
+NG-BO-00697,Bambarka,status changed,draft -> supported
+NG-BO-00718,Briyel,status changed,draft -> supported
+NG-BO-00721,Changilba,status changed,draft -> supported
+NG-BO-00729,Chongom,status changed,draft -> supported
+NG-BO-00738,Dambowa,status changed,draft -> merged
+NG-BO-00750,Dawal,status changed,draft -> supported
+NG-BO-00753,Dogon Zaga,status changed,draft -> supported
+NG-BO-00759,Fanguru,status changed,draft -> supported
+NG-BO-00761,Fikhayel,status changed,draft -> supported
+NG-BO-00766,Gamadadi,status changed,draft -> supported
+NG-BO-00771,Garin Baka,status changed,draft -> supported
+NG-BO-00775,Garin Gado,status changed,draft -> supported
+NG-BO-00786,Gedaba,status changed,draft -> supported
+NG-BO-00808,Gwanjara,status changed,draft -> supported
+NG-BO-00823,Jara-Dali,status changed,draft -> supported
+NG-BO-00824,Jara-Gol,status changed,draft -> supported
+NG-BO-00825,Jaragol,status changed,draft -> supported
+NG-BO-00829,Jauro Garga,status changed,draft -> supported
+NG-BO-00857,Korko,status changed,draft -> supported
+NG-BO-00859,Kukwal,status changed,draft -> supported
+NG-BO-00869,Limanti,status changed,draft -> supported
+NG-BO-00872,Machiya,status changed,draft -> supported
+NG-BO-00877,Maina Baba,status changed,draft -> supported
+NG-BO-00899,Ndeki,status changed,draft -> supported
+NG-BO-00934,Tashan Tsamiya,status changed,draft -> supported
+NG-BO-00937,Teli,status changed,draft -> supported
+NG-BO-00938,Tenteni,status changed,draft -> supported
+NG-BO-00942,Tondi,status changed,draft -> supported
+NG-BO-00943,Tsangayari,status changed,draft -> supported
+NG-BO-00966,Wuro Ladde,status changed,draft -> supported
+NG-BO-00968,Wuyo,status changed,draft -> supported
+NG-BO-00976,Zange,status changed,draft -> supported
+NG-BO-00978,Zara,status changed,draft -> supported
+NG-BO-00987,Alagarno,status changed,draft -> supported
+NG-BO-01002,Bantine,status changed,draft -> supported
+NG-BO-01009,Berum,status changed,draft -> supported
+NG-BO-01018,Bubal Wada,status changed,draft -> supported
+NG-BO-01019,Bubal Wada,status changed,draft -> supported
+NG-BO-01022,Bulakulo,status changed,draft -> supported
+NG-BO-01026,Bumsa,status changed,draft -> supported
+NG-BO-01030,Buratai,status changed,draft -> supported
+NG-BO-01033,Chara,status changed,draft -> supported
+NG-BO-01034,Charangi,status changed,draft -> supported
+NG-BO-01036,Dadin Kowa,status changed,draft -> supported
+NG-BO-01037,Dadin Kowa,status changed,draft -> supported
+NG-BO-01042,Danaski,status changed,draft -> supported
+NG-BO-01058,Dugja,status changed,draft -> supported
+NG-BO-01059,Dugja,status changed,draft -> supported
+NG-BO-01064,Duzuwa,status changed,draft -> supported
+NG-BO-01068,Filin Jirgi,status changed,draft -> supported
+NG-BO-01074,Galabinda,status changed,draft -> supported
+NG-BO-01075,Galdimare,status changed,draft -> supported
+NG-BO-01083,Garkida Tawul,status changed,draft -> supported
+NG-BO-01085,Garubula,status changed,draft -> supported
+NG-BO-01086,Garubula Tsoho,status changed,draft -> supported
+NG-BO-01098,Gunda,status changed,draft -> supported
+NG-BO-01099,Gur Garubula,status changed,draft -> supported
+NG-BO-01101,Gur Lawan,status changed,draft -> supported
+NG-BO-01107,Gwaram,status changed,draft -> supported
+NG-BO-01111,Hizhi Gwaram,status changed,draft -> supported
+NG-BO-01117,Jali Fulani,status changed,draft -> supported
+NG-BO-01133,Kabura,status changed,draft -> supported
+NG-BO-01143,Kigir,status changed,draft -> supported
+NG-BO-01144,Kimba,status changed,draft -> supported
+NG-BO-01153,Kurnari,status changed,draft -> supported
+NG-BO-01167,Madaki,status changed,draft -> supported
+NG-BO-01172,Maiduguri,status changed,draft -> supported
+NG-BO-01173,Maina Hari,status changed,draft -> supported
+NG-BO-01177,Mallam Ali,status changed,draft -> supported
+NG-BO-01180,Mandafuma,status changed,draft -> supported
+NG-BO-01181,Mandaragirau,status changed,draft -> supported
+NG-BO-01193,Mbulamel,status changed,draft -> supported
+NG-BO-01195,Miringa,status changed,draft -> supported
+NG-BO-01197,Nafada,status changed,draft -> supported
+NG-BO-01198,Nasarawa,status changed,draft -> supported
+NG-BO-01201,Ngilu,status changed,draft -> supported
+NG-BO-01202,Nguma,status changed,draft -> supported
+NG-BO-01204,Njibi,status changed,draft -> supported
+NG-BO-01210,Panana,status changed,draft -> supported
+NG-BO-01212,Pompomari,status changed,draft -> supported
+NG-BO-01222,Sabon Layi,status changed,draft -> supported
+NG-BO-01230,Sulumthla,status changed,draft -> supported
+NG-BO-01242,Tsahuyam,status changed,draft -> supported
+NG-BO-01243,Tsahuyam,status changed,draft -> supported
+NG-BO-01251,Usman Dala,status changed,draft -> supported
+NG-BO-01257,Warawara,status changed,draft -> supported
+NG-BO-01263,Wuyaku,status changed,draft -> supported
+NG-BO-01280,Yawi,status changed,draft -> supported
+NG-BO-01284,Zarawuyaku,status changed,draft -> supported
+NG-BO-01304,Bambula,status changed,draft -> supported
+NG-BO-01306,Bamzir,status changed,draft -> supported
+NG-BO-01321,Bila Nyadar,status changed,draft -> supported
+NG-BO-01344,Chibok,status changed,draft -> supported
+NG-BO-01349,Dabiya,status changed,draft -> supported
+NG-BO-01358,Gatamarwa,status changed,draft -> supported
+NG-BO-01363,Hirpaya,status changed,draft -> supported
+NG-BO-01381,Kautikari,status changed,draft -> supported
+NG-BO-01392,Korongilum,status changed,draft -> supported
+NG-BO-01396,Kuburmbula,status changed,draft -> supported
+NG-BO-01399,Kwada,status changed,draft -> supported
+NG-BO-01400,Kwada,status changed,draft -> supported
+NG-BO-01424,Mbalala,status changed,draft -> supported
+NG-BO-01425,Mbalala,status changed,draft -> merged
+NG-BO-01453,Ngorkoli,status changed,draft -> supported
+NG-BO-01462,Pemi,status changed,draft -> supported
+NG-BO-01463,Pemi,status changed,draft -> merged
+NG-BO-01469,Shikarkir Lawanti,status changed,draft -> supported
+NG-BO-01470,Shiki,status changed,draft -> supported
+NG-BO-01472,Tabang,status changed,draft -> supported
+NG-BO-01475,Takulashi,status changed,draft -> supported
+NG-BO-01481,Whuntaku,status changed,draft -> supported
+NG-BO-01497,Aburi,status changed,draft -> supported
+NG-BO-01499,Adika,status changed,draft -> supported
+NG-BO-01514,Anakwari,status changed,draft -> supported
+NG-BO-01542,Bulabulin,status changed,draft -> supported
+NG-BO-01554,Damboa,status changed,draft -> supported
+NG-BO-01568,Galmasku,status changed,draft -> supported
+NG-BO-01577,Gazama,status changed,draft -> supported
+NG-BO-01587,Gumsuri,status changed,draft -> supported
+NG-BO-01597,Kafa Mafi,status changed,draft -> supported
+NG-BO-01613,Koljiri,status changed,draft -> supported
+NG-BO-01614,Koljiri,status changed,draft -> supported
+NG-BO-01631,Litawa,status changed,draft -> supported
+NG-BO-01635,Low-Cost,status changed,draft -> supported
+NG-BO-01647,Malumti,status changed,draft -> supported
+NG-BO-01655,Mugula,status changed,draft -> supported
+NG-BO-01658,Mulimari,status changed,draft -> supported
+NG-BO-01666,Ngirna,status changed,draft -> supported
+NG-BO-01669,Ngirna Lawanti,status changed,draft -> supported
+NG-BO-01672,Ngwalimiri,status changed,draft -> supported
+NG-BO-01675,Njaba,status changed,draft -> supported
+NG-BO-01679,Nzuda Mairi,status changed,draft -> supported
+NG-BO-01680,Nzuda Wuyaram,status changed,draft -> supported
+NG-BO-01688,Shettimari,status changed,draft -> supported
+NG-BO-01696,Tusuwa,status changed,draft -> supported
+NG-BO-01699,Wajiroko,status changed,draft -> supported
+NG-BO-01703,Wawa Korode,status changed,draft -> supported
+NG-BO-01704,Wawa Kura,status changed,draft -> supported
+NG-BO-01705,Wawa Lawanti,status changed,draft -> supported
+NG-BO-01709,Wuyaram,status changed,draft -> supported
+NG-BO-01720,Afuye,status changed,draft -> supported
+NG-BO-01721,Ajiri,status changed,draft -> supported
+NG-BO-01722,Ajiri,status changed,draft -> supported
+NG-BO-01728,Antul,status changed,draft -> supported
+NG-BO-01730,Boboshe,status changed,draft -> supported
+NG-BO-01738,Dalori,status changed,draft -> supported
+NG-BO-01739,Dikwa,status changed,draft -> supported
+NG-BO-01741,Dumure,status changed,draft -> supported
+NG-BO-01743,Gajibo,status changed,draft -> supported
+NG-BO-01748,Gosoma,status changed,draft -> supported
+NG-BO-01753,Isari,status changed,draft -> supported
+NG-BO-01755,Jingori,status changed,draft -> supported
+NG-BO-01760,Kudiye,status changed,draft -> supported
+NG-BO-01766,Mallam Maja,status changed,draft -> supported
+NG-BO-01771,Mijigite,status changed,draft -> supported
+NG-BO-01777,Muliye,status changed,draft -> supported
+NG-BO-01785,Ngudoram,status changed,draft -> supported
+NG-BO-01790,Sogoma,status changed,draft -> supported
+NG-BO-01793,Ufaye,status changed,draft -> supported
+NG-BO-01839,Ardimini,status changed,draft -> supported
+NG-BO-01840,Ardimini,status changed,draft -> supported
+NG-BO-01859,Budum,status changed,draft -> supported
+NG-BO-01888,Burari,status changed,draft -> supported
+NG-BO-01902,Dabira,status changed,draft -> supported
+NG-BO-01916,Dusuwa,status changed,draft -> supported
+NG-BO-01924,Felo,status changed,draft -> supported
+NG-BO-01933,Gadairam,status changed,draft -> supported
+NG-BO-01936,Gagawa,status changed,draft -> supported
+NG-BO-01939,Gallo,status changed,draft -> supported
+NG-BO-01948,Gamosuno,status changed,draft -> supported
+NG-BO-01949,Ganamari,status changed,draft -> supported
+NG-BO-01959,Gazabure,status changed,draft -> supported
+NG-BO-01968,Goni Aliri,status changed,draft -> supported
+NG-BO-02006,Gudum,status changed,draft -> supported
+NG-BO-02027,Kachallari,status changed,draft -> supported
+NG-BO-02034,Kadirti,status changed,draft -> supported
+NG-BO-02068,Kingowa,status changed,draft -> supported
+NG-BO-02086,Kusumiri,status changed,draft -> supported
+NG-BO-02089,Kwayamti,status changed,draft -> supported
+NG-BO-02161,Mallam Kachallari,status changed,draft -> supported
+NG-BO-02166,Mallam Sulumti,status changed,draft -> supported
+NG-BO-02175,Mallumti,status changed,draft -> supported
+NG-BO-02180,Masho,status changed,draft -> supported
+NG-BO-02211,Musari,status changed,draft -> supported
+NG-BO-02212,Musari,status changed,draft -> supported
+NG-BO-02213,Musari,status changed,draft -> supported
+NG-BO-02226,Ngetra,status changed,draft -> supported
+NG-BO-02227,Ngetra Lawanti,status changed,draft -> supported
+NG-BO-02250,Shattaram,status changed,draft -> supported
+NG-BO-02251,Sherifti,status changed,draft -> supported
+NG-BO-02254,Shettimari,status changed,draft -> supported
+NG-BO-02289,Zannari,status changed,draft -> supported
+NG-BO-02295,Zowo,status changed,draft -> supported
+NG-BO-02296,Zowo Lawanti,status changed,draft -> supported
+NG-BO-02304,Aduwa,status changed,draft -> supported
+NG-BO-02306,Agiri,status changed,draft -> merged
+NG-BO-02384,Furtuwa,status changed,draft -> supported
+NG-BO-02401,Goni Abbari,status changed,draft -> supported
+NG-BO-02403,Goni Adamti,status changed,draft -> supported
+NG-BO-02414,Goni Usmanti,status changed,draft -> supported
+NG-BO-02415,Goniri,status changed,draft -> supported
+NG-BO-02416,Goniri,status changed,draft -> supported
+NG-BO-02422,Gudumbali East,status changed,draft -> supported
+NG-BO-02423,Gudumbali West,status changed,draft -> supported
+NG-BO-02428,Guworam,status changed,draft -> supported
+NG-BO-02429,Guworam,status changed,draft -> supported
+NG-BO-02430,Guzamala,status changed,draft -> supported
+NG-BO-02431,Guzamala East,status changed,draft -> supported
+NG-BO-02433,Guzamala West,status changed,draft -> supported
+NG-BO-02436,Hassanti,status changed,draft -> supported
+NG-BO-02448,Kadiya,status changed,draft -> supported
+NG-BO-02470,Karna,status changed,draft -> supported
+NG-BO-02471,Karna Gabchari,status changed,draft -> supported
+NG-BO-02487,Kingarwa,status changed,draft -> supported
+NG-BO-02500,Koshiri,status changed,draft -> supported
+NG-BO-02517,Lawanti,status changed,draft -> supported
+NG-BO-02525,Mairari,status changed,draft -> supported
+NG-BO-02526,Mairari,status changed,draft -> supported
+NG-BO-02530,Malari,status changed,draft -> supported
+NG-BO-02531,Malari,status changed,draft -> supported
+NG-BO-02537,Mallam Gambori,status changed,draft -> supported
+NG-BO-02556,Moduri,status changed,draft -> supported
+NG-BO-02596,Shettimari,status changed,draft -> supported
+NG-BO-02603,Wamiri,status changed,draft -> supported
+NG-BO-02604,Wamiri,status changed,draft -> supported
+NG-BO-02613,Yuramti,status changed,draft -> supported
+NG-BO-02614,Zannari,status changed,draft -> supported
+NG-BO-02625,Amdaga,status changed,draft -> supported
+NG-BO-02629,Ashigashiya,status changed,draft -> supported
+NG-BO-02630,Attagara,status changed,draft -> supported
+NG-BO-02636,Bita Izge,status changed,draft -> supported
+NG-BO-02663,Fadagwe,status changed,draft -> supported
+NG-BO-02666,Gava Agapalawa,status changed,draft -> supported
+NG-BO-02681,Gwoza,status changed,draft -> supported
+NG-BO-02685,Hambagda,status changed,draft -> supported
+NG-BO-02707,Kirawa,status changed,draft -> supported
+NG-BO-02713,Kughum,status changed,draft -> supported
+NG-BO-02741,Ngoshe,status changed,draft -> supported
+NG-BO-02743,Njele,status changed,draft -> supported
+NG-BO-02746,Pulka,status changed,draft -> supported
+NG-BO-02747,Pulka Bokko,status changed,draft -> supported
+NG-BO-02761,Uvaha,status changed,draft -> supported
+NG-BO-02782,Agga Bura,status changed,draft -> supported
+NG-BO-02787,Azare,status changed,draft -> supported
+NG-BO-02788,Azare,status changed,draft -> supported
+NG-BO-02821,Bilatum,status changed,draft -> supported
+NG-BO-02822,Bilingwi,status changed,draft -> supported
+NG-BO-02832,Birni,status changed,draft -> supported
+NG-BO-02833,Birni,status changed,draft -> supported
+NG-BO-02845,Bulama,status changed,draft -> supported
+NG-BO-02853,Bwala,status changed,draft -> supported
+NG-BO-02854,Bwala,status changed,draft -> supported
+NG-BO-02855,Bwala,status changed,draft -> supported
+NG-BO-02865,Chata,status changed,draft -> supported
+NG-BO-02873,Dalwa,status changed,draft -> supported
+NG-BO-02908,Durkwa,status changed,draft -> supported
+NG-BO-02933,Gandakuru,status changed,draft -> supported
+NG-BO-02938,Garbwala,status changed,draft -> supported
+NG-BO-02946,Gauza,status changed,draft -> supported
+NG-BO-02951,Giraba,status changed,draft -> supported
+NG-BO-02973,Gwanzang,status changed,draft -> supported
+NG-BO-02977,Gwaski,status changed,draft -> supported
+NG-BO-02984,Harang,status changed,draft -> supported
+NG-BO-02999,Humusu,status changed,draft -> supported
+NG-BO-03003,Hyera Central,status changed,draft -> supported
+NG-BO-03004,Hyera South,status changed,draft -> supported
+NG-BO-03029,Katsina,status changed,draft -> supported
+NG-BO-03032,Kida,status changed,draft -> supported
+NG-BO-03035,Kidang,status changed,draft -> supported
+NG-BO-03039,Kinging,status changed,draft -> supported
+NG-BO-03040,Kir Bwala,status changed,draft -> supported
+NG-BO-03059,Kundiring,status changed,draft -> supported
+NG-BO-03068,Kwagu,status changed,draft -> supported
+NG-BO-03069,Kwagu,status changed,draft -> supported
+NG-BO-03070,Kwagu,status changed,draft -> supported
+NG-BO-03076,Kwajaffa,status changed,draft -> supported
+NG-BO-03077,Kwajaffa Bura,status changed,draft -> supported
+NG-BO-03081,Kwamba,status changed,draft -> supported
+NG-BO-03087,Kwaya Bura,status changed,draft -> supported
+NG-BO-03093,Lagana,status changed,draft -> merged
+NG-BO-03112,Lokoja,status changed,draft -> supported
+NG-BO-03119,Malang,status changed,draft -> supported
+NG-BO-03120,Mallam Jakwa,status changed,draft -> supported
+NG-BO-03124,Marama Kidang,status changed,draft -> supported
+NG-BO-03134,Mbulatawiwi,status changed,draft -> supported
+NG-BO-03143,Mindi,status changed,draft -> supported
+NG-BO-03146,Minta,status changed,draft -> supported
+NG-BO-03152,Moram,status changed,draft -> supported
+NG-BO-03154,Mulbiya,status changed,draft -> supported
+NG-BO-03160,Ndiragina,status changed,draft -> supported
+NG-BO-03168,Ngilangshimtu,status changed,draft -> supported
+NG-BO-03185,Pama Whitambaya,status changed,draft -> supported
+NG-BO-03187,Pashi,status changed,draft -> supported
+NG-BO-03190,Pelachiroma,status changed,draft -> supported
+NG-BO-03197,Pella,status changed,draft -> supported
+NG-BO-03199,Pirdla,status changed,draft -> supported
+NG-BO-03220,Saboda Allah,status changed,draft -> supported
+NG-BO-03229,Sakwa Hema,status changed,draft -> supported
+NG-BO-03232,Samari,status changed,draft -> supported
+NG-BO-03240,Sapara,status changed,draft -> merged
+NG-BO-03245,Shaffa,status changed,draft -> supported
+NG-BO-03259,Subwang,status changed,draft -> supported
+NG-BO-03273,Tashan Gauta,status changed,draft -> supported
+NG-BO-03276,Tawasu,status changed,draft -> supported
+NG-BO-03277,Tawasu,status changed,draft -> supported
+NG-BO-03278,Tawasu,status changed,draft -> supported
+NG-BO-03302,Tsahuyam,status changed,draft -> supported
+NG-BO-03315,Wabara,status changed,draft -> supported
+NG-BO-03316,Wabara,status changed,draft -> supported
+NG-BO-03317,Wadar,status changed,draft -> supported
+NG-BO-03325,Warni,status changed,draft -> supported
+NG-BO-03326,Whitambaya,status changed,draft -> supported
+NG-BO-03332,Wuyaku,status changed,draft -> supported
+NG-BO-03333,Wuyaku,status changed,draft -> supported
+NG-BO-03334,Wuyaku,status changed,draft -> supported
+NG-BO-03342,Yaulari,status changed,draft -> supported
+NG-BO-03343,Yaulari,status changed,draft -> supported
+NG-BO-03344,Yaulari,status changed,draft -> supported
+NG-BO-03346,Yelwa,status changed,draft -> supported
+NG-BO-03347,Yelwa,status changed,draft -> supported
+NG-BO-03369,Alau,status changed,draft -> supported
+NG-BO-03370,Alhajiri,status changed,draft -> supported
+NG-BO-03383,Biriri,status changed,draft -> supported
+NG-BO-03392,Bulama Ibrahim,status changed,draft -> supported
+NG-BO-03400,Dalori,status changed,draft -> supported
+NG-BO-03406,Dusuman,status changed,draft -> supported
+NG-BO-03412,Fuguri,status changed,draft -> supported
+NG-BO-03413,Fuguri,status changed,draft -> supported
+NG-BO-03421,Gomari,status changed,draft -> supported
+NG-BO-03422,Gongulong,status changed,draft -> supported
+NG-BO-03424,Goni Kachallari,status changed,draft -> supported
+NG-BO-03426,Goniri,status changed,draft -> supported
+NG-BO-03430,Gumsuri,status changed,draft -> supported
+NG-BO-03434,Isari,status changed,draft -> supported
+NG-BO-03441,Kachallari,status changed,draft -> supported
+NG-BO-03455,Khaddamari,status changed,draft -> merged
+NG-BO-03458,Kirbiri,status changed,draft -> supported
+NG-BO-03470,Mai Musari,status changed,draft -> merged
+NG-BO-03472,Maimusari,status changed,draft -> supported
+NG-BO-03473,Mainari,status changed,draft -> supported
+NG-BO-03475,Mainari I,status changed,draft -> supported
+NG-BO-03477,Mairi,status changed,draft -> supported
+NG-BO-03483,Malari,status changed,draft -> supported
+NG-BO-03489,Mashamari,status changed,draft -> supported
+NG-BO-03492,Modu Ajiri,status changed,draft -> supported
+NG-BO-03493,Modu Ajiri,status changed,draft -> supported
+NG-BO-03503,Muna Dalti,status changed,draft -> supported
+NG-BO-03512,Old Maiduguri,status changed,draft -> supported
+NG-BO-03515,Sandari,status changed,draft -> supported
+NG-BO-03525,Tuba,status changed,draft -> supported
+NG-BO-03526,Tuba,status changed,draft -> merged
+NG-BO-03532,Umarari,status changed,draft -> supported
+NG-BO-03533,Umarari,status changed,draft -> supported
+NG-BO-03538,Wudimari,status changed,draft -> supported
+NG-BO-03547,Alhajiri,status changed,draft -> supported
+NG-BO-03554,Benisheikh,status changed,draft -> supported
+NG-BO-03555,Borgozo,status changed,draft -> supported
+NG-BO-03563,Dogoma,status changed,draft -> supported
+NG-BO-03564,Dongo,status changed,draft -> supported
+NG-BO-03569,Galangi,status changed,draft -> supported
+NG-BO-03576,Gowo,status changed,draft -> supported
+NG-BO-03577,Guwo,status changed,draft -> supported
+NG-BO-03578,Jalori,status changed,draft -> supported
+NG-BO-03584,Karaga Waro,status changed,draft -> supported
+NG-BO-03585,Karagawaru,status changed,draft -> supported
+NG-BO-03596,Mainok,status changed,draft -> supported
+NG-BO-03597,Mainuk,status changed,draft -> supported
+NG-BO-03601,Marguba,status changed,draft -> supported
+NG-BO-03602,Marguba,status changed,draft -> merged
+NG-BO-03604,Maudori,status changed,draft -> supported
+NG-BO-03605,Mauli,status changed,draft -> supported
+NG-BO-03611,Ngamdu,status changed,draft -> supported
+NG-BO-03613,Shettimari,status changed,draft -> supported
+NG-BO-03620,Tobolo,status changed,draft -> supported
+NG-BO-03625,Wajiro,status changed,draft -> supported
+NG-BO-03628,Wassaram,status changed,draft -> supported
+NG-BO-03664,Daima,status changed,draft -> supported
+NG-BO-03671,Dugume,status changed,draft -> supported
+NG-BO-03674,Gabulga,status changed,draft -> supported
+NG-BO-03676,Gilgil,status changed,draft -> supported
+NG-BO-03685,Jarawa,status changed,draft -> supported
+NG-BO-03686,Jarawa,status changed,draft -> supported
+NG-BO-03687,Jilbe,status changed,draft -> supported
+NG-BO-03693,Kala,status changed,draft -> supported
+NG-BO-03695,Kalma,status changed,draft -> supported
+NG-BO-03696,Karche,status changed,draft -> supported
+NG-BO-03701,Koma Kaudi,status changed,draft -> supported
+NG-BO-03703,Kumaga,status changed,draft -> supported
+NG-BO-03707,Mada,status changed,draft -> supported
+NG-BO-03708,Mada,status changed,draft -> supported
+NG-BO-03718,Meleri,status changed,draft -> supported
+NG-BO-03720,Misherde,status changed,draft -> supported
+NG-BO-03723,Moholo,status changed,draft -> supported
+NG-BO-03736,Rann,status changed,draft -> supported
+NG-BO-03737,Rann,status changed,draft -> supported
+NG-BO-03738,Sabba,status changed,draft -> supported
+NG-BO-03739,Sadigo,status changed,draft -> supported
+NG-BO-03748,Sigal,status changed,draft -> supported
+NG-BO-03758,Wumbi,status changed,draft -> supported
+NG-BO-03772,Ajiri,status changed,draft -> supported
+NG-BO-03778,Alhajiri,status changed,draft -> supported
+NG-BO-03779,Alhajiri,status changed,draft -> supported
+NG-BO-03780,Alhajiri,status changed,draft -> supported
+NG-BO-03787,Arnari,status changed,draft -> supported
+NG-BO-03791,Aulari,status changed,draft -> supported
+NG-BO-03804,Bazamri,status changed,draft -> supported
+NG-BO-03813,Bukar Kurari,status changed,draft -> supported
+NG-BO-03816,Bulabulin,status changed,draft -> supported
+NG-BO-03826,Dalori,status changed,draft -> supported
+NG-BO-03827,Dalwa,status changed,draft -> supported
+NG-BO-03829,Dalwa West,status changed,draft -> supported
+NG-BO-03842,Gabchari,status changed,draft -> supported
+NG-BO-03861,Jajel,status changed,draft -> supported
+NG-BO-03862,Jakana,status changed,draft -> supported
+NG-BO-03873,Kadamari,status changed,draft -> supported
+NG-BO-03876,Kaduwa,status changed,draft -> supported
+NG-BO-03878,Kambari,status changed,draft -> supported
+NG-BO-03888,Kawuri,status changed,draft -> supported
+NG-BO-03889,Kayamla,status changed,draft -> supported
+NG-BO-03904,Konduga,status changed,draft -> supported
+NG-BO-03905,Konduga,status changed,draft -> supported
+NG-BO-03919,Kusham,status changed,draft -> supported
+NG-BO-03926,Lawanti,status changed,draft -> supported
+NG-BO-03927,Lawanti,status changed,draft -> supported
+NG-BO-03936,Mairamri,status changed,draft -> supported
+NG-BO-03941,Malari,status changed,draft -> supported
+NG-BO-03942,Malari,status changed,draft -> supported
+NG-BO-03957,Masba,status changed,draft -> supported
+NG-BO-03977,Nguro Nguro,status changed,draft -> supported
+NG-BO-03984,Shettimari,status changed,draft -> supported
+NG-BO-03986,Shiwari,status changed,draft -> supported
+NG-BO-03991,Sojiri,status changed,draft -> supported
+NG-BO-03994,Talbari,status changed,draft -> supported
+NG-BO-04011,Yabal,status changed,draft -> supported
+NG-BO-04012,Yajiwa,status changed,draft -> supported
+NG-BO-04021,Abuja,status changed,draft -> supported
+NG-BO-04027,Alagarno,status changed,draft -> supported
+NG-BO-04035,Baga,status changed,draft -> supported
+NG-BO-04036,Barwati,status changed,draft -> supported
+NG-BO-04037,Barwati,status changed,draft -> supported
+NG-BO-04038,Barwati,status changed,draft -> supported
+NG-BO-04039,Bindur,status changed,draft -> supported
+NG-BO-04042,Bundur,status changed,draft -> supported
+NG-BO-04051,Dogoshi,status changed,draft -> supported
+NG-BO-04053,Doro Duguri,status changed,draft -> supported
+NG-BO-04056,Duguri,status changed,draft -> supported
+NG-BO-04064,Goni Ajiri,status changed,draft -> supported
+NG-BO-04066,Gwange,status changed,draft -> supported
+NG-BO-04067,Gwange Kura,status changed,draft -> supported
+NG-BO-04071,Kaine,status changed,draft -> supported
+NG-BO-04072,Kangarwa,status changed,draft -> supported
+NG-BO-04073,Kangarwa,status changed,draft -> supported
+NG-BO-04074,Kangarwa,status changed,draft -> supported
+NG-BO-04075,Kangarwa,status changed,draft -> supported
+NG-BO-04077,Kauwa,status changed,draft -> supported
+NG-BO-04078,Kauwa,status changed,draft -> merged
+NG-BO-04080,Kekeno,status changed,draft -> supported
+NG-BO-04089,Kukawa,status changed,draft -> supported
+NG-BO-04103,Mile Ninety,status changed,draft -> supported
+NG-BO-04105,Musari,status changed,draft -> supported
+NG-BO-04122,Yoyo,status changed,draft -> supported
+NG-BO-04130,Anguwan Audu,status changed,draft -> supported
+NG-BO-04138,Bakin Kasuwa,status changed,draft -> supported
+NG-BO-04161,Bulama,status changed,draft -> supported
+NG-BO-04164,Bumanda,status changed,draft -> supported
+NG-BO-04176,Dayar,status changed,draft -> supported
+NG-BO-04185,Dunkur,status changed,draft -> supported
+NG-BO-04212,Gashina,status changed,draft -> supported
+NG-BO-04216,Gondi,status changed,draft -> supported
+NG-BO-04217,Gondi,status changed,draft -> merged
+NG-BO-04224,Gumbu,status changed,draft -> supported
+NG-BO-04226,Gundula,status changed,draft -> supported
+NG-BO-04228,Guwal,status changed,draft -> supported
+NG-BO-04229,Guwal,status changed,draft -> supported
+NG-BO-04230,Guwal K Garga,status changed,draft -> supported
+NG-BO-04237,Ibrahim Baidu,status changed,draft -> supported
+NG-BO-04239,Jakali,status changed,draft -> supported
+NG-BO-04240,Jakali,status changed,draft -> supported
+NG-BO-04242,Jannayo,status changed,draft -> supported
+NG-BO-04276,Kubuku,status changed,draft -> supported
+NG-BO-04294,Kwaya Kusar,status changed,draft -> supported
+NG-BO-04295,Kwaya Kusar,status changed,draft -> supported
+NG-BO-04301,Lesga,status changed,draft -> supported
+NG-BO-04307,Maiba,status changed,draft -> supported
+NG-BO-04318,Mbula,status changed,draft -> supported
+NG-BO-04319,Milda,status changed,draft -> supported
+NG-BO-04320,Minta,status changed,draft -> supported
+NG-BO-04350,Savira,status changed,draft -> supported
+NG-BO-04356,Tagwaye,status changed,draft -> supported
+NG-BO-04362,Tawasu,status changed,draft -> supported
+NG-BO-04371,Wada,status changed,draft -> supported
+NG-BO-04373,Wandali,status changed,draft -> supported
+NG-BO-04374,Wara,status changed,draft -> supported
+NG-BO-04409,Abbari,status changed,draft -> supported
+NG-BO-04414,Ajari,status changed,draft -> supported
+NG-BO-04415,Ajiri,status changed,draft -> supported
+NG-BO-04416,Ajiri,status changed,draft -> supported
+NG-BO-04428,Anaduwa,status changed,draft -> supported
+NG-BO-04431,Awada,status changed,draft -> supported
+NG-BO-04435,Aza Nguro,status changed,draft -> supported
+NG-BO-04437,Azaya Musari,status changed,draft -> supported
+NG-BO-04455,Bulamari,status changed,draft -> supported
+NG-BO-04473,Dongo,status changed,draft -> supported
+NG-BO-04491,Gawa,status changed,draft -> supported
+NG-BO-04493,Giskilla,status changed,draft -> supported
+NG-BO-04523,Kaleri,status changed,draft -> supported
+NG-BO-04528,Kasasaiwa,status changed,draft -> supported
+NG-BO-04535,Koshebe,status changed,draft -> supported
+NG-BO-04542,Laje,status changed,draft -> supported
+NG-BO-04544,Limanti,status changed,draft -> supported
+NG-BO-04545,Limanti,status changed,draft -> merged
+NG-BO-04547,Loskuri,status changed,draft -> supported
+NG-BO-04556,Ma'Afa,status changed,draft -> supported
+NG-BO-04567,Mafa,status changed,draft -> supported
+NG-BO-04577,Maiwa,status changed,draft -> supported
+NG-BO-04578,Maiwa,status changed,draft -> supported
+NG-BO-04594,Maska,status changed,draft -> supported
+NG-BO-04597,Maskate,status changed,draft -> supported
+NG-BO-04598,Masu,status changed,draft -> supported
+NG-BO-04603,Moboshe,status changed,draft -> supported
+NG-BO-04609,Mujigine,status changed,draft -> supported
+NG-BO-04620,Ngudda,status changed,draft -> supported
+NG-BO-04630,Tamsu Ngamdua,status changed,draft -> supported
+NG-BO-04679,Ambudu,status changed,draft -> merged
+NG-BO-04682,Ardoram,status changed,draft -> supported
+NG-BO-04683,Ardoram,status changed,draft -> supported
+NG-BO-04693,Awanari,status changed,draft -> supported
+NG-BO-04694,Awanari,status changed,draft -> supported
+NG-BO-04696,Ayi Yasku,status changed,draft -> supported
+NG-BO-04698,Banoram,status changed,draft -> supported
+NG-BO-04713,Borno Yesu,status changed,draft -> supported
+NG-BO-04729,Bulabulin,status changed,draft -> supported
+NG-BO-04730,Bulabulin,status changed,draft -> supported
+NG-BO-04731,Bulabulin,status changed,draft -> supported
+NG-BO-04768,Chingowa Lawanti,status changed,draft -> supported
+NG-BO-04779,Dawale,status changed,draft -> supported
+NG-BO-04789,Dungari,status changed,draft -> supported
+NG-BO-04791,Dusuwa,status changed,draft -> supported
+NG-BO-04805,Furram,status changed,draft -> supported
+NG-BO-04806,Furram,status changed,draft -> merged
+NG-BO-04814,Gajigana,status changed,draft -> supported
+NG-BO-04816,Galtaru,status changed,draft -> supported
+NG-BO-04878,Hoyo Chingowa,status changed,draft -> supported
+NG-BO-04882,Jalori,status changed,draft -> supported
+NG-BO-04883,Jetete,status changed,draft -> supported
+NG-BO-04915,Kalizoram,status changed,draft -> supported
+NG-BO-04916,Kalizoram,status changed,draft -> supported
+NG-BO-04917,Kalizoram,status changed,draft -> supported
+NG-BO-04990,Ladanti,status changed,draft -> supported
+NG-BO-04994,Lawanti,status changed,draft -> supported
+NG-BO-04995,Lawanti,status changed,draft -> supported
+NG-BO-05004,Magumeri,status changed,draft -> supported
+NG-BO-05005,Magumeri,status changed,draft -> supported
+NG-BO-05012,Mainari,status changed,draft -> supported
+NG-BO-05013,Mainari,status changed,draft -> supported
+NG-BO-05014,Mairari,status changed,draft -> supported
+NG-BO-05023,Malari,status changed,draft -> supported
+NG-BO-05024,Malari,status changed,draft -> supported
+NG-BO-05025,Malari,status changed,draft -> supported
+NG-BO-05084,Mattaram,status changed,draft -> supported
+NG-BO-05093,Meleri,status changed,draft -> supported
+NG-BO-05102,Modu Kurari,status changed,draft -> supported
+NG-BO-05125,Nduri,status changed,draft -> supported
+NG-BO-05127,Ngaburawa,status changed,draft -> supported
+NG-BO-05129,Ngamma,status changed,draft -> supported
+NG-BO-05136,Ngurmai,status changed,draft -> supported
+NG-BO-05161,Shettimari,status changed,draft -> supported
+NG-BO-05181,Titiwa,status changed,draft -> supported
+NG-BO-05182,Titiwa,status changed,draft -> supported
+NG-BO-05185,Umarari,status changed,draft -> supported
+NG-BO-05229,Bolori,status changed,draft -> supported
+NG-BO-05231,Bolori I,status changed,draft -> supported
+NG-BO-05234,Bulabulin,status changed,draft -> supported
+NG-BO-05243,Fezzan,status changed,draft -> supported
+NG-BO-05245,Furmari,status changed,draft -> supported
+NG-BO-05246,Galadima,status changed,draft -> supported
+NG-BO-05247,Gamboru,status changed,draft -> supported
+NG-BO-05248,Gangamari,status changed,draft -> supported
+NG-BO-05249,Gwange,status changed,draft -> supported
+NG-BO-05256,Lamisula,status changed,draft -> supported
+NG-BO-05257,Limanti,status changed,draft -> supported
+NG-BO-05258,Limanti Tamsuwa,status changed,draft -> supported
+NG-BO-05259,Mafoni,status changed,draft -> supported
+NG-BO-05260,Maiduguri,status changed,draft -> supported
+NG-BO-05261,Maisandari,status changed,draft -> supported
+NG-BO-05274,Shehuri,status changed,draft -> supported
+NG-BO-05275,Shehuri North,status changed,draft -> supported
+NG-BO-05276,Shehuri South,status changed,draft -> supported
+NG-BO-05277,Shuwari,status changed,draft -> supported
+NG-BO-05278,Talbari,status changed,draft -> supported
+NG-BO-05279,Telari,status changed,draft -> supported
+NG-BO-05282,Zajiri,status changed,draft -> supported
+NG-BO-05288,Alla Lawanti,status changed,draft -> supported
+NG-BO-05289,Badairi,status changed,draft -> supported
+NG-BO-05292,Borsori,status changed,draft -> supported
+NG-BO-05298,Bulawo,status changed,draft -> supported
+NG-BO-05299,Burniski,status changed,draft -> supported
+NG-BO-05312,Gumna,status changed,draft -> supported
+NG-BO-05313,Kabulawa,status changed,draft -> supported
+NG-BO-05321,Kirenowa,status changed,draft -> supported
+NG-BO-05323,Kulli,status changed,draft -> supported
+NG-BO-05324,Kulli,status changed,draft -> supported
+NG-BO-05327,Lawanti,status changed,draft -> supported
+NG-BO-05331,Maje Malumri,status changed,draft -> supported
+NG-BO-05333,Marte,status changed,draft -> supported
+NG-BO-05339,Mugum,status changed,draft -> supported
+NG-BO-05341,Muksa,status changed,draft -> supported
+NG-BO-05343,Musune,status changed,draft -> supported
+NG-BO-05346,Ngalori,status changed,draft -> supported
+NG-BO-05348,Ngelewa,status changed,draft -> supported
+NG-BO-05351,Njine,status changed,draft -> supported
+NG-BO-05352,Runde,status changed,draft -> supported
+NG-BO-05353,Runde,status changed,draft -> supported
+NG-BO-05359,Zaga,status changed,draft -> supported
+NG-BO-05360,Zaga,status changed,draft -> merged
+NG-BO-05364,Adamti,status changed,draft -> supported
+NG-BO-05366,Ajari,status changed,draft -> supported
+NG-BO-05369,Alhajiri,status changed,draft -> supported
+NG-BO-05379,Asaga,status changed,draft -> supported
+NG-BO-05389,Bogum,status changed,draft -> supported
+NG-BO-05397,Bulamari,status changed,draft -> supported
+NG-BO-05398,Bulamari,status changed,draft -> supported
+NG-BO-05405,Chamba,status changed,draft -> supported
+NG-BO-05416,Damasak,status changed,draft -> supported
+NG-BO-05426,Duji,status changed,draft -> supported
+NG-BO-05431,Fadana Garuwa,status changed,draft -> supported
+NG-BO-05436,Fulatari,status changed,draft -> supported
+NG-BO-05450,Gashigar,status changed,draft -> supported
+NG-BO-05459,Goni Sulumti,status changed,draft -> supported
+NG-BO-05483,Kachalla Kelluri,status changed,draft -> supported
+NG-BO-05490,Kairi,status changed,draft -> supported
+NG-BO-05491,Kairi,status changed,draft -> supported
+NG-BO-05498,Kalusari,status changed,draft -> supported
+NG-BO-05504,Kareto,status changed,draft -> supported
+NG-BO-05533,Layi,status changed,draft -> supported
+NG-BO-05535,Lumburam,status changed,draft -> supported
+NG-BO-05583,Ngirimari,status changed,draft -> supported
+NG-BO-05602,Tamsuwa,status changed,draft -> supported
+NG-BO-05603,Tamsuwa,status changed,draft -> supported
+NG-BO-05618,Yusufari,status changed,draft -> supported
+NG-BO-05619,Zari,status changed,draft -> supported
+NG-BO-05627,Abbari,status changed,draft -> supported
+NG-BO-05663,Bulabulin,status changed,draft -> supported
+NG-BO-05676,Damakuli,status changed,draft -> supported
+NG-BO-05677,Damakuli,status changed,draft -> merged
+NG-BO-05694,Debele,status changed,draft -> supported
+NG-BO-05711,Fulatari,status changed,draft -> supported
+NG-BO-05728,Goso Goniri,status changed,draft -> supported
+NG-BO-05734,Gumnari,status changed,draft -> supported
+NG-BO-05743,Jamnari,status changed,draft -> supported
+NG-BO-05746,Jele Kura,status changed,draft -> supported
+NG-BO-05755,Kaguram,status changed,draft -> supported
+NG-BO-05771,Kolori,status changed,draft -> supported
+NG-BO-05772,Kolori,status changed,draft -> supported
+NG-BO-05774,Kumalia,status changed,draft -> supported
+NG-BO-05791,Magaram,status changed,draft -> supported
+NG-BO-05799,Mandala,status changed,draft -> supported
+NG-BO-05816,Mbatti,status changed,draft -> supported
+NG-BO-05817,Mbatti,status changed,draft -> supported
+NG-BO-05820,Mintar,status changed,draft -> supported
+NG-BO-05823,Mofio,status changed,draft -> supported
+NG-BO-05828,Monguno,status changed,draft -> supported
+NG-BO-05829,Monguno,status changed,draft -> supported
+NG-BO-05832,Munye,status changed,draft -> supported
+NG-BO-05834,Musaram,status changed,draft -> supported
+NG-BO-05843,Ngollom,status changed,draft -> supported
+NG-BO-05845,Ngonu,status changed,draft -> supported
+NG-BO-05851,Ngurno,status changed,draft -> supported
+NG-BO-05860,Sure,status changed,draft -> supported
+NG-BO-05861,Sure Lawanti,status changed,draft -> supported
+NG-BO-05874,Wulo,status changed,draft -> supported
+NG-BO-05877,Yele,status changed,draft -> supported
+NG-BO-05886,Zulum,status changed,draft -> supported
+NG-BO-05894,Damare,status changed,draft -> merged
+NG-BO-05900,Fairam,status changed,draft -> supported
+NG-BO-05901,Fuye,status changed,draft -> supported
+NG-BO-05904,Gamboru,status changed,draft -> supported
+NG-BO-05911,Gulwa,status changed,draft -> supported
+NG-BO-05915,Kinemuba,status changed,draft -> supported
+NG-BO-05917,Kusuma,status changed,draft -> supported
+NG-BO-05918,Logumane,status changed,draft -> supported
+NG-BO-05919,Logumāne,status changed,draft -> supported
+NG-BO-05923,Manawaji,status changed,draft -> supported
+NG-BO-05924,Manawaji,status changed,draft -> supported
+NG-BO-05929,Muktu,status changed,draft -> supported
+NG-BO-05931,Ndufu,status changed,draft -> supported
+NG-BO-05932,Ngaiwa,status changed,draft -> supported
+NG-BO-05933,Ngala,status changed,draft -> supported
+NG-BO-05934,Ngala,status changed,draft -> supported
+NG-BO-05936,Shehuri,status changed,draft -> supported
+NG-BO-05937,Shehuri,status changed,draft -> supported
+NG-BO-05939,Warshele,status changed,draft -> supported
+NG-BO-05940,Wulgo,status changed,draft -> supported
+NG-BO-05941,Wulgo,status changed,draft -> supported
+NG-BO-05942,Wurge,status changed,draft -> supported
+NG-BO-05943,Wurge,status changed,draft -> supported
+NG-BO-05944,Wurge,status changed,draft -> merged
+NG-BO-05969,Alarge,status changed,draft -> supported
+NG-BO-05970,Alarge,status changed,draft -> supported
+NG-BO-05990,Badu,status changed,draft -> supported
+NG-BO-06019,Bulamari,status changed,draft -> supported
+NG-BO-06023,Burari,status changed,draft -> supported
+NG-BO-06024,Burari,status changed,draft -> supported
+NG-BO-06029,Burari Bulamari,status changed,draft -> supported
+NG-BO-06032,Burimari,status changed,draft -> supported
+NG-BO-06045,Damaram,status changed,draft -> supported
+NG-BO-06051,Durwari,status changed,draft -> supported
+NG-BO-06058,Gadai,status changed,draft -> supported
+NG-BO-06059,Gadai Bulamari,status changed,draft -> supported
+NG-BO-06061,Gajiram,status changed,draft -> supported
+NG-BO-06075,Gasarwa,status changed,draft -> supported
+NG-BO-06095,Goni Yanari,status changed,draft -> supported
+NG-BO-06115,Jigalta,status changed,draft -> supported
+NG-BO-06116,Jigalta Lawanti,status changed,draft -> supported
+NG-BO-06154,Kaula,status changed,draft -> supported
+NG-BO-06174,Kotte,status changed,draft -> supported
+NG-BO-06176,Kuda,status changed,draft -> supported
+NG-BO-06177,Kuda,status changed,draft -> supported
+NG-BO-06182,Kurnawa,status changed,draft -> supported
+NG-BO-06183,Kurnawa,status changed,draft -> merged
+NG-BO-06184,Kurnawa Lawanti,status changed,draft -> supported
+NG-BO-06211,Lauwa,status changed,draft -> supported
+NG-BO-06224,Maiwa,status changed,draft -> supported
+NG-BO-06249,Mallam Kyariri,status changed,draft -> supported
+NG-BO-06264,Manum,status changed,draft -> supported
+NG-BO-06271,Matari,status changed,draft -> supported
+NG-BO-06277,Miye,status changed,draft -> supported
+NG-BO-06315,Sabsabuwa,status changed,draft -> supported
+NG-BO-06316,Sabsabuwa Lawanti,status changed,draft -> supported
+NG-BO-06322,Sherifti,status changed,draft -> supported
+NG-BO-06333,Torowa,status changed,draft -> supported
+NG-BO-06400,Bargu,status changed,draft -> supported
+NG-BO-06401,Baure,status changed,draft -> supported
+NG-BO-06438,Buma,status changed,draft -> supported
+NG-BO-06439,Burashika,status changed,draft -> supported
+NG-BO-06457,Dalhat,status changed,draft -> supported
+NG-BO-06473,Dinga,status changed,draft -> supported
+NG-BO-06518,Gora,status changed,draft -> supported
+NG-BO-06537,Gwalasho,status changed,draft -> supported
+NG-BO-06538,Gwalasho Bura,status changed,draft -> supported
+NG-BO-06547,Gwaskara,status changed,draft -> supported
+NG-BO-06605,Jauro Magaji,status changed,draft -> supported
+NG-BO-06611,Jauro Musa,status changed,draft -> supported
+NG-BO-06620,Jauro Tukur,status changed,draft -> supported
+NG-BO-06623,Jauro Usman,status changed,draft -> supported
+NG-BO-06624,Jauro Usman,status changed,draft -> supported
+NG-BO-06638,Jigawa,status changed,draft -> supported
+NG-BO-06652,Kashim,status changed,draft -> supported
+NG-BO-06655,Kaule,status changed,draft -> supported
+NG-BO-06664,Kimtir,status changed,draft -> supported
+NG-BO-06665,Koburut,status changed,draft -> supported
+NG-BO-06671,Kombo,status changed,draft -> supported
+NG-BO-06680,Kubo,status changed,draft -> supported
+NG-BO-06688,Kurkude,status changed,draft -> supported
+NG-BO-06692,Kwaba,status changed,draft -> supported
+NG-BO-06706,Labilis,status changed,draft -> supported
+NG-BO-06714,Lajada,status changed,draft -> supported
+NG-BO-06718,Langam,status changed,draft -> supported
+NG-BO-06776,Nahuta,status changed,draft -> supported
+NG-BO-06777,Nahuta,status changed,draft -> supported
+NG-BO-06793,Pahra,status changed,draft -> supported
+NG-BO-06794,Pajala,status changed,draft -> supported
+NG-BO-06801,Panshani,status changed,draft -> supported
+NG-BO-06821,Sabon Fegi,status changed,draft -> supported
+NG-BO-06826,Sabon Sara,status changed,draft -> supported
+NG-BO-06834,Sangwa,status changed,draft -> supported
+NG-BO-06840,Sarawuya,status changed,draft -> supported
+NG-BO-06842,Shani,status changed,draft -> supported
+NG-BO-06853,Tasha,status changed,draft -> supported
+NG-BO-06856,Tashan Maina,status changed,draft -> supported
+NG-BO-06868,Tumbu,status changed,draft -> supported
+NG-BO-06873,Walama,status changed,draft -> supported
+NG-BO-06911,Yelwa,status changed,draft -> supported
+NG-BO-06921,Ngala,status changed,draft -> supported
+NG-BO-06922,505 Housing Estate,added,"neighbourhood, Jere"
+NG-BO-06923,Burried Village,added,"neighbourhood, Mafa"
+NG-BO-06924,Koloram,added,"neighbourhood, Marte"

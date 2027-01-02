@@ -1,0 +1,423 @@
+place_id,assessment,proposed_name,proposed_district,region_name,pin_action,relationship,linked_id,search_variants,evidence,research_decision,question
+NG-DE-00003,Document-supported name,,Aniocha North,,No map alert,,,,INEC 10/01/08/011,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00004,Document-supported name,,Aniocha North,,No map alert,,,,INEC 10/01/10/008,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00007,Document-supported name,,Aniocha North,,No map alert,,,Idumujeunor,INEC ward 10/01/08,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00008,Document-supported name,,Aniocha North,,No map alert,,,,INEC 10/01/05/017,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00009,Document-supported name,,Aniocha North,,No map alert,,,,INEC ward 10/01/06,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00010,Document-supported name,,Aniocha North,,No map alert,,,,INEC ward 10/01/01,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00011,Document-supported name,,Aniocha North,,No map alert,,,,INEC ward 10/01/03,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00013,Document-supported name,,Aniocha North,,No map alert,,,,INEC ward 10/01/04,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00015,Document-supported name,,Aniocha North,,No map alert,,,,INEC ward 10/01/02,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00017,Document-supported name,,Aniocha North,,No map alert,,,,INEC 10/01/09/008,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00018,Document-supported name,,Aniocha North,,No map alert,,,,INEC ward 10/01/09,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00023,Document-supported name,,Aniocha South,,No map alert,,,,INEC 10/02/05/015,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00025,Document-supported name,,Aniocha South,,No map alert,,,,INEC 10/02/04/015,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00030,Document-supported name,,Aniocha South,,No map alert,,,,INEC 10/02/03/018,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00037,Document-supported name,,Aniocha South,,No map alert,,,,INEC 10/02/07/012,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00043,Document-supported name,,Aniocha South,,No map alert,,,,INEC 10/02/05/014,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00053,Document-supported name,,Aniocha South,,No map alert,,,,INEC ward 10/02/07,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00066,Document-supported name,,Aniocha South,,No map alert,,,,INEC ward 10/02/02,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00070,Document-supported name,,Aniocha South,,No map alert,,,,INEC 10/02/01/002,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00071,Document-supported name,,Aniocha South,,No map alert,,,Ubulu Okiti,INEC ward 10/02/11,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00072,Document-supported name,,Aniocha South,,No map alert,,,,INEC ward 10/02/04,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00073,Document-supported name,,Aniocha South,,No map alert,,,,INEC ward 10/02/06,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00078,Document-supported name,,Aniocha South,,No map alert,,,,INEC 10/02/10/010,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00082,Document-supported name,,Bomadi,,No map alert,,,,INEC ward 10/03/07,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00086,Document-supported name,,Bomadi,,No map alert,,,,INEC ward 10/03/01,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00088,Document-supported name,,Bomadi,,No map alert,,,,INEC ward 10/03/03,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00092,Document-supported name,,Bomadi,,No map alert,,,,INEC ward 10/03/02,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00096,Document-supported name,,Bomadi,,No map alert,,,,INEC 10/03/10/003,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00097,Document-supported name,,Bomadi,,No map alert,,,,INEC 10/03/06/007,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00101,Document-supported name,,Burutu,,No map alert,,,,INEC 10/04/06/012,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00120,Document-supported name,,Burutu,,No map alert,,,,INEC ward 10/04/06,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00126,Document-supported name,,Burutu,,No map alert,,,,INEC 10/04/06/016,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00129,Document-supported name,,Burutu,,No map alert,,,,INEC 10/04/06/009,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00156,Document-supported name,,Burutu,,No map alert,,,,INEC 10/04/10/020,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00169,Document-supported name,,Burutu,,No map alert,,,,INEC ward 10/04/10,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00174,Document-supported name,,Burutu,,No map alert,,,,INEC 10/04/07/018,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00181,Document-supported name,,Burutu,,No map alert,,,,INEC ward 10/04/11,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00187,Document-supported name,,Burutu,,No map alert,,,,INEC 10/04/11/025,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00193,Document-supported name,,Burutu,,No map alert,,,,INEC 10/04/06/014,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00200,Document-supported name,,Burutu,,No map alert,,,,INEC 10/04/07/017,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00201,Document-supported name,,Burutu,,No map alert,,,,INEC 10/04/07/017,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00202,Document-supported name,,Burutu,,No map alert,,,,INEC 10/04/07/017,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00208,Document-supported name,,Burutu,,No map alert,,,,INEC 10/04/11/028,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00210,Document-supported name,,Burutu,,No map alert,,,,INEC ward 10/04/02,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00211,Document-supported name,,Burutu,,No map alert,,,,INEC ward 10/04/02,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00214,Document-supported name,,Burutu,,No map alert,,,,INEC ward 10/04/01,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00215,Document-supported name,,Burutu,,No map alert,,,,INEC 10/04/03/016,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00217,Document-supported name,,Burutu,,No map alert,,,,INEC ward 10/04/03,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00227,Document-supported name,,Ethiope East,,No map alert,,,,INEC ward 10/05/01,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00228,Document-supported name,,Ethiope East,,No map alert,,,,INEC ward 10/05/01,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00229,Document-supported name,,Ethiope East,,No map alert,,,,INEC 10/05/08/011,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00230,Document-supported name,,Ethiope East,,No map alert,,,,INEC 10/05/05/016,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00233,Document-supported name,,Ethiope East,,No map alert,,,,INEC 10/05/04/013,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00234,Document-supported name,,Ethiope East,,No map alert,,,,INEC 10/05/04/013,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00235,Document-supported name,,Ethiope East,,No map alert,,,,INEC 10/05/05/012,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00237,Document-supported name,,Ethiope East,,No map alert,,,,INEC 10/05/10/007,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00241,Document-supported name,,Ethiope East,,No map alert,,,,INEC 10/05/05/014,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00245,Document-supported name,,Ethiope East,,No map alert,,,,INEC 10/05/10/008,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00251,Document-supported name,,Ethiope East,,No map alert,,,,INEC 10/05/04/012,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00255,Document-supported name,,Ethiope East,,No map alert,,,,INEC 10/05/06/006,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00268,Document-supported name,,Ethiope East,,No map alert,,,,INEC 10/05/04/023,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00269,Document-supported name,,Ethiope East,,No map alert,,,,INEC 10/05/08/020,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00274,Document-supported name,,Ethiope East,,No map alert,,,,INEC 10/05/04/014,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00285,Document-supported name,,Ethiope East,,No map alert,,,,INEC 10/05/08/016,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00286,Document-supported name,,Ethiope East,,No map alert,,,,INEC 10/05/05/004,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00290,Document-supported name,,Ethiope East,,No map alert,,,,INEC 10/05/10/012,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00294,Document-supported name,,Ethiope East,,No map alert,,,,INEC 10/05/05/010,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00303,Document-supported name,,Ethiope West,,No map alert,,,,INEC 10/06/01/003,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00306,Document-supported name,,Ethiope West,,No map alert,,,,INEC 10/06/01/007,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00318,Document-supported name,,Ethiope West,,No map alert,,,,INEC 10/06/04/010,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00324,Document-supported name,,Ethiope West,,No map alert,,,,INEC 10/06/07/026,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00326,Document-supported name,,Ethiope West,,No map alert,,,,INEC ward 10/06/03,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00328,Document-supported name,,Ethiope West,,No map alert,,,,INEC 10/06/11/003,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00330,Document-supported name,,Ethiope West,,No map alert,,,,INEC ward 10/06/07,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00334,Document-supported name,,Ethiope West,,No map alert,,,,INEC 10/06/03/023,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00336,Document-supported name,,Ethiope West,,No map alert,,,,INEC 10/06/04/009,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00338,Document-supported name,,Ethiope West,,No map alert,,,,INEC 10/06/05/008,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00344,Document-supported name,,Ethiope West,,No map alert,,,,INEC 10/06/06/004,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00345,Document-supported name,,Ethiope West,,No map alert,,,,INEC 10/06/06/004,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00346,Document-supported name,,Ethiope West,,No map alert,,,,INEC 10/06/06/001,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00348,Document-supported name,,Ethiope West,,No map alert,,,,INEC 10/06/06/004,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00349,Document-supported name,,Ethiope West,,No map alert,,,,INEC 10/06/05/011,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00350,Document-supported name,,Ethiope West,,No map alert,,,,INEC 10/06/07/017,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00351,Document-supported name,,Ethiope West,,No map alert,,,,INEC 10/06/07/017,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00352,Document-supported name,,Ethiope West,,No map alert,,,,INEC 10/06/07/017,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00353,Document-supported name,,Ethiope West,,No map alert,,,,INEC 10/06/05/007,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00354,Document-supported name,,Ethiope West,,No map alert,,,,INEC 10/06/05/001,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00360,Document-supported name,,Ethiope West,,No map alert,,,,INEC 10/06/10/016,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00361,Document-supported name,,Ethiope West,,No map alert,,,,INEC 10/06/07/003,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00365,Document-supported name,,Ika North East,,No map alert,,,,INEC ward 10/07/07,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00371,Document-supported name,,Ika North East,,No map alert,,,,INEC ward 10/07/10,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00372,Document-supported name,,Ika North East,,No map alert,,,,INEC ward 10/07/08,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00375,Document-supported name,,Ika North East,,No map alert,,,,INEC ward 10/07/12,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00378,Document-supported name,,Ika North East,,No map alert,,,,INEC ward 10/07/14,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00379,Document-supported name,,Ika North East,,No map alert,,,,INEC 10/07/02/007,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00386,Document-supported name,,Ika North East,,No map alert,,,,INEC 10/07/07/017,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00387,Document-supported name,,Ika North East,,No map alert,,,,INEC ward 10/07/11,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00391,Document-supported name,,Ika North East,,No map alert,,,,INEC ward 10/07/13,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00392,Document-supported name,,Ika South,,No map alert,,,,INEC ward 10/08/10,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00393,Document-supported name,,Ika South,,No map alert,,,,INEC ward 10/08/10,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00395,Document-supported name,,Ika South,,No map alert,,,,INEC 10/08/01/011,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00396,Document-supported name,,Ika South,,No map alert,,,,INEC 10/08/01/011,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00400,Document-supported name,,Ika South,,No map alert,,,,INEC ward 10/08/05,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00410,Document-supported name,,Ika South,,No map alert,,,,INEC 10/08/03/003,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00411,Document-supported name,,Ika South,,No map alert,,,,INEC 10/08/04/007,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00412,Document-supported name,,Ika South,,No map alert,,,,INEC 10/08/10/006,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00414,Document-supported name,,Ika South,,No map alert,,,,INEC ward 10/08/07,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00419,Document-supported name,,Ika South,,No map alert,,,,INEC 10/08/04/011,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00437,Document-supported name,,Ika South,,No map alert,,,,INEC 10/08/10/002,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00444,Document-supported name,,Isoko North,,No map alert,,,,INEC 10/09/01/017,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00445,Document-supported name,,Isoko North,,No map alert,,,,INEC 10/09/03/009,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00448,Document-supported name,,Isoko North,,No map alert,,,,INEC 10/09/12/006,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00451,Document-supported name,,Isoko North,,No map alert,,,,INEC 10/09/04/003,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00457,Document-supported name,,Isoko North,,No map alert,,,,INEC ward 10/09/07,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00467,Document-supported name,,Isoko North,,No map alert,,,,INEC 10/09/05/001,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00469,Document-supported name,,Isoko North,,No map alert,,,Iluelogbo,INEC ward 10/09/05,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00474,Document-supported name,,Isoko North,,No map alert,,,,INEC 10/09/07/005,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00478,Document-supported name,,Isoko North,,No map alert,,,,INEC ward 10/09/01,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00479,Document-supported name,,Isoko North,,No map alert,,,,INEC ward 10/09/01,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00484,Document-supported name,,Isoko North,,No map alert,,,,INEC ward 10/09/04,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00495,Document-supported name,,Isoko North,,No map alert,,,,INEC ward 10/09/13,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00496,Document-supported name,,Isoko North,,No map alert,,,,INEC 10/09/03/014,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00498,Document-supported name,,Isoko North,,No map alert,,,,INEC ward 10/09/09,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00513,Document-supported name,,Isoko South,,No map alert,,,,INEC 10/10/03/026,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00523,Document-supported name,,Isoko South,,No map alert,,,,INEC ward 10/10/03,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00528,Document-supported name,,Isoko South,,No map alert,,,,INEC 10/10/03/017,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00538,Document-supported name,,Isoko South,,No map alert,,,,INEC 10/10/11/008,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00539,Document-supported name,,Isoko South,,No map alert,,,,INEC ward 10/10/07,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00540,Document-supported name,,Isoko South,,No map alert,,,,INEC ward 10/10/07,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00543,Document-supported name,,Isoko South,,No map alert,,,,INEC ward 10/10/10,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00565,Document-supported name,,Isoko South,,No map alert,,,,INEC 10/10/03/011,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00570,Document-supported name,,Isoko South,,No map alert,,,,INEC 10/10/01/001,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00571,Document-supported name,,Isoko South,,No map alert,,,,INEC ward 10/10/01,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00572,Document-supported name,,Isoko South,,No map alert,,,,INEC ward 10/10/06,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00577,Document-supported name,,Isoko South,,No map alert,,,,INEC 10/10/07/009,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00578,Document-supported name,,Isoko South,,No map alert,,,,INEC 10/10/03/012,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00579,Document-supported name,,Isoko South,,No map alert,,,,INEC 10/10/03/012,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00588,Document-supported name,,Isoko South,,No map alert,,,,INEC 10/10/03/019,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00589,Document-supported name,,Isoko South,,No map alert,,,,INEC 10/10/03/018,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00597,Document-supported name,,Isoko South,,No map alert,,,,INEC ward 10/10/05,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00598,Document-supported name,,Isoko South,,No map alert,,,,INEC ward 10/10/04,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00623,Document-supported name,,Ndokwa East,,No map alert,,,,INEC 10/11/04/008,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00629,Document-supported name,,Ndokwa East,,No map alert,,,,INEC 10/11/08/006,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00631,Document-supported name,,Ndokwa East,,No map alert,,,,INEC ward 10/11/10,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00637,Document-supported name,,Ndokwa East,,No map alert,,,,INEC 10/11/08/004,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00646,Document-supported name,,Ndokwa East,,No map alert,,,,INEC 10/11/07/001,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00667,Document-supported name,,Ndokwa East,,No map alert,,,,INEC 10/11/09/007,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00668,Document-supported name,,Ndokwa East,,No map alert,,,Ibedeni,INEC ward 10/11/08,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00670,Document-supported name,,Ndokwa East,,No map alert,,,,INEC 10/11/09/012,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00686,Document-supported name,,Ndokwa East,,No map alert,,,,INEC 10/11/02/005,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00709,Document-supported name,,Ndokwa East,,No map alert,,,,INEC 10/11/04/009,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00711,Document-supported name,,Ndokwa East,,No map alert,,,,INEC 10/11/02/008,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00712,Document-supported name,,Ndokwa East,,No map alert,,,,INEC 10/11/08/002,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00720,Document-supported name,,Ndokwa East,,No map alert,,,,INEC 10/11/02/009,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00725,Document-supported name,,Ndokwa East,,No map alert,,,,INEC 10/11/04/023,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00726,Document-supported name,,Ndokwa East,,No map alert,,,,INEC 10/11/04/023,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00737,Document-supported name,,Ndokwa East,,No map alert,,,,INEC 10/11/06/006,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00744,Document-supported name,,Ndokwa East,,No map alert,,,,INEC ward 10/11/01,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00745,Document-supported name,,Ndokwa East,,No map alert,,,,INEC ward 10/11/01,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00763,Document-supported name,,Ndokwa East,,No map alert,,,,INEC 10/11/02/001,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00771,Document-supported name,,Ndokwa East,,No map alert,,,,INEC 10/11/01/007,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00778,Document-supported name,,Ndokwa East,,No map alert,,,,INEC 10/11/04/011,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00783,Document-supported name,,Ndokwa East,,No map alert,,,,INEC 10/11/05/012,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00784,Document-supported name,,Ndokwa East,,No map alert,,,,INEC 10/11/10/021,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00786,Document-supported name,,Ndokwa East,,No map alert,,,,INEC 10/11/01/005,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00787,Document-supported name,,Ndokwa East,,No map alert,,,,INEC 10/11/01/005,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00788,Document-supported name,,Ndokwa East,,No map alert,,,,INEC 10/11/06/009,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00789,Document-supported name,,Ndokwa East,,No map alert,,,,INEC 10/11/06/008,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00790,Document-supported name,,Ndokwa East,,No map alert,,,,INEC 10/11/06/008,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00791,Document-supported name,,Ndokwa West,,No map alert,,,,INEC ward 10/12/08,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00803,Document-supported name,,Ndokwa West,,No map alert,,,,INEC ward 10/12/01,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00813,Document-supported name,,Ndokwa West,,No map alert,,,,INEC ward 10/12/06,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00814,Document-supported name,,Ndokwa West,,No map alert,,,,INEC 10/12/05/015,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00818,Document-supported name,,Ndokwa West,,No map alert,,,,INEC 10/12/05/003,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00824,Document-supported name,,Ndokwa West,,No map alert,,,,INEC 10/12/01/022,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00827,Document-supported name,,Ndokwa West,,No map alert,,,,INEC 10/12/01/010,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00828,Document-supported name,,Ndokwa West,,No map alert,,,,INEC ward 10/12/02,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00829,Document-supported name,,Ndokwa West,,No map alert,,,,INEC 10/12/06/015,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00831,Document-supported name,,Okpe,,No map alert,,,,INEC 10/13/04/004,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00833,Document-supported name,,Okpe,,No map alert,,,,INEC 10/13/08/001,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00834,Document-supported name,,Okpe,,No map alert,,,,INEC ward 10/13/05,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00842,Document-supported name,,Okpe,,No map alert,,,,INEC 10/13/08/004,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00843,Document-supported name,,Okpe,,No map alert,,,,INEC 10/13/07/019,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00844,Document-supported name,,Okpe,,No map alert,,,,INEC 10/13/04/013,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00846,Document-supported name,,Okpe,,No map alert,,,,INEC 10/13/08/016,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00848,Document-supported name,,Okpe,,No map alert,,,,INEC 10/13/08/010,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00849,Document-supported name,,Okpe,,No map alert,,,,INEC 10/13/09/004,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00850,Document-supported name,,Okpe,,No map alert,,,,INEC 10/13/10/035,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00852,Document-supported name,,Okpe,,No map alert,,,,INEC ward 10/13/07,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00854,Document-supported name,,Okpe,,No map alert,,,,INEC 10/13/04/015,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00856,Document-supported name,,Okpe,,No map alert,,,,INEC 10/13/09/011,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00857,Document-supported name,,Okpe,,No map alert,,,,INEC 10/13/09/013,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00858,Document-supported name,,Okpe,,No map alert,,,,INEC 10/13/03/045,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00860,Document-supported name,,Okpe,,No map alert,,,,INEC 10/13/09/016,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00864,Document-supported name,,Okpe,,No map alert,,,,INEC 10/13/09/008,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00867,Document-supported name,,Okpe,,No map alert,,,,INEC 10/13/04/011,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00873,Document-supported name,,Okpe,,No map alert,,,,INEC 10/13/09/006,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00880,Document-supported name,,Okpe,,No map alert,,,,INEC 10/13/07/014,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00883,Document-supported name,,Okpe,,No map alert,,,,INEC 10/13/08/014,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00884,Document-supported name,,Okpe,,No map alert,,,,INEC ward 10/13/01,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00885,Document-supported name,,Okpe,,No map alert,,,,INEC 10/13/03/033,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00886,Document-supported name,,Okpe,,No map alert,,,,INEC 10/13/08/001,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00887,Document-supported name,,Okpe,,No map alert,,,,INEC ward 10/13/02,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00888,Document-supported name,,Okpe,,No map alert,,,,INEC 10/13/06/007,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00889,Document-supported name,,Okpe,,No map alert,,,,INEC 10/13/09/003,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00890,Document-supported name,,Okpe,,No map alert,,,,INEC 10/13/03/011,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00893,Document-supported name,,Okpe,,No map alert,,,,INEC 10/13/02/009,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00895,Document-supported name,,Oshimili North,,No map alert,,,,INEC ward 10/14/01,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00905,Document-supported name,,Oshimili North,,No map alert,,,,INEC ward 10/14/04,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00906,Document-supported name,,Oshimili North,,No map alert,,,,INEC ward 10/14/03,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00907,Document-supported name,,Oshimili North,,No map alert,,,,INEC ward 10/14/03,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00912,Document-supported name,,Oshimili North,,No map alert,,,,INEC 10/14/03/001,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00914,Document-supported name,,Oshimili North,,No map alert,,,,INEC 10/14/01/007,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00920,Document-supported name,,Oshimili North,,No map alert,,,,INEC ward 10/14/09,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00922,Document-supported name,,Oshimili North,,No map alert,,,,INEC 10/14/06/015,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00924,Document-supported name,,Oshimili North,,No map alert,,,,INEC 10/14/05/004,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00931,Document-supported name,,Oshimili South,,No map alert,,,,INEC 10/15/01/008,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00932,Document-supported name,,Oshimili South,,No map alert,,,,INEC 10/15/09/013,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00933,Document-supported name,,Oshimili South,,No map alert,,,,INEC 10/15/04/025,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00936,Document-supported name,,Oshimili South,,No map alert,,,,INEC 10/15/02/013,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00937,Document-supported name,,Oshimili South,,No map alert,,,,INEC 10/15/02/021,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00940,Document-supported name,,Oshimili South,,No map alert,,,,INEC ward 10/15/03,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00941,Document-supported name,,Oshimili South,,No map alert,,,,INEC 10/15/09/055,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00943,Document-supported name,,Patani,,No map alert,,,,INEC 10/16/10/012,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00950,Document-supported name,,Patani,,No map alert,,,,INEC 10/16/08/017,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00952,Document-supported name,,Patani,,No map alert,,,,INEC 10/16/07/004,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00963,Document-supported name,,Patani,,No map alert,,,Bolouangiama,INEC ward 10/16/08,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00984,Document-supported name,,Patani,,No map alert,,,,INEC 10/16/05/007,,Same name in an official record of the same area. The position was not checked.
+NG-DE-00993,Document-supported name,,Patani,,No map alert,,,,INEC ward 10/16/09,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01008,Document-supported name,,Patani,,No map alert,,,,INEC ward 10/16/02,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01012,Document-supported name,,Patani,,No map alert,,,,INEC ward 10/16/07,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01025,Document-supported name,,Sapele,,No map alert,,,Amuokpe,INEC ward 10/17/09,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01034,Document-supported name,,Sapele,,No map alert,,,,INEC ward 10/17/10,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01035,Document-supported name,,Sapele,,No map alert,,,,INEC ward 10/17/10,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01037,Document-supported name,,Sapele,,No map alert,,,,INEC 10/17/09/017,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01041,Document-supported name,,Sapele,,No map alert,,,,INEC 10/17/10/004,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01042,Document-supported name,,Sapele,,No map alert,,,,INEC 10/17/10/020,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01046,Document-supported name,,Sapele,,No map alert,,,,INEC 10/17/11/013,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01050,Document-supported name,,Sapele,,No map alert,,,,INEC 10/17/09/037,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01056,Document-supported name,,Sapele,,No map alert,,,,INEC 10/17/11/004,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01064,Document-supported name,,Sapele,,No map alert,,,,INEC 10/17/01/019,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01068,Document-supported name,,Sapele,,No map alert,,,,INEC 10/17/11/010,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01070,Document-supported name,,Udu,,No map alert,,,,INEC ward 10/18/10,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01073,Document-supported name,,Udu,,No map alert,,,,INEC 10/18/08/004,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01074,Document-supported name,,Udu,,No map alert,,,,INEC 10/18/08/014,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01077,Document-supported name,,Udu,,No map alert,,,,INEC 10/18/09/018,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01081,Document-supported name,,Udu,,No map alert,,,,INEC 10/18/03/013,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01082,Document-supported name,,Udu,,No map alert,,,,INEC 10/18/01/004,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01086,Document-supported name,,Udu,,No map alert,,,,INEC 10/18/05/006,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01087,Document-supported name,,Udu,,No map alert,,,,INEC 10/18/05/011,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01088,Document-supported name,,Udu,,No map alert,,,,INEC 10/18/01/002,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01089,Document-supported name,,Udu,,No map alert,,,,INEC ward 10/18/07,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01090,Document-supported name,,Udu,,No map alert,,,,INEC 10/18/02/007,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01091,Document-supported name,,Udu,,No map alert,,,,INEC 10/18/02/004,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01092,Document-supported name,,Udu,,No map alert,,,,INEC 10/18/04/013,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01094,Document-supported name,,Udu,,No map alert,,,,INEC 10/18/04/012,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01095,Document-supported name,,Udu,,No map alert,,,,INEC 10/18/08/010,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01099,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/06/006,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01100,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/09/031,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01103,Document-supported name,,Ughelli North,,No map alert,,,,INEC ward 10/19/10,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01104,Document-supported name,,Ughelli North,,No map alert,,,,INEC ward 10/19/02,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01108,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/04/012,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01109,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/01/039,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01111,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/01/003,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01112,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/01/008,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01113,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/11/010,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01115,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/05/009,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01118,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/04/016,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01127,Document-supported name,,Ughelli North,,No map alert,,,,INEC ward 10/19/08,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01128,Document-supported name,,Ughelli North,,No map alert,,,,INEC ward 10/19/08,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01129,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/01/026,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01131,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/04/025,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01133,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/05/014,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01134,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/05/013,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01137,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/03/008,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01147,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/04/003,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01150,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/07/020,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01151,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/04/010,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01152,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/01/009,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01153,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/01/009,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01155,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/06/035,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01156,Document-supported name,,Ughelli North,,No map alert,,,,INEC ward 10/19/02,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01159,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/09/028,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01160,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/10/030,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01165,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/01/024,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01167,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/01/035,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01170,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/04/024,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01172,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/01/020,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01174,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/09/021,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01175,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/03/015,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01177,Document-supported name,,Ughelli North,,No map alert,,,,INEC ward 10/19/03,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01180,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/01/025,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01185,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/04/022,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01186,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/04/031,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01188,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/02/019,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01190,Document-supported name,,Ughelli North,,No map alert,,,,INEC ward 10/19/09,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01191,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/01/032,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01192,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/01/016,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01193,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/04/020,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01194,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/05/002,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01196,Document-supported name,,Ughelli North,,No map alert,,,,INEC ward 10/19/05,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01197,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/02/013,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01199,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/04/028,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01200,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/07/017,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01201,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/08/010,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01206,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/10/013,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01207,Document-supported name,,Ughelli North,,No map alert,,,,INEC 10/19/10/026,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01209,Document-supported name,,Ughelli North,,No map alert,,,,INEC ward 10/19/09,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01214,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/04/009,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01215,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/09/008,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01217,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/05/016,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01219,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/05/014,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01221,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/07/016,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01222,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/01/021,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01227,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/11/017,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01228,Document-supported name,,Ughelli South,,No map alert,,,,INEC ward 10/20/06,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01231,Document-supported name,,Ughelli South,,No map alert,,,,INEC ward 10/20/07,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01233,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/07/007,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01234,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/07/008,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01237,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/11/012,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01241,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/09/006,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01243,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/09/010,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01269,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/09/017,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01270,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/02/012,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01271,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/04/002,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01272,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/06/009,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01273,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/06/009,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01275,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/01/011,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01277,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/04/010,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01280,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/10/001,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01282,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/11/001,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01283,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/02/007,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01284,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/02/014,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01285,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/02/014,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01287,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/11/002,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01289,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/07/020,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01290,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/08/009,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01292,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/11/009,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01294,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/05/010,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01306,Document-supported name,,Ughelli South,,No map alert,,,,INEC 10/20/07/010,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01311,Document-supported name,,Ukwuani,,No map alert,,,,INEC ward 10/21/05,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01312,Document-supported name,,Ukwuani,,No map alert,,,,INEC 10/21/09/003,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01315,Document-supported name,,Ukwuani,,No map alert,,,,INEC ward 10/21/09,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01316,Document-supported name,,Ukwuani,,No map alert,,,,INEC 10/21/04/005,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01322,Document-supported name,,Ukwuani,,No map alert,,,,INEC ward 10/21/08,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01324,Document-supported name,,Ukwuani,,No map alert,,,,INEC ward 10/21/04,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01326,Document-supported name,,Ukwuani,,No map alert,,,,INEC ward 10/21/01,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01327,Document-supported name,,Uvwie,,No map alert,,,,INEC ward 10/22/01,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01329,Document-supported name,,Uvwie,,No map alert,,,,INEC ward 10/22/09,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01330,Document-supported name,,Uvwie,,No map alert,,,Enerhen I,INEC ward 10/22/03,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01339,Document-supported name,,Uvwie,,No map alert,,,,INEC 10/22/07/013,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01340,Document-supported name,,Uvwie,,No map alert,,,,INEC ward 10/22/05,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01341,Document-supported name,,Uvwie,,No map alert,,,,INEC ward 10/22/06,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01342,Document-supported name,,Uvwie,,No map alert,,,,INEC 10/22/07/013,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01373,Document-supported name,,Warri North,,No map alert,,,,INEC ward 10/23/03,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01381,Document-supported name,,Warri North,,No map alert,,,,INEC 10/23/01/019,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01383,Document-supported name,,Warri North,,No map alert,,,,INEC ward 10/23/04,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01394,Document-supported name,,Warri North,,No map alert,,,,INEC ward 10/23/02,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01403,Document-supported name,,Warri North,,No map alert,,,,INEC 10/23/01/013,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01406,Document-supported name,,Warri North,,No map alert,,,,INEC ward 10/23/05,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01407,Document-supported name,,Warri North,,No map alert,,,,INEC 10/23/05/026,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01408,Document-supported name,,Warri North,,No map alert,,,,INEC 10/23/04/006,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01409,Document-supported name,,Warri North,,No map alert,,,,INEC 10/23/04/006,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01411,Document-supported name,,Warri North,,No map alert,,,,INEC 10/23/03/016,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01412,Document-supported name,,Warri North,,No map alert,,,,INEC 10/23/01/026,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01419,Document-supported name,,Warri North,,No map alert,,,,INEC ward 10/23/10,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01420,Document-supported name,,Warri North,,No map alert,,,,INEC ward 10/23/01,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01429,Document-supported name,,Warri North,,No map alert,,,,INEC ward 10/23/07,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01436,Document-supported name,,Warri North,,No map alert,,,,INEC 10/23/02/004,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01437,Document-supported name,,Warri North,,No map alert,,,,INEC 10/23/02/005,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01449,Document-supported name,,Warri North,,No map alert,,,,INEC 10/23/06/017,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01455,Document-supported name,,Warri North,,No map alert,,,,INEC 10/23/01/024,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01456,Document-supported name,,Warri North,,No map alert,,,,INEC 10/23/01/024,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01472,Document-supported name,,Warri South,,No map alert,,,,INEC 10/24/08/024,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01477,Document-supported name,,Warri South,,No map alert,,,,INEC 10/24/04/021,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01486,Document-supported name,,Warri South,,No map alert,,,,INEC 10/24/09/022,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01488,Document-supported name,,Warri South,,No map alert,,,Edjeba,INEC ward 10/24/10,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01493,Document-supported name,,Warri South,,No map alert,,,,INEC 10/24/03/009,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01500,Document-supported name,,Warri South,,No map alert,,,,INEC 10/24/01/017,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01501,Document-supported name,,Warri South,,No map alert,,,,INEC ward 10/24/09,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01504,Document-supported name,,Warri South,,No map alert,,,,INEC 10/24/02/006,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01512,Document-supported name,,Warri South,,No map alert,,,,INEC 10/24/09/010,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01514,Document-supported name,,Warri South,,No map alert,,,,INEC 10/24/01/001,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01516,Document-supported name,,Warri South,,No map alert,,,,INEC ward 10/24/02,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01518,Document-supported name,,Warri South,,No map alert,,,,INEC 10/24/07/006,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01521,Document-supported name,,Warri South,,No map alert,,,,INEC 10/24/03/014,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01522,Document-supported name,,Warri South,,No map alert,,,,INEC ward 10/24/08,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01525,Document-supported name,,Warri South,,No map alert,,,,INEC 10/24/11/012,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01529,Document-supported name,,Warri South,,No map alert,,,,INEC 10/24/01/006,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01530,Document-supported name,,Warri South,,No map alert,,,,INEC 10/24/01/003,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01532,Document-supported name,,Warri South,,No map alert,,,,INEC 10/24/02/008,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01535,Document-supported name,,Warri South,,No map alert,,,,INEC 10/24/01/004,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01536,Document-supported name,,Warri South,,No map alert,,,,INEC 10/24/01/004,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01537,Document-supported name,,Warri South,,No map alert,,,,INEC ward 10/24/07,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01541,Document-supported name,,Warri South,,No map alert,,,,INEC 10/24/01/014,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01544,Document-supported name,,Warri South,,No map alert,,,,INEC 10/24/04/011,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01546,Document-supported name,,Warri South,,No map alert,,,,INEC 10/24/04/003,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01549,Document-supported name,,Warri South,,No map alert,,,,INEC 10/24/01/005,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01552,Document-supported name,,Warri South,,No map alert,,,,INEC 10/24/06/032,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01558,Document-supported name,,Warri South-West,,No map alert,,,,INEC ward 10/25/09,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01559,Document-supported name,,Warri South-West,,No map alert,,,,INEC ward 10/25/03,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01563,Document-supported name,,Warri South-West,,No map alert,,,,INEC 10/25/08/024,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01568,Document-supported name,,Warri South-West,,No map alert,,,,INEC 10/25/02/013,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01570,Document-supported name,,Warri South-West,,No map alert,,,,INEC 10/25/04/047,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01576,Document-supported name,,Warri South-West,,No map alert,,,,INEC 10/25/04/011,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01596,Document-supported name,,Warri South-West,,No map alert,,,,INEC ward 10/25/05,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01599,Document-supported name,,Warri South-West,,No map alert,,,,INEC 10/25/03/020,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01601,Document-supported name,,Warri South-West,,No map alert,,,,INEC 10/25/04/009,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01602,Document-supported name,,Warri South-West,,No map alert,,,,INEC ward 10/25/02,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01605,Document-supported name,,Warri South-West,,No map alert,,,,INEC 10/25/04/003,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01611,Document-supported name,,Warri South-West,,No map alert,,,,INEC ward 10/25/07,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01617,Document-supported name,,Warri South-West,,No map alert,,,,INEC 10/25/01/022,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01619,Document-supported name,,Warri South-West,,No map alert,,,,INEC ward 10/25/01,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01623,Document-supported name,,Warri South-West,,No map alert,,,,INEC ward 10/25/10,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01626,Document-supported name,,Warri South-West,,No map alert,,,,INEC 10/25/06/001,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01628,Document-supported name,,Warri South-West,,No map alert,,,,INEC 10/25/09/008,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01631,Document-supported name,,Warri South-West,,No map alert,,,,INEC 10/25/04/047,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01644,Document-supported name,,Warri South-West,,No map alert,,,,INEC 10/25/03/014,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01646,Document-supported name,,Warri South-West,,No map alert,,,,INEC 10/25/05/040,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01650,Document-supported name,,Warri South-West,,No map alert,,,,INEC 10/25/05/048,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01668,Document-supported name,,Warri South-West,,No map alert,,,,INEC 10/25/05/060,,Same name in an official record of the same area. The position was not checked.
+NG-DE-01670,Document-supported name,,Warri South-West,,No map alert,,,,INEC ward 10/25/05,,Same name in an official record of the same area. The position was not checked.

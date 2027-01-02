@@ -1,7 +1,3 @@
 place_id,name,change,detail
-GH-BE-00098,Kintampo North,moved,29.7 km
-GH-BE-00167,Kintampo South,moved,28.3 km
-GH-BE-00250,Nkoranza South,district changed,Nkoranza North District -> Nkoranza South Municipal District
-GH-BE-00250,Nkoranza South,moved,12.7 km
-GH-BE-00326,Nkoranza North,district changed,Nkoranza South Municipal District -> Nkoranza North District
-GH-BE-00326,Nkoranza North,moved,14.9 km
+GH-BE-00680,Kajaji Town,added,"neighbourhood, Sene East District"
+GH-BE-00681,Mataheko,added,"neighbourhood, Sene East District"

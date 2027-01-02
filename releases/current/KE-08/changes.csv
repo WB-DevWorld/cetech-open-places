@@ -1,0 +1,95 @@
+place_id,name,change,detail
+KE-08-00007,Homa Bay,status changed,draft -> supported
+KE-08-00033,Atela,status changed,draft -> supported
+KE-08-00048,Kowidi,status changed,draft -> supported
+KE-08-00063,Ramula,status changed,draft -> supported
+KE-08-00091,Kamser,status changed,draft -> supported
+KE-08-00092,Kanam,status changed,draft -> supported
+KE-08-00095,Kanyadhiang,status changed,draft -> supported
+KE-08-00097,Karabondi,status changed,draft -> supported
+KE-08-00098,Kawiti,status changed,draft -> supported
+KE-08-00102,Kobala,status changed,draft -> supported
+KE-08-00103,Kobila,status changed,draft -> supported
+KE-08-00109,Kowuor,status changed,draft -> supported
+KE-08-00117,Miriu,status changed,draft -> supported
+KE-08-00125,Oriang,status changed,draft -> supported
+KE-08-00132,Rakwaro,status changed,draft -> supported
+KE-08-00138,Samanga,status changed,draft -> merged
+KE-08-00158,Nyalenda,status changed,draft -> supported
+KE-08-00170,Sino Kagola,status changed,draft -> supported
+KE-08-00178,Kaswanga,status changed,draft -> supported
+KE-08-00186,Lambwe,status changed,draft -> supported
+KE-08-00189,Lwala,status changed,draft -> supported
+KE-08-00190,Mbita,status changed,draft -> supported
+KE-08-00208,Usao,status changed,draft -> supported
+KE-08-00212,Wanyama,status changed,draft -> supported
+KE-08-00213,Waondo,status changed,draft -> supported
+KE-08-00215,Waware,status changed,draft -> supported
+KE-08-00223,Got Kojowi,status changed,draft -> supported
+KE-08-00224,Kachola,status changed,draft -> supported
+KE-08-00225,Kobodo,status changed,draft -> supported
+KE-08-00227,Koguta,status changed,draft -> supported
+KE-08-00230,Langi,status changed,draft -> supported
+KE-08-00231,Magina,status changed,draft -> supported
+KE-08-00233,Maranyona,status changed,draft -> supported
+KE-08-00234,Mariwa,status changed,draft -> supported
+KE-08-00238,Ndere,status changed,draft -> supported
+KE-08-00239,Ndhiwa,status changed,draft -> supported
+KE-08-00240,Ndisi,status changed,draft -> supported
+KE-08-00241,Nyamanga,status changed,draft -> supported
+KE-08-00244,Nyarongi,status changed,draft -> supported
+KE-08-00248,Obera,status changed,draft -> supported
+KE-08-00250,Ogango,status changed,draft -> supported
+KE-08-00252,Okota,status changed,draft -> supported
+KE-08-00256,Ongeng,status changed,draft -> supported
+KE-08-00258,Oridi,status changed,draft -> supported
+KE-08-00260,Osani,status changed,draft -> supported
+KE-08-00261,Osure,status changed,draft -> supported
+KE-08-00262,Otange,status changed,draft -> supported
+KE-08-00263,Ototo,status changed,draft -> supported
+KE-08-00268,Rachar,status changed,draft -> supported
+KE-08-00269,Ralang,status changed,draft -> supported
+KE-08-00271,Ramoya,status changed,draft -> supported
+KE-08-00272,Rapedhi,status changed,draft -> supported
+KE-08-00273,Rarage,status changed,draft -> supported
+KE-08-00274,Ratang’a,status changed,draft -> supported
+KE-08-00278,Unga,status changed,draft -> supported
+KE-08-00279,Wachara,status changed,draft -> supported
+KE-08-00283,Wayaga,status changed,draft -> supported
+KE-08-00324,Kiabuya,status changed,draft -> supported
+KE-08-00330,Magunga,status changed,draft -> supported
+KE-08-00342,Sindo,status changed,draft -> supported
+KE-08-00343,Tonga,status changed,draft -> supported
+KE-08-00345,Homa Bay Town,added,"neighbourhood, Homa Bay Town"
+KE-08-00346,Kojwach,added,"suburb, Kabondo Kasipul"
+KE-08-00347,Kanyaluo,added,"suburb, Karachuonyo"
+KE-08-00348,Kendu Bay Town,added,"suburb, Karachuonyo"
+KE-08-00349,Kibiri,added,"suburb, Karachuonyo"
+KE-08-00350,North Karachuonyo,added,"suburb, Karachuonyo"
+KE-08-00351,Wang'chieng,added,"suburb, Karachuonyo"
+KE-08-00352,West Karachuonyo,added,"suburb, Karachuonyo"
+KE-08-00353,Central Kasipul,added,"suburb, Kasipul"
+KE-08-00354,East Kamagak,added,"suburb, Kasipul"
+KE-08-00355,South Kasipul,added,"suburb, Kasipul"
+KE-08-00356,West Kamagak,added,"suburb, Kasipul"
+KE-08-00357,West Kasipul,added,"suburb, Kasipul"
+KE-08-00358,Gembe,added,"suburb, Mbita"
+KE-08-00359,Kasgunga,added,"suburb, Mbita"
+KE-08-00360,Mfangano Island,added,"suburb, Mbita"
+KE-08-00361,Ogongo,added,"neighbourhood, Mbita"
+KE-08-00362,Rusinga Island,added,"suburb, Mbita"
+KE-08-00363,Wakinga,added,"suburb, Mbita"
+KE-08-00364,Waware,added,"suburb, Mbita"
+KE-08-00365,Kabuoch North,added,"suburb, Ndhiwa"
+KE-08-00366,Kanyadoto,added,"suburb, Ndhiwa"
+KE-08-00367,Kanyamwa Kologi,added,"suburb, Ndhiwa"
+KE-08-00368,Kanyamwa Kosewe,added,"suburb, Ndhiwa"
+KE-08-00369,Kanyikela,added,"suburb, Ndhiwa"
+KE-08-00370,Kwabwai,added,"suburb, Ndhiwa"
+KE-08-00371,Kagan,added,"suburb, Rangwe"
+KE-08-00372,Kochia,added,"suburb, Rangwe"
+KE-08-00373,God Ng'ielo Area,added,"neighbourhood, Suba"
+KE-08-00374,God Ponge,added,"neighbourhood, Suba"
+KE-08-00375,Gwassi North,added,"suburb, Suba"
+KE-08-00376,Gwassi South,added,"suburb, Suba"
+KE-08-00377,Kaksingiri West,added,"suburb, Suba"

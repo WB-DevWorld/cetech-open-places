@@ -1,0 +1,129 @@
+place_id,name,change,detail
+KE-22-00001,Isinga,status changed,draft -> supported
+KE-22-00002,Kakayuni,status changed,draft -> supported
+KE-22-00003,Kangundo,status changed,draft -> supported
+KE-22-00004,Kathaana,status changed,draft -> supported
+KE-22-00007,Kawethei,status changed,draft -> supported
+KE-22-00008,Kitwii,status changed,draft -> supported
+KE-22-00010,Kivi,status changed,draft -> supported
+KE-22-00015,Matetani,status changed,draft -> supported
+KE-22-00019,Mbusyani,status changed,draft -> supported
+KE-22-00020,Misyani,status changed,draft -> supported
+KE-22-00021,Muisuni,status changed,draft -> supported
+KE-22-00028,Ithaeni,status changed,draft -> supported
+KE-22-00030,Kaani,status changed,draft -> supported
+KE-22-00032,Kaiani,status changed,draft -> supported
+KE-22-00033,Kaliluni,status changed,draft -> supported
+KE-22-00045,Mbee,status changed,draft -> supported
+KE-22-00046,Mbuuni,status changed,draft -> supported
+KE-22-00048,Mitaboni,status changed,draft -> supported
+KE-22-00049,Miumbuni,status changed,draft -> supported
+KE-22-00052,Ngiini,status changed,draft -> supported
+KE-22-00053,Ngoleni,status changed,draft -> supported
+KE-22-00056,Thinu,status changed,draft -> supported
+KE-22-00057,EASTLEIGH,status changed,draft -> supported
+KE-22-00062,Iiuni,status changed,draft -> supported
+KE-22-00066,Kalama,status changed,draft -> supported
+KE-22-00071,Katelembo,status changed,draft -> supported
+KE-22-00072,Katheka-Kai,status changed,draft -> supported
+KE-22-00074,Katoloni,status changed,draft -> supported
+KE-22-00079,Kimutwa,status changed,draft -> supported
+KE-22-00080,Kinoi,status changed,draft -> supported
+KE-22-00081,Kitanga Settlement,status changed,draft -> supported
+KE-22-00087,Kivandini,status changed,draft -> supported
+KE-22-00088,Kola,status changed,draft -> supported
+KE-22-00089,Konza,status changed,draft -> supported
+KE-22-00096,Kyangala,status changed,draft -> supported
+KE-22-00098,Machakos,status changed,draft -> supported
+KE-22-00105,Mathatani,status changed,draft -> supported
+KE-22-00108,Misakwani,status changed,draft -> supported
+KE-22-00112,Mungala,status changed,draft -> supported
+KE-22-00113,Muthini,status changed,draft -> supported
+KE-22-00114,Mutituni,status changed,draft -> supported
+KE-22-00115,Muumandu,status changed,draft -> supported
+KE-22-00116,Ngelani,status changed,draft -> supported
+KE-22-00128,Kangonde,status changed,draft -> supported
+KE-22-00134,Kithyoko,status changed,draft -> supported
+KE-22-00135,Kivaa,status changed,draft -> supported
+KE-22-00138,Kyaani,status changed,draft -> supported
+KE-22-00139,Kyondoni,status changed,draft -> supported
+KE-22-00145,Masinga,status changed,draft -> supported
+KE-22-00147,Ndithiini,status changed,draft -> supported
+KE-22-00149,Thatha,status changed,draft -> supported
+KE-22-00150,Joska,status changed,draft -> supported
+KE-22-00152,Kanzalu,status changed,draft -> supported
+KE-22-00153,Katangini,status changed,draft -> supported
+KE-22-00157,Koma,status changed,draft -> supported
+KE-22-00158,Kyanzavi,status changed,draft -> supported
+KE-22-00160,Matheini,status changed,draft -> supported
+KE-22-00161,Matungulu,status changed,draft -> supported
+KE-22-00163,Nguluni,status changed,draft -> supported
+KE-22-00165,Sengani,status changed,draft -> supported
+KE-22-00167,Tala,status changed,draft -> supported
+KE-22-00169,Athi River,status changed,draft -> supported
+KE-22-00171,Githunguri,status changed,draft -> supported
+KE-22-00178,Mlolongo,status changed,draft -> supported
+KE-22-00182,Syokimau,status changed,draft -> supported
+KE-22-00184,Ikalaasa,status changed,draft -> supported
+KE-22-00188,Kabaa,status changed,draft -> supported
+KE-22-00190,Kaitha,status changed,draft -> supported
+KE-22-00193,Kambiti,status changed,draft -> supported
+KE-22-00194,Kamuthwa,status changed,draft -> supported
+KE-22-00196,Kangethe,status changed,draft -> supported
+KE-22-00199,Kathama,status changed,draft -> supported
+KE-22-00200,Katheka,status changed,draft -> supported
+KE-22-00201,Katitu,status changed,draft -> supported
+KE-22-00202,Katulani,status changed,draft -> supported
+KE-22-00206,Kilala,status changed,draft -> supported
+KE-22-00207,Kilembwa,status changed,draft -> supported
+KE-22-00210,Kithangaini,status changed,draft -> supported
+KE-22-00212,Kivumbu,status changed,draft -> supported
+KE-22-00216,Kwa Mutula,status changed,draft -> supported
+KE-22-00220,Kyamatula,status changed,draft -> supported
+KE-22-00222,Kyanganga,status changed,draft -> supported
+KE-22-00223,Kyawango,status changed,draft -> supported
+KE-22-00230,Makutano,status changed,draft -> supported
+KE-22-00231,Mango,status changed,draft -> supported
+KE-22-00233,Masii,status changed,draft -> supported
+KE-22-00236,Mbiuni,status changed,draft -> supported
+KE-22-00240,Muthetheni,status changed,draft -> supported
+KE-22-00241,Muthwani,status changed,draft -> supported
+KE-22-00243,Mwala,status changed,draft -> supported
+KE-22-00244,Myanyani,status changed,draft -> supported
+KE-22-00246,Ngamba,status changed,draft -> supported
+KE-22-00248,Nyaani,status changed,draft -> supported
+KE-22-00249,Utithini,status changed,draft -> supported
+KE-22-00250,Vyulia,status changed,draft -> supported
+KE-22-00252,Wamunyu,status changed,draft -> supported
+KE-22-00253,Wetaa,status changed,draft -> supported
+KE-22-00255,Yathui,status changed,draft -> supported
+KE-22-00256,Ikombe,status changed,draft -> supported
+KE-22-00257,Katangi,status changed,draft -> supported
+KE-22-00260,Kinyaata,status changed,draft -> supported
+KE-22-00262,Kithimani,status changed,draft -> supported
+KE-22-00265,Kyua,status changed,draft -> supported
+KE-22-00267,Mathingau,status changed,draft -> supported
+KE-22-00268,Matuu,status changed,draft -> supported
+KE-22-00273,Ndalani,status changed,draft -> supported
+KE-22-00275,Nzukini Estate,status changed,draft -> supported
+KE-22-00277,Yatta,status changed,draft -> supported
+KE-22-00278,Kathiani Central,added,"suburb, Kathiani"
+KE-22-00279,Lower Kaewa-Kaani,added,"suburb, Kathiani"
+KE-22-00280,Upper Kaewa-Iveti,added,"suburb, Kathiani"
+KE-22-00281,Kalama,added,"suburb, Machakos Town"
+KE-22-00282,Ngelani Estate,added,"neighbourhood, Machakos Town"
+KE-22-00283,Ekalakala,added,"suburb, Masinga"
+KE-22-00284,Kivaa,added,"suburb, Masinga"
+KE-22-00285,Muthesya,added,"suburb, Masinga"
+KE-22-00286,Kyeleni,added,"suburb, Matungulu"
+KE-22-00287,Matungulu west,added,"suburb, Matungulu"
+KE-22-00288,Avenue Estate,added,"neighbourhood, Mavoko"
+KE-22-00289,Beyond Fruits,added,"neighbourhood, Mavoko"
+KE-22-00290,Blue Triangle Village,added,"neighbourhood, Mavoko"
+KE-22-00291,Greatwall Gardens 1,added,"neighbourhood, Mavoko"
+KE-22-00292,Green Park Estate Athi River,added,"neighbourhood, Mavoko"
+KE-22-00293,Kinanie,added,"suburb, Mavoko"
+KE-22-00294,Lapfund Gardens,added,"neighbourhood, Mavoko"
+KE-22-00295,Syokimau-Mulolongo,added,"suburb, Mavoko"
+KE-22-00296,Kibauni,added,"suburb, Mwala"
+KE-22-00297,Makutano-Mwala,added,"suburb, Mwala"

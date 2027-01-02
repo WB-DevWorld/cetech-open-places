@@ -1,0 +1,5 @@
+name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
+Ikere Town,Ikere,7.506634,5.233244,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Ile-Elemoso,Ikere,7.495716,5.240004,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Oke-Odo,Ise/Orun,7.45665,5.422446,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Aaye-Oja Ekiti,Moba,8.006975,5.136196,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,

@@ -1,14 +1,14 @@
-place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
-KE-32-00087,Kapsabet,Emgwen,KE-32-00094,Nandi,Emgwen,0.94
-KE-32-00077,Arwos,Emgwen,KE-32-00139,Arwos,Nandi Hills,3.7
-KE-32-00102,Chemuswa,Mosop,KE-32-00103,Chemuswo,Mosop,0.0
-KE-32-00042,Hunters Tree,Chesumei,KE-32-00053,Kibanta,Chesumei,0.0
-KE-32-00042,Hunters Tree,Chesumei,KE-32-00060,Miti ya Hunter,Chesumei,0.0
-KE-32-00109,Kabisaga,Mosop,KE-32-00110,Kabiyet,Mosop,5.24
-KE-32-00110,Kabiyet,Mosop,KE-32-00115,Kapivet,Mosop,0.0
-KE-32-00110,Kabiyet,Mosop,KE-32-00116,Kapiyet,Mosop,0.0
-KE-32-00024,Koiparak,Aldai,KE-32-00025,Koiprak,Aldai,2.67
-KE-32-00149,Lessos,Nandi Hills,KE-32-00150,Lessos,Nandi Hills,5.47
-KE-32-00160,Chemase,Tinderet,KE-32-00161,Chemase,Tinderet,3.78
-KE-32-00063,Mosoriet,Chesumei,KE-32-00064,Mosoriot,Chesumei,2.66
-KE-32-00066,Mutwot,Chesumei,KE-32-00067,Mutwot,Chesumei,2.99
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart,listed_apart_by
+KE-32-00087,Kapsabet,Emgwen,KE-32-00094,Nandi,Emgwen,0.94,osm
+KE-32-00077,Arwos,Emgwen,KE-32-00139,Arwos,Nandi Hills,3.7,osm
+KE-32-00102,Chemuswa,Mosop,KE-32-00103,Chemuswo,Mosop,0.0,osm
+KE-32-00042,Hunters Tree,Chesumei,KE-32-00053,Kibanta,Chesumei,0.0,osm
+KE-32-00042,Hunters Tree,Chesumei,KE-32-00060,Miti ya Hunter,Chesumei,0.0,osm
+KE-32-00109,Kabisaga,Mosop,KE-32-00110,Kabiyet,Mosop,5.24,"geonames,osm"
+KE-32-00110,Kabiyet,Mosop,KE-32-00115,Kapivet,Mosop,0.0,osm
+KE-32-00110,Kabiyet,Mosop,KE-32-00116,Kapiyet,Mosop,0.0,osm
+KE-32-00024,Koiparak,Aldai,KE-32-00025,Koiprak,Aldai,2.67,
+KE-32-00149,Lessos,Nandi Hills,KE-32-00150,Lessos,Nandi Hills,5.47,geonames
+KE-32-00160,Chemase,Tinderet,KE-32-00161,Chemase,Tinderet,3.78,geonames
+KE-32-00063,Mosoriet,Chesumei,KE-32-00064,Mosoriot,Chesumei,2.66,geonames
+KE-32-00066,Mutwot,Chesumei,KE-32-00067,Mutwot,Chesumei,2.99,geonames

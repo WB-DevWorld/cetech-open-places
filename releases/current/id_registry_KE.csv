@@ -292,6 +292,11 @@ geonames,11670896,KE-01-00216
 overture,43e0d7c2-5731-4f3b-9c2e-f6c5170c1549,KE-01-00217
 geonames,179569,KE-01-00218
 overture,ee2829eb-cf2d-4a97-8f7a-f37c6cb4ea89,KE-01-00218
+cetech,keturwo|baringo north,KE-01-00219
+cetech,konoo|baringo north,KE-01-00220
+cetech,kuikui|baringo north,KE-01-00221
+cetech,muchukwo|baringo north,KE-01-00222
+cetech,ravine|eldama ravine,KE-01-00223
 geonames,201202,KE-02-00001
 geonames,200349,KE-02-00002
 dr5hn,64871,KE-02-00003
@@ -633,6 +638,19 @@ dr5hn,64877,KE-03-00182
 geonames,178202,KE-03-00182
 overture,ec9860ca-8f26-4659-a730-b35adee6928b,KE-03-00182
 geonames,11871559,KE-03-00183
+cetech,bumula|bumula,KE-03-00184
+cetech,siboti|bumula,KE-03-00185
+cetech,south bukusu|bumula,KE-03-00186
+cetech,west bukusu|bumula,KE-03-00187
+cetech,chepyuk|cheptais,KE-03-00188
+cetech,elgon|mt elgon,KE-03-00189
+cetech,kaptama|mt elgon,KE-03-00190
+cetech,lwandanyi|sirisia,KE-03-00191
+cetech,mbakalo|tongaren,KE-03-00192
+cetech,milima|tongaren,KE-03-00193
+cetech,ndalu|tongaren,KE-03-00194
+cetech,tongaren|tongaren,KE-03-00195
+cetech,maraka|webuye east,KE-03-00196
 overture,dbe7370d-2165-48b2-8777-f10ea390271a,KE-04-00001
 overture,ddd60762-a83d-447f-bbea-adce12e95e87,KE-04-00002
 overture,5a1d43f3-efb1-4bb7-a74b-9b08294bea05,KE-04-00003
@@ -1161,6 +1179,23 @@ overture,ae2dfd44-da2c-4817-8d02-dc334140d742,KE-04-00450
 geonames,181730,KE-04-00451
 overture,6fac7c49-53e1-46b5-b752-ef1be7fcf880,KE-04-00452
 overture,50a039b8-74e8-4a1a-83a7-c18376a85cba,KE-04-00453
+cetech,elugulu|butula,KE-04-00454
+cetech,kingandole|butula,KE-04-00455
+cetech,marachi central|butula,KE-04-00456
+cetech,marachi east|butula,KE-04-00457
+cetech,marachi north|butula,KE-04-00458
+cetech,marachi west|butula,KE-04-00459
+cetech,busibwabo|matayos,KE-04-00460
+cetech,mayenje|matayos,KE-04-00461
+cetech,bukhayo central|nambale,KE-04-00462
+cetech,bukhayo east|nambale,KE-04-00463
+cetech,agenga nanguba|samia,KE-04-00464
+cetech,bwiri|samia,KE-04-00465
+cetech,angurai east|teso north,KE-04-00466
+cetech,angurai north|teso north,KE-04-00467
+cetech,angurai south|teso north,KE-04-00468
+cetech,chakol north|teso south,KE-04-00469
+cetech,chakol south|teso south,KE-04-00470
 geonames,200961,KE-05-00001
 geonames,200199,KE-05-00002
 geonames,10340733,KE-05-00003
@@ -1465,6 +1500,9 @@ geonames,181005,KE-06-00132
 overture,12648db6-d701-4864-8d3d-73d7a740520b,KE-06-00132
 overture,c87a80aa-5f50-4c24-a938-5ef43c7181eb,KE-06-00133
 geonames,180981,KE-06-00134
+cetech,ruguru|manyatta,KE-06-00135
+cetech,ruguru ngandori|manyatta,KE-06-00136
+cetech,meka|mbeere south,KE-06-00137
 overture,c069ff27-37ad-4bcd-839b-1f2e62ec0261,KE-07-00001
 overture,9b36f73d-a7fa-4025-860d-bb8a2e91b8ee,KE-07-00002
 overture,aa051d12-0264-4ac1-a167-360e28fffaff,KE-07-00003
@@ -1707,6 +1745,7 @@ overture,621741d8-b49a-4819-9901-dd7b8761b6e4,KE-07-00208
 geonames,11881700,KE-07-00209
 overture,9ba78584-8048-4dca-97f1-715c8255d768,KE-07-00210
 overture,b2a4ce59-3215-47c7-b872-b0dd171caa91,KE-07-00211
+cetech,bula junction|lagdera,KE-07-00212
 geonames,201302,KE-08-00001
 geonames,200752,KE-08-00002
 overture,397e312b-5b64-49c8-9a7a-2ced1f7fd183,KE-08-00002
@@ -2117,6 +2156,39 @@ overture,3200b6c2-be46-4725-9c43-72fa982bad93,KE-08-00342
 geonames,179105,KE-08-00343
 overture,14fd3224-5ee5-4a62-8ebd-a5627603f839,KE-08-00343
 geonames,178124,KE-08-00344
+cetech,homa bay town|homa bay town,KE-08-00345
+cetech,kojwach|kabondo kasipul,KE-08-00346
+cetech,kanyaluo|karachuonyo,KE-08-00347
+cetech,kendu bay town|karachuonyo,KE-08-00348
+cetech,kibiri|karachuonyo,KE-08-00349
+cetech,north karachuonyo|karachuonyo,KE-08-00350
+cetech,wangchieng|karachuonyo,KE-08-00351
+cetech,west karachuonyo|karachuonyo,KE-08-00352
+cetech,central kasipul|kasipul,KE-08-00353
+cetech,east kamagak|kasipul,KE-08-00354
+cetech,south kasipul|kasipul,KE-08-00355
+cetech,west kamagak|kasipul,KE-08-00356
+cetech,west kasipul|kasipul,KE-08-00357
+cetech,gembe|mbita,KE-08-00358
+cetech,kasgunga|mbita,KE-08-00359
+cetech,mfangano island|mbita,KE-08-00360
+cetech,ogongo|mbita,KE-08-00361
+cetech,rusinga island|mbita,KE-08-00362
+cetech,wakinga|mbita,KE-08-00363
+cetech,waware|mbita,KE-08-00364
+cetech,kabuoch north|ndhiwa,KE-08-00365
+cetech,kanyadoto|ndhiwa,KE-08-00366
+cetech,kanyamwa kologi|ndhiwa,KE-08-00367
+cetech,kanyamwa kosewe|ndhiwa,KE-08-00368
+cetech,kanyikela|ndhiwa,KE-08-00369
+cetech,kwabwai|ndhiwa,KE-08-00370
+cetech,kagan|rangwe,KE-08-00371
+cetech,kochia|rangwe,KE-08-00372
+cetech,god ngielo area|suba,KE-08-00373
+cetech,god ponge|suba,KE-08-00374
+cetech,gwassi north|suba,KE-08-00375
+cetech,gwassi south|suba,KE-08-00376
+cetech,kaksingiri west|suba,KE-08-00377
 overture,444431ae-9e48-4747-b180-1d07c1f849c1,KE-09-00001
 geonames,188436,KE-09-00002
 overture,ef0c909e-45ea-41de-89f9-4473bb81453f,KE-09-00002
@@ -2207,6 +2279,7 @@ overture,4166f4a9-8331-4d50-98a8-05aaa97f5b10,KE-09-00072
 overture,8358abf0-1ab6-4282-b815-84b3965d05d0,KE-09-00073
 overture,db05ab75-5d09-4329-90d8-d06ccff897ab,KE-09-00074
 overture,0cfb068a-0ddd-4442-af63-3db481ee0638,KE-09-00075
+cetech,kiwanjani|isiolo central,KE-09-00076
 geonames,200542,KE-10-00001
 overture,d460020b-a197-49de-8758-eb7417357259,KE-10-00001
 geonames,196506,KE-10-00002
@@ -2435,6 +2508,26 @@ geonames,181142,KE-10-00170
 overture,127a8435-b3eb-4541-a97b-c32f6542152c,KE-10-00170
 overture,17b95726-e049-42c2-aafe-3a0d2069441b,KE-10-00171
 overture,5172d21f-20a0-4e4a-a796-c0477e2dc7ed,KE-10-00172
+cetech,dalalekutuk|kajiado central,KE-10-00173
+cetech,ildamat|kajiado central,KE-10-00174
+cetech,matapato north|kajiado central,KE-10-00175
+cetech,purko|kajiado central,KE-10-00176
+cetech,chuna estate|kajiado east,KE-10-00177
+cetech,ilpolosat|kajiado east,KE-10-00178
+cetech,kaputiei north|kajiado east,KE-10-00179
+cetech,kenyawa poka|kajiado east,KE-10-00180
+cetech,kisaju|kajiado east,KE-10-00181
+cetech,noonkopir|kajiado east,KE-10-00182
+cetech,olturoto|kajiado east,KE-10-00183
+cetech,kware|kajiado north,KE-10-00184
+cetech,laiser hill|kajiado north,KE-10-00185
+cetech,mathare b|kajiado north,KE-10-00186
+cetech,nkaimurunya|kajiado north,KE-10-00187
+cetech,olkeri|kajiado north,KE-10-00188
+cetech,ewuaso kedong|kajiado west,KE-10-00189
+cetech,ewuaso oonkidongi|kajiado west,KE-10-00190
+cetech,keekonyokie|kajiado west,KE-10-00191
+cetech,kibiko|kajiado west,KE-10-00192
 geonames,200219,KE-11-00001
 geonames,11871521,KE-11-00002
 geonames,200152,KE-11-00003
@@ -2829,6 +2922,45 @@ geonames,179962,KE-11-00339
 overture,032b41df-0414-4975-9d4a-520ecae10c27,KE-11-00340
 geonames,178560,KE-11-00341
 overture,808cdf0c-2b4a-4b51-b580-f20dc73d1a6b,KE-11-00341
+cetech,marama central|butere,KE-11-00342
+cetech,marama south|butere,KE-11-00343
+cetech,marenyo shianda|butere,KE-11-00344
+cetech,idakho central|ikolomani,KE-11-00345
+cetech,idakho east|ikolomani,KE-11-00346
+cetech,idakho south|ikolomani,KE-11-00347
+cetech,kisa central|khwisero,KE-11-00348
+cetech,kisa east|khwisero,KE-11-00349
+cetech,kisa north|khwisero,KE-11-00350
+cetech,kisa west|khwisero,KE-11-00351
+cetech,likuyani|likuyani,KE-11-00352
+cetech,nzoia|likuyani,KE-11-00353
+cetech,sango|likuyani,KE-11-00354
+cetech,sinoko|likuyani,KE-11-00355
+cetech,chekalini|lugari,KE-11-00356
+cetech,chevaywa|lugari,KE-11-00357
+cetech,lumakanda|lugari,KE-11-00358
+cetech,mautuma|lugari,KE-11-00359
+cetech,kefinco estate|lurambi,KE-11-00360
+cetech,sheywe|lurambi,KE-11-00361
+cetech,shirere|lurambi,KE-11-00362
+cetech,butali chegulo|malava,KE-11-00363
+cetech,east kabras|malava,KE-11-00364
+cetech,manda shivanga|malava,KE-11-00365
+cetech,south kabras|malava,KE-11-00366
+cetech,west kabras|malava,KE-11-00367
+cetech,namamali|matungu,KE-11-00368
+cetech,east wanga|mumias east,KE-11-00369
+cetech,malaha isongo makunga|mumias east,KE-11-00370
+cetech,artisan estate|mumias west,KE-11-00371
+cetech,etenje|mumias west,KE-11-00372
+cetech,managerial estate|mumias west,KE-11-00373
+cetech,mjini|mumias west,KE-11-00374
+cetech,bunyala central|navakholo,KE-11-00375
+cetech,bunyala west|navakholo,KE-11-00376
+cetech,isukha central|shinyalu,KE-11-00377
+cetech,isukha east|shinyalu,KE-11-00378
+cetech,isukha north|shinyalu,KE-11-00379
+cetech,isukha south|shinyalu,KE-11-00380
 geonames,201215,KE-12-00001
 overture,8d342bf2-a820-4734-bff1-e1acf44ac0c7,KE-12-00001
 overture,770c6117-aa06-467c-a6ab-ec784b05681e,KE-12-00002
@@ -2984,6 +3116,16 @@ geonames,179970,KE-12-00121
 geonames,179949,KE-12-00122
 overture,7048ddd4-223c-470e-b0cc-19f11b3c9ce0,KE-12-00122
 geonames,11964408,KE-12-00123
+cetech,kapkugerwet|ainamoi,KE-12-00124
+cetech,kipchebor|ainamoi,KE-12-00125
+cetech,kipchimchim|ainamoi,KE-12-00126
+cetech,chaik|belgut,KE-12-00127
+cetech,waldai|belgut,KE-12-00128
+cetech,chesinende|kipkelion east,KE-12-00129
+cetech,chilchila|kipkelion west,KE-12-00130
+cetech,kamasian|kipkelion west,KE-12-00131
+cetech,kunyak|kipkelion west,KE-12-00132
+cetech,soin|sigowet soin,KE-12-00133
 geonames,200576,KE-13-00001
 geonames,200513,KE-13-00002
 geonames,197970,KE-13-00003
@@ -3473,6 +3615,40 @@ dr5hn,64874,KE-13-00412
 geonames,179330,KE-13-00412
 overture,ccbf0662-b739-4bae-9888-2d6434f12a19,KE-13-00412
 geonames,178859,KE-13-00413
+cetech,chania|gatundu north,KE-13-00414
+cetech,githobokoni|gatundu north,KE-13-00415
+cetech,ndarugu|gatundu south,KE-13-00416
+cetech,kalimoni|juja,KE-13-00417
+cetech,mhasibu bustani|juja,KE-13-00418
+cetech,murera|juja,KE-13-00419
+cetech,theta|juja,KE-13-00420
+cetech,wietethie|juja,KE-13-00421
+cetech,nyadhuna|kabete,KE-13-00422
+cetech,cianda|kiambaa,KE-13-00423
+cetech,five star meadows|kiambu town,KE-13-00424
+cetech,kiamumbi|kiambu town,KE-13-00425
+cetech,muthithi gardens|kiambu town,KE-13-00426
+cetech,riverview estate|kiambu town,KE-13-00427
+cetech,kinale|lari,KE-13-00428
+cetech,gachoire sublocation|lari,KE-13-00429
+cetech,ndeiya|limuru,KE-13-00430
+cetech,ngecha tigoni|limuru,KE-13-00431
+cetech,biashara|ruiru,KE-13-00432
+cetech,gatongora|ruiru,KE-13-00433
+cetech,gitothua|ruiru,KE-13-00434
+cetech,kahawa sukari|ruiru,KE-13-00435
+cetech,kiuu|ruiru,KE-13-00436
+cetech,mwihoko|ruiru,KE-13-00437
+cetech,sunrise estate|ruiru,KE-13-00438
+cetech,bendor estate|thika town,KE-13-00439
+cetech,gatuanyaga|thika town,KE-13-00440
+cetech,jogoo estate|thika town,KE-13-00441
+cetech,kamenu|thika town,KE-13-00442
+cetech,kiandutu slams|thika town,KE-13-00443
+cetech,kimathi estate|thika town,KE-13-00444
+cetech,makongeni estate|thika town,KE-13-00445
+cetech,ngoigwa estate|thika town,KE-13-00446
+cetech,ngoliba|thika town,KE-13-00447
 geonames,200666,KE-14-00001
 overture,c7e379b3-05c2-4fde-9783-d9a9526f1319,KE-14-00001
 geonames,200650,KE-14-00002
@@ -4277,6 +4453,18 @@ geonames,180963,KE-14-00544
 overture,e2286dd8-a72f-406b-b8d3-b978690811f2,KE-14-00544
 geonames,178565,KE-14-00545
 overture,7439d655-5b43-42b4-9e12-d2617c9ed536,KE-14-00545
+cetech,bamba|ganze,KE-14-00546
+cetech,mitangani|ganze,KE-14-00547
+cetech,ndigiria|ganze,KE-14-00548
+cetech,sokoke|ganze,KE-14-00549
+cetech,dabaso|kilifi north,KE-14-00550
+cetech,mkongani|kilifi north,KE-14-00551
+cetech,chasimba|kilifi south,KE-14-00552
+cetech,gongoni|magarini,KE-14-00553
+cetech,marafa|magarini,KE-14-00554
+cetech,malindi town|malindi,KE-14-00555
+cetech,shella|malindi,KE-14-00556
+cetech,mwawesa|rabai,KE-14-00557
 geonames,197606,KE-15-00001
 geonames,197529,KE-15-00002
 geonames,197523,KE-15-00003
@@ -4480,6 +4668,14 @@ geonames,11835347,KE-15-00152
 geonames,11835348,KE-15-00153
 geonames,178368,KE-15-00154
 overture,c4f1b002-58ce-4913-a013-801323cb712b,KE-15-00154
+cetech,inoi|kirinyaga central,KE-15-00155
+cetech,kanyekini|kirinyaga central,KE-15-00156
+cetech,mutira|kirinyaga central,KE-15-00157
+cetech,baragwi|kirinyaga east,KE-15-00158
+cetech,ngariama|kirinyaga east,KE-15-00159
+cetech,kariti|kirinyaga west,KE-15-00160
+cetech,mukure|kirinyaga west,KE-15-00161
+cetech,tebere|mwea east,KE-15-00162
 overture,3a6eb10c-73a9-4cdc-a20c-d7e94f0cf317,KE-16-00001
 geonames,11497790,KE-16-00002
 geonames,198107,KE-16-00002
@@ -4690,6 +4886,29 @@ geonames,186202,KE-16-00177
 geonames,183041,KE-16-00178
 geonames,11964202,KE-16-00179
 geonames,13631342,KE-16-00180
+cetech,borabu chitago|etago,KE-16-00181
+cetech,getenga|etago,KE-16-00182
+cetech,moticho|etago,KE-16-00183
+cetech,boochi tendere|gucha,KE-16-00184
+cetech,bosoti sengera|gucha,KE-16-00185
+cetech,majoge basi|gucha,KE-16-00186
+cetech,bogetenga|gucha south,KE-16-00187
+cetech,boikanga|gucha south,KE-16-00188
+cetech,bokimonge|kenyenya,KE-16-00189
+cetech,bombaba borabu|kenyenya,KE-16-00190
+cetech,boochi borabu|kenyenya,KE-16-00191
+cetech,magena|kenyenya,KE-16-00192
+cetech,ibeno|kisii central,KE-16-00193
+cetech,bomariba|kisii south,KE-16-00194
+cetech,bomorenda|kisii south,KE-16-00195
+cetech,bogeka|kitutu central,KE-16-00196
+cetech,bogusero|kitutu central,KE-16-00197
+cetech,basi central|nyamache,KE-16-00198
+cetech,masige east|nyamache,KE-16-00199
+cetech,masige west|nyamache,KE-16-00200
+cetech,bobasi boitangare|sameta,KE-16-00201
+cetech,bobasi chache|sameta,KE-16-00202
+cetech,sameta mokwerero|sameta,KE-16-00203
 overture,72902591-e84b-4512-9141-64ab922de04b,KE-17-00001
 overture,1bb04e8e-1b77-4b7c-a4d2-c829e04bbb95,KE-17-00002
 overture,788993d5-1f5c-4fe5-bbc5-ca08f8794949,KE-17-00003
@@ -5975,6 +6194,63 @@ overture,364a5cba-76e8-4498-84e9-600745dc53f7,KE-17-01175
 overture,a7d3b9da-d137-4e6d-bf27-ba10cdb2cfce,KE-17-01176
 overture,661ba94b-448f-4750-987d-bdbf94048587,KE-17-01177
 overture,f6365e6b-f9f2-4457-92fb-e6da9d98b171,KE-17-01178
+cetech,kenya reinsurance estate|kisumu central,KE-17-01179
+cetech,market milimani|kisumu central,KE-17-01180
+cetech,northern|kisumu central,KE-17-01181
+cetech,railways|kisumu central,KE-17-01182
+cetech,railways housing|kisumu central,KE-17-01183
+cetech,shauri moyo kaloleni|kisumu central,KE-17-01184
+cetech,southern|kisumu central,KE-17-01185
+cetech,usaid estate|kisumu central,KE-17-01186
+cetech,kadero|kisumu east,KE-17-01187
+cetech,kajulu|kisumu east,KE-17-01188
+cetech,kolwa central|kisumu east,KE-17-01189
+cetech,kolwa east|kisumu east,KE-17-01190
+cetech,konya|kisumu east,KE-17-01191
+cetech,okok|kisumu east,KE-17-01192
+cetech,korando b|kisumu west,KE-17-01193
+cetech,marera|kisumu west,KE-17-01194
+cetech,mkendwa|kisumu west,KE-17-01195
+cetech,north kapuonja|kisumu west,KE-17-01196
+cetech,north west kisumu|kisumu west,KE-17-01197
+cetech,osiri|kisumu west,KE-17-01198
+cetech,south kapuonja|kisumu west,KE-17-01199
+cetech,south west kisumu|kisumu west,KE-17-01200
+cetech,sunga|kisumu west,KE-17-01201
+cetech,west karateng|kisumu west,KE-17-01202
+cetech,west kisumu|kisumu west,KE-17-01203
+cetech,muhoroni koru|muhoroni,KE-17-01204
+cetech,agoro east|nyakach,KE-17-01205
+cetech,agoro west|nyakach,KE-17-01206
+cetech,andingo opanga|nyakach,KE-17-01207
+cetech,central nyakach|nyakach,KE-17-01208
+cetech,east kadianga|nyakach,KE-17-01209
+cetech,gem nam|nyakach,KE-17-01210
+cetech,gem rae|nyakach,KE-17-01211
+cetech,jimo east|nyakach,KE-17-01212
+cetech,jimo west|nyakach,KE-17-01213
+cetech,kandaria|nyakach,KE-17-01214
+cetech,lower kadianga|nyakach,KE-17-01215
+cetech,moro|nyakach,KE-17-01216
+cetech,north kabodho|nyakach,KE-17-01217
+cetech,north nyakach|nyakach,KE-17-01218
+cetech,olwalo|nyakach,KE-17-01219
+cetech,south east nyakach|nyakach,KE-17-01220
+cetech,south west nyakach|nyakach,KE-17-01221
+cetech,upper kadianga|nyakach,KE-17-01222
+cetech,west kabodho|nyakach,KE-17-01223
+cetech,west nyakach|nyakach,KE-17-01224
+cetech,kabonyo kanyagwal|nyando,KE-17-01225
+cetech,kobura|nyando,KE-17-01226
+cetech,magina|nyando,KE-17-01227
+cetech,nyakongo|nyando,KE-17-01228
+cetech,central seme|seme,KE-17-01229
+cetech,east othany|seme,KE-17-01230
+cetech,east seme|seme,KE-17-01231
+cetech,kit mikayi|seme,KE-17-01232
+cetech,north seme|seme,KE-17-01233
+cetech,west othany|seme,KE-17-01234
+cetech,west seme|seme,KE-17-01235
 geonames,196133,KE-18-00001
 geonames,196130,KE-18-00002
 geonames,196086,KE-18-00003
@@ -6486,6 +6762,20 @@ geonames,179302,KE-18-00425
 overture,094eb0d7-4532-4c8e-b796-89fddf12e6e9,KE-18-00426
 geonames,11867845,KE-18-00427
 geonames,11981676,KE-18-00428
+cetech,kyangwithya east|kitui central,KE-18-00429
+cetech,kyangwithya west|kitui central,KE-18-00430
+cetech,nzambani|kitui east,KE-18-00431
+cetech,kanyangi|kitui rural,KE-18-00432
+cetech,athi|kitui south,KE-18-00433
+cetech,mutha|kitui south,KE-18-00434
+cetech,kauwi|kitui west,KE-18-00435
+cetech,masavi|mwingi central,KE-18-00436
+cetech,nguni|mwingi central,KE-18-00437
+cetech,kasovos|mwingi north,KE-18-00438
+cetech,mumoni|mwingi north,KE-18-00439
+cetech,ngomeni|mwingi north,KE-18-00440
+cetech,tseikuru|mwingi north,KE-18-00441
+cetech,nguutani|mwingi west,KE-18-00442
 geonames,201299,KE-19-00001
 overture,e7b15c04-ffae-451b-b8d7-968df8925d85,KE-19-00001
 geonames,200643,KE-19-00002
@@ -6920,6 +7210,26 @@ geonames,178567,KE-19-00282
 overture,c082814e-802b-490c-8a68-b8f881522de9,KE-19-00282
 geonames,178547,KE-19-00283
 overture,7976ff46-11ab-4115-8f8d-8524bd402cee,KE-19-00283
+cetech,dumbule|kinango,KE-19-00284
+cetech,kasemeni|kinango,KE-19-00285
+cetech,kinango|kinango,KE-19-00286
+cetech,mwavumbo|kinango,KE-19-00287
+cetech,puma|kinango,KE-19-00288
+cetech,dzombo|lunga lunga,KE-19-00289
+cetech,mwereni|lunga lunga,KE-19-00290
+cetech,pongwe kikoneni|lunga lunga,KE-19-00291
+cetech,boyani|matuga,KE-19-00292
+cetech,kipambani|matuga,KE-19-00293
+cetech,kiteje|matuga,KE-19-00294
+cetech,kitivo|matuga,KE-19-00295
+cetech,kubo south|matuga,KE-19-00296
+cetech,kundutsi|matuga,KE-19-00297
+cetech,manyatta|matuga,KE-19-00298
+cetech,msulwa|matuga,KE-19-00299
+cetech,pungu|matuga,KE-19-00300
+cetech,tsimba golini|matuga,KE-19-00301
+cetech,gombato bongwe|msambweni,KE-19-00302
+cetech,the adress diani beach|msambweni,KE-19-00303
 geonames,11830735,KE-20-00001
 geonames,189735,KE-20-00002
 overture,89cb5fc1-c7f1-4b5d-b120-19e244c23aea,KE-20-00002
@@ -7020,6 +7330,7 @@ overture,0dde8e5c-1bfa-4817-8e70-4e28e7f361a6,KE-20-00077
 geonames,179582,KE-20-00078
 overture,1dde4352-838b-42dc-930e-8397e01fe787,KE-20-00078
 overture,811e48fd-514f-4e9b-be3f-726f2b1ae2da,KE-20-00079
+cetech,igwamiti|laikipia west,KE-20-00080
 geonames,200956,KE-21-00001
 overture,dc96ad95-ffed-4be3-a73e-5ce9df13f3f9,KE-21-00001
 geonames,200825,KE-21-00002
@@ -7234,6 +7545,17 @@ geonames,178093,KE-21-00127
 overture,10b860ac-3bff-4b5a-93df-b0879f208461,KE-21-00127
 overture,aa35c1eb-e5c8-444a-bc07-13f333c62261,KE-21-00128
 geonames,8199179,KE-21-00129
+cetech,basuba|lamu east,KE-21-00130
+cetech,kitokwa|lamu east,KE-21-00131
+cetech,kiunga|lamu east,KE-21-00132
+cetech,shanga ishakani|lamu east,KE-21-00133
+cetech,bahari|lamu west,KE-21-00134
+cetech,hindi|lamu west,KE-21-00135
+cetech,hongwe|lamu west,KE-21-00136
+cetech,langoni|lamu west,KE-21-00137
+cetech,manda quarry village|lamu west,KE-21-00138
+cetech,mkunumbi|lamu west,KE-21-00139
+cetech,witu|lamu west,KE-21-00140
 geonames,196239,KE-22-00001
 geonames,11497796,KE-22-00002
 dr5hn,64794,KE-22-00003
@@ -7574,6 +7896,26 @@ overture,1f1a0212-9e77-4b0e-9410-51da080209c4,KE-22-00274
 geonames,182586,KE-22-00275
 overture,f166268e-c448-4962-82cb-3a199f2cb3ed,KE-22-00276
 geonames,11844166,KE-22-00277
+cetech,kathiani central|kathiani,KE-22-00278
+cetech,lower kaewa kaani|kathiani,KE-22-00279
+cetech,upper kaewa iveti|kathiani,KE-22-00280
+cetech,kalama|machakos town,KE-22-00281
+cetech,ngelani estate|machakos town,KE-22-00282
+cetech,ekalakala|masinga,KE-22-00283
+cetech,kivaa|masinga,KE-22-00284
+cetech,muthesya|masinga,KE-22-00285
+cetech,kyeleni|matungulu,KE-22-00286
+cetech,matungulu west|matungulu,KE-22-00287
+cetech,avenue estate|mavoko,KE-22-00288
+cetech,beyond fruits|mavoko,KE-22-00289
+cetech,blue triangle village|mavoko,KE-22-00290
+cetech,greatwall gardens 1|mavoko,KE-22-00291
+cetech,green park estate athi river|mavoko,KE-22-00292
+cetech,kinanie|mavoko,KE-22-00293
+cetech,lapfund gardens|mavoko,KE-22-00294
+cetech,syokimau mulolongo|mavoko,KE-22-00295
+cetech,kibauni|mwala,KE-22-00296
+cetech,makutano mwala|mwala,KE-22-00297
 geonames,198311,KE-23-00001
 geonames,196605,KE-23-00002
 geonames,196317,KE-23-00003
@@ -7974,6 +8316,17 @@ geonames,11844365,KE-23-00296
 geonames,178386,KE-23-00297
 geonames,178294,KE-23-00298
 geonames,178015,KE-23-00299
+cetech,ilima|kaiti,KE-23-00300
+cetech,kilungu|kaiti,KE-23-00301
+cetech,masongaleni|kibwezi east,KE-23-00302
+cetech,mtito andei|kibwezi east,KE-23-00303
+cetech,thange|kibwezi east,KE-23-00304
+cetech,kikumbulyu north|kibwezi west,KE-23-00305
+cetech,kikumbulyu south|kibwezi west,KE-23-00306
+cetech,mbiine|kilome,KE-23-00307
+cetech,mavindini|makueni,KE-23-00308
+cetech,kiteta kisau|mbooni,KE-23-00309
+cetech,tulimani|mbooni,KE-23-00310
 overture,321f8702-d58a-44b2-868f-1200f09fcff0,KE-24-00001
 geonames,10230091,KE-24-00002
 overture,f9afb940-cb42-4cc0-b0aa-8d39ef586b7a,KE-24-00002
@@ -8147,6 +8500,21 @@ overture,19a7548c-a155-4789-ba08-0ed7aaea39aa,KE-24-00153
 dr5hn,230867,KE-24-00154
 geonames,444987,KE-24-00154
 overture,5d8eb447-100f-4abb-acce-3c03f8f8000b,KE-24-00155
+cetech,dakabor|banissa,KE-24-00156
+cetech,derkhale|banissa,KE-24-00157
+cetech,malkamari|banissa,KE-24-00158
+cetech,malq roqa|banissa,KE-24-00159
+cetech,alango gof|lafey,KE-24-00160
+cetech,fino|lafey,KE-24-00161
+cetech,bulla mpya|mandera east,KE-24-00162
+cetech,ashabito|mandera north,KE-24-00163
+cetech,guticha|mandera north,KE-24-00164
+cetech,rhamu|mandera north,KE-24-00165
+cetech,rhamu dimtu|mandera north,KE-24-00166
+cetech,elwak north|mandera south,KE-24-00167
+cetech,elwak south|mandera south,KE-24-00168
+cetech,takaba|mandera west,KE-24-00169
+cetech,takaba south|mandera west,KE-24-00170
 overture,8f6bf91f-16b2-41aa-a277-b82e271eff15,KE-25-00001
 overture,9576a21d-d3d4-408d-96d3-7843a2d4564e,KE-25-00002
 overture,bc0ebcc7-2303-4a15-8c7c-7620e6dee293,KE-25-00003
@@ -8339,6 +8707,13 @@ overture,9c4b585a-de99-4c15-a4b6-6ffe77efa3ac,KE-25-00163
 overture,d169321b-cfea-4c9c-b397-b4f7f82523ce,KE-25-00164
 geonames,10345214,KE-25-00165
 overture,1e751da7-88b0-4565-b376-63b3a2c64168,KE-25-00165
+cetech,loiyangalani|laisamis,KE-25-00166
+cetech,butiye|moyale,KE-25-00167
+cetech,obbu|moyale,KE-25-00168
+cetech,illeret|north horr,KE-25-00169
+cetech,maikona|north horr,KE-25-00170
+cetech,turbi|north horr,KE-25-00171
+cetech,karare|saku,KE-25-00172
 geonames,11881510,KE-26-00001
 geonames,11947686,KE-26-00002
 geonames,11881494,KE-26-00003
@@ -8576,6 +8951,39 @@ geonames,11881724,KE-26-00210
 geonames,11881499,KE-26-00211
 geonames,11881501,KE-26-00212
 overture,46b4468d-a49c-4786-abf4-f808be834743,KE-26-00213
+cetech,kibirichia|buuri,KE-26-00214
+cetech,timau|buuri,KE-26-00215
+cetech,akirangondu|igembe central,KE-26-00216
+cetech,athiru ruujine|igembe central,KE-26-00217
+cetech,kangeta|igembe central,KE-26-00218
+cetech,njia|igembe central,KE-26-00219
+cetech,amwathi|igembe north,KE-26-00220
+cetech,antuambui|igembe north,KE-26-00221
+cetech,antubetwe kiongo|igembe north,KE-26-00222
+cetech,naathu|igembe north,KE-26-00223
+cetech,ntunene|igembe north,KE-26-00224
+cetech,akachiu|igembe south,KE-26-00225
+cetech,kanuni|igembe south,KE-26-00226
+cetech,abothuguchi central|imenti central,KE-26-00227
+cetech,abothuguchi west|imenti central,KE-26-00228
+cetech,kiagu|imenti central,KE-26-00229
+cetech,gakoromone|imenti north,KE-26-00230
+cetech,kinoru|imenti north,KE-26-00231
+cetech,municipality|imenti north,KE-26-00232
+cetech,ntima east|imenti north,KE-26-00233
+cetech,ntima west|imenti north,KE-26-00234
+cetech,abogeta east|imenti south,KE-26-00235
+cetech,abogeta west|imenti south,KE-26-00236
+cetech,chure|imenti south,KE-26-00237
+cetech,kiungone|imenti south,KE-26-00238
+cetech,nkuene|imenti south,KE-26-00239
+cetech,kiguchwa|tigania east,KE-26-00240
+cetech,muthara|tigania east,KE-26-00241
+cetech,thangatha|tigania east,KE-26-00242
+cetech,athwana|tigania west,KE-26-00243
+cetech,kianjai|tigania west,KE-26-00244
+cetech,mbeu|tigania west,KE-26-00245
+cetech,nkomo|tigania west,KE-26-00246
 geonames,201140,KE-27-00001
 geonames,201110,KE-27-00002
 geonames,200993,KE-27-00003
@@ -8835,6 +9243,30 @@ overture,3a8dbba8-77e3-42ab-b9c6-115de3df92c1,KE-27-00217
 geonames,179316,KE-27-00218
 geonames,178693,KE-27-00219
 overture,1ac98131-77b1-4300-8775-6a6635eb4562,KE-27-00219
+cetech,central sakwa|awendo,KE-27-00220
+cetech,north sakwa|awendo,KE-27-00221
+cetech,south sakwa|awendo,KE-27-00222
+cetech,west sakwa|awendo,KE-27-00223
+cetech,nyabasi east|kuria east,KE-27-00224
+cetech,bukira east|kuria west,KE-27-00225
+cetech,mabera|kuria west,KE-27-00226
+cetech,tagare|kuria west,KE-27-00227
+cetech,got kachola|nyatike,KE-27-00228
+cetech,kachieng|nyatike,KE-27-00229
+cetech,kanyasa|nyatike,KE-27-00230
+cetech,matoso|nyatike,KE-27-00231
+cetech,north kadem|nyatike,KE-27-00232
+cetech,south kamagambo|rongo,KE-27-00233
+cetech,bondo|suna west,KE-27-00234
+cetech,ragana oruba|suna west,KE-27-00235
+cetech,wasimbete|suna west,KE-27-00236
+cetech,wasweta|suna west,KE-27-00237
+cetech,wiga|suna west,KE-27-00238
+cetech,central kanyamkago|uriri,KE-27-00239
+cetech,east kanyamkago|uriri,KE-27-00240
+cetech,north kanyamkago|uriri,KE-27-00241
+cetech,south kanyamkago|uriri,KE-27-00242
+cetech,west kanyamkago|uriri,KE-27-00243
 overture,a741cce0-fb62-4133-9c1a-823ea348e1df,KE-28-00001
 overture,95f1cd4d-0ad5-49e4-bc42-0f2176aad8bc,KE-28-00002
 overture,95d97767-79d0-4e0f-a7f6-2a0a68525d1c,KE-28-00003
@@ -9008,6 +9440,14 @@ overture,f123c6dd-4099-436b-8157-513033f47ab0,KE-28-00144
 overture,69154172-4f60-433f-9a22-42adfd931b38,KE-28-00145
 overture,2f216510-d06b-41d5-9fb2-08c7715988af,KE-28-00146
 overture,7b5db7e1-b84f-4368-b2c0-98dd76ad5b67,KE-28-00147
+cetech,kipevu|changamwe,KE-28-00148
+cetech,blue estate|kisauni,KE-28-00149
+cetech,magogoni|kisauni,KE-28-00150
+cetech,mjambere|kisauni,KE-28-00151
+cetech,bofu|likoni,KE-28-00152
+cetech,shika adabu|likoni,KE-28-00153
+cetech,timbwani|likoni,KE-28-00154
+cetech,mogadishu estate|nyali,KE-28-00155
 geonames,199710,KE-29-00001
 geonames,199322,KE-29-00002
 geonames,11835365,KE-29-00003
@@ -9387,6 +9827,22 @@ overture,d3eaf4ec-47e5-4b49-beaa-31ea9213830c,KE-29-00337
 geonames,11835307,KE-29-00338
 geonames,179430,KE-29-00339
 geonames,178313,KE-29-00340
+cetech,bahati ridge gated community|gatanga,KE-29-00341
+cetech,githingiri estate|gatanga,KE-29-00342
+cetech,kariara|gatanga,KE-29-00343
+cetech,maki estate|gatanga,KE-29-00344
+cetech,maporomoko estate|gatanga,KE-29-00345
+cetech,mugumo|gatanga,KE-29-00346
+cetech,ithiru|kandara,KE-29-00347
+cetech,ngararia|kandara,KE-29-00348
+cetech,kangema town|kangema,KE-29-00349
+cetech,kahumbu|kigumo,KE-29-00350
+cetech,kangari|kigumo,KE-29-00351
+cetech,kambirwa|kiharu,KE-29-00352
+cetech,wangu|kiharu,KE-29-00353
+cetech,kiru|mathioya,KE-29-00354
+cetech,kambiti|muranga south,KE-29-00355
+cetech,nginda|muranga south,KE-29-00356
 overture,bb9f5dd4-60df-487a-a12a-cf695f261996,KE-30-00001
 overture,c09d17ab-6861-4bd7-b04f-ab19e0189307,KE-30-00002
 geonames,199179,KE-30-00003
@@ -10021,6 +10477,54 @@ geonames,178147,KE-30-00496
 overture,78bd54d0-1990-4185-98e4-f1f7bae0f6d0,KE-30-00496
 overture,b3ef75ed-4c19-4fa4-b238-5f42bf54121d,KE-30-00497
 geonames,8477637,KE-30-00498
+cetech,baraka estate|embakasi,KE-30-00499
+cetech,diamond village mukuru|embakasi,KE-30-00500
+cetech,gateway village mukuru|embakasi,KE-30-00501
+cetech,greenspan housing estate|embakasi,KE-30-00502
+cetech,harambee sacco estate|embakasi,KE-30-00503
+cetech,kwa njenga|embakasi,KE-30-00504
+cetech,milimani village|embakasi,KE-30-00505
+cetech,mombasa village|embakasi,KE-30-00506
+cetech,nssf nyayo embakasi|embakasi,KE-30-00507
+cetech,nasra garden estate|embakasi,KE-30-00508
+cetech,riara zone|embakasi,KE-30-00509
+cetech,sisal village|embakasi,KE-30-00510
+cetech,sosian estate|embakasi,KE-30-00511
+cetech,vietnam zone|embakasi,KE-30-00512
+cetech,wapewape village|embakasi,KE-30-00513
+cetech,wesnya village|embakasi,KE-30-00514
+cetech,balozi estate|kasarani,KE-30-00515
+cetech,clay garden|kasarani,KE-30-00516
+cetech,gitathuru|kasarani,KE-30-00517
+cetech,jacaranda estate|kasarani,KE-30-00518
+cetech,kamuthi|kasarani,KE-30-00519
+cetech,mutirithia|kasarani,KE-30-00520
+cetech,njathaini|kasarani,KE-30-00521
+cetech,nyayo|kasarani,KE-30-00522
+cetech,safari park gardens|kasarani,KE-30-00523
+cetech,soweto slum|kasarani,KE-30-00524
+cetech,utalii|kasarani,KE-30-00525
+cetech,ngong road estate|kibra,KE-30-00526
+cetech,woodley toi area|kibra,KE-30-00527
+cetech,akiba estate|langata,KE-30-00528
+cetech,bogani park|langata,KE-30-00529
+cetech,mugoya phase 3|langata,KE-30-00530
+cetech,mugumo ini|langata,KE-30-00531
+cetech,national housing corporation langata|langata,KE-30-00532
+cetech,jamaica village|makadara,KE-30-00533
+cetech,kingstone|makadara,KE-30-00534
+cetech,sinai village|makadara,KE-30-00535
+cetech,fuata nyayo b|starehe,KE-30-00536
+cetech,ngara civil servants|starehe,KE-30-00537
+cetech,tumaini|starehe,KE-30-00538
+cetech,kihingo village|westlands,KE-30-00539
+cetech,loresho ridge estate|westlands,KE-30-00540
+cetech,magnolia hills|westlands,KE-30-00541
+cetech,maziwa|westlands,KE-30-00542
+cetech,muthangari|westlands,KE-30-00543
+cetech,rosslyn ridge|westlands,KE-30-00544
+cetech,runda park|westlands,KE-30-00545
+cetech,runda riviera|westlands,KE-30-00546
 overture,ec1a0704-27b7-4006-af15-bb78c15b9c78,KE-31-00001
 overture,f9b427de-9432-48dd-912a-a7dc815815f1,KE-31-00002
 overture,ca4abd29-1e42-45bd-9361-71ad2cfd46f3,KE-31-00003
@@ -13644,6 +14148,28 @@ overture,b4514690-11c7-40e8-aef5-47f1bae709d7,KE-31-03463
 overture,7b30e8f3-bc04-42d3-805f-b6ab27e631a2,KE-31-03464
 overture,ed0ab4c4-16b1-403b-9951-c72ee47cf3a4,KE-31-03465
 overture,656228e8-abb0-423f-be66-69e5a912416a,KE-31-03466
+cetech,kongasis|gilgil,KE-31-03467
+cetech,mbaruk|gilgil,KE-31-03468
+cetech,sirikwa|kuresoi north,KE-31-03469
+cetech,amalo|kuresoi south,KE-31-03470
+cetech,kiptagich|kuresoi south,KE-31-03471
+cetech,mariashoni|molo,KE-31-03472
+cetech,hells gate|naivasha,KE-31-03473
+cetech,mai mahiu|naivasha,KE-31-03474
+cetech,maiella|naivasha,KE-31-03475
+cetech,naivasha town|naivasha,KE-31-03476
+cetech,olkaria|naivasha,KE-31-03477
+cetech,viwandani|naivasha,KE-31-03478
+cetech,menengai|nakuru east,KE-31-03479
+cetech,afraha|nakuru west,KE-31-03480
+cetech,london|nakuru west,KE-31-03481
+cetech,kihingo|njoro,KE-31-03482
+cetech,mosop|rongai,KE-31-03483
+cetech,olive inn|rongai,KE-31-03484
+cetech,soin|rongai,KE-31-03485
+cetech,sumeek|rongai,KE-31-03486
+cetech,visoi|rongai,KE-31-03487
+cetech,waseges|subukia,KE-31-03488
 geonames,200292,KE-32-00001
 overture,545e2f52-aa0b-4486-98cd-599fcf9cb45a,KE-32-00002
 geonames,199760,KE-32-00003
@@ -13835,6 +14361,13 @@ geonames,11964403,KE-32-00162
 geonames,194079,KE-32-00163
 geonames,11871630,KE-32-00164
 geonames,11871479,KE-32-00165
+cetech,kabwareng|aldai,KE-32-00166
+cetech,kemeloi maraba|aldai,KE-32-00167
+cetech,terik|aldai,KE-32-00168
+cetech,kapngetuny|chesumei,KE-32-00169
+cetech,kapsimotwo|nandi hills,KE-32-00170
+cetech,ollessos|nandi hills,KE-32-00171
+cetech,tinderet|tinderet,KE-32-00172
 geonames,200985,KE-33-00001
 overture,e63b4e88-df5c-4328-9169-bccba8a60ec5,KE-33-00001
 geonames,8605155,KE-33-00002
@@ -13975,6 +14508,29 @@ geonames,12060197,KE-33-00109
 geonames,200988,KE-33-00110
 geonames,181538,KE-33-00111
 geonames,180457,KE-33-00112
+cetech,enoosupukia|narok east,KE-33-00113
+cetech,ildamat|narok east,KE-33-00114
+cetech,keekonyokie|narok east,KE-33-00115
+cetech,mosiro|narok east,KE-33-00116
+cetech,suswa|narok east,KE-33-00117
+cetech,melili|narok north,KE-33-00118
+cetech,narok town|narok north,KE-33-00119
+cetech,nkareta|narok north,KE-33-00120
+cetech,loita|narok south,KE-33-00121
+cetech,melelo|narok south,KE-33-00122
+cetech,ololulunga|narok south,KE-33-00123
+cetech,sagamian|narok south,KE-33-00124
+cetech,sogoo|narok south,KE-33-00125
+cetech,mara|narok west,KE-33-00126
+cetech,sand river masai mara|narok west,KE-33-00127
+cetech,siana|narok west,KE-33-00128
+cetech,kapsasian|transmara east,KE-33-00129
+cetech,mogondo|transmara east,KE-33-00130
+cetech,ololmasani|transmara east,KE-33-00131
+cetech,angata barikoi|transmara west,KE-33-00132
+cetech,keyian|transmara west,KE-33-00133
+cetech,lolgorian|transmara west,KE-33-00134
+cetech,shankoe|transmara west,KE-33-00135
 geonames,11964312,KE-34-00001
 geonames,11428088,KE-34-00002
 geonames,195977,KE-34-00003
@@ -14100,6 +14656,11 @@ overture,e0bfc3b5-30c9-4db4-8863-98bbebfeeba0,KE-34-00109
 geonames,181745,KE-34-00110
 geonames,181353,KE-34-00111
 geonames,180081,KE-34-00112
+cetech,esise|borabu,KE-34-00113
+cetech,bokeira|nyamira north,KE-34-00114
+cetech,bomwagamo|nyamira north,KE-34-00115
+cetech,bogichora|nyamira south,KE-34-00116
+cetech,bonyamatuta|nyamira south,KE-34-00117
 geonames,200297,KE-35-00001
 geonames,12718624,KE-35-00002
 overture,bd01d2f3-953a-499d-b230-cdc48d60f1be,KE-35-00002
@@ -14262,6 +14823,7 @@ overture,3c35b082-93df-49d7-b8f1-00633d3ceb38,KE-35-00135
 geonames,11829954,KE-35-00136
 geonames,13443025,KE-35-00137
 geonames,11829966,KE-35-00138
+cetech,passenga|ol kalou,KE-35-00139
 geonames,200023,KE-36-00001
 geonames,12718625,KE-36-00002
 overture,4319a026-aada-4bb0-9810-45fc6ac03982,KE-36-00002
@@ -14583,6 +15145,19 @@ geonames,178395,KE-36-00296
 overture,3b0f6c96-9eab-48d5-a56a-3dc8ddf9b8ba,KE-36-00296
 geonames,178344,KE-36-00297
 geonames,179413,KE-36-00298
+cetech,gakawa|kieni east,KE-36-00299
+cetech,thegu river|kieni east,KE-36-00300
+cetech,gatarakwa|kieni west,KE-36-00301
+cetech,ruguru|mathira east,KE-36-00302
+cetech,kirimukuyu|mathira east,KE-36-00303
+cetech,iriaini|mathira west,KE-36-00304
+cetech,karatina town|mathira west,KE-36-00305
+cetech,konyu|mathira west,KE-36-00306
+cetech,magutu|mathira west,KE-36-00307
+cetech,rugi|mukurweini,KE-36-00308
+cetech,rware|nyeri central,KE-36-00309
+cetech,iria ini|othaya,KE-36-00310
+cetech,aguthi gaaki|tetu,KE-36-00311
 geonames,11947596,KE-37-00001
 geonames,11671042,KE-37-00002
 overture,7bfc63ba-b82b-4cc2-b7b9-64e5de6e35b1,KE-37-00002
@@ -14716,6 +15291,17 @@ geonames,10345181,KE-37-00105
 overture,75833a5f-cafb-4135-9478-7db891944b30,KE-37-00105
 overture,a318131e-35a2-4d5a-97c1-ac9ff5199ef8,KE-37-00106
 overture,6041bc12-9713-4d65-894f-1ce3717685ad,KE-37-00107
+cetech,baawa|samburu central,KE-37-00108
+cetech,loosuk|samburu central,KE-37-00109
+cetech,suguta marmar|samburu central,KE-37-00110
+cetech,lpus|samburu east,KE-37-00111
+cetech,wamba east|samburu east,KE-37-00112
+cetech,wamba north|samburu east,KE-37-00113
+cetech,wamba west|samburu east,KE-37-00114
+cetech,waso|samburu east,KE-37-00115
+cetech,el barta|samburu north,KE-37-00116
+cetech,ndoto|samburu north,KE-37-00117
+cetech,nyiro|samburu north,KE-37-00118
 overture,cba1aab1-9a9b-467c-9a50-9b4e44b76ad6,KE-38-00001
 overture,4b65a4f5-8ead-44cb-af4f-faa1e4f6544f,KE-38-00002
 overture,e83e1541-4872-4207-b715-9bb5fdb3cd67,KE-38-00003
@@ -15271,6 +15857,24 @@ overture,a9f42430-5292-4dfa-be9a-102ca63452db,KE-38-00468
 overture,943edbac-c70f-467d-af4a-fc1fcf7e6429,KE-38-00469
 overture,90b1e0b9-0196-442e-9afb-0b8e39beb899,KE-38-00470
 overture,6a422a1a-f6c3-4b8d-80ca-cb91ac72382f,KE-38-00471
+cetech,bar osimbo|alego usonga,KE-38-00472
+cetech,central alego|alego usonga,KE-38-00473
+cetech,north alego|alego usonga,KE-38-00474
+cetech,obambo|alego usonga,KE-38-00475
+cetech,south east alego|alego usonga,KE-38-00476
+cetech,west alego|alego usonga,KE-38-00477
+cetech,central sakwa|bondo,KE-38-00478
+cetech,got ramogi|bondo,KE-38-00479
+cetech,north sakwa|bondo,KE-38-00480
+cetech,south sakwa|bondo,KE-38-00481
+cetech,west sakwa|bondo,KE-38-00482
+cetech,north uyoma|rarieda,KE-38-00483
+cetech,south uyoma|rarieda,KE-38-00484
+cetech,west uyoma|rarieda,KE-38-00485
+cetech,east ugenya|ugenya,KE-38-00486
+cetech,north ugenya|ugenya,KE-38-00487
+cetech,west ugenya|ugenya,KE-38-00488
+cetech,got osimbo|ugunja,KE-38-00489
 dr5hn,154626,KE-39-00001
 geonames,200048,KE-39-00001
 overture,87586f5b-44df-4219-8b87-15edc5ac1ee7,KE-39-00002
@@ -16145,6 +16749,8 @@ geonames,11525534,KE-40-00419
 overture,64d63751-cbb1-473a-9e13-82a5e27156ac,KE-40-00420
 geonames,178183,KE-40-00421
 overture,1a94946a-a86f-4bdf-95a8-cd733d49bd3b,KE-40-00421
+cetech,boka|bura,KE-40-00422
+cetech,leheley|bura,KE-40-00423
 geonames,199463,KE-41-00001
 dr5hn,64780,KE-41-00002
 geonames,199284,KE-41-00002
@@ -16275,6 +16881,15 @@ geonames,11981636,KE-41-00111
 geonames,13444132,KE-41-00112
 geonames,178935,KE-41-00113
 overture,840ed00a-eac4-40bb-adf0-70b51b7352ae,KE-41-00113
+cetech,karingani|chuka,KE-41-00114
+cetech,magumoni|chuka,KE-41-00115
+cetech,mugwe|chuka,KE-41-00116
+cetech,mitheru|muthambi,KE-41-00117
+cetech,muthambi|muthambi,KE-41-00118
+cetech,ganga|mwimbi,KE-41-00119
+cetech,mwimbi|mwimbi,KE-41-00120
+cetech,gatunga|tharaka north,KE-41-00121
+cetech,mukothima|tharaka north,KE-41-00122
 geonames,199461,KE-42-00001
 geonames,11817291,KE-42-00002
 geonames,199240,KE-42-00003
@@ -16312,6 +16927,22 @@ geonames,191220,KE-42-00028
 overture,b4a94396-1fe7-4bf7-ba07-24387f71a1e9,KE-42-00028
 geonames,11871568,KE-42-00029
 overture,ad58bd80-4b85-4d5c-afd3-56af0f97e457,KE-42-00029
+cetech,kaplamai|cherangany,KE-42-00030
+cetech,makutano|cherangany,KE-42-00031
+cetech,motosiet|cherangany,KE-42-00032
+cetech,sitatunga|cherangany,KE-42-00033
+cetech,chepchoina|endebess,KE-42-00034
+cetech,matumbei|endebess,KE-42-00035
+cetech,nabiswa|kiminini,KE-42-00036
+cetech,sikhendu|kiminini,KE-42-00037
+cetech,waitaluk|kiminini,KE-42-00038
+cetech,kapomboi|kwanza,KE-42-00039
+cetech,keiyo|kwanza,KE-42-00040
+cetech,kinyoro|saboti,KE-42-00041
+cetech,machewa|saboti,KE-42-00042
+cetech,matisi|saboti,KE-42-00043
+cetech,nzoia|saboti,KE-42-00044
+cetech,tuwani|saboti,KE-42-00045
 overture,0ceb3987-605c-466d-a687-ef3f7f5dda57,KE-43-00001
 geonames,200970,KE-43-00002
 overture,fefa12a9-016b-40c3-a37f-465714287156,KE-43-00003
@@ -16527,6 +17158,28 @@ overture,20d89e22-d378-4c22-b704-e5d4844196d5,KE-43-00186
 overture,d3bf8f1e-ba42-417c-b88c-4af50bd17a90,KE-43-00187
 overture,1cbf1648-399d-4812-b318-06d2c1f3e6fc,KE-43-00188
 geonames,188996,KE-43-00189
+cetech,loima|loima,KE-43-00190
+cetech,lokiriama lorengippi|loima,KE-43-00191
+cetech,turkwel|loima,KE-43-00192
+cetech,kalokol|turkana central,KE-43-00193
+cetech,kerio delta|turkana central,KE-43-00194
+cetech,lodwar township|turkana central,KE-43-00195
+cetech,katilia|turkana east,KE-43-00196
+cetech,lakezone|turkana north,KE-43-00197
+cetech,lapur|turkana north,KE-43-00198
+cetech,kalapata|turkana south,KE-43-00199
+cetech,kaputir|turkana south,KE-43-00200
+cetech,lobokat|turkana south,KE-43-00201
+cetech,lokichar|turkana south,KE-43-00202
+cetech,kakuma|turkana west,KE-43-00203
+cetech,kakuma iii|turkana west,KE-43-00204
+cetech,kakuma iv|turkana west,KE-43-00205
+cetech,kalobeyei|turkana west,KE-43-00206
+cetech,letea|turkana west,KE-43-00207
+cetech,lokichoggio|turkana west,KE-43-00208
+cetech,lopur|turkana west,KE-43-00209
+cetech,nanaam|turkana west,KE-43-00210
+cetech,songot|turkana west,KE-43-00211
 geonames,200230,KE-44-00001
 geonames,200013,KE-44-00002
 geonames,7731856,KE-44-00002
@@ -16700,6 +17353,16 @@ geonames,178922,KE-44-00159
 overture,9ba787bd-a8ee-4a8d-b174-8b745f3f34f9,KE-44-00159
 overture,2cd289ea-d193-4601-9307-856fafc7a22b,KE-44-00160
 overture,0028769e-d5e5-4bde-8ebd-88f5c7de2c18,KE-44-00161
+cetech,megun|kapseret,KE-44-00162
+cetech,racecourse|kesses,KE-44-00163
+cetech,tarakwa|kesses,KE-44-00164
+cetech,sirikwa|moiben,KE-44-00165
+cetech,tembelio|moiben,KE-44-00166
+cetech,kapkures|soy,KE-44-00167
+cetech,kipsomba|soy,KE-44-00168
+cetech,ziwa|soy,KE-44-00169
+cetech,kapseret|turbo,KE-44-00170
+cetech,ngenyilel|turbo,KE-44-00171
 geonames,200056,KE-45-00001
 overture,de1e9cef-5f02-4a29-b495-6199140a539a,KE-45-00001
 geonames,198760,KE-45-00002
@@ -16857,6 +17520,15 @@ geonames,178559,KE-45-00126
 overture,9da46f95-12ac-4538-9c8b-ee66adefc636,KE-45-00126
 geonames,10400167,KE-45-00127
 geonames,178325,KE-45-00128
+cetech,jepkoyai|hamisi,KE-45-00129
+cetech,tambua|hamisi,KE-45-00130
+cetech,emabungo|luanda,KE-45-00131
+cetech,mwibona|luanda,KE-45-00132
+cetech,busali|sabatia,KE-45-00133
+cetech,wodanga|sabatia,KE-45-00134
+cetech,lugaga wamuluma|vihiga,KE-45-00135
+cetech,mungoma|vihiga,KE-45-00136
+cetech,south maragoli|vihiga,KE-45-00137
 overture,50db2a69-b86c-453f-a8a2-42c4fd55b3bc,KE-46-00001
 overture,2fd730a3-61a5-4b5e-9aac-012ea168dcca,KE-46-00002
 overture,22fed4af-ef9d-43f7-b85a-f6b36746693f,KE-46-00003

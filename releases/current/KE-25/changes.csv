@@ -1,0 +1,75 @@
+place_id,name,change,detail
+KE-25-00001,Arapal,status changed,draft -> supported
+KE-25-00004,El-Molo Bay,status changed,draft -> supported
+KE-25-00013,Kamboe,status changed,draft -> supported
+KE-25-00015,Kargi,status changed,draft -> supported
+KE-25-00017,Korr,status changed,draft -> supported
+KE-25-00018,Koya,status changed,draft -> supported
+KE-25-00019,Kurkum,status changed,draft -> supported
+KE-25-00020,Laisamis,status changed,draft -> supported
+KE-25-00028,Log-Logo,status changed,draft -> supported
+KE-25-00029,Loiyangalani,status changed,draft -> supported
+KE-25-00031,Lontolio,status changed,draft -> supported
+KE-25-00032,Losidan,status changed,draft -> supported
+KE-25-00037,Marti,status changed,draft -> supported
+KE-25-00038,Marti,status changed,draft -> supported
+KE-25-00040,Merille,status changed,draft -> supported
+KE-25-00041,Moite,status changed,draft -> supported
+KE-25-00043,Nairibi,status changed,draft -> supported
+KE-25-00044,Ndikir,status changed,draft -> supported
+KE-25-00046,Olturot,status changed,draft -> supported
+KE-25-00049,Serima,status changed,draft -> supported
+KE-25-00050,South Horr,status changed,draft -> supported
+KE-25-00052,Anona,status changed,draft -> supported
+KE-25-00053,Badan Rero,status changed,draft -> supported
+KE-25-00055,Bori,status changed,draft -> supported
+KE-25-00057,Dabel,status changed,draft -> supported
+KE-25-00058,Dabel,status changed,draft -> supported
+KE-25-00061,Dirdima,status changed,draft -> supported
+KE-25-00063,Funan Nyatta,status changed,draft -> supported
+KE-25-00069,Godoma,status changed,draft -> supported
+KE-25-00070,Golla,status changed,draft -> supported
+KE-25-00073,Karbururi,status changed,draft -> supported
+KE-25-00074,Kinisa,status changed,draft -> supported
+KE-25-00079,Mado Adi,status changed,draft -> supported
+KE-25-00080,Mansile,status changed,draft -> supported
+KE-25-00081,Misa,status changed,draft -> supported
+KE-25-00082,Moyale,status changed,draft -> supported
+KE-25-00084,Nana,status changed,draft -> supported
+KE-25-00088,Rawana,status changed,draft -> supported
+KE-25-00089,Sololo,status changed,draft -> supported
+KE-25-00090,Sololo Makutano,status changed,draft -> supported
+KE-25-00092,Uran,status changed,draft -> supported
+KE-25-00094,Walda,status changed,draft -> supported
+KE-25-00096,Waye Godha,status changed,draft -> supported
+KE-25-00097,Yaballo,status changed,draft -> supported
+KE-25-00098,Balesa,status changed,draft -> supported
+KE-25-00101,Bubisa,status changed,draft -> supported
+KE-25-00105,Burgabo,status changed,draft -> supported
+KE-25-00107,Dukana,status changed,draft -> supported
+KE-25-00108,El-Beso,status changed,draft -> supported
+KE-25-00110,El Gade,status changed,draft -> supported
+KE-25-00111,El Hadi,status changed,draft -> supported
+KE-25-00118,Hurri Hills,status changed,draft -> supported
+KE-25-00120,Ileret,status changed,draft -> supported
+KE-25-00121,Kalacha,status changed,draft -> supported
+KE-25-00126,Maikona,status changed,draft -> supported
+KE-25-00127,Malabot,status changed,draft -> supported
+KE-25-00129,North Horr,status changed,draft -> supported
+KE-25-00147,Rage,status changed,draft -> supported
+KE-25-00151,Shurr,status changed,draft -> supported
+KE-25-00152,Tigo,status changed,draft -> supported
+KE-25-00153,Turbi,status changed,draft -> supported
+KE-25-00154,Yaa Algana,status changed,draft -> supported
+KE-25-00156,Badassa,status changed,draft -> supported
+KE-25-00161,Hula-hula,status changed,draft -> supported
+KE-25-00162,Karare,status changed,draft -> supported
+KE-25-00163,Marsabit,status changed,draft -> supported
+KE-25-00165,Songa,status changed,draft -> supported
+KE-25-00166,Loiyangalani,added,"suburb, Laisamis"
+KE-25-00167,Butiye,added,"suburb, Moyale"
+KE-25-00168,Obbu,added,"suburb, Moyale"
+KE-25-00169,Illeret,added,"suburb, North Horr"
+KE-25-00170,Maikona,added,"suburb, North Horr"
+KE-25-00171,Turbi,added,"suburb, North Horr"
+KE-25-00172,Karare,added,"suburb, Saku"

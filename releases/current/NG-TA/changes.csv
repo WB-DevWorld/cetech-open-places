@@ -1,3 +1,354 @@
 place_id,name,change,detail
-NG-TA-00323,Bali,status changed,needs_check -> merged
-NG-TA-03142,Yorro,status changed,draft -> merged
+NG-TA-00011,Ardo-Kola,status changed,draft -> supported
+NG-TA-00061,Garin Kari,status changed,draft -> supported
+NG-TA-00082,Iware,status changed,draft -> supported
+NG-TA-00119,Jauro Majo,status changed,draft -> merged
+NG-TA-00122,Jauro Mashi,status changed,draft -> supported
+NG-TA-00123,Jauro Mashi,status changed,draft -> supported
+NG-TA-00124,Jauro Mashi,status changed,draft -> supported
+NG-TA-00144,Jauro Yinu,status changed,draft -> supported
+NG-TA-00165,Kirbi,status changed,draft -> supported
+NG-TA-00170,Lamido Bornu,status changed,draft -> supported
+NG-TA-00191,Manga,status changed,draft -> supported
+NG-TA-00192,Mashi,status changed,draft -> supported
+NG-TA-00198,Mayo Ranewo,status changed,draft -> supported
+NG-TA-00229,Sarkin Dutse,status changed,draft -> supported
+NG-TA-00246,Sunkani,status changed,draft -> supported
+NG-TA-00317,Bada Koshi,status changed,draft -> supported
+NG-TA-00318,Bagoni,status changed,draft -> supported
+NG-TA-00322,Bali,status changed,draft -> supported
+NG-TA-00361,Gajere,status changed,draft -> supported
+NG-TA-00371,Gandole,status changed,draft -> supported
+NG-TA-00376,Gang Kita,status changed,draft -> supported
+NG-TA-00380,Ganglari,status changed,draft -> supported
+NG-TA-00403,Garin Baki,status changed,draft -> supported
+NG-TA-00427,Gazabu,status changed,draft -> supported
+NG-TA-00428,Gazabu,status changed,draft -> supported
+NG-TA-00448,Jangare,status changed,draft -> supported
+NG-TA-00452,Jatau,status changed,draft -> supported
+NG-TA-00453,Jatau,status changed,draft -> supported
+NG-TA-00454,Jatau,status changed,draft -> supported
+NG-TA-00455,Jatau,status changed,draft -> supported
+NG-TA-00480,Kadiri,status changed,draft -> supported
+NG-TA-00483,Kankani,status changed,draft -> supported
+NG-TA-00487,Katsina,status changed,draft -> supported
+NG-TA-00497,Kungana,status changed,draft -> supported
+NG-TA-00500,Letere,status changed,draft -> supported
+NG-TA-00527,Mayo Kam,status changed,draft -> supported
+NG-TA-00533,Nahuta,status changed,draft -> supported
+NG-TA-00538,Nyawanti,status changed,draft -> supported
+NG-TA-00542,Pangri,status changed,draft -> supported
+NG-TA-00548,Sabon Dale,status changed,draft -> supported
+NG-TA-00555,Sabon Gida,status changed,draft -> supported
+NG-TA-00556,Sabon Layi,status changed,draft -> supported
+NG-TA-00560,Sansani,status changed,draft -> supported
+NG-TA-00563,Sarkin Noma,status changed,draft -> supported
+NG-TA-00569,Suntai,status changed,draft -> supported
+NG-TA-00581,Tonti,status changed,draft -> supported
+NG-TA-00586,Tunga,status changed,draft -> supported
+NG-TA-00587,Tunga,status changed,draft -> supported
+NG-TA-00588,Tunga Sajo,status changed,draft -> supported
+NG-TA-00595,Wurbo,status changed,draft -> supported
+NG-TA-00596,Wurbo,status changed,draft -> supported
+NG-TA-00619,Yelwa,status changed,draft -> supported
+NG-TA-00620,Yelwa,status changed,draft -> supported
+NG-TA-00628,Zudei,status changed,draft -> supported
+NG-TA-00645,Ananum,status changed,draft -> supported
+NG-TA-00678,Donga,status changed,draft -> supported
+NG-TA-00679,Donga,status changed,draft -> supported
+NG-TA-00682,Gayama,status changed,draft -> supported
+NG-TA-00689,Gbundu,status changed,draft -> supported
+NG-TA-00699,Gindin Dutse,status changed,draft -> supported
+NG-TA-00702,Guruza,status changed,draft -> supported
+NG-TA-00722,Kadarko,status changed,draft -> supported
+NG-TA-00731,Kumbo,status changed,draft -> supported
+NG-TA-00745,Mararaba,status changed,draft -> supported
+NG-TA-00760,Nukpo,status changed,draft -> supported
+NG-TA-00762,Nyabe,status changed,draft -> supported
+NG-TA-00765,Nyita,status changed,draft -> supported
+NG-TA-00766,Nyivu,status changed,draft -> supported
+NG-TA-00767,Nyivu,status changed,draft -> supported
+NG-TA-00769,Pasoki,status changed,draft -> supported
+NG-TA-00772,Sabon Gida,status changed,draft -> supported
+NG-TA-00777,Shaakaa,status changed,draft -> supported
+NG-TA-00782,Tatindoro,status changed,draft -> supported
+NG-TA-00786,Tissa,status changed,draft -> supported
+NG-TA-00812,Tudun Haske,status changed,draft -> supported
+NG-TA-00829,Zambana,status changed,draft -> supported
+NG-TA-00843,Balewa,status changed,draft -> supported
+NG-TA-00852,Bodel,status changed,draft -> supported
+NG-TA-00853,Bodel,status changed,draft -> supported
+NG-TA-00859,Dandi,status changed,draft -> supported
+NG-TA-00866,Filinga,status changed,draft -> supported
+NG-TA-00869,Gamen,status changed,draft -> supported
+NG-TA-00871,Gangumi,status changed,draft -> supported
+NG-TA-00872,Gangumi,status changed,draft -> supported
+NG-TA-00876,Garbabi,status changed,draft -> supported
+NG-TA-00880,Gashaka,status changed,draft -> supported
+NG-TA-00881,Gashaka,status changed,draft -> supported
+NG-TA-00883,Gayam,status changed,draft -> supported
+NG-TA-00898,Jamtari,status changed,draft -> supported
+NG-TA-00900,Jauro Jalo,status changed,draft -> supported
+NG-TA-00904,Karamti,status changed,draft -> supported
+NG-TA-00914,Kunfan,status changed,draft -> supported
+NG-TA-00920,Madaki,status changed,draft -> supported
+NG-TA-00922,Mai Idanu,status changed,draft -> supported
+NG-TA-00935,Mayo Jamtari,status changed,draft -> supported
+NG-TA-00936,Mayo Jarandi,status changed,draft -> supported
+NG-TA-00951,Nyasikasi,status changed,draft -> merged
+NG-TA-00952,Nyibango,status changed,draft -> supported
+NG-TA-00953,Panwai,status changed,draft -> supported
+NG-TA-00955,Salama,status changed,draft -> supported
+NG-TA-00958,Serti,status changed,draft -> supported
+NG-TA-00985,Barjanga,status changed,draft -> supported
+NG-TA-00989,Bungel,status changed,draft -> supported
+NG-TA-00995,Dinawa,status changed,draft -> supported
+NG-TA-00996,Dundewa,status changed,draft -> supported
+NG-TA-00997,Dundewa,status changed,draft -> supported
+NG-TA-00999,Garin Abba,status changed,draft -> supported
+NG-TA-01003,Garin Ali,status changed,draft -> supported
+NG-TA-01005,Garin Atiku,status changed,draft -> supported
+NG-TA-01006,Garin Atiku,status changed,draft -> supported
+NG-TA-01017,Garin Gidado,status changed,draft -> supported
+NG-TA-01030,Garin Karfe,status changed,draft -> supported
+NG-TA-01031,Garin Kiyari,status changed,draft -> supported
+NG-TA-01062,Garin Tukura,status changed,draft -> supported
+NG-TA-01067,Garin Yelwa,status changed,draft -> supported
+NG-TA-01069,Garin Zaki,status changed,draft -> supported
+NG-TA-01072,Garko,status changed,draft -> supported
+NG-TA-01073,Garko,status changed,draft -> supported
+NG-TA-01076,Gassol,status changed,draft -> supported
+NG-TA-01084,Gunduma,status changed,draft -> supported
+NG-TA-01086,Gurowa,status changed,draft -> supported
+NG-TA-01087,Gwiwan Kogi,status changed,draft -> supported
+NG-TA-01093,Kawari,status changed,draft -> supported
+NG-TA-01103,Kwatan Nanido,status changed,draft -> supported
+NG-TA-01108,Makurna,status changed,draft -> supported
+NG-TA-01109,Manji,status changed,draft -> supported
+NG-TA-01112,Mutum Biyu,status changed,draft -> supported
+NG-TA-01113,Nabayi,status changed,draft -> supported
+NG-TA-01116,Nanguru,status changed,draft -> supported
+NG-TA-01125,Njiddawo,status changed,draft -> supported
+NG-TA-01126,Nyamata-Manda,status changed,draft -> supported
+NG-TA-01128,Sabon Dale,status changed,draft -> supported
+NG-TA-01130,Sabongida,status changed,draft -> supported
+NG-TA-01131,Sandaru,status changed,draft -> supported
+NG-TA-01134,Sarkin Noma,status changed,draft -> supported
+NG-TA-01141,Taka Fulani,status changed,draft -> supported
+NG-TA-01142,Taka Wurkum,status changed,draft -> supported
+NG-TA-01148,Tutare,status changed,draft -> supported
+NG-TA-01155,Wuro Jam,status changed,draft -> supported
+NG-TA-01156,Wuro Jam,status changed,draft -> supported
+NG-TA-01160,Yelwa,status changed,draft -> supported
+NG-TA-01165,Abdullahi,status changed,draft -> supported
+NG-TA-01172,Dampar,status changed,draft -> supported
+NG-TA-01173,Galadima,status changed,draft -> supported
+NG-TA-01196,Sarkin Kudu,status changed,draft -> supported
+NG-TA-01198,Tapga,status changed,draft -> supported
+NG-TA-01227,Jalingo,status changed,draft -> supported
+NG-TA-01254,Magami,status changed,draft -> supported
+NG-TA-01256,Mallam Baba,status changed,draft -> supported
+NG-TA-01258,Mashi,status changed,draft -> supported
+NG-TA-01264,Mayo Dasa,status changed,draft -> supported
+NG-TA-01265,Murkuni,status changed,draft -> supported
+NG-TA-01284,Tanvo,status changed,draft -> supported
+NG-TA-01301,Yandang,status changed,draft -> supported
+NG-TA-01303,Yawai,status changed,draft -> supported
+NG-TA-01305,Yelwa,status changed,draft -> supported
+NG-TA-01310,Angule,status changed,draft -> supported
+NG-TA-01312,Bachama,status changed,draft -> supported
+NG-TA-01317,Balasa,status changed,draft -> supported
+NG-TA-01322,Bambuka,status changed,draft -> supported
+NG-TA-01323,Bambur,status changed,draft -> supported
+NG-TA-01327,Bandawa,status changed,draft -> supported
+NG-TA-01328,Bandawa,status changed,draft -> supported
+NG-TA-01353,Damka,status changed,draft -> supported
+NG-TA-01361,Darfai,status changed,draft -> supported
+NG-TA-01364,Didango,status changed,draft -> supported
+NG-TA-01372,Durumi,status changed,draft -> supported
+NG-TA-01381,Galadima,status changed,draft -> supported
+NG-TA-01422,Jen Kaigama,status changed,draft -> supported
+NG-TA-01437,Kaigama,status changed,draft -> supported
+NG-TA-01444,Kambari,status changed,draft -> supported
+NG-TA-01448,Karim,status changed,draft -> supported
+NG-TA-01449,Karim,status changed,draft -> supported
+NG-TA-01450,Karim Lamido,status changed,draft -> supported
+NG-TA-01451,Karim-Lamido,status changed,draft -> supported
+NG-TA-01462,Kirim,status changed,draft -> supported
+NG-TA-01505,Maltumbi,status changed,draft -> supported
+NG-TA-01516,Munga,status changed,draft -> supported
+NG-TA-01520,Mutum Daya,status changed,draft -> supported
+NG-TA-01525,Ndela,status changed,draft -> supported
+NG-TA-01549,Sarkin Yamma,status changed,draft -> supported
+NG-TA-01550,Sarkin Yamma,status changed,draft -> supported
+NG-TA-01553,Senge,status changed,draft -> supported
+NG-TA-01558,Tsamiya,status changed,draft -> supported
+NG-TA-01601,Wuro Biri,status changed,draft -> supported
+NG-TA-01602,Wuro Biri,status changed,draft -> supported
+NG-TA-01609,Yamma,status changed,draft -> supported
+NG-TA-01610,Yashi,status changed,draft -> supported
+NG-TA-01620,Abong,status changed,draft -> supported
+NG-TA-01623,Adobe,status changed,draft -> supported
+NG-TA-01627,Akabo,status changed,draft -> supported
+NG-TA-01630,Akonko,status changed,draft -> supported
+NG-TA-01641,Amburu,status changed,draft -> supported
+NG-TA-01642,Ambwe,status changed,draft -> supported
+NG-TA-01652,Baissa,status changed,draft -> supported
+NG-TA-01655,Batu Amanda,status changed,draft -> supported
+NG-TA-01656,Bente,status changed,draft -> supported
+NG-TA-01657,Bente Sama,status changed,draft -> supported
+NG-TA-01658,Bissaula,status changed,draft -> supported
+NG-TA-01671,Didan,status changed,draft -> supported
+NG-TA-01679,Gagara,status changed,draft -> supported
+NG-TA-01681,Galea,status changed,draft -> supported
+NG-TA-01683,Gatari,status changed,draft -> supported
+NG-TA-01684,Gatari,status changed,draft -> supported
+NG-TA-01707,Gidan Waya,status changed,draft -> supported
+NG-TA-01712,Gunduma,status changed,draft -> supported
+NG-TA-01713,Gwanda,status changed,draft -> supported
+NG-TA-01725,Kufai,status changed,draft -> supported
+NG-TA-01730,Mai Samari,status changed,draft -> supported
+NG-TA-01735,Maiguru,status changed,draft -> supported
+NG-TA-01736,Maiguru,status changed,draft -> supported
+NG-TA-01739,Makeri,status changed,draft -> supported
+NG-TA-01740,Makeri,status changed,draft -> supported
+NG-TA-01741,Makeri,status changed,draft -> supported
+NG-TA-01742,Mamman,status changed,draft -> supported
+NG-TA-01749,Nama Baba,status changed,draft -> supported
+NG-TA-01751,Ndaforo,status changed,draft -> supported
+NG-TA-01755,Ndombo Kasa,status changed,draft -> merged
+NG-TA-01758,Nyakwe,status changed,draft -> supported
+NG-TA-01759,Nyido,status changed,draft -> supported
+NG-TA-01771,Shuwaka,status changed,draft -> supported
+NG-TA-01772,Sunkuru,status changed,draft -> supported
+NG-TA-01777,Tosso,status changed,draft -> supported
+NG-TA-01782,Umaru,status changed,draft -> supported
+NG-TA-01783,Wakili,status changed,draft -> supported
+NG-TA-01786,Yalkum,status changed,draft -> supported
+NG-TA-01787,Yelwa,status changed,draft -> supported
+NG-TA-01790,Abbare,status changed,draft -> supported
+NG-TA-01808,Danada,status changed,draft -> supported
+NG-TA-01813,Garin Dogo,status changed,draft -> supported
+NG-TA-01814,Garin Dogo,status changed,draft -> supported
+NG-TA-01822,Jambutu,status changed,draft -> supported
+NG-TA-01834,Kanawa,status changed,draft -> supported
+NG-TA-01848,Kunini,status changed,draft -> supported
+NG-TA-01858,Magaji,status changed,draft -> supported
+NG-TA-01872,Santuraki,status changed,draft -> supported
+NG-TA-01914,Antere,status changed,draft -> supported
+NG-TA-01931,Bang,status changed,draft -> merged
+NG-TA-01938,Barup,status changed,draft -> supported
+NG-TA-01942,Belel,status changed,draft -> supported
+NG-TA-01949,Bundi,status changed,draft -> supported
+NG-TA-01952,Chabbal Gudali,status changed,draft -> supported
+NG-TA-01953,Chabbal Zance,status changed,draft -> supported
+NG-TA-01955,Chakun,status changed,draft -> supported
+NG-TA-01957,Chana,status changed,draft -> supported
+NG-TA-01978,Dorofi,status changed,draft -> supported
+NG-TA-01984,Furmi,status changed,draft -> supported
+NG-TA-01989,Gashiri,status changed,draft -> supported
+NG-TA-01992,Gembu,status changed,draft -> supported
+NG-TA-02002,Gikau,status changed,draft -> supported
+NG-TA-02007,Hainare,status changed,draft -> supported
+NG-TA-02014,Inkiri,status changed,draft -> supported
+NG-TA-02029,Kabri,status changed,draft -> supported
+NG-TA-02033,Kakara,status changed,draft -> supported
+NG-TA-02037,Kan-Iyaka,status changed,draft -> supported
+NG-TA-02046,Kilayang,status changed,draft -> supported
+NG-TA-02056,Kusuku,status changed,draft -> supported
+NG-TA-02058,Kwalip,status changed,draft -> supported
+NG-TA-02059,Kwara Kwara,status changed,draft -> supported
+NG-TA-02079,Magu,status changed,draft -> supported
+NG-TA-02080,Magu,status changed,draft -> supported
+NG-TA-02098,Mayo Ndaga,status changed,draft -> supported
+NG-TA-02101,Mayo Sumsum,status changed,draft -> supported
+NG-TA-02104,Mbamnga,status changed,draft -> supported
+NG-TA-02105,Mbamnga Petel,status changed,draft -> supported
+NG-TA-02108,Mbara,status changed,draft -> supported
+NG-TA-02110,Mbaso,status changed,draft -> supported
+NG-TA-02126,Ndarup,status changed,draft -> supported
+NG-TA-02127,Ndum Yaji,status changed,draft -> supported
+NG-TA-02128,Ndunda,status changed,draft -> supported
+NG-TA-02129,Ndunda,status changed,draft -> supported
+NG-TA-02133,Ngikar,status changed,draft -> supported
+NG-TA-02137,Ngubin,status changed,draft -> supported
+NG-TA-02140,Nguroje,status changed,draft -> supported
+NG-TA-02147,Njawai,status changed,draft -> supported
+NG-TA-02149,Njeke,status changed,draft -> supported
+NG-TA-02162,Nyongor,status changed,draft -> supported
+NG-TA-02180,Shehu,status changed,draft -> supported
+NG-TA-02206,Tepkwar,status changed,draft -> merged
+NG-TA-02209,Tindim,status changed,draft -> supported
+NG-TA-02211,Titong,status changed,draft -> supported
+NG-TA-02227,Warkaka,status changed,draft -> supported
+NG-TA-02228,Warwar,status changed,draft -> supported
+NG-TA-02234,Yambam,status changed,draft -> supported
+NG-TA-02239,Yerima,status changed,draft -> supported
+NG-TA-02240,Yerima,status changed,draft -> supported
+NG-TA-02241,Yerimaru,status changed,draft -> supported
+NG-TA-02297,Bete,status changed,draft -> supported
+NG-TA-02309,Chenchenji,status changed,draft -> supported
+NG-TA-02319,Dogon Gawa,status changed,draft -> supported
+NG-TA-02326,Galumje,status changed,draft -> supported
+NG-TA-02327,Gande,status changed,draft -> supported
+NG-TA-02332,Gboko,status changed,draft -> supported
+NG-TA-02380,Lufu,status changed,draft -> merged
+NG-TA-02416,Sabon Gida,status changed,draft -> supported
+NG-TA-02423,Shinkafa,status changed,draft -> supported
+NG-TA-02427,Takum,status changed,draft -> supported
+NG-TA-02428,Takum,status changed,draft -> supported
+NG-TA-02430,Tarhembe,status changed,draft -> supported
+NG-TA-02473,Yelwa,status changed,draft -> supported
+NG-TA-02500,Bika,status changed,draft -> supported
+NG-TA-02505,Danjuma,status changed,draft -> supported
+NG-TA-02506,Danjuma,status changed,draft -> supported
+NG-TA-02509,Fikyu,status changed,draft -> supported
+NG-TA-02517,Kapya,status changed,draft -> supported
+NG-TA-02523,Kpambo,status changed,draft -> supported
+NG-TA-02524,Kpambo Puri,status changed,draft -> supported
+NG-TA-02525,Kpambo Yashe,status changed,draft -> supported
+NG-TA-02540,Lissam,status changed,draft -> supported
+NG-TA-02541,Lissam,status changed,draft -> supported
+NG-TA-02542,Lissam Sambo,status changed,draft -> supported
+NG-TA-02544,Lumbu,status changed,draft -> supported
+NG-TA-02545,Lupwe,status changed,draft -> supported
+NG-TA-02557,Nyido,status changed,draft -> supported
+NG-TA-02566,Tamiya,status changed,draft -> supported
+NG-TA-02574,Yamusa,status changed,draft -> supported
+NG-TA-02575,Yamusa,status changed,draft -> supported
+NG-TA-02635,Arufu,status changed,draft -> supported
+NG-TA-02657,Chediya,status changed,draft -> supported
+NG-TA-02663,Chonku,status changed,draft -> supported
+NG-TA-02758,Kanon Kabawa,status changed,draft -> supported
+NG-TA-02761,Kente,status changed,draft -> supported
+NG-TA-02815,Rafin Kada,status changed,draft -> supported
+NG-TA-02834,Tapare,status changed,draft -> supported
+NG-TA-02917,Tsokundi,status changed,draft -> supported
+NG-TA-02921,Tunari,status changed,draft -> supported
+NG-TA-02951,Wukari,status changed,draft -> supported
+NG-TA-03000,Dinya,status changed,draft -> supported
+NG-TA-03008,Gampu,status changed,draft -> supported
+NG-TA-03011,Gangoro,status changed,draft -> supported
+NG-TA-03019,Gongon,status changed,draft -> supported
+NG-TA-03020,Gongon Maliki,status changed,draft -> supported
+NG-TA-03084,Nyaja,status changed,draft -> supported
+NG-TA-03089,Panti Sawa,status changed,draft -> supported
+NG-TA-03097,Pantinapu,status changed,draft -> supported
+NG-TA-03100,Pupule,status changed,draft -> supported
+NG-TA-03102,Ranti,status changed,draft -> supported
+NG-TA-03143,Zampa,status changed,draft -> supported
+NG-TA-03154,Bendi,status changed,draft -> supported
+NG-TA-03158,Boduga,status changed,draft -> supported
+NG-TA-03160,Bubon,status changed,draft -> supported
+NG-TA-03164,Dandi,status changed,draft -> supported
+NG-TA-03165,Dansa,status changed,draft -> supported
+NG-TA-03173,Dingding,status changed,draft -> supported
+NG-TA-03213,Lamma,status changed,draft -> supported
+NG-TA-03226,Monkin,status changed,draft -> supported
+NG-TA-03235,Nyavo,status changed,draft -> supported
+NG-TA-03249,Yakoko,status changed,draft -> supported
+NG-TA-03252,Yonko,status changed,draft -> supported
+NG-TA-03256,Zandi,status changed,draft -> supported
+NG-TA-03258,Zing,status changed,draft -> supported
+NG-TA-03259,Zinna,status changed,draft -> supported
+NG-TA-03260,Gassol,status changed,draft -> supported

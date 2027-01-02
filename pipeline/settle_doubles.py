@@ -1,11 +1,14 @@
 """Find places that stand twice in a release, where the sources themselves show that the two are one.
 
-Three rules, all within one region and only for the same display name. Nothing else is settled here:
+Four rules, all within one region and only for the same display name. Nothing else is settled here:
   moved   the place left the sources because its one source record now belongs to the other place
           (left_sources and linked_id)
   record  both carry the same Wikidata item and lie at most 15 km apart
   rough   one is known only from dr5hn, whose positions are rough, and exactly one other place of that name
           lies in the same district, at most 6 km away
+  once    two places of one name lie at most 5 km apart in one district and no source knows both: each map
+          has the place once, at a slightly different point. Not for a name that has a third place within 10 km
+          or that is common in the region. Where one source lists both, they stay two places.
 A place that staff have decided on is never touched. Of two places the one with more sources stays; then the
 older ID. The rest stays in possible_duplicates.csv for a person who knows the country.
 
@@ -24,6 +27,7 @@ BY = "Source comparison (not staff-checked)"
 OPEN = ("draft", "needs_check")
 MAX_KM = 15
 ROUGH_KM = 6
+ONCE_KM, ALONE_KM, COMMON = 5, 10, 6
 
 
 def same_name(p, q):
@@ -65,6 +69,23 @@ def find(places, decided=(), apart=()):
             if p["sources"] == "dr5hn" and p["district"] and free(p) and p["place_id"] not in stay and len(near) == 1 \
                     and near[0]["sources"] != "dr5hn":
                 out[p["place_id"]] = (near[0]["place_id"], "known only from dr5hn's rough position, same name and district, close by")
+    regional = collections.defaultdict(list)
+    for p in places:
+        if p["status"] not in ("merged", "rejected") and p["place_id"] not in out and coords(p) and b.key(p["name"]):
+            regional[p["region"], b.key(p["name"])].append(p)
+    stay = {v[0] for v in out.values()}
+    sources = lambda p: set(p["sources"].split(","))
+    for g in regional.values():
+        if not 2 <= len(g) <= COMMON:
+            continue
+        for p in g:
+            near = [q for q in g if q is not p and km(coords(p), coords(q)) <= ALONE_KM]
+            if len(near) != 1 or p["place_id"] in out or near[0]["place_id"] in out:
+                continue
+            q = near[0]
+            if km(coords(p), coords(q)) <= ONCE_KM and not sources(p) & sources(q) and same_name(p, q) and p["district"] == q["district"] \
+                    and "osm" in sources(q) and free(p) and p["place_id"] not in stay:
+                out[p["place_id"]] = (q["place_id"], f"each map has this name once here, {km(coords(p), coords(q)):.1f} km apart, and none has both")
     return [(byid[k], byid[v[0]], v[1]) for k, v in sorted(out.items())]
 
 

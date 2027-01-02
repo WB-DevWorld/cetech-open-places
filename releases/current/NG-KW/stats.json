@@ -5,16 +5,17 @@
     "geonames": 1950,
     "dr5hn": 26
   },
-  "places": 1988,
+  "places": 1989,
   "by_kind": {
     "town": 1947,
     "village": 33,
     "hamlet": 7,
-    "suburb": 1
+    "suburb": 1,
+    "neighbourhood": 1
   },
   "by_source_count": {
     "2": 288,
-    "1": 1688,
+    "1": 1689,
     "3": 12
   },
   "possible_duplicates": 85,

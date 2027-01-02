@@ -1,0 +1,80 @@
+place_id,name,change,detail
+KE-19-00003,Bofu,status changed,draft -> supported
+KE-19-00007,Busa,status changed,draft -> supported
+KE-19-00017,Gifyonzo,status changed,draft -> supported
+KE-19-00019,Gulanzi,status changed,draft -> supported
+KE-19-00024,Kibandaongo,status changed,draft -> supported
+KE-19-00026,Kilibasi,status changed,draft -> supported
+KE-19-00027,Kinango,status changed,draft -> supported
+KE-19-00028,Kinangoni,status changed,draft -> supported
+KE-19-00035,Mackinnon Road,status changed,draft -> supported
+KE-19-00041,Makamini,status changed,draft -> supported
+KE-19-00044,Matumbi,status changed,draft -> supported
+KE-19-00046,Mazola,status changed,draft -> supported
+KE-19-00053,Mnyenzeni,status changed,draft -> supported
+KE-19-00054,Mtaa,status changed,draft -> supported
+KE-19-00063,Mwandimu,status changed,draft -> supported
+KE-19-00068,Ndavaya,status changed,draft -> supported
+KE-19-00075,Puma,status changed,draft -> supported
+KE-19-00077,Samburu,status changed,draft -> supported
+KE-19-00079,Taru,status changed,draft -> supported
+KE-19-00081,Vigurungani,status changed,draft -> supported
+KE-19-00098,Jego,status changed,draft -> supported
+KE-19-00108,Kikoneni,status changed,draft -> supported
+KE-19-00110,Kilimangodo,status changed,draft -> supported
+KE-19-00115,Kiwegu,status changed,draft -> supported
+KE-19-00123,Lunga-Lunga,status changed,draft -> supported
+KE-19-00130,Majoreni,status changed,draft -> supported
+KE-19-00137,Manda,status changed,draft -> supported
+KE-19-00162,Mwereni,status changed,draft -> supported
+KE-19-00164,Pangani,status changed,draft -> supported
+KE-19-00165,Perani,status changed,draft -> supported
+KE-19-00168,Shimoni,status changed,draft -> supported
+KE-19-00169,Vanga,status changed,draft -> supported
+KE-19-00176,Golini,status changed,draft -> supported
+KE-19-00186,Kizibe,status changed,draft -> supported
+KE-19-00187,kombani,status changed,draft -> supported
+KE-19-00188,Kwale,status changed,draft -> supported
+KE-19-00189,Lukore,status changed,draft -> supported
+KE-19-00190,Majimboni,status changed,draft -> supported
+KE-19-00192,Makobe,status changed,draft -> supported
+KE-19-00197,Matuga,status changed,draft -> supported
+KE-19-00199,Mbuguni,status changed,draft -> supported
+KE-19-00205,Mkongani,status changed,draft -> supported
+KE-19-00211,Ngombeni,status changed,draft -> supported
+KE-19-00216,Shimba Hills,status changed,draft -> supported
+KE-19-00217,Tiribe,status changed,draft -> supported
+KE-19-00218,Tiwi,status changed,draft -> supported
+KE-19-00223,Vumoni,status changed,draft -> supported
+KE-19-00231,Diani,status changed,draft -> supported
+KE-19-00235,Funzi,status changed,draft -> supported
+KE-19-00237,Gasi,status changed,draft -> supported
+KE-19-00239,Gombato,status changed,draft -> supported
+KE-19-00243,Kinondo,status changed,draft -> supported
+KE-19-00256,Milalani,status changed,draft -> supported
+KE-19-00264,Mwabila,status changed,draft -> supported
+KE-19-00270,Mwaluvanga,status changed,draft -> supported
+KE-19-00278,Ramisi,status changed,draft -> supported
+KE-19-00280,Shirazi,status changed,draft -> supported
+KE-19-00281,Ukunda,status changed,draft -> supported
+KE-19-00283,Vingujini,status changed,draft -> supported
+KE-19-00284,Dumbule,added,"suburb, Kinango"
+KE-19-00285,Kasemeni,added,"suburb, Kinango"
+KE-19-00286,Kinango,added,"suburb, Kinango"
+KE-19-00287,Mwavumbo,added,"suburb, Kinango"
+KE-19-00288,Puma,added,"suburb, Kinango"
+KE-19-00289,Dzombo,added,"suburb, Lunga Lunga"
+KE-19-00290,Mwereni,added,"suburb, Lunga Lunga"
+KE-19-00291,Pongwe Kikoneni,added,"suburb, Lunga Lunga"
+KE-19-00292,Boyani,added,"suburb, Matuga"
+KE-19-00293,Kipambani,added,"suburb, Matuga"
+KE-19-00294,Kiteje,added,"suburb, Matuga"
+KE-19-00295,Kitivo,added,"suburb, Matuga"
+KE-19-00296,Kubo South,added,"suburb, Matuga"
+KE-19-00297,Kundutsi,added,"suburb, Matuga"
+KE-19-00298,Manyatta,added,"suburb, Matuga"
+KE-19-00299,Msulwa,added,"suburb, Matuga"
+KE-19-00300,Pungu,added,"suburb, Matuga"
+KE-19-00301,Tsimba Golini,added,"suburb, Matuga"
+KE-19-00302,Gombato Bongwe,added,"suburb, Msambweni"
+KE-19-00303,The Adress diani beach,added,"neighbourhood, Msambweni"

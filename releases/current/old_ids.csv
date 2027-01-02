@@ -14,148 +14,632 @@ GH-AA-00788,GH-AA-00789,same_place,Asabe,2026-12-31
 GH-AA-00875,GH-AA-00874,same_place,Widokom,2026-12-31
 GH-AA-00934,GH-AA-00935,same_place,Kokroko,2026-12-31
 GH-AA-00936,GH-AA-00935,same_place,Mallam Borla,2026-12-31
+KE-01-00029,KE-01-00028,same_place,Barwesa,2027-01-02.2
+KE-01-00051,KE-01-00050,same_place,Kapturwo,2027-01-02.2
+KE-01-00070,KE-01-00069,same_place,Poi,2027-01-02.2
+KE-01-00074,KE-01-00073,same_place,Sibillo,2027-01-02.2
+KE-01-00140,KE-01-00139,same_place,Loiminange,2027-01-02.2
+KE-02-00022,KE-02-00021,same_place,Chemaner,2027-01-02.2
+KE-03-00023,KE-03-00022,same_place,Chepkube,2027-01-02.2
+KE-03-00054,KE-03-00053,same_place,Mabanga,2027-01-02.2
+KE-04-00318,KE-04-00317,same_place,Lumino,2027-01-02.2
+KE-04-00330,KE-04-00329,same_place,Sikoma,2027-01-02.2
+KE-04-00427,KE-04-00426,same_place,Asinge,2027-01-02.2
+KE-04-00442,KE-04-00441,same_place,Kwangamur,2027-01-02.2
 KE-05-00067,KE-05-00066,same_place,Chesongoch,2027-01-02
 KE-05-00079,KE-05-00078,same_place,Kapsowar,2027-01-02
+KE-06-00117,KE-06-00116,same_place,Kathanjure,2027-01-02.2
+KE-06-00134,KE-06-00133,same_place,Runyenjes,2027-01-02.2
+KE-08-00138,KE-08-00137,same_place,Samanga,2027-01-02.2
+KE-09-00038,KE-09-00037,same_place,Longopito,2027-01-02.2
+KE-10-00012,KE-10-00011,same_place,Ilpartimaro,2027-01-02.2
 KE-10-00073,KE-10-00074,same_place,Ngong,2027-01-02
+KE-10-00107,KE-10-00106,same_place,Mosiro,2027-01-02.2
+KE-12-00070,KE-12-00069,same_place,Roret,2027-01-02.2
+KE-13-00274,KE-13-00273,same_place,Gicharani,2027-01-02.2
+KE-13-00293,KE-13-00292,same_place,Nachu,2027-01-02.2
+KE-13-00350,KE-13-00349,same_place,Magina,2027-01-02.2
+KE-14-00152,KE-14-00151,same_place,Kijipwa,2027-01-02.2
+KE-14-00303,KE-14-00302,same_place,Matolani,2027-01-02.2
 KE-15-00069,KE-15-00070,same_place,Gacharu,2027-01-02
+KE-15-00133,KE-15-00132,same_place,Ndindiruku,2027-01-02.2
+KE-17-00365,KE-17-00364,same_place,Nyangeta,2027-01-02.2
+KE-17-00500,KE-17-00499,same_place,Apondo,2027-01-02.2
+KE-17-00769,KE-17-00768,same_place,Sangoro,2027-01-02.2
+KE-18-00111,KE-18-00110,same_place,Kisasi,2027-01-02.2
 KE-18-00124,KE-18-00123,same_place,Mwewe,2027-01-02
+KE-18-00155,KE-18-00154,same_place,Kasiokoni,2027-01-02.2
+KE-18-00170,KE-18-00169,same_place,Kituti,2027-01-02.2
+KE-18-00177,KE-18-00176,same_place,Kyoani,2027-01-02.2
+KE-18-00227,KE-18-00226,same_place,Katutu,2027-01-02.2
+KE-18-00288,KE-18-00287,same_place,Mbuvu,2027-01-02.2
+KE-18-00297,KE-18-00296,same_place,Mutuangombe,2027-01-02.2
+KE-18-00335,KE-18-00334,same_place,Kango,2027-01-02.2
+KE-18-00387,KE-18-00386,same_place,Thangata,2027-01-02.2
+KE-21-00024,KE-21-00023,same_place,Milimani,2027-01-02.2
 KE-23-00078,KE-23-00079,same_place,Athi,2027-01-02
+KE-23-00118,KE-23-00119,same_place,Mbui Nzau,2027-01-02.2
+KE-23-00166,KE-23-00165,same_place,Mukaa,2027-01-02.2
 KE-23-00272,KE-23-00271,same_place,Mbooni,2027-01-02
 KE-24-00153,KE-24-00154,same_place,Takaba,2027-01-02
+KE-26-00080,KE-26-00079,same_place,Gatimbi,2027-01-02.2
+KE-27-00079,KE-27-00078,same_place,Aneko,2027-01-02.2
+KE-27-00136,KE-27-00135,same_place,Wath Ong’er,2027-01-02.2
+KE-28-00086,KE-28-00085,same_place,Mwakirunge,2027-01-02.2
+KE-29-00146,KE-29-00145,same_place,Kigumo,2027-01-02.2
+KE-30-00016,KE-30-00015,same_place,Kawangware,2027-01-02.2
+KE-30-00035,KE-30-00034,same_place,Ruthimitu,2027-01-02.2
+KE-30-00076,KE-30-00075,same_place,Mukuru kwa njenga,2027-01-02.2
+KE-30-00367,KE-30-00366,same_place,Kamulu,2027-01-02.2
+KE-30-00494,KE-30-00493,same_place,Upper Hill Estate,2027-01-02.2
+KE-31-00443,KE-31-00441,same_place,Malewa,2027-01-02.2
+KE-31-00736,KE-31-00735,same_place,Kerisa,2027-01-02.2
 KE-31-02368,KE-31-02252,same_place,Nakuru,2027-01-02
+KE-31-03448,KE-31-03446,same_place,Subukia,2027-01-02.2
 KE-32-00077,KE-32-00139,same_place,Arwos,2027-01-02
+KE-33-00034,KE-33-00033,same_place,Olokurto,2027-01-02.2
+KE-38-00054,KE-38-00052,same_place,Nyangoma,2027-01-02.2
+KE-38-00210,KE-38-00209,same_place,Yimbo,2027-01-02.2
+KE-38-00281,KE-38-00280,same_place,Nyawara,2027-01-02.2
+KE-38-00304,KE-38-00303,same_place,Uranga,2027-01-02.2
+KE-38-00339,KE-38-00338,same_place,Madiany,2027-01-02.2
+KE-38-00375,KE-38-00374,same_place,Rachar,2027-01-02.2
+KE-39-00070,KE-39-00069,same_place,Kamleza,2027-01-02.2
+KE-39-00075,KE-39-00074,same_place,Kimala,2027-01-02.2
+KE-39-00096,KE-39-00095,same_place,Mata,2027-01-02.2
+KE-39-00171,KE-39-00170,same_place,Sagala,2027-01-02.2
 KE-39-00175,KE-39-00176,same_place,Voi,2027-01-02
+KE-39-00185,KE-39-00184,same_place,Kedai,2027-01-02.2
 KE-39-00208,KE-39-00209,same_place,Mwanda,2027-01-02
+KE-39-00237,KE-39-00236,same_place,Wumingu,2027-01-02.2
+KE-40-00128,KE-40-00127,same_place,Warable,2027-01-02.2
+KE-40-00135,KE-40-00134,same_place,Balguda,2027-01-02.2
+KE-40-00162,KE-40-00161,same_place,Hola,2027-01-02.2
+KE-40-00195,KE-40-00194,same_place,Malibati,2027-01-02.2
+KE-40-00198,KE-40-00197,same_place,Maroni,2027-01-02.2
+KE-40-00408,KE-40-00407,same_place,Sera,2027-01-02.2
+KE-41-00054,KE-41-00053,same_place,Iruma,2027-01-02.2
+KE-43-00131,KE-43-00130,same_place,Anglogitat,2027-01-02.2
+KE-44-00090,KE-44-00089,same_place,Karuna,2027-01-02.2
+KE-44-00109,KE-44-00108,same_place,Kuinet,2027-01-02.2
 KE-45-00051,KE-45-00050,same_place,Serem,2027-01-02
 KE-45-00071,KE-45-00070,same_place,Luanda,2027-01-02
 KE-45-00080,KE-45-00079,same_place,Chavakali,2027-01-02
 KE-45-00099,KE-45-00098,same_place,Mudete,2027-01-02
+KE-47-00042,KE-47-00041,same_place,Kasei,2027-01-02.2
 KE-47-00108,KE-47-00109,same_place,Kapenguria,2027-01-02
 NG-AB-00502,NG-AB-00501,same_place,Ohafia,2027-01-02
+NG-AB-00679,NG-AB-00678,same_place,Ama-Achara,2027-01-02.2
 NG-AD-00360,NG-AD-00359,same_place,Fufore,2027-01-02
 NG-AD-01111,NG-AD-01110,same_place,Girei,2027-01-02
+NG-AD-01615,NG-AD-01614,same_place,Dilpurtu,2027-01-02.2
+NG-AD-01684,NG-AD-01683,same_place,Husa,2027-01-02.2
+NG-AD-01932,NG-AD-01931,same_place,Bakari Goso,2027-01-02.2
+NG-AD-01970,NG-AD-01969,same_place,Boro,2027-01-02.2
+NG-AD-02231,NG-AD-02230,same_place,Mbulo,2027-01-02.2
 NG-AD-02434,NG-AD-02433,same_place,Lamurde,2027-01-02
 NG-AD-03169,NG-AD-03168,same_place,Michika,2027-01-02
 NG-AK-00046,NG-AK-00883,same_place,Mkpat-Enin,2027-01-02
 NG-AK-00297,NG-AK-00259,same_place,Etinan,2027-01-02
+NG-AK-00388,NG-AK-00387,same_place,Ikot Inagha,2027-01-02.2
+NG-AK-00967,NG-AK-00966,same_place,Ibong Uruk,2027-01-02.2
 NG-AK-01334,NG-AK-01171,same_place,Udung-Uko,2027-01-02
 NG-AN-00003,NG-AN-00002,same_place,Aguata,2027-01-02
+NG-AN-00042,NG-AN-00041,same_place,Nsugbe,2027-01-02.2
+NG-AN-00084,NG-AN-00083,same_place,Ichida,2027-01-02.2
+NG-AN-00089,NG-AN-00088,same_place,Neni,2027-01-02.2
 NG-AN-00144,NG-AN-00143,same_place,Ekwusigo,2027-01-02
+NG-BA-00031,NG-BA-00030,same_place,Dan,2027-01-02.2
+NG-BA-00206,NG-BA-00205,same_place,Kangere,2027-01-02.2
+NG-BA-00243,NG-BA-00242,same_place,Yamrat,2027-01-02.2
+NG-BA-00261,NG-BA-00260,same_place,Bugun,2027-01-02.2
+NG-BA-00283,NG-BA-00282,same_place,Mwari,2027-01-02.2
+NG-BA-00304,NG-BA-00303,same_place,Janda,2027-01-02.2
 NG-BA-00444,NG-BA-00443,same_place,Gamawa,2027-01-02
+NG-BA-00513,NG-BA-00512,same_place,Zindiwa,2027-01-02.2
 NG-BA-00656,NG-BA-00657,same_place,Giade,2027-01-02
+NG-BA-00660,NG-BA-00659,same_place,Isawa,2027-01-02.2
+NG-BA-00787,NG-BA-00786,same_place,Madara,2027-01-02.2
+NG-BA-00822,NG-BA-00821,same_place,Dewu,2027-01-02.2
 NG-BA-00860,NG-BA-00859,same_place,Kirfi,2027-01-02
+NG-BA-00974,NG-BA-00973,same_place,Burra,2027-01-02.2
+NG-BA-01048,NG-BA-01047,same_place,Bukul,2027-01-02.2
+NG-BA-01089,NG-BA-01088,same_place,Shira,2027-01-02.2
+NG-BA-01094,NG-BA-01093,same_place,Tsafi,2027-01-02.2
 NG-BA-01335,NG-BA-01334,same_place,Toro,2027-01-02
+NG-BA-01373,NG-BA-01372,same_place,Baima,2027-01-02.2
 NG-BE-01580,NG-BE-01579,same_place,Gboko,2027-01-02
+NG-BE-06184,NG-BE-06183,same_place,Otukpa,2027-01-02.2
 NG-BE-06431,NG-BE-06430,same_place,Tarka,2027-01-02
+NG-BO-00210,NG-BO-00209,same_place,Yawa,2027-01-02.2
+NG-BO-00738,NG-BO-00737,same_place,Dambowa,2027-01-02.2
 NG-BO-01345,NG-BO-01344,same_place,Chibok,2027-01-02
+NG-BO-01425,NG-BO-01424,same_place,Mbalala,2027-01-02.2
+NG-BO-01463,NG-BO-01462,same_place,Pemi,2027-01-02.2
 NG-BO-02005,NG-BO-02004,same_place,Gubio,2027-01-02
+NG-BO-02306,NG-BO-02305,same_place,Agiri,2027-01-02.2
+NG-BO-03093,NG-BO-03092,same_place,Lagana,2027-01-02.2
+NG-BO-03240,NG-BO-03239,same_place,Sapara,2027-01-02.2
+NG-BO-03455,NG-BO-03454,same_place,Khaddamari,2027-01-02.2
+NG-BO-03470,NG-BO-03472,same_place,Mai Musari,2027-01-02.2
+NG-BO-03526,NG-BO-03525,same_place,Tuba,2027-01-02.2
+NG-BO-03602,NG-BO-03601,same_place,Marguba,2027-01-02.2
 NG-BO-03906,NG-BO-03905,same_place,Konduga,2027-01-02
+NG-BO-04078,NG-BO-04077,same_place,Kauwa,2027-01-02.2
+NG-BO-04217,NG-BO-04216,same_place,Gondi,2027-01-02.2
+NG-BO-04545,NG-BO-04544,same_place,Limanti,2027-01-02.2
 NG-BO-04568,NG-BO-04567,same_place,Mafa,2027-01-02
+NG-BO-04679,NG-BO-04678,same_place,Ambudu,2027-01-02.2
+NG-BO-04806,NG-BO-04805,same_place,Furram,2027-01-02.2
+NG-BO-05360,NG-BO-05359,same_place,Zaga,2027-01-02.2
+NG-BO-05677,NG-BO-05676,same_place,Damakuli,2027-01-02.2
+NG-BO-05894,NG-BO-05893,same_place,Damare,2027-01-02.2
+NG-BO-05944,NG-BO-05943,same_place,Wurge,2027-01-02.2
+NG-BO-06183,NG-BO-06182,same_place,Kurnawa,2027-01-02.2
 NG-BY-00024,NG-BY-00023,same_place,Brass,2027-01-02
+NG-BY-00172,NG-BY-00170,same_place,Ajatiton,2027-01-02.2
 NG-BY-00659,NG-BY-00658,same_place,Sagbama,2027-01-02
+NG-BY-00906,NG-BY-00905,same_place,Tebidaba Market,2027-01-02.2
+NG-BY-00933,NG-BY-00932,same_place,Akumani,2027-01-02.2
+NG-CR-00054,NG-CR-00053,same_place,Ekongahaku,2027-01-02.2
+NG-CR-00184,NG-CR-00183,same_place,Abuochiche,2027-01-02.2
+NG-CR-00334,NG-CR-00333,same_place,Basua,2027-01-02.2
+NG-CR-00376,NG-CR-00375,same_place,Olum,2027-01-02.2
 NG-CR-00386,NG-CR-00387,same_place,Calabar,2027-01-02
 NG-CR-00476,NG-CR-00475,same_place,Ikom,2027-01-02
 NG-CR-00612,NG-CR-00611,same_place,Obubra,2027-01-02
 NG-CR-00663,NG-CR-00662,same_place,Obudu,2027-01-02
+NG-CR-01115,NG-CR-01114,same_place,Ujisim,2027-01-02.2
 NG-DE-00287,NG-DE-00288,same_place,Ovu,2027-01-02
+NG-DE-00505,NG-DE-00504,same_place,Abari,2027-01-02.2
+NG-DE-00662,NG-DE-00661,same_place,Ewhogu,2027-01-02.2
+NG-DE-00909,NG-DE-00908,same_place,Illah Waterside,2027-01-02.2
+NG-DE-01625,NG-DE-01624,same_place,Ogoba,2027-01-02.2
+NG-EB-00024,NG-EB-00023,same_place,Eketube,2027-01-02.2
 NG-EB-00098,NG-EB-00097,same_place,Afikpo,2027-01-02
+NG-EB-00359,NG-EB-00358,same_place,Onuebonyi Echara,2027-01-02.2
+NG-EB-00500,NG-EB-00499,same_place,Ndingele,2027-01-02.2
+NG-EB-00531,NG-EB-00530,same_place,Oforekpe,2027-01-02.2
+NG-EB-00562,NG-EB-00561,same_place,Ubeagu-Ndikuda,2027-01-02.2
+NG-EB-00579,NG-EB-00578,same_place,Umuka,2027-01-02.2
+NG-EB-00599,NG-EB-00598,same_place,Idembia-Izi,2027-01-02.2
 NG-ED-00050,NG-ED-00049,same_place,Egor,2027-01-02
 NG-EK-00172,NG-EK-00171,same_place,Ikole,2027-01-02
+NG-EN-00240,NG-EN-00239,same_place,Owo,2027-01-02.2
+NG-EN-00289,NG-EN-00288,same_place,Umabo,2027-01-02.2
+NG-EN-00368,NG-EN-00367,same_place,Udi,2027-01-02.2
 NG-FC-00002,NG-FC-00001,same_place,Abaji,2027-01-02
 NG-FC-00047,NG-FC-00046,same_place,Bwari,2027-01-02
 NG-FC-00090,NG-FC-00089,same_place,Bamburu,2027-01-02
 NG-FC-00248,NG-FC-00249,same_place,Kwali,2027-01-02
+NG-FC-00315,NG-FC-00314,same_place,Garki,2027-01-02.2
+NG-FC-00373,NG-FC-00372,same_place,Kado,2027-01-02.2
+NG-GO-00135,NG-GO-00134,same_place,Yoliyol,2027-01-02.2
+NG-GO-00404,NG-GO-00403,same_place,Jambalo,2027-01-02.2
+NG-GO-00420,NG-GO-00419,same_place,Mallam Ana,2027-01-02.2
+NG-IM-00032,NG-IM-00031,same_place,Oparanadim,2027-01-02.2
+NG-IM-00127,NG-IM-00126,same_place,Umuaghadi-Inyishi,2027-01-02.2
+NG-IM-00301,NG-IM-00300,same_place,Onwakiko,2027-01-02.2
+NG-IM-00327,NG-IM-00326,same_place,Mgbara,2027-01-02.2
+NG-JI-00227,NG-JI-00226,same_place,Karanga,2027-01-02.2
+NG-JI-00337,NG-JI-00336,same_place,Madabe,2027-01-02.2
 NG-JI-00357,NG-JI-00358,same_place,Dutse,2027-01-02
+NG-JI-00366,NG-JI-00365,same_place,Karnaya,2027-01-02.2
+NG-JI-00390,NG-JI-00389,same_place,Madaka,2027-01-02.2
+NG-JI-00394,NG-JI-00393,same_place,Maikilili,2027-01-02.2
+NG-JI-00447,NG-JI-00446,same_place,Gwarzo,2027-01-02.2
+NG-JI-00454,NG-JI-00453,same_place,Jirima,2027-01-02.2
+NG-JI-00462,NG-JI-00461,same_place,Kargo,2027-01-02.2
+NG-JI-00469,NG-JI-00468,same_place,Kore,2027-01-02.2
+NG-JI-00494,NG-JI-00493,same_place,Rafin Marke,2027-01-02.2
 NG-JI-00550,NG-JI-00549,same_place,Guri,2027-01-02
+NG-JI-00567,NG-JI-00566,same_place,Basirka,2027-01-02.2
+NG-JI-00614,NG-JI-00613,same_place,Tsangarwa,2027-01-02.2
 NG-JI-00638,NG-JI-00637,same_place,Gwiwa,2027-01-02
+NG-JI-00669,NG-JI-00668,same_place,Aujara,2027-01-02.2
+NG-JI-00677,NG-JI-00676,same_place,Gangawa,2027-01-02.2
 NG-JI-00688,NG-JI-00687,same_place,Jahun,2027-01-02
+NG-JI-00693,NG-JI-00692,same_place,Kale,2027-01-02.2
+NG-JI-00740,NG-JI-00739,same_place,Arbus,2027-01-02.2
+NG-JI-00742,NG-JI-00741,same_place,Askandu,2027-01-02.2
+NG-JI-00752,NG-JI-00751,same_place,Hadin,2027-01-02.2
+NG-JI-00771,NG-JI-00770,same_place,Yalo,2027-01-02.2
+NG-JI-00774,NG-JI-00773,same_place,Ba’auzini,2027-01-02.2
+NG-JI-00786,NG-JI-00785,same_place,Dandi,2027-01-02.2
+NG-JI-00820,NG-JI-00819,same_place,Sabaru,2027-01-02.2
+NG-JI-00884,NG-JI-00883,same_place,Fake,2027-01-02.2
+NG-JI-00902,NG-JI-00901,same_place,Kwanda,2027-01-02.2
+NG-JI-00962,NG-JI-00961,same_place,Arki,2027-01-02.2
 NG-JI-01007,NG-JI-01006,same_place,Miga,2027-01-02
+NG-JI-01009,NG-JI-01008,same_place,Sabongari,2027-01-02.2
+NG-JI-01082,NG-JI-01083,same_place,Yan Dutse,2027-01-02.2
+NG-JI-01133,NG-JI-01137,same_place,Dan Ladi,2027-01-02.2
+NG-JI-01189,NG-JI-01188,same_place,Sabon Gari,2027-01-02.2
+NG-JI-01214,NG-JI-01213,same_place,Gwarta,2027-01-02.2
+NG-JI-01230,NG-JI-01229,same_place,Ringim,2027-01-02.2
 NG-KD-00004,NG-KD-00003,same_place,Birnin-Gwari,2027-01-02
+NG-KD-00231,NG-KD-00230,same_place,Kadi,2027-01-02.2
+NG-KD-00356,NG-KD-00355,same_place,Galadimawa,2027-01-02.2
+NG-KD-00366,NG-KD-00365,same_place,Giwa,2027-01-02.2
+NG-KD-00417,NG-KD-00416,same_place,Panhauya,2027-01-02.2
+NG-KD-00583,NG-KD-00582,same_place,Gwaraji,2027-01-02.2
+NG-KD-00662,NG-KD-00661,same_place,Tagwaye,2027-01-02.2
 NG-KD-00727,NG-KD-00726,same_place,Ikara,2027-01-02
+NG-KD-00894,NG-KD-00893,same_place,Gerti,2027-01-02.2
+NG-KD-00898,NG-KD-00897,same_place,Godogodo,2027-01-02.2
+NG-KD-01103,NG-KD-01102,same_place,Kurmin Musa,2027-01-02.2
 NG-KD-01187,NG-KD-01186,same_place,Kaduna South,2027-01-02
-NG-KD-01387,NG-KD-01386,same_place,Kaura,2027-01-02
-NG-KD-01571,NG-KD-01570,same_place,Kudan,2027-01-02
+NG-KD-01233,NG-KD-01232,same_place,Dufpe,2027-01-02.2
+NG-KD-01367,NG-KD-01366,same_place,Kufana,2027-01-02.2
+NG-KD-01386,NG-KD-01385,same_place,Kaura,2027-01-02.2
+NG-KD-01387,NG-KD-01385,same_place,Kaura,2027-01-02
+NG-KD-01422,NG-KD-01421,same_place,Damakasuwa,2027-01-02.2
+NG-KD-01468,NG-KD-01467,same_place,Pari,2027-01-02.2
+NG-KD-01515,NG-KD-01514,same_place,Kubau,2027-01-02.2
+NG-KD-01570,NG-KD-01569,same_place,Kudan,2027-01-02.2
+NG-KD-01571,NG-KD-01569,same_place,Kudan,2027-01-02
+NG-KD-01719,NG-KD-01718,same_place,Gwanki,2027-01-02.2
+NG-KD-02011,NG-KD-02010,same_place,Gimba,2027-01-02.2
+NG-KD-02022,NG-KD-02021,same_place,Kwasallo,2027-01-02.2
+NG-KD-02048,NG-KD-02047,same_place,Turawa,2027-01-02.2
 NG-KD-02350,NG-KD-01666,same_place,Lere,2027-01-02
 NG-KE-00002,NG-KE-00001,same_place,Aliero,2027-01-02
+NG-KE-00169,NG-KE-00168,same_place,Maisi,2027-01-02.2
+NG-KE-00316,NG-KE-00315,same_place,Foraye,2027-01-02.2
+NG-KE-00500,NG-KE-00499,same_place,Derri,2027-01-02.2
+NG-KE-00503,NG-KE-00502,same_place,Dugan Daji,2027-01-02.2
+NG-KE-00602,NG-KE-00601,same_place,Tunga Asarara,2027-01-02.2
+NG-KE-00797,NG-KE-00796,same_place,Makera,2027-01-02.2
 NG-KE-00861,NG-KE-00860,same_place,Bunza,2027-01-02
+NG-KE-01042,NG-KE-01041,same_place,Maigwaza,2027-01-02.2
+NG-KE-01064,NG-KE-01063,same_place,Shiko,2027-01-02.2
+NG-KE-01105,NG-KE-01104,same_place,Tungan Maje,2027-01-02.2
+NG-KE-01132,NG-KE-01131,same_place,Ungwan Wada,2027-01-02.2
+NG-KE-01191,NG-KE-01190,same_place,Gidan Kabawa,2027-01-02.2
+NG-KE-01537,NG-KE-01536,same_place,Sire Bundum,2027-01-02.2
+NG-KE-01806,NG-KE-01805,same_place,Gungu Masu,2027-01-02.2
+NG-KE-01874,NG-KE-01873,same_place,Tungan-Garubi,2027-01-02.2
+NG-KE-01882,NG-KE-01881,same_place,Tungan Mangoro,2027-01-02.2
+NG-KE-02370,NG-KE-02369,same_place,Senchi,2027-01-02.2
 NG-KN-00002,NG-KN-00001,same_place,Ajingi,2027-01-02
+NG-KN-00157,NG-KN-00156,same_place,Gadanya,2027-01-02.2
+NG-KN-00202,NG-KN-00201,same_place,Bebeji,2027-01-02.2
+NG-KN-00219,NG-KN-00218,same_place,Gargai,2027-01-02.2
+NG-KN-00346,NG-KN-00345,same_place,Waire,2027-01-02.2
 NG-KN-00368,NG-KN-00367,same_place,Bunkure,2027-01-02
+NG-KN-00378,NG-KN-00377,same_place,Gafan,2027-01-02.2
+NG-KN-00640,NG-KN-00641,same_place,Yar Gaya,2027-01-02.2
+NG-KN-00831,NG-KN-00830,same_place,Unguwar Tanko,2027-01-02.2
 NG-KN-00856,NG-KN-00855,same_place,Fagge,2027-01-02
+NG-KN-00898,NG-KN-00897,same_place,Digilo,2027-01-02.2
 NG-KN-00907,NG-KN-00906,same_place,Gabasawa,2027-01-02
-NG-KN-01189,NG-KN-01188,same_place,Gezawa,2027-01-02
+NG-KN-00914,NG-KN-00913,same_place,Gandu,2027-01-02.2
+NG-KN-01188,NG-KN-01187,same_place,Gezawa,2027-01-02.2
+NG-KN-01189,NG-KN-01187,same_place,Gezawa,2027-01-02
 NG-KN-01289,NG-KN-01288,same_place,Gwale,2027-01-02
 NG-KN-01338,NG-KN-01337,same_place,Gwarzo,2027-01-02
+NG-KN-01349,NG-KN-01348,same_place,Kara,2027-01-02.2
+NG-KN-01358,NG-KN-01357,same_place,Kutama,2027-01-02.2
+NG-KN-01416,NG-KN-01415,same_place,Gammo,2027-01-02.2
+NG-KN-01419,NG-KN-01418,same_place,Godiya,2027-01-02.2
 NG-KN-01427,NG-KN-01426,same_place,Kabo,2027-01-02
 NG-KN-01495,NG-KN-01494,same_place,Karaye,2027-01-02
+NG-KN-01501,NG-KN-01500,same_place,Kilishi,2027-01-02.2
+NG-KN-01528,NG-KN-01527,same_place,Tudun Kaya,2027-01-02.2
+NG-KN-01562,NG-KN-01561,same_place,Durba,2027-01-02.2
+NG-KN-01602,NG-KN-01601,same_place,Ba’awa,2027-01-02.2
 NG-KN-01662,NG-KN-01661,same_place,Kiru,2027-01-02
 NG-KN-01746,NG-KN-01745,same_place,Kumbotso,2027-01-02
+NG-KN-01894,NG-KN-01893,same_place,Yakasai,2027-01-02.2
+NG-KN-01901,NG-KN-01900,same_place,Burji,2027-01-02.2
 NG-KN-01984,NG-KN-01983,same_place,Makoda,2027-01-02
 NG-KN-02110,NG-KN-02109,same_place,Minjibir,2027-01-02
 NG-KN-02227,NG-KN-02226,same_place,Rano,2027-01-02
+NG-KN-02471,NG-KN-02470,same_place,Gani,2027-01-02.2
+NG-KN-02532,NG-KN-02531,same_place,Riyi,2027-01-02.2
+NG-KN-02543,NG-KN-02542,same_place,Sumaila,2027-01-02.2
+NG-KN-02568,NG-KN-02567,same_place,Durbunde,2027-01-02.2
+NG-KN-02583,NG-KN-02582,same_place,Kachako,2027-01-02.2
 NG-KN-02725,NG-KN-02724,same_place,Tsanyawa,2027-01-02
+NG-KN-02740,NG-KN-02739,same_place,Yankamaye,2027-01-02.2
+NG-KN-02784,NG-KN-02783,same_place,Gishirya,2027-01-02.2
+NG-KN-02853,NG-KN-02852,same_place,Sumana,2027-01-02.2
 NG-KN-02863,NG-KN-02862,same_place,Tudun Wada,2027-01-02
+NG-KN-02958,NG-KN-02957,same_place,Yada Kunya,2027-01-02.2
 NG-KN-03027,NG-KN-03026,same_place,Warawa,2027-01-02
+NG-KN-03061,NG-KN-03060,same_place,Kausani,2027-01-02.2
 NG-KN-03095,NG-KN-03094,same_place,Wudil,2027-01-02
+NG-KO-00027,NG-KO-00025,same_place,Ajaokuta,2027-01-02.2
+NG-KO-00044,NG-KO-00043,same_place,Abache,2027-01-02.2
+NG-KO-00051,NG-KO-00050,same_place,Aka,2027-01-02.2
+NG-KO-00056,NG-KO-00055,same_place,Emabo,2027-01-02.2
+NG-KO-00113,NG-KO-00112,same_place,Iyede,2027-01-02.2
+NG-KO-00134,NG-KO-00133,same_place,Odenyi,2027-01-02.2
+NG-KO-00178,NG-KO-00177,same_place,Egudi,2027-01-02.2
+NG-KO-00191,NG-KO-00190,same_place,Igbadim,2027-01-02.2
+NG-KO-00229,NG-KO-00228,same_place,Onukpo,2027-01-02.2
+NG-KO-00234,NG-KO-00233,same_place,Tuaniako,2027-01-02.2
+NG-KO-00273,NG-KO-00272,same_place,Ajitata,2027-01-02.2
+NG-KO-00275,NG-KO-00274,same_place,Akinia,2027-01-02.2
+NG-KO-00277,NG-KO-00276,same_place,Akopo,2027-01-02.2
+NG-KO-00285,NG-KO-00284,same_place,Alode,2027-01-02.2
+NG-KO-00390,NG-KO-00389,same_place,Taki,2027-01-02.2
+NG-KO-00533,NG-KO-00532,same_place,Takete,2027-01-02.2
+NG-KO-00538,NG-KO-00537,same_place,Agojeju,2027-01-02.2
+NG-KO-00547,NG-KO-00546,same_place,Chikoro,2027-01-02.2
+NG-KO-00549,NG-KO-00548,same_place,Efaku,2027-01-02.2
+NG-KO-00596,NG-KO-00595,same_place,Amapa,2027-01-02.2
+NG-KO-00604,NG-KO-00603,same_place,Edipe Eke,2027-01-02.2
+NG-KO-00606,NG-KO-00605,same_place,Efafo,2027-01-02.2
+NG-KO-00612,NG-KO-00611,same_place,Ete Nawo,2027-01-02.2
+NG-KO-00647,NG-KO-00646,same_place,Bugana,2027-01-02.2
 NG-KO-00722,NG-KO-00025,same_place,Ajaokuta,2027-01-02
+NG-KT-00039,NG-KT-00038,same_place,Jargaba,2027-01-02.2
+NG-KT-00081,NG-KT-00080,same_place,Tsiga,2027-01-02.2
+NG-KT-00108,NG-KT-00107,same_place,Ajiwa,2027-01-02.2
+NG-KT-00120,NG-KT-00121,same_place,Dan Dagoro,2027-01-02.2
+NG-KT-00191,NG-KT-00190,same_place,Dankum,2027-01-02.2
+NG-KT-00290,NG-KT-00295,same_place,Yan Maulu,2027-01-02.2
+NG-KT-00311,NG-KT-00310,same_place,Dallaje,2027-01-02.2
+NG-KT-00322,NG-KT-00321,same_place,Giremawa,2027-01-02.2
+NG-KT-00328,NG-KT-00327,same_place,Jibawa,2027-01-02.2
+NG-KT-00330,NG-KT-00329,same_place,Kamri,2027-01-02.2
+NG-KT-00347,NG-KT-00346,same_place,Tama,2027-01-02.2
+NG-KT-00354,NG-KT-00353,same_place,Yangora,2027-01-02.2
 NG-KT-00362,NG-KT-00361,same_place,Charanchi,2027-01-02
+NG-KT-00372,NG-KT-00371,same_place,Ganuwa,2027-01-02.2
+NG-KT-00385,NG-KT-00384,same_place,Radda,2027-01-02.2
+NG-KT-00392,NG-KT-00391,same_place,Tsakatsa,2027-01-02.2
 NG-KT-00406,NG-KT-00405,same_place,Dan Musa,2027-01-02
+NG-KT-00573,NG-KT-00572,same_place,Tandama,2027-01-02.2
+NG-KT-00643,NG-KT-00642,same_place,Dan Aunai,2027-01-02.2
 NG-KT-00647,NG-KT-00646,same_place,Dutsi,2027-01-02
+NG-KT-00676,NG-KT-00675,same_place,Dabawa,2027-01-02.2
+NG-KT-00711,NG-KT-00710,same_place,Shema,2027-01-02.2
+NG-KT-00750,NG-KT-00749,same_place,Faskari,2027-01-02.2
 NG-KT-00860,NG-KT-00859,same_place,Funtua,2027-01-02
-NG-KT-01018,NG-KT-01017,same_place,Kafur,2027-01-02
+NG-KT-00867,NG-KT-00866,same_place,Goya,2027-01-02.2
+NG-KT-00875,NG-KT-00874,same_place,Maska,2027-01-02.2
+NG-KT-00916,NG-KT-00915,same_place,Daunaka,2027-01-02.2
+NG-KT-00929,NG-KT-00928,same_place,Kurfeji,2027-01-02.2
+NG-KT-00933,NG-KT-00932,same_place,Manomawa,2027-01-02.2
+NG-KT-01017,NG-KT-01016,same_place,Kafur,2027-01-02.2
+NG-KT-01018,NG-KT-01016,same_place,Kafur,2027-01-02
+NG-KT-01023,NG-KT-01022,same_place,Kuringafa,2027-01-02.2
+NG-KT-01165,NG-KT-01164,same_place,Mabai,2027-01-02.2
+NG-KT-01209,NG-KT-01208,same_place,Yargoje,2027-01-02.2
+NG-KT-01211,NG-KT-01210,same_place,Yartsamiya,2027-01-02.2
+NG-KT-01235,NG-KT-01234,same_place,Kafin-Soli,2027-01-02.2
+NG-KT-01391,NG-KT-01390,same_place,Ruwan Sanyi,2027-01-02.2
+NG-KT-01443,NG-KT-01442,same_place,Kwatta,2027-01-02.2
+NG-KT-01448,NG-KT-01447,same_place,Magami,2027-01-02.2
+NG-KT-01493,NG-KT-01492,same_place,Mashi,2027-01-02.2
 NG-KT-01517,NG-KT-01516,same_place,Matazu,2027-01-02
+NG-KT-01526,NG-KT-01525,same_place,Sayaya,2027-01-02.2
+NG-KT-01546,NG-KT-01548,same_place,Dan Gani,2027-01-02.2
+NG-KT-01631,NG-KT-01630,same_place,Damari,2027-01-02.2
+NG-KT-01635,NG-KT-01634,same_place,Gamji,2027-01-02.2
 NG-KT-01775,NG-KT-01774,same_place,Sandamu,2027-01-02
+NG-KW-00715,NG-KW-00714,same_place,Ohijo,2027-01-02.2
+NG-KW-00731,NG-KW-00730,same_place,Shindaruru,2027-01-02.2
+NG-KW-00823,NG-KW-00822,same_place,Sunti,2027-01-02.2
+NG-KW-00903,NG-KW-00902,same_place,Alade,2027-01-02.2
+NG-KW-00909,NG-KW-00908,same_place,Alama,2027-01-02.2
+NG-KW-01316,NG-KW-01315,same_place,Oro,2027-01-02.2
+NG-KW-01393,NG-KW-01392,same_place,Jekana,2027-01-02.2
+NG-KW-01398,NG-KW-01397,same_place,Kemenji,2027-01-02.2
 NG-LA-00012,NG-LA-00115,same_place,Ijora,2027-01-02
 NG-LA-00016,NG-LA-00015,same_place,Abule Egba,2027-01-02
+NG-LA-00029,NG-LA-00028,same_place,Alimosho,2027-01-02.2
 NG-LA-00030,NG-LA-00028,same_place,Alimosho,2027-01-02
 NG-LA-00061,NG-LA-00060,same_place,Ipaja,2027-01-02
 NG-LA-00191,NG-LA-00531,same_place,Ojo,2027-01-02
+NG-LA-00322,NG-LA-00321,same_place,Igboefon,2027-01-02.2
 NG-LA-00360,NG-LA-00359,same_place,Victoria Island,2027-01-02
 NG-LA-00456,NG-LA-00455,same_place,Kosofe,2027-01-02
+NG-LA-00506,NG-LA-00505,same_place,Alasia,2027-01-02.2
+NG-LA-00522,NG-LA-00521,same_place,Ilogbo Elegba,2027-01-02.2
 NG-LA-00551,NG-LA-00576,same_place,Surulere,2027-01-02
 NG-LA-00577,NG-LA-00419,same_place,Ifako-Ijaiye,2027-01-02
 NG-LA-00653,NG-LA-00224,same_place,Epe,2027-01-02
 NG-LA-00654,NG-LA-00531,same_place,"Ojo, Lagos",2027-01-02
+NG-NA-00441,NG-NA-00440,same_place,Kabusu,2027-01-02.2
+NG-NA-00904,NG-NA-00903,same_place,Agwadama,2027-01-02.2
 NG-NA-01056,NG-NA-01055,same_place,Alizaga,2027-01-02
 NG-NA-01181,NG-NA-01180,same_place,Obi,2027-01-02
+NG-NA-01331,NG-NA-01330,same_place,Kuru,2027-01-02.2
 NG-NA-01417,NG-NA-01416,same_place,Toto,2027-01-02
+NG-NI-00074,NG-NI-00073,same_place,Kuchikpa,2027-01-02.2
+NG-NI-00078,NG-NI-00077,same_place,Kusoti,2027-01-02.2
+NG-NI-00087,NG-NI-00086,same_place,Likali,2027-01-02.2
+NG-NI-00300,NG-NI-00299,same_place,Ulakami,2027-01-02.2
+NG-NI-00363,NG-NI-00362,same_place,Kagogi,2027-01-02.2
+NG-NI-00384,NG-NI-00382,same_place,Luma,2027-01-02.2
+NG-NI-00564,NG-NI-00563,same_place,Tudun Fulani,2027-01-02.2
+NG-NI-00631,NG-NI-00630,same_place,Doko,2027-01-02.2
 NG-NI-02156,NG-NI-02155,same_place,Mokwa,2027-01-02
+NG-NI-02554,NG-NI-02553,same_place,Yida,2027-01-02.2
+NG-NI-03144,NG-NI-03143,same_place,Shakwatu,2027-01-02.2
+NG-NI-03150,NG-NI-03149,same_place,Shiroro,2027-01-02.2
 NG-NI-03222,NG-NI-03221,same_place,Tafa,2027-01-02
+NG-OG-00209,NG-OG-00208,same_place,Agbonyedo,2027-01-02.2
 NG-OG-01064,NG-OG-01062,same_place,Ipokia,2027-01-02
+NG-OG-01430,NG-OG-01429,same_place,Mowe,2027-01-02.2
 NG-OG-01970,NG-OG-01968,same_place,Odeda,2027-01-02
+NG-OG-02181,NG-OG-02180,same_place,Ayila,2027-01-02.2
 NG-ON-00788,NG-ON-00787,same_place,Irele,2027-01-02
+NG-ON-00844,NG-ON-00843,same_place,Ago Bonema,2027-01-02.2
+NG-OS-01158,NG-OS-01157,same_place,Ilegun,2027-01-02.2
+NG-OS-01739,NG-OS-01740,same_place,Oba Agun,2027-01-02.2
 NG-OY-00586,NG-OY-00585,same_place,Akinyele,2027-01-02
 NG-OY-01202,NG-OY-01201,same_place,Egbeda,2027-01-02
+NG-OY-02134,NG-OY-02133,same_place,Ilero,2027-01-02.2
+NG-PL-00946,NG-PL-00945,same_place,Tungar Wada,2027-01-02.2
 NG-PL-00953,NG-PL-00952,same_place,Wase,2027-01-02
+NG-RI-00156,NG-RI-00155,same_place,Ogbedi,2027-01-02.2
 NG-RI-00180,NG-RI-00179,same_place,Abonnema,2027-01-02
+NG-RI-00511,NG-RI-00510,same_place,Elem-Ifoko,2027-01-02.2
 NG-RI-00594,NG-RI-01193,same_place,Port Harcourt,2027-01-02
+NG-RI-00936,NG-RI-00935,same_place,Oginigba,2027-01-02.2
+NG-RI-00987,NG-RI-00986,same_place,Ebocha,2027-01-02.2
+NG-RI-01139,NG-RI-01138,same_place,Afam,2027-01-02.2
 NG-RI-01189,NG-RI-00634,same_place,Onne,2027-01-02
+NG-SO-00017,NG-SO-00016,same_place,Daraye,2027-01-02.2
 NG-SO-00266,NG-SO-00265,same_place,Gada,2027-01-02
+NG-SO-00587,NG-SO-00586,same_place,Katsura,2027-01-02.2
+NG-SO-00615,NG-SO-00614,same_place,Saikinta,2027-01-02.2
+NG-SO-00621,NG-SO-00620,same_place,Tapkin Fuss,2027-01-02.2
+NG-SO-00820,NG-SO-00819,same_place,Dantule,2027-01-02.2
+NG-SO-00936,NG-SO-00935,same_place,Bergaja,2027-01-02.2
+NG-SO-00941,NG-SO-00940,same_place,Fragelu,2027-01-02.2
 NG-SO-00953,NG-SO-00952,same_place,Isa,2027-01-02
+NG-SO-00958,NG-SO-00957,same_place,Kalikaderu,2027-01-02.2
+NG-SO-01223,NG-SO-01222,same_place,Maikujera,2027-01-02.2
+NG-SO-01301,NG-SO-01300,same_place,Makuwana,2027-01-02.2
+NG-SO-01311,NG-SO-01310,same_place,Sabon Sara,2027-01-02.2
+NG-SO-01676,NG-SO-01675,same_place,Gingu,2027-01-02.2
+NG-SO-01771,NG-SO-01770,same_place,Wayage,2027-01-02.2
 NG-SO-01949,NG-SO-01948,same_place,Wamako,2027-01-02
+NG-SO-01983,NG-SO-01982,same_place,Gawasu,2027-01-02.2
+NG-TA-00119,NG-TA-00118,same_place,Jauro Majo,2027-01-02.2
 NG-TA-00323,NG-TA-00322,same_place,Bali,2027-01-02
+NG-TA-00951,NG-TA-00950,same_place,Nyasikasi,2027-01-02.2
+NG-TA-01755,NG-TA-01754,same_place,Ndombo Kasa,2027-01-02.2
+NG-TA-01931,NG-TA-01930,same_place,Bang,2027-01-02.2
+NG-TA-02206,NG-TA-02205,same_place,Tepkwar,2027-01-02.2
+NG-TA-02380,NG-TA-02379,same_place,Lufu,2027-01-02.2
 NG-TA-03142,NG-TA-03140,same_place,Yorro,2027-01-02
+NG-YO-00153,NG-YO-00152,same_place,Garin Aba,2027-01-02.2
+NG-YO-00169,NG-YO-00168,same_place,Garu,2027-01-02.2
+NG-YO-00462,NG-YO-00461,same_place,Gumsa,2027-01-02.2
+NG-YO-00501,NG-YO-00500,same_place,Dadingel,2027-01-02.2
+NG-YO-00508,NG-YO-00507,same_place,Gotala,2027-01-02.2
+NG-YO-00525,NG-YO-00524,same_place,Manjim,2027-01-02.2
+NG-YO-00700,NG-YO-00699,same_place,Garun Doile,2027-01-02.2
+NG-YO-00901,NG-YO-00900,same_place,Mamudo,2027-01-02.2
+NG-YO-00924,NG-YO-00923,same_place,Dumburum,2027-01-02.2
 NG-ZA-00038,NG-ZA-00037,same_place,Bakura,2027-01-02
+NG-ZA-00053,NG-ZA-00052,same_place,Rini,2027-01-02.2
+NG-ZA-00460,NG-ZA-00459,same_place,Mada,2027-01-02.2
+NG-ZA-00464,NG-ZA-00463,same_place,Magami,2027-01-02.2
+NG-ZA-00554,NG-ZA-00553,same_place,Kagara,2027-01-02.2
+NG-ZA-01114,NG-ZA-01113,same_place,Boko,2027-01-02.2
+NG-ZA-01120,NG-ZA-01119,same_place,Dole,2027-01-02.2
+ZA-EC-00361,ZA-EC-00360,same_place,Mapfontein,2027-01-02.2
+ZA-EC-00476,ZA-EC-00475,same_place,Mdakeni,2027-01-02.2
+ZA-EC-00583,ZA-EC-00582,same_place,Nciniba,2027-01-02.2
+ZA-EC-00806,ZA-EC-00805,same_place,Tsitsong,2027-01-02.2
 ZA-EC-02280,ZA-EC-02281,same_place,Mdantsane,2027-01-02
+ZA-EC-03837,ZA-EC-03836,same_place,Gcina,2027-01-02.2
+ZA-EC-04152,ZA-EC-04151,same_place,Ndofela,2027-01-02.2
+ZA-EC-04238,ZA-EC-04237,same_place,Qoboshane,2027-01-02.2
+ZA-EC-04507,ZA-EC-04506,same_place,Booysen Park,2027-01-02.2
+ZA-EC-04521,ZA-EC-04520,same_place,Coega,2027-01-02.2
+ZA-EC-05444,ZA-EC-05443,same_place,Mkambati,2027-01-02.2
+ZA-EC-05526,ZA-EC-05525,same_place,Mvezo,2027-01-02.2
+ZA-EC-05878,ZA-EC-05877,same_place,Tafani,2027-01-02.2
 ZA-EC-05976,ZA-EC-05977,same_place,Addo,2027-01-02
+ZA-EC-06187,ZA-EC-06186,same_place,Louterwater,2027-01-02.2
+ZA-FS-00217,ZA-FS-00216,same_place,Kutlwanong,2027-01-02.2
+ZA-FS-00323,ZA-FS-00322,same_place,Thabong,2027-01-02.2
 ZA-FS-00391,ZA-FS-00392,same_place,Botshabelo,2027-01-02
+ZA-FS-00727,ZA-FS-00726,same_place,Turflaagte,2027-01-02.2
+ZA-FS-00940,ZA-FS-00939,same_place,Marseilles,2027-01-02.2
+ZA-GP-00228,ZA-GP-00227,same_place,Glenmarais,2027-01-02.2
+ZA-GP-00343,ZA-GP-00342,same_place,New State Areas,2027-01-02.2
 ZA-GP-00410,ZA-GP-00412,same_place,Springs,2027-01-02
+ZA-GP-00423,ZA-GP-00422,same_place,Sunward Park,2027-01-02.2
 ZA-GP-00431,ZA-GP-00432,same_place,Thembisa,2027-01-02
+ZA-GP-00573,ZA-GP-00572,same_place,Dube,2027-01-02.2
+ZA-GP-00588,ZA-GP-00587,same_place,Emmarentia,2027-01-02.2
+ZA-GP-00658,ZA-GP-00657,same_place,Jabavu,2027-01-02.2
+ZA-GP-00880,ZA-GP-00879,same_place,Midrand,2027-01-02.2
+ZA-GP-00926,ZA-GP-00925,same_place,Orlando,2027-01-02.2
+ZA-GP-00968,ZA-GP-00967,same_place,Ridgeway,2027-01-02.2
 ZA-GP-00999,ZA-GP-00998,same_place,Sandton,2027-01-02
 ZA-GP-01013,ZA-GP-01014,same_place,Soweto,2027-01-02
+ZA-GP-01086,ZA-GP-01085,same_place,Witpoortjie,2027-01-02.2
 ZA-GP-01128,ZA-GP-01129,same_place,Centurion,2027-01-02
 ZA-GP-01171,ZA-GP-01170,same_place,Ekangala,2027-01-02
 ZA-GP-01191,ZA-GP-01192,same_place,Ga-Rankuwa,2027-01-02
 ZA-GP-01275,ZA-GP-01274,same_place,Mabopane,2027-01-02
+ZA-GP-01368,ZA-GP-01367,same_place,Rooihuiskraal Noord,2027-01-02.2
 ZA-GP-01391,ZA-GP-01392,same_place,Soshanguve,2027-01-02
+ZA-GP-01542,ZA-GP-01541,same_place,Voortrekkerhoogte,2027-01-02.2
+ZA-GP-01610,ZA-GP-01609,same_place,De Deur,2027-01-02.2
+ZA-GP-01664,ZA-GP-01663,same_place,Endicott,2027-01-02.2
+ZA-GP-01748,ZA-GP-01747,same_place,Riversdale,2027-01-02.2
+ZA-GP-02036,ZA-GP-02037,same_place,West Rand Garden Estate,2027-01-02.2
+ZA-GP-02059,ZA-GP-02058,same_place,Wheatlands,2027-01-02.2
+ZA-KZN-00355,ZA-KZN-00354,same_place,Ntuthunga,2027-01-02.2
+ZA-KZN-00634,ZA-KZN-00633,same_place,Rietvlei,2027-01-02.2
+ZA-KZN-01124,ZA-KZN-01123,same_place,Mseleni,2027-01-02.2
+ZA-KZN-01274,ZA-KZN-01273,same_place,Hlazakazi,2027-01-02.2
+ZA-KZN-01301,ZA-KZN-01300,same_place,Luvisi,2027-01-02.2
+ZA-KZN-01314,ZA-KZN-01313,same_place,Maphungu,2027-01-02.2
+ZA-KZN-01421,ZA-KZN-01420,same_place,Silutshana,2027-01-02.2
+ZA-KZN-01526,ZA-KZN-01525,same_place,eNkuthu,2027-01-02.2
+ZA-KZN-01532,ZA-KZN-01531,same_place,Ezakheni,2027-01-02.2
+ZA-KZN-01826,ZA-KZN-01825,same_place,Mahlabatini,2027-01-02.2
+ZA-KZN-01866,ZA-KZN-01865,same_place,Nkonjeni,2027-01-02.2
 ZA-KZN-01938,ZA-KZN-01939,same_place,Ulundi,2027-01-02
+ZA-KZN-02080,ZA-KZN-02079,same_place,Durban North,2027-01-02.2
+ZA-KZN-02269,ZA-KZN-02268,same_place,Klaarwater,2027-01-02.2
 ZA-KZN-02354,ZA-KZN-02355,same_place,Pinetown,2027-01-02
+ZA-LP-00188,ZA-LP-00187,same_place,Ga-Mokobodi,2027-01-02.2
+ZA-LP-00288,ZA-LP-00287,same_place,Kgoroshi,2027-01-02.2
+ZA-LP-00294,ZA-LP-00293,same_place,Koloti,2027-01-02.2
 ZA-LP-00302,ZA-LP-00303,same_place,Lebowakgomo,2027-01-02
 ZA-LP-00304,ZA-LP-00303,same_place,Lebowakgomo,2027-01-02
+ZA-LP-00751,ZA-LP-00750,same_place,Ga-Mogoboya,2027-01-02.2
+ZA-LP-01144,ZA-LP-01143,same_place,Dindela,2027-01-02.2
+ZA-LP-01234,ZA-LP-01232,same_place,Ga-Maila,2027-01-02.2
+ZA-LP-01355,ZA-LP-01354,same_place,Hlogotlou,2027-01-02.2
+ZA-LP-01414,ZA-LP-01413,same_place,Mafatle,2027-01-02.2
+ZA-LP-01518,ZA-LP-01517,same_place,Mashabela,2027-01-02.2
+ZA-LP-01602,ZA-LP-01601,same_place,Mthenti,2027-01-02.2
+ZA-LP-01655,ZA-LP-01654,same_place,Sehlakwane,2027-01-02.2
+ZA-LP-01713,ZA-LP-01712,same_place,Tsidintsing,2027-01-02.2
+ZA-LP-01864,ZA-LP-01863,same_place,Khavhambe,2027-01-02.2
+ZA-LP-01900,ZA-LP-01899,same_place,Madaheni,2027-01-02.2
 ZA-LP-01958,ZA-LP-01959,same_place,Malamulele,2027-01-02
+ZA-LP-02025,ZA-LP-02024,same_place,Muraleni,2027-01-02.2
 ZA-LP-02128,ZA-LP-02129,same_place,Thohoyandou,2027-01-02
+ZA-LP-02199,ZA-LP-02198,same_place,Tshilapfene,2027-01-02.2
+ZA-MP-00099,ZA-MP-00098,same_place,Cunning Moor,2027-01-02.2
+ZA-MP-00122,ZA-MP-00121,same_place,Dwarsloop,2027-01-02.2
+ZA-MP-00189,ZA-MP-00188,same_place,Ireagh,2027-01-02.2
 ZA-MP-00315,ZA-MP-00316,same_place,Matsulu,2027-01-02
+ZA-MP-00451,ZA-MP-00450,same_place,Noordkaap,2027-01-02.2
+ZA-MP-00731,ZA-MP-00730,same_place,eMzinoni,2027-01-02.2
+ZA-MP-00748,ZA-MP-00747,same_place,Glenmore,2027-01-02.2
+ZA-MP-00904,ZA-MP-00903,same_place,Nhlazatje,2027-01-02.2
 ZA-MP-00938,ZA-MP-00939,same_place,Secunda,2027-01-02
+ZA-MP-01004,ZA-MP-01003,same_place,Bloedfontein,2027-01-02.2
 ZA-MP-01174,ZA-MP-01173,same_place,Kriel,2027-01-02
 ZA-MP-01180,ZA-MP-01179,same_place,Kwaggafontein,2027-01-02
+ZA-NC-00216,ZA-NC-00215,same_place,Colston,2027-01-02.2
+ZA-NC-00417,ZA-NC-00416,same_place,Loopeng,2027-01-02.2
+ZA-NC-00497,ZA-NC-00496,same_place,Mothibistad,2027-01-02.2
+ZA-NC-00598,ZA-NC-00597,same_place,Aggeneys,2027-01-02.2
+ZA-NC-01183,ZA-NC-01182,same_place,Karos,2027-01-02.2
+ZA-NW-00279,ZA-NW-00278,same_place,Maubane,2027-01-02.2
+ZA-NW-00514,ZA-NW-00513,same_place,Silveroaks,2027-01-02.2
+ZA-NW-00585,ZA-NW-00584,same_place,Buffelsfontein,2027-01-02.2
+ZA-NW-00617,ZA-NW-00616,same_place,Ikageng,2027-01-02.2
+ZA-NW-00971,ZA-NW-00970,same_place,Mokgareng,2027-01-02.2
 ZA-NW-01041,ZA-NW-01040,same_place,Taung,2027-01-02
+ZA-NW-01247,ZA-NW-01246,same_place,Lomanyaneng,2027-01-02.2
+ZA-NW-01263,ZA-NW-01262,same_place,Madibogo,2027-01-02.2
+ZA-NW-01268,ZA-NW-01267,same_place,Magogoe,2027-01-02.2
+ZA-NW-01364,ZA-NW-01363,same_place,Moletsamongwe,2027-01-02.2
+ZA-NW-01521,ZA-NW-01520,same_place,Verdwaal,2027-01-02.2
+ZA-WC-00068,ZA-WC-00067,same_place,Dal Josafat,2027-01-02.2
+ZA-WC-00167,ZA-WC-00166,same_place,Klein-Drakenstein,2027-01-02.2
+ZA-WC-00489,ZA-WC-00488,same_place,Blouberg,2027-01-02.2
+ZA-WC-01043,ZA-WC-01042,same_place,Philippi,2027-01-02.2
 ZA-WC-01145,ZA-WC-01146,same_place,Somerset West,2027-01-02
+ZA-WC-01267,ZA-WC-01266,same_place,Wesbank,2027-01-02.2
+ZA-WC-01312,ZA-WC-01311,same_place,Beacon Island Estate,2027-01-02.2
+ZA-WC-01555,ZA-WC-01554,same_place,Matjiesrivier,2027-01-02.2
+ZA-WC-01862,ZA-WC-01861,same_place,Tesselaarsdal,2027-01-02.2

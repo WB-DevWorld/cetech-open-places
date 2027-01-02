@@ -1,14 +1,14 @@
-place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
-KE-38-00167,Nyawita,Bondo,KE-38-00168,Nyawita,Bondo,2.62
-KE-38-00338,Madiany,Rarieda,KE-38-00339,Madiany,Rarieda,3.56
-KE-38-00345,Meari,Rarieda,KE-38-00353,Miyare,Rarieda,0.0
-KE-38-00150,Ndira,Bondo,KE-38-00151,Ndira,Bondo,3.8
-KE-38-00052,Nyang'oma,Alego Usonga,KE-38-00054,Nyangoma,Alego Usonga,3.1
-KE-38-00280,Nyawara,Gem,KE-38-00281,Nyawara,Gem,3.58
-KE-38-00374,Rachar,Rarieda,KE-38-00375,Rachar,Rarieda,2.94
-KE-38-00303,Uranga,Gem,KE-38-00304,Uranga,Gem,3.92
-KE-38-00209,Yimbo,Bondo,KE-38-00210,Yimbo,Bondo,4.37
-KE-38-00096,Abom,Bondo,KE-38-00097,Abom,Bondo,3.05
-KE-38-00341,Mahaya,Rarieda,KE-38-00342,Mahaya,Rarieda,3.17
-KE-38-00361,Nyagoko,Rarieda,KE-38-00362,Nyagoko,Rarieda,3.1
-KE-38-00291,Sinaga,Gem,KE-38-00292,Sinaga,Gem,3.14
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart,listed_apart_by
+KE-38-00167,Nyawita,Bondo,KE-38-00168,Nyawita,Bondo,2.62,
+KE-38-00338,Madiany,Rarieda,KE-38-00339,Madiany,Rarieda,3.56,
+KE-38-00345,Meari,Rarieda,KE-38-00353,Miyare,Rarieda,0.0,osm
+KE-38-00150,Ndira,Bondo,KE-38-00151,Ndira,Bondo,3.8,geonames
+KE-38-00052,Nyang'oma,Alego Usonga,KE-38-00054,Nyangoma,Alego Usonga,3.1,
+KE-38-00280,Nyawara,Gem,KE-38-00281,Nyawara,Gem,3.58,
+KE-38-00374,Rachar,Rarieda,KE-38-00375,Rachar,Rarieda,2.94,
+KE-38-00303,Uranga,Gem,KE-38-00304,Uranga,Gem,3.92,
+KE-38-00209,Yimbo,Bondo,KE-38-00210,Yimbo,Bondo,4.37,
+KE-38-00096,Abom,Bondo,KE-38-00097,Abom,Bondo,3.05,geonames
+KE-38-00341,Mahaya,Rarieda,KE-38-00342,Mahaya,Rarieda,3.17,geonames
+KE-38-00361,Nyagoko,Rarieda,KE-38-00362,Nyagoko,Rarieda,3.1,geonames
+KE-38-00291,Sinaga,Gem,KE-38-00292,Sinaga,Gem,3.14,geonames

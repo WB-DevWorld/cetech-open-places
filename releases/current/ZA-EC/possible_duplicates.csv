@@ -1,120 +1,120 @@
-place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
-ZA-EC-05976,Addo,Sarah Baartman District Municipality,ZA-EC-05977,Addo,Sarah Baartman District Municipality,4.02
-ZA-EC-02215,Gonubie,Buffalo City Metropolitan Municipality,ZA-EC-02216,Gonubie Manor,Buffalo City Metropolitan Municipality,4.05
-ZA-EC-02280,Mdantsane,Buffalo City Metropolitan Municipality,ZA-EC-02281,Mdantsane,Buffalo City Metropolitan Municipality,3.17
-ZA-EC-04183,Ntsimekweni,Joe Gqabi District Municipality,ZA-EC-03807,Entsimekweni,Joe Gqabi District Municipality,3.63
-ZA-EC-00959,Centane,Amathole District Municipality,ZA-EC-01198,Kentani,Amathole District Municipality,0.79
-ZA-EC-01035,Elliotdale,Amathole District Municipality,ZA-EC-05954,Xora,O.R. Tambo District Municipality,2.53
-ZA-EC-01208,Kobonqaba,Amathole District Municipality,ZA-EC-01209,Kobonqaba,Amathole District Municipality,4.38
-ZA-EC-01217,Komkhulu,Amathole District Municipality,ZA-EC-01226,Komkhulu,Amathole District Municipality,4.29
-ZA-EC-01220,Komkhulu,Amathole District Municipality,ZA-EC-01221,Komkhulu,Amathole District Municipality,4.12
-ZA-EC-01221,Komkhulu,Amathole District Municipality,ZA-EC-01222,Komkhulu,Amathole District Municipality,4.45
-ZA-EC-01397,Lubomvini,Amathole District Municipality,ZA-EC-01396,Lubomnini,Amathole District Municipality,3.78
-ZA-EC-00360,Mapfontein,Alfred Nzo District Municipality,ZA-EC-00361,Mapfontein,Alfred Nzo District Municipality,3.29
-ZA-EC-04061,Mashata,Joe Gqabi District Municipality,ZA-EC-00378,Mashata,Alfred Nzo District Municipality,5.55
-ZA-EC-05443,Mkambati,O.R. Tambo District Municipality,ZA-EC-05444,Mkambati,O.R. Tambo District Municipality,4.01
-ZA-EC-03183,Mkapusi,Chris Hani District Municipality,ZA-EC-03184,Mkapusi,Chris Hani District Municipality,3.94
-ZA-EC-03198,Mnyibashe,Chris Hani District Municipality,ZA-EC-01627,Mnyibashe,Amathole District Municipality,4.36
-ZA-EC-05877,Tafani,O.R. Tambo District Municipality,ZA-EC-05878,Tafani,O.R. Tambo District Municipality,2.61
-ZA-EC-00805,Tsitsong,Alfred Nzo District Municipality,ZA-EC-00806,Tsitsong,Alfred Nzo District Municipality,3.13
-ZA-EC-01032,eLalini,Amathole District Municipality,ZA-EC-01033,eLalini,Amathole District Municipality,5.81
-ZA-EC-04506,Booysen Park,Nelson Mandela Bay Metropolitan Municipality,ZA-EC-04507,Booysen Park,Nelson Mandela Bay Metropolitan Municipality,4.47
-ZA-EC-03836,Gcina,Joe Gqabi District Municipality,ZA-EC-03837,Gcina,Joe Gqabi District Municipality,3.53
-ZA-EC-01223,Komkhulu,Amathole District Municipality,ZA-EC-01224,Komkhulu,Amathole District Municipality,5.32
-ZA-EC-06186,Louterwater,Sarah Baartman District Municipality,ZA-EC-06187,Louterwater,Sarah Baartman District Municipality,3.45
-ZA-EC-00475,Mdakeni,Alfred Nzo District Municipality,ZA-EC-00476,Mdakeni,Alfred Nzo District Municipality,2.8
-ZA-EC-05525,Mvezo,O.R. Tambo District Municipality,ZA-EC-05526,Mvezo,O.R. Tambo District Municipality,2.82
-ZA-EC-04151,N'Dofela,Joe Gqabi District Municipality,ZA-EC-04152,Ndofela,Joe Gqabi District Municipality,3.41
-ZA-EC-00582,Nciniba,Alfred Nzo District Municipality,ZA-EC-00583,Nciniba,Alfred Nzo District Municipality,2.99
-ZA-EC-04237,Qoboshane,Joe Gqabi District Municipality,ZA-EC-04238,Qoboshane,Joe Gqabi District Municipality,2.69
-ZA-EC-05900,Tombo,O.R. Tambo District Municipality,ZA-EC-05901,Tombo,O.R. Tambo District Municipality,2.72
-ZA-EC-04861,eXwili,O.R. Tambo District Municipality,ZA-EC-05956,Xwili,O.R. Tambo District Municipality,3.64
-ZA-EC-04520,Coega,Nelson Mandela Bay Metropolitan Municipality,ZA-EC-04521,Coega,Nelson Mandela Bay Metropolitan Municipality,4.52
-ZA-EC-00903,Beecham Woods,Amathole District Municipality,ZA-EC-00904,Beecham Woods,Amathole District Municipality,4.21
-ZA-EC-00022,Bittern,Alfred Nzo District Municipality,ZA-EC-00712,Roamers Rest,Alfred Nzo District Municipality,3.22
-ZA-EC-04794,Bumazi,O.R. Tambo District Municipality,ZA-EC-04795,Bumazi,O.R. Tambo District Municipality,2.79
-ZA-EC-00963,Chatha,Amathole District Municipality,ZA-EC-00950,Cata,Amathole District Municipality,4.56
-ZA-EC-00967,Ciko,Amathole District Municipality,ZA-EC-00968,Ciko,Amathole District Municipality,4.96
-ZA-EC-00993,Dadamba,Amathole District Municipality,ZA-EC-00994,Dadamba,Amathole District Municipality,4.94
-ZA-EC-00056,Dambeni,Alfred Nzo District Municipality,ZA-EC-00057,Dambeni,Alfred Nzo District Municipality,5.18
-ZA-EC-02544,Droëfontein,Chris Hani District Municipality,ZA-EC-02545,Droëfontein,Chris Hani District Municipality,3.94
-ZA-EC-00070,Dudumeni,Alfred Nzo District Municipality,ZA-EC-00071,Dudumeni,Alfred Nzo District Municipality,3.65
-ZA-EC-01017,Dwesa,Amathole District Municipality,ZA-EC-01018,Dwesa,Amathole District Municipality,5.05
-ZA-EC-01052,Emgcwe,Amathole District Municipality,ZA-EC-01053,Emgcwe,Amathole District Municipality,4.59
-ZA-EC-01071,Ethembeni,Amathole District Municipality,ZA-EC-01072,Ethembeni,Amathole District Municipality,3.61
-ZA-EC-00105,Goxe,Alfred Nzo District Municipality,ZA-EC-00552,Mpeni,Alfred Nzo District Municipality,3.28
-ZA-EC-01118,Gqunge,Amathole District Municipality,ZA-EC-01119,Gqunqe,Amathole District Municipality,3.93
-ZA-EC-01133,Gwadana,Amathole District Municipality,ZA-EC-01134,Gwadana,Amathole District Municipality,3.82
-ZA-EC-01139,Gxara,Amathole District Municipality,ZA-EC-01140,Gxara,Amathole District Municipality,4.36
-ZA-EC-01141,Gxara,Amathole District Municipality,ZA-EC-01249,KuGxara,Amathole District Municipality,2.79
-ZA-EC-02718,Helmekaar,Chris Hani District Municipality,ZA-EC-02719,Helmekaar,Chris Hani District Municipality,3.9
-ZA-EC-01157,Hlabeni,Amathole District Municipality,ZA-EC-01158,Hlabeni,Amathole District Municipality,4.02
-ZA-EC-02796,Kamastone,Chris Hani District Municipality,ZA-EC-02797,Kamastone,Chris Hani District Municipality,2.55
-ZA-EC-00145,Kanyayo,Alfred Nzo District Municipality,ZA-EC-00146,Kanyayo,Alfred Nzo District Municipality,5.23
-ZA-EC-03920,Katkop,Joe Gqabi District Municipality,ZA-EC-04161,Ngqayi,Joe Gqabi District Municipality,2.78
-ZA-EC-03930,Kinira Poort,Joe Gqabi District Municipality,ZA-EC-03931,Kinirapoort,Joe Gqabi District Municipality,3.92
-ZA-EC-03930,Kinira Poort,Joe Gqabi District Municipality,ZA-EC-04039,Makhalitseng,Joe Gqabi District Municipality,3.84
-ZA-EC-03931,Kinirapoort,Joe Gqabi District Municipality,ZA-EC-04039,Makhalitseng,Joe Gqabi District Municipality,4.18
-ZA-EC-01230,Komkulu,Amathole District Municipality,ZA-EC-01231,Komkulu,Amathole District Municipality,5.71
-ZA-EC-05012,Kongeni,O.R. Tambo District Municipality,ZA-EC-05013,Kongeni,O.R. Tambo District Municipality,2.76
-ZA-EC-05036,Ku-Mate,O.R. Tambo District Municipality,ZA-EC-05072,KuMate,O.R. Tambo District Municipality,5.49
-ZA-EC-05049,Ku-Nomcamba,O.R. Tambo District Municipality,ZA-EC-05082,KuNomcamba,O.R. Tambo District Municipality,5.96
-ZA-EC-00196,KuPapane,Alfred Nzo District Municipality,ZA-EC-00197,KuPapane,Alfred Nzo District Municipality,3.73
-ZA-EC-05130,Kwa-Ntshoma,O.R. Tambo District Municipality,ZA-EC-05131,Kwa-Ntshoma,O.R. Tambo District Municipality,3.68
-ZA-EC-05137,Kwa-Qala,O.R. Tambo District Municipality,ZA-EC-03967,KwaQala,Joe Gqabi District Municipality,2.54
-ZA-EC-00252,KwaZulu,Alfred Nzo District Municipality,ZA-EC-00253,KwaZulu,Alfred Nzo District Municipality,3.19
-ZA-EC-05169,Kwanyana,O.R. Tambo District Municipality,ZA-EC-05170,Kwanyana,O.R. Tambo District Municipality,2.95
-ZA-EC-01362,Kwelerha,Amathole District Municipality,ZA-EC-01361,Kwelera,Amathole District Municipality,2.85
-ZA-EC-00269,Ludeke,Alfred Nzo District Municipality,ZA-EC-00270,Ludeke,Alfred Nzo District Municipality,3.9
-ZA-EC-05220,Lutengela,O.R. Tambo District Municipality,ZA-EC-05221,Lutengele,O.R. Tambo District Municipality,3.48
-ZA-EC-05230,Lwandile,O.R. Tambo District Municipality,ZA-EC-05231,Lwandile,O.R. Tambo District Municipality,4.17
-ZA-EC-00302,Macheleni,Alfred Nzo District Municipality,ZA-EC-00303,Macheleni,Alfred Nzo District Municipality,5.74
-ZA-EC-00352,Mandileni,Alfred Nzo District Municipality,ZA-EC-00353,Mandileni,Alfred Nzo District Municipality,3.48
-ZA-EC-03102,Manzimahle,Chris Hani District Municipality,ZA-EC-03103,Manzimahle,Chris Hani District Municipality,2.86
-ZA-EC-00416,Matshona,Alfred Nzo District Municipality,ZA-EC-00417,Matshona,Alfred Nzo District Municipality,5.08
-ZA-EC-01485,Mbashe,Amathole District Municipality,ZA-EC-01486,Mbashe,Amathole District Municipality,3.93
-ZA-EC-00466,Mbongweni,Alfred Nzo District Municipality,ZA-EC-00467,Mbongweni,Alfred Nzo District Municipality,3.95
-ZA-EC-05356,Mbozisa,O.R. Tambo District Municipality,ZA-EC-05357,Mbozisa,O.R. Tambo District Municipality,4.18
-ZA-EC-03141,Mbulu,Chris Hani District Municipality,ZA-EC-03142,Mbulu,Chris Hani District Municipality,5.94
-ZA-EC-01532,Mcelwane,Amathole District Municipality,ZA-EC-01533,Mcelwane,Amathole District Municipality,5.51
-ZA-EC-01540,Mdwaka,Amathole District Municipality,ZA-EC-01586,Mndwaka,Amathole District Municipality,3.59
-ZA-EC-01556,Mfula,Amathole District Municipality,ZA-EC-01557,Mfula,Amathole District Municipality,3.14
-ZA-EC-01563,Mgotwane,Amathole District Municipality,ZA-EC-01564,Mgotwane,Amathole District Municipality,4.7
-ZA-EC-03161,Mgwalana,Chris Hani District Municipality,ZA-EC-03162,Mgwalana,Chris Hani District Municipality,5.04
-ZA-EC-03162,Mgwalana,Chris Hani District Municipality,ZA-EC-03163,Mgwalana,Chris Hani District Municipality,2.76
-ZA-EC-05433,Middle Mjika,O.R. Tambo District Municipality,ZA-EC-05930,Upper Mjika,O.R. Tambo District Municipality,4.21
-ZA-EC-01624,Mnyameni,Amathole District Municipality,ZA-EC-01626,Mnyameni,Amathole District Municipality,3.65
-ZA-EC-04114,Mohoabatsana,Joe Gqabi District Municipality,ZA-EC-04115,Mohoabatsana,Joe Gqabi District Municipality,5.42
-ZA-EC-00541,Mowa,Alfred Nzo District Municipality,ZA-EC-00542,Mowa,Alfred Nzo District Municipality,3.4
-ZA-EC-01646,Mpozolo,Amathole District Municipality,ZA-EC-01647,Mpozolo,Amathole District Municipality,3.14
-ZA-EC-01650,Mpume,Amathole District Municipality,ZA-EC-01651,Mpume,Amathole District Municipality,2.56
-ZA-EC-01655,Mqonci,Amathole District Municipality,ZA-EC-03219,Mqonci,Chris Hani District Municipality,4.94
-ZA-EC-05506,Mtakatye,O.R. Tambo District Municipality,ZA-EC-05507,Mtakatye,O.R. Tambo District Municipality,2.5
-ZA-EC-00571,Mvenyane,Alfred Nzo District Municipality,ZA-EC-00572,Mvenyane,Alfred Nzo District Municipality,3.33
-ZA-EC-05538,Mzintlavana,O.R. Tambo District Municipality,ZA-EC-05539,Mzintlavana,O.R. Tambo District Municipality,2.77
-ZA-EC-03205,Môreson,Chris Hani District Municipality,ZA-EC-03206,Môreson,Chris Hani District Municipality,3.91
-ZA-EC-01691,Ncabasa,Amathole District Municipality,ZA-EC-01692,Ncabasa,Amathole District Municipality,3.53
-ZA-EC-00588,Ndakeni,Alfred Nzo District Municipality,ZA-EC-00589,Ndakeni,Alfred Nzo District Municipality,4.92
-ZA-EC-01747,Ngqolowa,Amathole District Municipality,ZA-EC-01748,Ngqolowa,Amathole District Municipality,2.79
-ZA-EC-03269,Ngqutura,Chris Hani District Municipality,ZA-EC-03298,Nqutuha,Chris Hani District Municipality,4.22
-ZA-EC-00607,Ngwekazana,Alfred Nzo District Municipality,ZA-EC-00608,Ngwekazana,Alfred Nzo District Municipality,3.03
-ZA-EC-05617,Ngwemnyama,O.R. Tambo District Municipality,ZA-EC-05618,Ngwemnyama,O.R. Tambo District Municipality,3.69
-ZA-EC-04162,Ngxaza,Joe Gqabi District Municipality,ZA-EC-04163,Ngxaza,Joe Gqabi District Municipality,2.78
-ZA-EC-01772,Ngxutyana,Amathole District Municipality,ZA-EC-01773,Ngxutyana,Amathole District Municipality,3.85
-ZA-EC-04170,Nkalweni,Joe Gqabi District Municipality,ZA-EC-04171,Nkalweni,Joe Gqabi District Municipality,4.84
-ZA-EC-01779,Nkanya,Amathole District Municipality,ZA-EC-01780,Nkanya,Amathole District Municipality,3.86
-ZA-EC-03277,Nkondla,Chris Hani District Municipality,ZA-EC-03278,Nkondlo,Chris Hani District Municipality,5.5
-ZA-EC-01821,Nqabane,Amathole District Municipality,ZA-EC-01822,Nqabane,Amathole District Municipality,5.73
-ZA-EC-01837,Nthlonyana,Amathole District Municipality,ZA-EC-01849,Ntlonyana,Amathole District Municipality,5.25
-ZA-EC-03303,Ntibane,Chris Hani District Municipality,ZA-EC-03304,Ntibane,Chris Hani District Municipality,3.35
-ZA-EC-05699,Ntsundwane,O.R. Tambo District Municipality,ZA-EC-05700,Ntsundwane,O.R. Tambo District Municipality,3.1
-ZA-EC-01870,Nyumaga,Amathole District Municipality,ZA-EC-01871,Nyumaga,Amathole District Municipality,4.93
-ZA-EC-01873,Nywara,Amathole District Municipality,ZA-EC-01874,Nywara,Amathole District Municipality,2.99
-ZA-EC-02326,Pirie Mission,Buffalo City Metropolitan Municipality,ZA-EC-01889,Pirie,Amathole District Municipality,3.14
-ZA-EC-05802,Rawutini,O.R. Tambo District Municipality,ZA-EC-05803,Rawutini,O.R. Tambo District Municipality,4.89
-ZA-EC-03385,Romansfontein,Chris Hani District Municipality,ZA-EC-03386,Romansfontein,Chris Hani District Municipality,4.5
-ZA-EC-00736,Sidakeni,Alfred Nzo District Municipality,ZA-EC-00737,Sidakeni,Alfred Nzo District Municipality,3.08
-ZA-EC-05835,Sidwadweni,O.R. Tambo District Municipality,ZA-EC-05836,Sidwadweni,O.R. Tambo District Municipality,3.38
-ZA-EC-00803,Tshisane,Alfred Nzo District Municipality,ZA-EC-00804,Tshisane,Alfred Nzo District Municipality,5.79
-ZA-EC-03620,Xuka,Chris Hani District Municipality,ZA-EC-03622,Xuka Drift,Chris Hani District Municipality,5.32
-ZA-EC-03625,Zadungahi,Chris Hani District Municipality,ZA-EC-03626,Zadungeni,Chris Hani District Municipality,5.52
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart,listed_apart_by
+ZA-EC-05976,Addo,Sarah Baartman District Municipality,ZA-EC-05977,Addo,Sarah Baartman District Municipality,4.02,osm
+ZA-EC-02215,Gonubie,Buffalo City Metropolitan Municipality,ZA-EC-02216,Gonubie Manor,Buffalo City Metropolitan Municipality,4.05,geonames
+ZA-EC-02280,Mdantsane,Buffalo City Metropolitan Municipality,ZA-EC-02281,Mdantsane,Buffalo City Metropolitan Municipality,3.17,
+ZA-EC-04183,Ntsimekweni,Joe Gqabi District Municipality,ZA-EC-03807,Entsimekweni,Joe Gqabi District Municipality,3.63,osm
+ZA-EC-00959,Centane,Amathole District Municipality,ZA-EC-01198,Kentani,Amathole District Municipality,0.79,osm
+ZA-EC-01035,Elliotdale,Amathole District Municipality,ZA-EC-05954,Xora,O.R. Tambo District Municipality,2.53,geonames
+ZA-EC-01208,Kobonqaba,Amathole District Municipality,ZA-EC-01209,Kobonqaba,Amathole District Municipality,4.38,geonames
+ZA-EC-01217,Komkhulu,Amathole District Municipality,ZA-EC-01226,Komkhulu,Amathole District Municipality,4.29,
+ZA-EC-01220,Komkhulu,Amathole District Municipality,ZA-EC-01221,Komkhulu,Amathole District Municipality,4.12,osm
+ZA-EC-01221,Komkhulu,Amathole District Municipality,ZA-EC-01222,Komkhulu,Amathole District Municipality,4.45,osm
+ZA-EC-01397,Lubomvini,Amathole District Municipality,ZA-EC-01396,Lubomnini,Amathole District Municipality,3.78,
+ZA-EC-00360,Mapfontein,Alfred Nzo District Municipality,ZA-EC-00361,Mapfontein,Alfred Nzo District Municipality,3.29,
+ZA-EC-04061,Mashata,Joe Gqabi District Municipality,ZA-EC-00378,Mashata,Alfred Nzo District Municipality,5.55,
+ZA-EC-05443,Mkambati,O.R. Tambo District Municipality,ZA-EC-05444,Mkambati,O.R. Tambo District Municipality,4.01,
+ZA-EC-03183,Mkapusi,Chris Hani District Municipality,ZA-EC-03184,Mkapusi,Chris Hani District Municipality,3.94,geonames
+ZA-EC-03198,Mnyibashe,Chris Hani District Municipality,ZA-EC-01627,Mnyibashe,Amathole District Municipality,4.36,
+ZA-EC-05877,Tafani,O.R. Tambo District Municipality,ZA-EC-05878,Tafani,O.R. Tambo District Municipality,2.61,
+ZA-EC-00805,Tsitsong,Alfred Nzo District Municipality,ZA-EC-00806,Tsitsong,Alfred Nzo District Municipality,3.13,
+ZA-EC-01032,eLalini,Amathole District Municipality,ZA-EC-01033,eLalini,Amathole District Municipality,5.81,osm
+ZA-EC-04506,Booysen Park,Nelson Mandela Bay Metropolitan Municipality,ZA-EC-04507,Booysen Park,Nelson Mandela Bay Metropolitan Municipality,4.47,
+ZA-EC-03836,Gcina,Joe Gqabi District Municipality,ZA-EC-03837,Gcina,Joe Gqabi District Municipality,3.53,
+ZA-EC-01223,Komkhulu,Amathole District Municipality,ZA-EC-01224,Komkhulu,Amathole District Municipality,5.32,osm
+ZA-EC-06186,Louterwater,Sarah Baartman District Municipality,ZA-EC-06187,Louterwater,Sarah Baartman District Municipality,3.45,
+ZA-EC-00475,Mdakeni,Alfred Nzo District Municipality,ZA-EC-00476,Mdakeni,Alfred Nzo District Municipality,2.8,
+ZA-EC-05525,Mvezo,O.R. Tambo District Municipality,ZA-EC-05526,Mvezo,O.R. Tambo District Municipality,2.82,
+ZA-EC-04151,N'Dofela,Joe Gqabi District Municipality,ZA-EC-04152,Ndofela,Joe Gqabi District Municipality,3.41,
+ZA-EC-00582,Nciniba,Alfred Nzo District Municipality,ZA-EC-00583,Nciniba,Alfred Nzo District Municipality,2.99,
+ZA-EC-04237,Qoboshane,Joe Gqabi District Municipality,ZA-EC-04238,Qoboshane,Joe Gqabi District Municipality,2.69,
+ZA-EC-05900,Tombo,O.R. Tambo District Municipality,ZA-EC-05901,Tombo,O.R. Tambo District Municipality,2.72,geonames
+ZA-EC-04861,eXwili,O.R. Tambo District Municipality,ZA-EC-05956,Xwili,O.R. Tambo District Municipality,3.64,geonames
+ZA-EC-04520,Coega,Nelson Mandela Bay Metropolitan Municipality,ZA-EC-04521,Coega,Nelson Mandela Bay Metropolitan Municipality,4.52,
+ZA-EC-00903,Beecham Woods,Amathole District Municipality,ZA-EC-00904,Beecham Woods,Amathole District Municipality,4.21,geonames
+ZA-EC-00022,Bittern,Alfred Nzo District Municipality,ZA-EC-00712,Roamers Rest,Alfred Nzo District Municipality,3.22,geonames
+ZA-EC-04794,Bumazi,O.R. Tambo District Municipality,ZA-EC-04795,Bumazi,O.R. Tambo District Municipality,2.79,geonames
+ZA-EC-00963,Chatha,Amathole District Municipality,ZA-EC-00950,Cata,Amathole District Municipality,4.56,geonames
+ZA-EC-00967,Ciko,Amathole District Municipality,ZA-EC-00968,Ciko,Amathole District Municipality,4.96,geonames
+ZA-EC-00993,Dadamba,Amathole District Municipality,ZA-EC-00994,Dadamba,Amathole District Municipality,4.94,geonames
+ZA-EC-00056,Dambeni,Alfred Nzo District Municipality,ZA-EC-00057,Dambeni,Alfred Nzo District Municipality,5.18,geonames
+ZA-EC-02544,Droëfontein,Chris Hani District Municipality,ZA-EC-02545,Droëfontein,Chris Hani District Municipality,3.94,geonames
+ZA-EC-00070,Dudumeni,Alfred Nzo District Municipality,ZA-EC-00071,Dudumeni,Alfred Nzo District Municipality,3.65,geonames
+ZA-EC-01017,Dwesa,Amathole District Municipality,ZA-EC-01018,Dwesa,Amathole District Municipality,5.05,geonames
+ZA-EC-01052,Emgcwe,Amathole District Municipality,ZA-EC-01053,Emgcwe,Amathole District Municipality,4.59,geonames
+ZA-EC-01071,Ethembeni,Amathole District Municipality,ZA-EC-01072,Ethembeni,Amathole District Municipality,3.61,geonames
+ZA-EC-00105,Goxe,Alfred Nzo District Municipality,ZA-EC-00552,Mpeni,Alfred Nzo District Municipality,3.28,geonames
+ZA-EC-01118,Gqunge,Amathole District Municipality,ZA-EC-01119,Gqunqe,Amathole District Municipality,3.93,geonames
+ZA-EC-01133,Gwadana,Amathole District Municipality,ZA-EC-01134,Gwadana,Amathole District Municipality,3.82,geonames
+ZA-EC-01139,Gxara,Amathole District Municipality,ZA-EC-01140,Gxara,Amathole District Municipality,4.36,geonames
+ZA-EC-01141,Gxara,Amathole District Municipality,ZA-EC-01249,KuGxara,Amathole District Municipality,2.79,geonames
+ZA-EC-02718,Helmekaar,Chris Hani District Municipality,ZA-EC-02719,Helmekaar,Chris Hani District Municipality,3.9,geonames
+ZA-EC-01157,Hlabeni,Amathole District Municipality,ZA-EC-01158,Hlabeni,Amathole District Municipality,4.02,geonames
+ZA-EC-02796,Kamastone,Chris Hani District Municipality,ZA-EC-02797,Kamastone,Chris Hani District Municipality,2.55,geonames
+ZA-EC-00145,Kanyayo,Alfred Nzo District Municipality,ZA-EC-00146,Kanyayo,Alfred Nzo District Municipality,5.23,geonames
+ZA-EC-03920,Katkop,Joe Gqabi District Municipality,ZA-EC-04161,Ngqayi,Joe Gqabi District Municipality,2.78,geonames
+ZA-EC-03930,Kinira Poort,Joe Gqabi District Municipality,ZA-EC-03931,Kinirapoort,Joe Gqabi District Municipality,3.92,geonames
+ZA-EC-03930,Kinira Poort,Joe Gqabi District Municipality,ZA-EC-04039,Makhalitseng,Joe Gqabi District Municipality,3.84,geonames
+ZA-EC-03931,Kinirapoort,Joe Gqabi District Municipality,ZA-EC-04039,Makhalitseng,Joe Gqabi District Municipality,4.18,geonames
+ZA-EC-01230,Komkulu,Amathole District Municipality,ZA-EC-01231,Komkulu,Amathole District Municipality,5.71,geonames
+ZA-EC-05012,Kongeni,O.R. Tambo District Municipality,ZA-EC-05013,Kongeni,O.R. Tambo District Municipality,2.76,geonames
+ZA-EC-05036,Ku-Mate,O.R. Tambo District Municipality,ZA-EC-05072,KuMate,O.R. Tambo District Municipality,5.49,geonames
+ZA-EC-05049,Ku-Nomcamba,O.R. Tambo District Municipality,ZA-EC-05082,KuNomcamba,O.R. Tambo District Municipality,5.96,geonames
+ZA-EC-00196,KuPapane,Alfred Nzo District Municipality,ZA-EC-00197,KuPapane,Alfred Nzo District Municipality,3.73,geonames
+ZA-EC-05130,Kwa-Ntshoma,O.R. Tambo District Municipality,ZA-EC-05131,Kwa-Ntshoma,O.R. Tambo District Municipality,3.68,geonames
+ZA-EC-05137,Kwa-Qala,O.R. Tambo District Municipality,ZA-EC-03967,KwaQala,Joe Gqabi District Municipality,2.54,geonames
+ZA-EC-00252,KwaZulu,Alfred Nzo District Municipality,ZA-EC-00253,KwaZulu,Alfred Nzo District Municipality,3.19,geonames
+ZA-EC-05169,Kwanyana,O.R. Tambo District Municipality,ZA-EC-05170,Kwanyana,O.R. Tambo District Municipality,2.95,geonames
+ZA-EC-01362,Kwelerha,Amathole District Municipality,ZA-EC-01361,Kwelera,Amathole District Municipality,2.85,geonames
+ZA-EC-00269,Ludeke,Alfred Nzo District Municipality,ZA-EC-00270,Ludeke,Alfred Nzo District Municipality,3.9,geonames
+ZA-EC-05220,Lutengela,O.R. Tambo District Municipality,ZA-EC-05221,Lutengele,O.R. Tambo District Municipality,3.48,geonames
+ZA-EC-05230,Lwandile,O.R. Tambo District Municipality,ZA-EC-05231,Lwandile,O.R. Tambo District Municipality,4.17,geonames
+ZA-EC-00302,Macheleni,Alfred Nzo District Municipality,ZA-EC-00303,Macheleni,Alfred Nzo District Municipality,5.74,geonames
+ZA-EC-00352,Mandileni,Alfred Nzo District Municipality,ZA-EC-00353,Mandileni,Alfred Nzo District Municipality,3.48,geonames
+ZA-EC-03102,Manzimahle,Chris Hani District Municipality,ZA-EC-03103,Manzimahle,Chris Hani District Municipality,2.86,geonames
+ZA-EC-00416,Matshona,Alfred Nzo District Municipality,ZA-EC-00417,Matshona,Alfred Nzo District Municipality,5.08,geonames
+ZA-EC-01485,Mbashe,Amathole District Municipality,ZA-EC-01486,Mbashe,Amathole District Municipality,3.93,geonames
+ZA-EC-00466,Mbongweni,Alfred Nzo District Municipality,ZA-EC-00467,Mbongweni,Alfred Nzo District Municipality,3.95,geonames
+ZA-EC-05356,Mbozisa,O.R. Tambo District Municipality,ZA-EC-05357,Mbozisa,O.R. Tambo District Municipality,4.18,geonames
+ZA-EC-03141,Mbulu,Chris Hani District Municipality,ZA-EC-03142,Mbulu,Chris Hani District Municipality,5.94,geonames
+ZA-EC-01532,Mcelwane,Amathole District Municipality,ZA-EC-01533,Mcelwane,Amathole District Municipality,5.51,geonames
+ZA-EC-01540,Mdwaka,Amathole District Municipality,ZA-EC-01586,Mndwaka,Amathole District Municipality,3.59,geonames
+ZA-EC-01556,Mfula,Amathole District Municipality,ZA-EC-01557,Mfula,Amathole District Municipality,3.14,geonames
+ZA-EC-01563,Mgotwane,Amathole District Municipality,ZA-EC-01564,Mgotwane,Amathole District Municipality,4.7,geonames
+ZA-EC-03161,Mgwalana,Chris Hani District Municipality,ZA-EC-03162,Mgwalana,Chris Hani District Municipality,5.04,geonames
+ZA-EC-03162,Mgwalana,Chris Hani District Municipality,ZA-EC-03163,Mgwalana,Chris Hani District Municipality,2.76,geonames
+ZA-EC-05433,Middle Mjika,O.R. Tambo District Municipality,ZA-EC-05930,Upper Mjika,O.R. Tambo District Municipality,4.21,geonames
+ZA-EC-01624,Mnyameni,Amathole District Municipality,ZA-EC-01626,Mnyameni,Amathole District Municipality,3.65,geonames
+ZA-EC-04114,Mohoabatsana,Joe Gqabi District Municipality,ZA-EC-04115,Mohoabatsana,Joe Gqabi District Municipality,5.42,geonames
+ZA-EC-00541,Mowa,Alfred Nzo District Municipality,ZA-EC-00542,Mowa,Alfred Nzo District Municipality,3.4,geonames
+ZA-EC-01646,Mpozolo,Amathole District Municipality,ZA-EC-01647,Mpozolo,Amathole District Municipality,3.14,geonames
+ZA-EC-01650,Mpume,Amathole District Municipality,ZA-EC-01651,Mpume,Amathole District Municipality,2.56,geonames
+ZA-EC-01655,Mqonci,Amathole District Municipality,ZA-EC-03219,Mqonci,Chris Hani District Municipality,4.94,geonames
+ZA-EC-05506,Mtakatye,O.R. Tambo District Municipality,ZA-EC-05507,Mtakatye,O.R. Tambo District Municipality,2.5,geonames
+ZA-EC-00571,Mvenyane,Alfred Nzo District Municipality,ZA-EC-00572,Mvenyane,Alfred Nzo District Municipality,3.33,geonames
+ZA-EC-05538,Mzintlavana,O.R. Tambo District Municipality,ZA-EC-05539,Mzintlavana,O.R. Tambo District Municipality,2.77,geonames
+ZA-EC-03205,Môreson,Chris Hani District Municipality,ZA-EC-03206,Môreson,Chris Hani District Municipality,3.91,geonames
+ZA-EC-01691,Ncabasa,Amathole District Municipality,ZA-EC-01692,Ncabasa,Amathole District Municipality,3.53,geonames
+ZA-EC-00588,Ndakeni,Alfred Nzo District Municipality,ZA-EC-00589,Ndakeni,Alfred Nzo District Municipality,4.92,geonames
+ZA-EC-01747,Ngqolowa,Amathole District Municipality,ZA-EC-01748,Ngqolowa,Amathole District Municipality,2.79,geonames
+ZA-EC-03269,Ngqutura,Chris Hani District Municipality,ZA-EC-03298,Nqutuha,Chris Hani District Municipality,4.22,geonames
+ZA-EC-00607,Ngwekazana,Alfred Nzo District Municipality,ZA-EC-00608,Ngwekazana,Alfred Nzo District Municipality,3.03,geonames
+ZA-EC-05617,Ngwemnyama,O.R. Tambo District Municipality,ZA-EC-05618,Ngwemnyama,O.R. Tambo District Municipality,3.69,geonames
+ZA-EC-04162,Ngxaza,Joe Gqabi District Municipality,ZA-EC-04163,Ngxaza,Joe Gqabi District Municipality,2.78,geonames
+ZA-EC-01772,Ngxutyana,Amathole District Municipality,ZA-EC-01773,Ngxutyana,Amathole District Municipality,3.85,geonames
+ZA-EC-04170,Nkalweni,Joe Gqabi District Municipality,ZA-EC-04171,Nkalweni,Joe Gqabi District Municipality,4.84,geonames
+ZA-EC-01779,Nkanya,Amathole District Municipality,ZA-EC-01780,Nkanya,Amathole District Municipality,3.86,geonames
+ZA-EC-03277,Nkondla,Chris Hani District Municipality,ZA-EC-03278,Nkondlo,Chris Hani District Municipality,5.5,geonames
+ZA-EC-01821,Nqabane,Amathole District Municipality,ZA-EC-01822,Nqabane,Amathole District Municipality,5.73,geonames
+ZA-EC-01837,Nthlonyana,Amathole District Municipality,ZA-EC-01849,Ntlonyana,Amathole District Municipality,5.25,geonames
+ZA-EC-03303,Ntibane,Chris Hani District Municipality,ZA-EC-03304,Ntibane,Chris Hani District Municipality,3.35,geonames
+ZA-EC-05699,Ntsundwane,O.R. Tambo District Municipality,ZA-EC-05700,Ntsundwane,O.R. Tambo District Municipality,3.1,geonames
+ZA-EC-01870,Nyumaga,Amathole District Municipality,ZA-EC-01871,Nyumaga,Amathole District Municipality,4.93,geonames
+ZA-EC-01873,Nywara,Amathole District Municipality,ZA-EC-01874,Nywara,Amathole District Municipality,2.99,geonames
+ZA-EC-02326,Pirie Mission,Buffalo City Metropolitan Municipality,ZA-EC-01889,Pirie,Amathole District Municipality,3.14,geonames
+ZA-EC-05802,Rawutini,O.R. Tambo District Municipality,ZA-EC-05803,Rawutini,O.R. Tambo District Municipality,4.89,geonames
+ZA-EC-03385,Romansfontein,Chris Hani District Municipality,ZA-EC-03386,Romansfontein,Chris Hani District Municipality,4.5,geonames
+ZA-EC-00736,Sidakeni,Alfred Nzo District Municipality,ZA-EC-00737,Sidakeni,Alfred Nzo District Municipality,3.08,geonames
+ZA-EC-05835,Sidwadweni,O.R. Tambo District Municipality,ZA-EC-05836,Sidwadweni,O.R. Tambo District Municipality,3.38,geonames
+ZA-EC-00803,Tshisane,Alfred Nzo District Municipality,ZA-EC-00804,Tshisane,Alfred Nzo District Municipality,5.79,geonames
+ZA-EC-03620,Xuka,Chris Hani District Municipality,ZA-EC-03622,Xuka Drift,Chris Hani District Municipality,5.32,geonames
+ZA-EC-03625,Zadungahi,Chris Hani District Municipality,ZA-EC-03626,Zadungeni,Chris Hani District Municipality,5.52,geonames

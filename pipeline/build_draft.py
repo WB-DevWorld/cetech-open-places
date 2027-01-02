@@ -110,7 +110,13 @@ def region_of(lon, lat, shapes, max_km=1.0):
     return code if d * 111 <= max_km else None
 
 
+def district_names(path=os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "regions", "district_names.csv")):
+    """{(region, name on the map): row} for districts whose name on the map is wrong, or is written otherwise in official lists."""
+    return {(r["region"], r["source_name"]): r for r in csv.DictReader(open(path, encoding="utf-8"))}
+
+
 def load_districts(data, region):
+    fix = district_names()
     rows = pq.read_table(os.path.join(data, f"ov_{CC.lower()}_division_area.parquet")).to_pylist()
     divs = {r["id"]: r for r in pq.read_table(os.path.join(data, f"ov_{CC.lower()}_division.parquet")).to_pylist()}
     out = []
@@ -118,7 +124,7 @@ def load_districts(data, region):
         if r["subtype"] == "county" and r["region"] == region and r["class"] == "land":
             g = wkb.loads(r["geometry"]) if isinstance(r["geometry"], (bytes, bytearray)) else r["geometry"]
             d = divs.get(r["division_id"], {})
-            out.append({"overture_id": r["division_id"], "name": r["names"]["primary"], "geom": g,
+            out.append({"overture_id": r["division_id"], "name": fix.get((region, r["names"]["primary"]), {}).get("name") or r["names"]["primary"], "geom": g,
                         "wikidata": d.get("wikidata"),
                         "osm_id": ";".join(s["record_id"] for s in (d.get("sources") or []) if s["dataset"] == "OpenStreetMap")})
         if r["subtype"] == "region" and r["region"] == region and r["class"] == "land":
@@ -281,6 +287,9 @@ PLACE_ID = re.compile(r"\b[A-Z]{2}-[A-Z0-9]{1,3}-\d{5}\b")
 
 def find_district(text, districts):
     """A district named in free text ('should be Ga East'), or ''."""
+    for d in districts:
+        if norm(d["name"]) == norm(text):   # Ojo is not Ojodu
+            return d["name"]
     best = max(((fuzz.partial_ratio(norm(DISTRICT_WORDS.sub("", d["name"].lower())), norm(text)), d["name"]) for d in districts),
                default=(0, ""))
     return best[1] if best[0] >= 90 else ""
@@ -650,9 +659,10 @@ def write_region(a, region, outdir, reg, issued, built, left):
         for d in sorted(districts, key=lambda d: d["name"]):
             w.writerow([d["name"], region, d["overture_id"], d["osm_id"], d["wikidata"] or "", cnt[d["name"]]])
     with open(os.path.join(outdir, "possible_duplicates.csv"), "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f); w.writerow(["place_id_a", "name_a", "district_a", "place_id_b", "name_b", "district_b", "km_apart"])
+        w = csv.writer(f); w.writerow(["place_id_a", "name_a", "district_a", "place_id_b", "name_b", "district_b", "km_apart", "listed_apart_by"])
         for x, y, d in flags:
-            w.writerow([x["place"]["place_id"], x["place"]["name"], x["place"]["district"], y["place"]["place_id"], y["place"]["name"], y["place"]["district"], round(d, 2)])
+            w.writerow([x["place"]["place_id"], x["place"]["name"], x["place"]["district"], y["place"]["place_id"], y["place"]["name"], y["place"]["district"], round(d, 2),
+                        ",".join(sorted({m["src"] for m in x["members"]} & {m["src"] for m in y["members"]}))])   # a source with both says: two places
     if checklist:
         with open(os.path.join(outdir, "checklist_check.csv"), "w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, list(checklist[0])); w.writeheader(); w.writerows(checklist)

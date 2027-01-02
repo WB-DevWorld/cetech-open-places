@@ -1,0 +1,83 @@
+place_id,name,change,detail
+KE-24-00002,Banissa,status changed,draft -> supported
+KE-24-00003,Chiracha,status changed,draft -> supported
+KE-24-00005,Derkale,status changed,draft -> supported
+KE-24-00006,Domal,status changed,draft -> supported
+KE-24-00007,Eymole,status changed,draft -> supported
+KE-24-00009,Goljo,status changed,draft -> supported
+KE-24-00010,Guba,status changed,draft -> supported
+KE-24-00012,Hullow,status changed,draft -> supported
+KE-24-00014,Kiliwehiri,status changed,draft -> supported
+KE-24-00015,Lulis,status changed,draft -> supported
+KE-24-00017,Malkamari,status changed,draft -> supported
+KE-24-00025,Boji Garse,status changed,draft -> supported
+KE-24-00027,Dimu,status changed,draft -> supported
+KE-24-00028,El-Ram,status changed,draft -> supported
+KE-24-00033,Kutayu,status changed,draft -> supported
+KE-24-00034,Nyatalio,status changed,draft -> supported
+KE-24-00035,Aresa,status changed,draft -> supported
+KE-24-00036,Damasa,status changed,draft -> supported
+KE-24-00037,Fino,status changed,draft -> supported
+KE-24-00039,Hareri,status changed,draft -> supported
+KE-24-00041,Lafey,status changed,draft -> supported
+KE-24-00042,Qumbiso,status changed,draft -> supported
+KE-24-00043,Sala,status changed,draft -> supported
+KE-24-00045,Arabia,status changed,draft -> supported
+KE-24-00046,Arabia,status changed,draft -> supported
+KE-24-00047,Bella,status changed,draft -> supported
+KE-24-00049,Bur-Abor,status changed,draft -> supported
+KE-24-00050,Gadudia,status changed,draft -> supported
+KE-24-00051,Hareri Hosle,status changed,draft -> supported
+KE-24-00052,Khalalio,status changed,draft -> supported
+KE-24-00055,Mandera,status changed,draft -> supported
+KE-24-00056,Neboi,status changed,draft -> supported
+KE-24-00057,Omar Jillow,status changed,draft -> supported
+KE-24-00058,Ashabito,status changed,draft -> supported
+KE-24-00060,Bambo,status changed,draft -> supported
+KE-24-00063,Elele,status changed,draft -> supported
+KE-24-00065,Gofa,status changed,draft -> supported
+KE-24-00066,Guticha,status changed,draft -> supported
+KE-24-00071,Kubi,status changed,draft -> supported
+KE-24-00072,Ogorwein,status changed,draft -> supported
+KE-24-00073,Olla,status changed,draft -> supported
+KE-24-00075,Qorahey,status changed,draft -> supported
+KE-24-00076,Quramathow,status changed,draft -> supported
+KE-24-00077,Rhamu,status changed,draft -> supported
+KE-24-00078,Rhamu Dimtu,status changed,draft -> supported
+KE-24-00080,Shir Shir,status changed,draft -> supported
+KE-24-00081,Sukela Tinfa,status changed,draft -> supported
+KE-24-00084,Yabicho,status changed,draft -> supported
+KE-24-00089,Dawder,status changed,draft -> supported
+KE-24-00093,Elgolicha,status changed,draft -> supported
+KE-24-00094,Fincharo,status changed,draft -> supported
+KE-24-00098,Qalanqalesa,status changed,draft -> supported
+KE-24-00100,Shimbir Fatuma,status changed,draft -> supported
+KE-24-00103,Udole,status changed,draft -> supported
+KE-24-00105,Wargadud,status changed,draft -> supported
+KE-24-00108,Arda Halo,status changed,draft -> supported
+KE-24-00115,Bulla Mpya,status changed,draft -> supported
+KE-24-00117,Chachabole,status changed,draft -> supported
+KE-24-00120,Dandu,status changed,draft -> supported
+KE-24-00121,Darwed,status changed,draft -> supported
+KE-24-00130,Gither,status changed,draft -> supported
+KE-24-00139,Kobadadi,status changed,draft -> supported
+KE-24-00142,Kubdishan,status changed,draft -> supported
+KE-24-00143,Lagsure,status changed,draft -> supported
+KE-24-00150,Sake,status changed,draft -> supported
+KE-24-00154,Takaba,status changed,draft -> supported
+KE-24-00155,Wangai Dahan,status changed,draft -> supported
+KE-24-00156,Dakabor,added,"neighbourhood, Banissa"
+KE-24-00157,Derkhale,added,"suburb, Banissa"
+KE-24-00158,Malkamari,added,"suburb, Banissa"
+KE-24-00159,Malq Roqa,added,"neighbourhood, Banissa"
+KE-24-00160,Alango Gof,added,"suburb, Lafey"
+KE-24-00161,Fino,added,"suburb, Lafey"
+KE-24-00162,Bulla Mpya,added,"suburb, Mandera East"
+KE-24-00163,Ashabito,added,"suburb, Mandera North"
+KE-24-00164,Guticha,added,"suburb, Mandera North"
+KE-24-00165,Rhamu,added,"suburb, Mandera North"
+KE-24-00166,Rhamu Dimtu,added,"suburb, Mandera North"
+KE-24-00167,Elwak North,added,"suburb, Mandera South"
+KE-24-00168,Elwak south,added,"suburb, Mandera South"
+KE-24-00169,Takaba,added,"suburb, Mandera West"
+KE-24-00170,Takaba south,added,"suburb, Mandera West"

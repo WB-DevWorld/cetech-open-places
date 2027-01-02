@@ -1,12 +1,12 @@
-place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
-KE-29-00115,Gachocho,Kigumo,KE-29-00116,Gachocho,Kigumo,3.59
-KE-29-00209,Kahuti,Kiharu,KE-29-00093,Kahuti,Kangema,2.88
-KE-29-00209,Kahuti,Kiharu,KE-29-00094,Kahuti,Kangema,4.97
-KE-29-00145,Kigumo,Kigumo,KE-29-00146,Kigumo,Kigumo,4.09
-KE-29-00326,Makuyu,Murang`a South,KE-29-00327,Makuyu,Murang`a South,3.71
-KE-29-00129,Githima,Kigumo,KE-29-00130,Githima,Kigumo,5.75
-KE-29-00190,Githunguri,Kiharu,KE-29-00089,Githunguri,Kangema,5.86
-KE-29-00020,Kigio,Gatanga,KE-29-00021,Kigio,Gatanga,4.62
-KE-29-00147,Kinyona,Kigumo,KE-29-00148,Kinyona,Kigumo,4.58
-KE-29-00028,Kiunyu,Gatanga,KE-29-00029,Kiunyu,Gatanga,3.69
-KE-29-00075,Naaro,Kandara,KE-29-00076,Naaro,Kandara,2.93
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart,listed_apart_by
+KE-29-00115,Gachocho,Kigumo,KE-29-00116,Gachocho,Kigumo,3.59,geonames
+KE-29-00209,Kahuti,Kiharu,KE-29-00093,Kahuti,Kangema,2.88,geonames
+KE-29-00209,Kahuti,Kiharu,KE-29-00094,Kahuti,Kangema,4.97,geonames
+KE-29-00145,Kigumo,Kigumo,KE-29-00146,Kigumo,Kigumo,4.09,
+KE-29-00326,Makuyu,Murang'a South,KE-29-00327,Makuyu,Murang'a South,3.71,geonames
+KE-29-00129,Githima,Kigumo,KE-29-00130,Githima,Kigumo,5.75,geonames
+KE-29-00190,Githunguri,Kiharu,KE-29-00089,Githunguri,Kangema,5.86,geonames
+KE-29-00020,Kigio,Gatanga,KE-29-00021,Kigio,Gatanga,4.62,geonames
+KE-29-00147,Kinyona,Kigumo,KE-29-00148,Kinyona,Kigumo,4.58,geonames
+KE-29-00028,Kiunyu,Gatanga,KE-29-00029,Kiunyu,Gatanga,3.69,geonames
+KE-29-00075,Naaro,Kandara,KE-29-00076,Naaro,Kandara,2.93,geonames

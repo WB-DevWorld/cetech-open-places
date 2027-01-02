@@ -1,8 +1,8 @@
-place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
-KE-21-00053,Dida Warede,Lamu West,KE-21-00054,Dida Waredi,Lamu West,2.52
-KE-21-00063,Katsaka Kairu,Lamu West,KE-21-00064,Katsaka Kairu,Lamu West,4.95
-KE-21-00072,Kimara Maganga,Lamu West,KE-21-00093,Mbwara Maganga,Lamu West,0.07
-KE-21-00087,Mashimdwani,Lamu West,KE-21-00088,Mashundwani,Lamu West,0.0
-KE-21-00023,Milimani,Lamu East,KE-21-00024,Milimani,Lamu East,3.82
-KE-21-00100,Mkunumbi,Lamu West,KE-21-00112,Nkunumbi,Lamu West,0.49
-KE-21-00043,Wange,Lamu East,KE-21-00044,Wangi,Lamu East,0.0
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart,listed_apart_by
+KE-21-00053,Dida Warede,Lamu West,KE-21-00054,Dida Waredi,Lamu West,2.52,osm
+KE-21-00063,Katsaka Kairu,Lamu West,KE-21-00064,Katsaka Kairu,Lamu West,4.95,osm
+KE-21-00072,Kimara Maganga,Lamu West,KE-21-00093,Mbwara Maganga,Lamu West,0.07,osm
+KE-21-00087,Mashimdwani,Lamu West,KE-21-00088,Mashundwani,Lamu West,0.0,osm
+KE-21-00023,Milimani,Lamu East,KE-21-00024,Milimani,Lamu East,3.82,
+KE-21-00100,Mkunumbi,Lamu West,KE-21-00112,Nkunumbi,Lamu West,0.49,osm
+KE-21-00043,Wange,Lamu East,KE-21-00044,Wangi,Lamu East,0.0,osm

@@ -1,0 +1,106 @@
+place_id,name,change,detail
+KE-14-00001,Bamba,status changed,draft -> supported
+KE-14-00002,Bandari,status changed,draft -> supported
+KE-14-00007,Dida,status changed,draft -> supported
+KE-14-00008,Dulukiza,status changed,draft -> supported
+KE-14-00009,Dungicha,status changed,draft -> supported
+KE-14-00011,Ganze,status changed,draft -> supported
+KE-14-00014,Goshi,status changed,draft -> supported
+KE-14-00017,Jaribuni,status changed,draft -> supported
+KE-14-00037,Midoina,status changed,draft -> supported
+KE-14-00038,Mitangani,status changed,draft -> supported
+KE-14-00043,Mwahera,status changed,draft -> supported
+KE-14-00048,Palakumi,status changed,draft -> supported
+KE-14-00052,Sokoke,status changed,draft -> supported
+KE-14-00053,Sokoke,status changed,draft -> supported
+KE-14-00057,Vitengeni,status changed,draft -> supported
+KE-14-00062,Kaloleni,status changed,draft -> supported
+KE-14-00063,Kayafungo,status changed,draft -> supported
+KE-14-00064,Kayafungo,status changed,draft -> supported
+KE-14-00065,Kayafungu,status changed,draft -> supported
+KE-14-00080,Mariakani,status changed,draft -> supported
+KE-14-00087,Mnyenzeni,status changed,draft -> supported
+KE-14-00091,Mwana Mwinga,status changed,draft -> supported
+KE-14-00094,Nyalani,status changed,draft -> supported
+KE-14-00096,Tsangatsini,status changed,draft -> supported
+KE-14-00098,Vinagoni,status changed,draft -> supported
+KE-14-00108,Kibarani,status changed,draft -> supported
+KE-14-00109,Kilifi,status changed,draft -> supported
+KE-14-00110,Kilifi,status changed,draft -> supported
+KE-14-00113,Matsangoni,status changed,draft -> supported
+KE-14-00119,Mkongani,status changed,draft -> supported
+KE-14-00121,Mnarani,status changed,draft -> supported
+KE-14-00123,Ngerenya,status changed,draft -> supported
+KE-14-00125,Roka,status changed,draft -> supported
+KE-14-00127,Takaungu,status changed,draft -> supported
+KE-14-00128,Tezo,status changed,draft -> supported
+KE-14-00130,Uyombo,status changed,draft -> supported
+KE-14-00131,Watamu,status changed,draft -> supported
+KE-14-00132,Banda Ra Salama,status changed,draft -> supported
+KE-14-00145,Junju,status changed,draft -> supported
+KE-14-00146,Junju,status changed,draft -> supported
+KE-14-00148,Kanamai,status changed,draft -> supported
+KE-14-00152,Kijipwa,status changed,draft -> merged
+KE-14-00161,Mtepeni,status changed,draft -> supported
+KE-14-00163,Mtwapa,status changed,draft -> supported
+KE-14-00165,Mwarakaya,status changed,draft -> supported
+KE-14-00166,Pingilikani,status changed,draft -> supported
+KE-14-00167,Vipingo,status changed,draft -> supported
+KE-14-00172,Baricho,status changed,draft -> supported
+KE-14-00173,Bate,status changed,draft -> supported
+KE-14-00182,Bore Koromi,status changed,draft -> supported
+KE-14-00187,Bura,status changed,draft -> supported
+KE-14-00192,Dagamra,status changed,draft -> supported
+KE-14-00193,Dakacha,status changed,draft -> supported
+KE-14-00208,Garashi,status changed,draft -> supported
+KE-14-00212,Gongoni,status changed,draft -> supported
+KE-14-00231,Kamale,status changed,draft -> supported
+KE-14-00245,Kaya,status changed,draft -> supported
+KE-14-00282,Magarini,status changed,draft -> supported
+KE-14-00290,Mambrui,status changed,draft -> supported
+KE-14-00293,Marafa,status changed,draft -> supported
+KE-14-00297,Marikebuni,status changed,draft -> supported
+KE-14-00298,Masindeni,status changed,draft -> supported
+KE-14-00303,Matolani,status changed,draft -> merged
+KE-14-00321,Mikuyuni,status changed,draft -> supported
+KE-14-00335,Mtangani,status changed,draft -> supported
+KE-14-00348,Mwambani,status changed,draft -> supported
+KE-14-00355,Ngomeni,status changed,draft -> supported
+KE-14-00358,Pumwani,status changed,draft -> supported
+KE-14-00366,Sabaki,status changed,draft -> supported
+KE-14-00377,Singwaya,status changed,draft -> supported
+KE-14-00406,Ganda,status changed,draft -> supported
+KE-14-00407,Jilore,status changed,draft -> supported
+KE-14-00412,Kakoneni,status changed,draft -> supported
+KE-14-00429,Kijiwetanga,status changed,draft -> supported
+KE-14-00431,Kikuyuni,status changed,draft -> supported
+KE-14-00442,Langobaya,status changed,draft -> supported
+KE-14-00445,Madungoni,status changed,draft -> supported
+KE-14-00451,Malindi,status changed,draft -> supported
+KE-14-00458,Mere,status changed,draft -> supported
+KE-14-00469,Mirihini,status changed,draft -> supported
+KE-14-00471,Mitsedzini,status changed,draft -> supported
+KE-14-00473,Mkondoni,status changed,draft -> supported
+KE-14-00480,Msabaha,status changed,draft -> supported
+KE-14-00486,Ngamani,status changed,draft -> supported
+KE-14-00489,Paziani,status changed,draft -> supported
+KE-14-00492,Shela,status changed,draft -> supported
+KE-14-00513,Bwagamoyo,status changed,draft -> supported
+KE-14-00514,Changombe,status changed,draft -> supported
+KE-14-00518,Jimba,status changed,draft -> supported
+KE-14-00525,Makobeni,status changed,draft -> supported
+KE-14-00541,Rabai,status changed,draft -> supported
+KE-14-00542,Ribe,status changed,draft -> supported
+KE-14-00544,Ruruma,status changed,draft -> supported
+KE-14-00546,Bamba,added,"suburb, Ganze"
+KE-14-00547,Mitangani,added,"suburb, Ganze"
+KE-14-00548,Ndigiria,added,"suburb, Ganze"
+KE-14-00549,Sokoke,added,"suburb, Ganze"
+KE-14-00550,Dabaso,added,"suburb, Kilifi North"
+KE-14-00551,Mkongani,added,"suburb, Kilifi North"
+KE-14-00552,Chasimba,added,"suburb, Kilifi South"
+KE-14-00553,Gongoni,added,"suburb, Magarini"
+KE-14-00554,Marafa,added,"suburb, Magarini"
+KE-14-00555,Malindi Town,added,"suburb, Malindi"
+KE-14-00556,Shella,added,"suburb, Malindi"
+KE-14-00557,Mwawesa,added,"suburb, Rabai"

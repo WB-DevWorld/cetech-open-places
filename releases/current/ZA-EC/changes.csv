@@ -1,0 +1,964 @@
+place_id,name,change,detail
+ZA-EC-00012,Ben Mbizweni,status changed,draft -> supported
+ZA-EC-00013,Bertievale,status changed,draft -> supported
+ZA-EC-00023,Bizana,status changed,draft -> supported
+ZA-EC-00028,Buffalo Nek,status changed,draft -> supported
+ZA-EC-00039,Cancele,status changed,draft -> supported
+ZA-EC-00055,Dambeni,status changed,draft -> supported
+ZA-EC-00056,Dambeni,status changed,draft -> supported
+ZA-EC-00057,Dambeni,status changed,draft -> supported
+ZA-EC-00074,Dutyini,status changed,draft -> supported
+ZA-EC-00085,Envis,status changed,draft -> supported
+ZA-EC-00091,Fort Donald,status changed,draft -> supported
+ZA-EC-00097,Glen Holy,status changed,draft -> supported
+ZA-EC-00115,Gumzana,status changed,draft -> supported
+ZA-EC-00116,Gxaku,status changed,draft -> supported
+ZA-EC-00117,Gxaku,status changed,draft -> supported
+ZA-EC-00129,High View,status changed,draft -> supported
+ZA-EC-00151,Khoapa,status changed,draft -> supported
+ZA-EC-00158,Kirby’s Post,status changed,draft -> supported
+ZA-EC-00169,KuCitwayo,status changed,draft -> supported
+ZA-EC-00212,KwaBipa,status changed,draft -> supported
+ZA-EC-00242,Kwanyana,status changed,draft -> supported
+ZA-EC-00267,Lubaleko,status changed,draft -> supported
+ZA-EC-00295,Luyengweni,status changed,draft -> supported
+ZA-EC-00306,Madada,status changed,draft -> supported
+ZA-EC-00320,Magusheni,status changed,draft -> supported
+ZA-EC-00345,Maluti,status changed,draft -> supported
+ZA-EC-00351,Mandileni,status changed,draft -> supported
+ZA-EC-00352,Mandileni,status changed,draft -> supported
+ZA-EC-00353,Mandileni,status changed,draft -> supported
+ZA-EC-00360,Mapfontein,status changed,draft -> supported
+ZA-EC-00361,Mapfontein,status changed,draft -> merged
+ZA-EC-00383,Matatiele,status changed,draft -> supported
+ZA-EC-00416,Matshona,status changed,draft -> supported
+ZA-EC-00417,Matshona,status changed,draft -> supported
+ZA-EC-00418,Matyeni,status changed,draft -> supported
+ZA-EC-00476,Mdakeni,status changed,draft -> merged
+ZA-EC-00478,Mdeni,status changed,draft -> supported
+ZA-EC-00479,Mdeni,status changed,draft -> supported
+ZA-EC-00491,Mfundisweni,status changed,draft -> supported
+ZA-EC-00508,Mkemani,status changed,draft -> supported
+ZA-EC-00535,Mount Ayliff,status changed,draft -> supported
+ZA-EC-00536,Mount Frere,status changed,draft -> supported
+ZA-EC-00568,Mtukukazi,status changed,draft -> supported
+ZA-EC-00571,Mvenyane,status changed,draft -> supported
+ZA-EC-00572,Mvenyane,status changed,draft -> supported
+ZA-EC-00583,Nciniba,status changed,draft -> merged
+ZA-EC-00622,Nkaus,status changed,draft -> supported
+ZA-EC-00625,Nkungwini,status changed,draft -> supported
+ZA-EC-00629,Nomlacu,status changed,draft -> supported
+ZA-EC-00659,Ntlamvukazi,status changed,draft -> supported
+ZA-EC-00662,Ntlenzi,status changed,draft -> supported
+ZA-EC-00663,Ntloselo,status changed,draft -> supported
+ZA-EC-00668,Ntsingisi,status changed,draft -> supported
+ZA-EC-00669,Ntsizwa,status changed,draft -> supported
+ZA-EC-00703,Queen's Mercy,status changed,draft -> supported
+ZA-EC-00711,Redoubt,status changed,draft -> supported
+ZA-EC-00716,Rode,status changed,draft -> supported
+ZA-EC-00758,Sipetu,status changed,draft -> supported
+ZA-EC-00771,Snakefield,status changed,draft -> supported
+ZA-EC-00778,Sugarbush,status changed,draft -> supported
+ZA-EC-00780,Swani Ridge,status changed,draft -> supported
+ZA-EC-00782,Tabankulu,status changed,draft -> supported
+ZA-EC-00785,Taylerville,status changed,draft -> supported
+ZA-EC-00796,Tonti,status changed,draft -> supported
+ZA-EC-00806,Tsitsong,status changed,draft -> merged
+ZA-EC-00838,Uniondale,status changed,draft -> supported
+ZA-EC-00863,Adelaide,status changed,draft -> supported
+ZA-EC-00864,Alderley,status changed,draft -> supported
+ZA-EC-00865,Alice,status changed,draft -> supported
+ZA-EC-00866,Amabele,status changed,draft -> supported
+ZA-EC-00892,Badi,status changed,draft -> supported
+ZA-EC-00894,Balfour,status changed,draft -> supported
+ZA-EC-00898,Bawa,status changed,draft -> supported
+ZA-EC-00901,Bedford,status changed,draft -> supported
+ZA-EC-00912,Bezuidenhoutville,status changed,draft -> supported
+ZA-EC-00924,Blythswood,status changed,draft -> supported
+ZA-EC-00927,Bojeni,status changed,draft -> supported
+ZA-EC-00935,Bongweni,status changed,draft -> supported
+ZA-EC-00944,Cafutweni,status changed,draft -> supported
+ZA-EC-00945,Cafutweni,status changed,draft -> supported
+ZA-EC-00951,Cathcart,status changed,draft -> supported
+ZA-EC-00952,Cat’s Pass,status changed,draft -> supported
+ZA-EC-00954,Cebe,status changed,draft -> supported
+ZA-EC-00961,Centuli,status changed,draft -> supported
+ZA-EC-00967,Ciko,status changed,draft -> supported
+ZA-EC-00968,Ciko,status changed,draft -> supported
+ZA-EC-00973,Cintsa East,status changed,draft -> supported
+ZA-EC-00982,Cross Roads,status changed,draft -> supported
+ZA-EC-00983,Cuba,status changed,draft -> supported
+ZA-EC-00985,Cumakala,status changed,draft -> supported
+ZA-EC-00993,Dadamba,status changed,draft -> supported
+ZA-EC-00994,Dadamba,status changed,draft -> supported
+ZA-EC-01001,Debe Nek,status changed,draft -> supported
+ZA-EC-01007,Dohne,status changed,draft -> supported
+ZA-EC-01016,Dutywa,status changed,draft -> supported
+ZA-EC-01022,Ebenda,status changed,draft -> supported
+ZA-EC-01035,Elliotdale,status changed,draft -> supported
+ZA-EC-01086,Frankfort,status changed,draft -> supported
+ZA-EC-01093,Gcuwa (Butterworth),status changed,draft -> supported
+ZA-EC-01103,Glenmore,status changed,draft -> supported
+ZA-EC-01118,Gqunge,status changed,draft -> supported
+ZA-EC-01133,Gwadana,status changed,draft -> supported
+ZA-EC-01134,Gwadana,status changed,draft -> supported
+ZA-EC-01135,Gwadu,status changed,draft -> supported
+ZA-EC-01145,Hala,status changed,draft -> supported
+ZA-EC-01146,Hamburg,status changed,draft -> supported
+ZA-EC-01152,Healdtown,status changed,draft -> supported
+ZA-EC-01160,Hlobo,status changed,draft -> supported
+ZA-EC-01161,Hlobo,status changed,draft -> supported
+ZA-EC-01163,Hogsback,status changed,draft -> supported
+ZA-EC-01164,Holela,status changed,draft -> supported
+ZA-EC-01184,Jujura,status changed,draft -> supported
+ZA-EC-01196,Keiskammahoek,status changed,draft -> supported
+ZA-EC-01198,Kentani,status changed,draft -> supported
+ZA-EC-01201,Khwenxurha,status changed,draft -> supported
+ZA-EC-01206,Klipplaat,status changed,draft -> supported
+ZA-EC-01210,Kobonqaba,status changed,draft -> supported
+ZA-EC-01213,Komga,status changed,draft -> supported
+ZA-EC-01232,Kotana,status changed,draft -> supported
+ZA-EC-01243,Kubusi,status changed,draft -> supported
+ZA-EC-01298,KwaGubevu,status changed,draft -> supported
+ZA-EC-01309,KwaMaqoma,status changed,draft -> supported
+ZA-EC-01322,KwaMtebele,status changed,draft -> supported
+ZA-EC-01390,Lotha,status changed,draft -> supported
+ZA-EC-01391,Lovedale,status changed,draft -> supported
+ZA-EC-01398,Ludiza,status changed,draft -> supported
+ZA-EC-01402,Lusizi,status changed,draft -> supported
+ZA-EC-01419,Madwaleni,status changed,draft -> supported
+ZA-EC-01455,Manzi,status changed,draft -> supported
+ZA-EC-01474,Mavuso,status changed,draft -> supported
+ZA-EC-01483,Mbangcolo,status changed,draft -> supported
+ZA-EC-01524,Mbokotwana,status changed,draft -> supported
+ZA-EC-01540,Mdwaka,status changed,draft -> supported
+ZA-EC-01541,Mdzonga,status changed,draft -> supported
+ZA-EC-01555,Mfula,status changed,draft -> supported
+ZA-EC-01566,Mgwalana,status changed,draft -> supported
+ZA-EC-01568,Mgwali,status changed,draft -> supported
+ZA-EC-01569,Mhlahlane,status changed,draft -> supported
+ZA-EC-01572,Middledrift,status changed,draft -> supported
+ZA-EC-01586,Mndwaka,status changed,draft -> supported
+ZA-EC-01627,Mnyibashe,status changed,draft -> supported
+ZA-EC-01639,Mpeko,status changed,draft -> supported
+ZA-EC-01653,Mqele,status changed,draft -> supported
+ZA-EC-01655,Mqonci,status changed,draft -> supported
+ZA-EC-01661,Msobomvu,status changed,draft -> supported
+ZA-EC-01676,Mtwaku,status changed,draft -> supported
+ZA-EC-01678,Munyu,status changed,draft -> supported
+ZA-EC-01679,Munyu,status changed,draft -> supported
+ZA-EC-01703,Ncerana,status changed,draft -> supported
+ZA-EC-01706,Ncizele,status changed,draft -> supported
+ZA-EC-01715,New Brighton,status changed,draft -> supported
+ZA-EC-01717,Newtown,status changed,draft -> supported
+ZA-EC-01718,Newtown,status changed,draft -> supported
+ZA-EC-01742,Ngqamakhwe,status changed,draft -> supported
+ZA-EC-01812,Nomaheya,status changed,draft -> supported
+ZA-EC-01816,Nonzwakazi,status changed,draft -> supported
+ZA-EC-01826,Nqamakwe,status changed,draft -> supported
+ZA-EC-01846,Ntlanzini,status changed,draft -> supported
+ZA-EC-01859,Nxaxo,status changed,draft -> supported
+ZA-EC-01869,Nyokana,status changed,draft -> supported
+ZA-EC-01870,Nyumaga,status changed,draft -> supported
+ZA-EC-01871,Nyumaga,status changed,draft -> supported
+ZA-EC-01873,Nywara,status changed,draft -> supported
+ZA-EC-01874,Nywara,status changed,draft -> supported
+ZA-EC-01875,Ocean View,status changed,draft -> supported
+ZA-EC-01880,Patankala,status changed,draft -> supported
+ZA-EC-01883,Peddie,status changed,draft -> supported
+ZA-EC-01889,Pirie,status changed,draft -> supported
+ZA-EC-01894,Qakazana,status changed,draft -> supported
+ZA-EC-01900,Qeto,status changed,draft -> supported
+ZA-EC-01902,Qoboqobo,status changed,draft -> supported
+ZA-EC-01906,Qolora,status changed,draft -> supported
+ZA-EC-01914,Qora Mouth,status changed,draft -> supported
+ZA-EC-01920,Qwaninga,status changed,draft -> supported
+ZA-EC-01922,Ramra,status changed,draft -> supported
+ZA-EC-01943,Saint Matthews,status changed,draft -> supported
+ZA-EC-01953,Seymour,status changed,draft -> supported
+ZA-EC-01956,Shixini,status changed,draft -> supported
+ZA-EC-01983,Takazi,status changed,draft -> supported
+ZA-EC-01984,Talemofu,status changed,draft -> supported
+ZA-EC-01985,Taleni,status changed,draft -> supported
+ZA-EC-01987,Tamara,status changed,draft -> supported
+ZA-EC-01994,Thafa-Lofefe,status changed,draft -> supported
+ZA-EC-01998,The Haven,status changed,draft -> supported
+ZA-EC-01999,Thomas River,status changed,draft -> supported
+ZA-EC-02043,Valray,status changed,draft -> supported
+ZA-EC-02048,Vully Valley,status changed,draft -> supported
+ZA-EC-02055,Wellshot,status changed,draft -> supported
+ZA-EC-02056,Wesley,status changed,draft -> supported
+ZA-EC-02094,Zithulele,status changed,draft -> supported
+ZA-EC-02098,Zizamele,status changed,draft -> supported
+ZA-EC-02100,Abbotsford,status changed,draft -> supported
+ZA-EC-02102,Amalinda,status changed,draft -> supported
+ZA-EC-02104,Amatola View,status changed,draft -> supported
+ZA-EC-02105,Arcadia,status changed,draft -> supported
+ZA-EC-02109,Baysville,status changed,draft -> supported
+ZA-EC-02110,Beacon Bay,status changed,draft -> supported
+ZA-EC-02114,Belgravia,status changed,draft -> supported
+ZA-EC-02115,Berea,status changed,draft -> supported
+ZA-EC-02116,Bhisho,status changed,draft -> supported
+ZA-EC-02117,Blue Bend,status changed,draft -> supported
+ZA-EC-02120,Bonza Bay,status changed,draft -> supported
+ZA-EC-02122,Braelyn,status changed,draft -> supported
+ZA-EC-02125,Breidbach,status changed,draft -> supported
+ZA-EC-02126,Buffalo,status changed,draft -> supported
+ZA-EC-02178,Buffalo Flats,status changed,draft -> supported
+ZA-EC-02181,Bunkers Hill,status changed,draft -> supported
+ZA-EC-02182,Cambridge,status changed,draft -> supported
+ZA-EC-02184,Cambridge West,status changed,draft -> supported
+ZA-EC-02185,Chiselhurst,status changed,draft -> supported
+ZA-EC-02191,Dawn,status changed,draft -> supported
+ZA-EC-02192,Dimbaza,status changed,draft -> supported
+ZA-EC-02195,Dorchester Heights,status changed,draft -> supported
+ZA-EC-02209,Fort Grey,status changed,draft -> supported
+ZA-EC-02211,Fort Murray,status changed,draft -> supported
+ZA-EC-02212,Gately,status changed,draft -> supported
+ZA-EC-02215,Gonubie,status changed,draft -> supported
+ZA-EC-02216,Gonubie Manor,status changed,draft -> supported
+ZA-EC-02220,Greenfields,status changed,draft -> supported
+ZA-EC-02227,Highgate,status changed,draft -> supported
+ZA-EC-02230,Ilitha,status changed,draft -> supported
+ZA-EC-02233,Kayser's Beach,status changed,draft -> supported
+ZA-EC-02236,Kidd's Beach,status changed,draft -> supported
+ZA-EC-02239,KuGompo City,status changed,draft -> supported
+ZA-EC-02267,Lennox Estate,status changed,draft -> supported
+ZA-EC-02274,Macleantown,status changed,draft -> supported
+ZA-EC-02278,Mbolompeni,status changed,draft -> supported
+ZA-EC-02281,Mdantsane,status changed,draft -> supported
+ZA-EC-02285,Milner Estate,status changed,draft -> supported
+ZA-EC-02287,Mncotsho,status changed,draft -> supported
+ZA-EC-02290,Morningside,status changed,draft -> supported
+ZA-EC-02296,Mzamomhle,status changed,draft -> supported
+ZA-EC-02297,Nahoon,status changed,draft -> supported
+ZA-EC-02298,Nahoon Mouth,status changed,draft -> supported
+ZA-EC-02299,Nahoon Valley,status changed,draft -> supported
+ZA-EC-02300,Nahoon Valley Park,status changed,draft -> supported
+ZA-EC-02303,Newlands,status changed,draft -> supported
+ZA-EC-02313,Ntabozuko,status changed,draft -> supported
+ZA-EC-02316,Orange Grove,status changed,draft -> supported
+ZA-EC-02317,Panmure,status changed,draft -> supported
+ZA-EC-02318,Park Ridge,status changed,draft -> supported
+ZA-EC-02319,Parkside,status changed,draft -> supported
+ZA-EC-02320,Peelton,status changed,draft -> supported
+ZA-EC-02321,Pefferville,status changed,draft -> supported
+ZA-EC-02322,Phakamisa,status changed,draft -> supported
+ZA-EC-02326,Pirie Mission,status changed,draft -> supported
+ZA-EC-02329,Qonce,status changed,draft -> supported
+ZA-EC-02333,Reeston,status changed,draft -> supported
+ZA-EC-02336,Rosemount,status changed,draft -> supported
+ZA-EC-02338,Saxilby,status changed,draft -> supported
+ZA-EC-02339,Scenery Park,status changed,draft -> supported
+ZA-EC-02340,Schornville,status changed,draft -> supported
+ZA-EC-02342,Selborne,status changed,draft -> supported
+ZA-EC-02344,Silverdale,status changed,draft -> supported
+ZA-EC-02348,Southernwood,status changed,draft -> supported
+ZA-EC-02349,Stirling,status changed,draft -> supported
+ZA-EC-02351,Summer Pride,status changed,draft -> supported
+ZA-EC-02352,Sunnyridge,status changed,draft -> supported
+ZA-EC-02354,Sunrise-on-Sea,status changed,draft -> supported
+ZA-EC-02360,Tshabo,status changed,draft -> supported
+ZA-EC-02368,Vincent,status changed,draft -> supported
+ZA-EC-02369,Vincent Heights,status changed,draft -> supported
+ZA-EC-02370,West Bank,status changed,draft -> supported
+ZA-EC-02371,West Bank,status changed,draft -> supported
+ZA-EC-02372,Willow Park,status changed,draft -> supported
+ZA-EC-02373,Wilsonia,status changed,draft -> supported
+ZA-EC-02375,Winterstrand,status changed,draft -> supported
+ZA-EC-02376,Woodbrook,status changed,draft -> supported
+ZA-EC-02377,Woodleigh,status changed,draft -> supported
+ZA-EC-02380,Zwelitsha,status changed,draft -> supported
+ZA-EC-02385,Agnes Rest,status changed,draft -> supported
+ZA-EC-02387,Alicedale,status changed,draft -> supported
+ZA-EC-02388,All Saints,status changed,draft -> supported
+ZA-EC-02391,Aloevale,status changed,draft -> supported
+ZA-EC-02399,Askeaton,status changed,draft -> supported
+ZA-EC-02407,Balmoral,status changed,draft -> supported
+ZA-EC-02408,Balmoral,status changed,draft -> supported
+ZA-EC-02413,Bankies,status changed,draft -> supported
+ZA-EC-02417,Bede,status changed,draft -> supported
+ZA-EC-02423,Bengu,status changed,draft -> supported
+ZA-EC-02425,Bergsig,status changed,draft -> supported
+ZA-EC-02440,Blue Rise,status changed,draft -> supported
+ZA-EC-02442,Bolotwa,status changed,draft -> supported
+ZA-EC-02447,Bonny Glen,status changed,draft -> supported
+ZA-EC-02455,Braunville,status changed,draft -> supported
+ZA-EC-02461,Buffelsdoring,status changed,draft -> supported
+ZA-EC-02462,Buffelsdoring,status changed,draft -> supported
+ZA-EC-02467,Cacadu,status changed,draft -> supported
+ZA-EC-02469,Cala,status changed,draft -> supported
+ZA-EC-02471,Camama,status changed,draft -> supported
+ZA-EC-02472,Carnarvon,status changed,draft -> supported
+ZA-EC-02476,Cefane,status changed,draft -> supported
+ZA-EC-02483,Christiana,status changed,draft -> supported
+ZA-EC-02488,Clarkebury,status changed,draft -> supported
+ZA-EC-02493,Coghlan,status changed,draft -> supported
+ZA-EC-02517,Deckert’s Hill,status changed,draft -> supported
+ZA-EC-02532,Doornkop,status changed,draft -> supported
+ZA-EC-02535,Dordrecht,status changed,draft -> supported
+ZA-EC-02543,Driversdrift,status changed,draft -> supported
+ZA-EC-02555,Egoso,status changed,draft -> supported
+ZA-EC-02626,Ezibeleni,status changed,draft -> supported
+ZA-EC-02634,Fort Ivor,status changed,draft -> supported
+ZA-EC-02638,Garner’s Drift,status changed,draft -> supported
+ZA-EC-02639,Garryowen,status changed,draft -> supported
+ZA-EC-02669,Gqaga,status changed,draft -> supported
+ZA-EC-02700,Hackney,status changed,draft -> supported
+ZA-EC-02704,Halseton,status changed,draft -> supported
+ZA-EC-02717,Heilbron,status changed,draft -> supported
+ZA-EC-02729,Hillview,status changed,draft -> supported
+ZA-EC-02731,Hofmeyr,status changed,draft -> supported
+ZA-EC-02736,Hopefield,status changed,draft -> supported
+ZA-EC-02745,Illinge,status changed,draft -> supported
+ZA-EC-02748,Indwe,status changed,draft -> supported
+ZA-EC-02796,Kamastone,status changed,draft -> supported
+ZA-EC-02797,Kamastone,status changed,draft -> supported
+ZA-EC-02803,Katinyanga,status changed,draft -> supported
+ZA-EC-02809,Keylock,status changed,draft -> supported
+ZA-EC-02810,Khowa,status changed,draft -> supported
+ZA-EC-02824,Komani,status changed,draft -> supported
+ZA-EC-02825,Komani Park,status changed,draft -> supported
+ZA-EC-02884,Kundulu,status changed,draft -> supported
+ZA-EC-02956,Kwanonzame,status changed,draft -> supported
+ZA-EC-02978,Lanti,status changed,draft -> supported
+ZA-EC-02982,Laurie Dashwood Park,status changed,draft -> supported
+ZA-EC-02983,Lavinia,status changed,draft -> supported
+ZA-EC-02996,Lingelihle,status changed,draft -> supported
+ZA-EC-03021,Luembo,status changed,draft -> supported
+ZA-EC-03022,Lufutha,status changed,draft -> supported
+ZA-EC-03024,Luhewini,status changed,draft -> supported
+ZA-EC-03061,Luxolweni,status changed,draft -> supported
+ZA-EC-03065,Macubeni,status changed,draft -> supported
+ZA-EC-03066,Madela,status changed,draft -> supported
+ZA-EC-03079,Mahlungulu,status changed,draft -> supported
+ZA-EC-03083,Makwababa,status changed,draft -> supported
+ZA-EC-03101,Manzana,status changed,draft -> supported
+ZA-EC-03102,Manzimahle,status changed,draft -> supported
+ZA-EC-03103,Manzimahle,status changed,draft -> supported
+ZA-EC-03121,Masibambane,status changed,draft -> supported
+ZA-EC-03129,Mavuya,status changed,draft -> supported
+ZA-EC-03143,Mbulukweza,status changed,draft -> supported
+ZA-EC-03161,Mgwalana,status changed,draft -> supported
+ZA-EC-03162,Mgwalana,status changed,draft -> supported
+ZA-EC-03163,Mgwalana,status changed,draft -> supported
+ZA-EC-03172,Michausdal,status changed,draft -> supported
+ZA-EC-03178,Midros,status changed,draft -> supported
+ZA-EC-03181,Mjanyana,status changed,draft -> supported
+ZA-EC-03191,Mlungisi,status changed,draft -> supported
+ZA-EC-03198,Mnyibashe,status changed,draft -> supported
+ZA-EC-03201,Molteno,status changed,draft -> supported
+ZA-EC-03210,Mortimer,status changed,draft -> supported
+ZA-EC-03215,Mpotula,status changed,draft -> supported
+ZA-EC-03219,Mqonci,status changed,draft -> supported
+ZA-EC-03226,Mtingwevu,status changed,draft -> supported
+ZA-EC-03227,Mtingwevu,status changed,draft -> supported
+ZA-EC-03232,Mtshanyana,status changed,draft -> supported
+ZA-EC-03243,Ncora,status changed,draft -> supported
+ZA-EC-03244,Ncora,status changed,draft -> supported
+ZA-EC-03245,Ncora,status changed,draft -> supported
+ZA-EC-03246,Ncuncuzo,status changed,draft -> supported
+ZA-EC-03258,Ngcobo,status changed,draft -> supported
+ZA-EC-03263,Ngonyama,status changed,draft -> supported
+ZA-EC-03264,Ngonyama,status changed,draft -> supported
+ZA-EC-03269,Ngqutura,status changed,draft -> supported
+ZA-EC-03271,Ngxabangu,status changed,draft -> supported
+ZA-EC-03285,Nobokwe,status changed,draft -> supported
+ZA-EC-03287,Nokomis,status changed,draft -> supported
+ZA-EC-03289,Nomonde,status changed,draft -> supported
+ZA-EC-03298,Nqutuha,status changed,draft -> supported
+ZA-EC-03314,Nxuba,status changed,draft -> supported
+ZA-EC-03340,Qamata,status changed,draft -> supported
+ZA-EC-03344,Qhumanco,status changed,draft -> supported
+ZA-EC-03348,Qitsi,status changed,draft -> supported
+ZA-EC-03351,Qoqodala,status changed,draft -> supported
+ZA-EC-03356,Queensview Park,status changed,draft -> supported
+ZA-EC-03361,Randfontein,status changed,draft -> supported
+ZA-EC-03380,Rodana,status changed,draft -> supported
+ZA-EC-03384,Romans Laagte,status changed,draft -> supported
+ZA-EC-03396,Rosmead,status changed,draft -> supported
+ZA-EC-03399,Rusoord,status changed,draft -> supported
+ZA-EC-03401,Rwantsana,status changed,draft -> supported
+ZA-EC-03402,Rwantsana,status changed,draft -> supported
+ZA-EC-03404,Sada,status changed,draft -> supported
+ZA-EC-03426,Seplan,status changed,draft -> supported
+ZA-EC-03432,Sidubi Poort,status changed,draft -> supported
+ZA-EC-03434,Sidwadweni,status changed,draft -> supported
+ZA-EC-03443,Sigubudwini,status changed,draft -> supported
+ZA-EC-03444,Sigubudwini,status changed,draft -> supported
+ZA-EC-03463,Smithfield,status changed,draft -> supported
+ZA-EC-03466,South Bourne,status changed,draft -> supported
+ZA-EC-03467,Southeyville,status changed,draft -> supported
+ZA-EC-03478,Sterkstroom,status changed,draft -> supported
+ZA-EC-03483,Stormberg,status changed,draft -> supported
+ZA-EC-03485,Sundwane,status changed,draft -> supported
+ZA-EC-03496,Tafeni,status changed,draft -> supported
+ZA-EC-03500,Tarkastad,status changed,draft -> supported
+ZA-EC-03526,Tsembeyi,status changed,draft -> supported
+ZA-EC-03529,Tshatshu,status changed,draft -> supported
+ZA-EC-03539,Tsomo,status changed,draft -> supported
+ZA-EC-03544,Tylden,status changed,draft -> supported
+ZA-EC-03552,Upper Agnes,status changed,draft -> supported
+ZA-EC-03561,Upper Tsojana,status changed,draft -> supported
+ZA-EC-03566,Valelo’s Rest,status changed,draft -> supported
+ZA-EC-03571,Vereeniging,status changed,draft -> supported
+ZA-EC-03572,Vergenoeg,status changed,draft -> supported
+ZA-EC-03573,Victoria Park,status changed,draft -> supported
+ZA-EC-03585,Vryheid,status changed,draft -> supported
+ZA-EC-03589,Waterkloof,status changed,draft -> supported
+ZA-EC-03599,Westbourne,status changed,draft -> supported
+ZA-EC-03601,Whittlesea,status changed,draft -> supported
+ZA-EC-03609,Windsor,status changed,draft -> supported
+ZA-EC-03629,Zigudu,status changed,draft -> supported
+ZA-EC-03637,Zola,status changed,draft -> supported
+ZA-EC-03658,Bensonvale,status changed,draft -> supported
+ZA-EC-03672,Bloemendal,status changed,draft -> supported
+ZA-EC-03693,Burgersdorp,status changed,draft -> supported
+ZA-EC-03707,Clifford,status changed,draft -> supported
+ZA-EC-03712,Cowville,status changed,draft -> supported
+ZA-EC-03718,Dagbreek,status changed,draft -> supported
+ZA-EC-03755,Dludlu,status changed,draft -> supported
+ZA-EC-03764,Dukathole,status changed,draft -> supported
+ZA-EC-03774,Ekhephini,status changed,draft -> supported
+ZA-EC-03784,Elliot,status changed,draft -> supported
+ZA-EC-03821,Fletcherville,status changed,draft -> supported
+ZA-EC-03837,Gcina,status changed,draft -> merged
+ZA-EC-03843,Gemfane,status changed,draft -> supported
+ZA-EC-03849,Goedemoed,status changed,draft -> supported
+ZA-EC-03871,Hardale,status changed,draft -> supported
+ZA-EC-03872,Harmonie,status changed,draft -> supported
+ZA-EC-03881,Herschel,status changed,draft -> supported
+ZA-EC-03892,Hilton,status changed,draft -> supported
+ZA-EC-03904,James Calata,status changed,draft -> supported
+ZA-EC-03908,Joubertina,status changed,draft -> supported
+ZA-EC-03910,Jozannashoek,status changed,draft -> supported
+ZA-EC-03919,Kareedouw,status changed,draft -> supported
+ZA-EC-03920,Katkop,status changed,draft -> supported
+ZA-EC-03951,Kraaifontein,status changed,draft -> supported
+ZA-EC-04021,Magadla,status changed,draft -> supported
+ZA-EC-04043,Maletswai,status changed,draft -> supported
+ZA-EC-04052,Mangoloaneng,status changed,draft -> supported
+ZA-EC-04066,Mavelebayi,status changed,draft -> supported
+ZA-EC-04144,Naledi,status changed,draft -> supported
+ZA-EC-04152,Ndofela,status changed,draft -> merged
+ZA-EC-04161,Ngqayi,status changed,draft -> supported
+ZA-EC-04175,Nqanqarhu,status changed,draft -> supported
+ZA-EC-04180,Ntaboduli,status changed,draft -> supported
+ZA-EC-04186,Ntywenka,status changed,draft -> supported
+ZA-EC-04187,Ntywenka,status changed,draft -> supported
+ZA-EC-04208,Oviston,status changed,draft -> supported
+ZA-EC-04232,Pretoria,status changed,draft -> supported
+ZA-EC-04238,Qoboshane,status changed,draft -> merged
+ZA-EC-04240,Quimera,status changed,draft -> supported
+ZA-EC-04304,Seqhobong,status changed,draft -> supported
+ZA-EC-04305,Setabataba,status changed,draft -> supported
+ZA-EC-04321,Sipambo Basin,status changed,draft -> supported
+ZA-EC-04351,Sterkspruit,status changed,draft -> supported
+ZA-EC-04354,Steynsburg,status changed,draft -> supported
+ZA-EC-04380,Teresa,status changed,draft -> supported
+ZA-EC-04389,Thokwano,status changed,draft -> supported
+ZA-EC-04396,Tlokoeng,status changed,draft -> supported
+ZA-EC-04398,Tokwana,status changed,draft -> supported
+ZA-EC-04403,Tsatsana,status changed,draft -> supported
+ZA-EC-04414,Tyinindini,status changed,draft -> supported
+ZA-EC-04415,Ugie,status changed,draft -> supported
+ZA-EC-04419,Uitsig,status changed,draft -> supported
+ZA-EC-04436,Venterstad,status changed,draft -> supported
+ZA-EC-04445,Voorspoed,status changed,draft -> supported
+ZA-EC-04456,Wellington,status changed,draft -> supported
+ZA-EC-04458,Weltevrede,status changed,draft -> supported
+ZA-EC-04459,Weltevrede,status changed,draft -> supported
+ZA-EC-04465,Willowvale,status changed,draft -> supported
+ZA-EC-04490,Adcockvale,status changed,draft -> supported
+ZA-EC-04491,Alexander Park Industrial,status changed,draft -> supported
+ZA-EC-04492,Algoa Park,status changed,draft -> supported
+ZA-EC-04494,Amsterdamhoek,status changed,draft -> supported
+ZA-EC-04495,Arcadia,status changed,draft -> supported
+ZA-EC-04496,Barcelona,status changed,draft -> supported
+ZA-EC-04498,Beachview,status changed,draft -> supported
+ZA-EC-04499,Ben Kamma,status changed,draft -> supported
+ZA-EC-04500,Bethelsdorp,status changed,draft -> supported
+ZA-EC-04501,Beverley Grove,status changed,draft -> supported
+ZA-EC-04503,Blue Horizon Bay,status changed,draft -> supported
+ZA-EC-04504,Bluewater Bay,status changed,draft -> supported
+ZA-EC-04505,Boast Village,status changed,draft -> supported
+ZA-EC-04507,Booysen Park,status changed,draft -> merged
+ZA-EC-04508,Bothasrus,status changed,draft -> supported
+ZA-EC-04509,Brentwood Park,status changed,draft -> supported
+ZA-EC-04511,Broadwood,status changed,draft -> supported
+ZA-EC-04512,Brymore,status changed,draft -> supported
+ZA-EC-04516,Charlo,status changed,draft -> supported
+ZA-EC-04517,Chatty,status changed,draft -> supported
+ZA-EC-04518,Clarendon Marine,status changed,draft -> supported
+ZA-EC-04519,Cleary Park,status changed,draft -> supported
+ZA-EC-04520,Coega,status changed,draft -> supported
+ZA-EC-04521,Coega,status changed,draft -> merged
+ZA-EC-04522,Colchester,status changed,draft -> supported
+ZA-EC-04523,Colleen Glen,status changed,draft -> supported
+ZA-EC-04524,Cotswold,status changed,draft -> supported
+ZA-EC-04529,Despatch,status changed,draft -> supported
+ZA-EC-04531,Dowerville,status changed,draft -> supported
+ZA-EC-04532,Elundini,status changed,draft -> supported
+ZA-EC-04534,Emerald Hill,status changed,draft -> supported
+ZA-EC-04535,Fairview,status changed,draft -> supported
+ZA-EC-04536,Ferguson,status changed,draft -> supported
+ZA-EC-04537,Fernglen,status changed,draft -> supported
+ZA-EC-04538,Fernwood Park,status changed,draft -> supported
+ZA-EC-04541,Framesby,status changed,draft -> supported
+ZA-EC-04542,Francis Evatt Park,status changed,draft -> supported
+ZA-EC-04543,Gelvan Park,status changed,draft -> supported
+ZA-EC-04544,Gelvandale,status changed,draft -> supported
+ZA-EC-04545,Glendinningvale,status changed,draft -> supported
+ZA-EC-04546,Glenhurd,status changed,draft -> supported
+ZA-EC-04547,Glenroy Park,status changed,draft -> supported
+ZA-EC-04548,Govan Mbeki,status changed,draft -> supported
+ZA-EC-04549,Gqeberha,status changed,draft -> supported
+ZA-EC-04550,Greenacres,status changed,draft -> supported
+ZA-EC-04551,Greenbushes,status changed,draft -> supported
+ZA-EC-04552,Greenshields Park,status changed,draft -> supported
+ZA-EC-04555,Heath Park,status changed,draft -> supported
+ZA-EC-04556,Helenvale,status changed,draft -> supported
+ZA-EC-04557,Hillside,status changed,draft -> supported
+ZA-EC-04559,Holland Park,status changed,draft -> supported
+ZA-EC-04560,Humerail,status changed,draft -> supported
+ZA-EC-04561,Humewood,status changed,draft -> supported
+ZA-EC-04562,Hunter's Retreat,status changed,draft -> supported
+ZA-EC-04565,Jarman Tsp,status changed,draft -> supported
+ZA-EC-04568,Kabega,status changed,draft -> supported
+ZA-EC-04570,Kamma Park,status changed,draft -> supported
+ZA-EC-04571,Kariega,status changed,draft -> supported
+ZA-EC-04572,Kensington,status changed,draft -> supported
+ZA-EC-04573,Khaya Mnandi,status changed,draft -> supported
+ZA-EC-04575,Kini Bay,status changed,draft -> supported
+ZA-EC-04578,Korsten,status changed,draft -> supported
+ZA-EC-04579,Kunene Park,status changed,draft -> supported
+ZA-EC-04582,KwaDwesi,status changed,draft -> supported
+ZA-EC-04584,KwaMagxaki,status changed,draft -> supported
+ZA-EC-04585,KwaNobuhle,status changed,draft -> supported
+ZA-EC-04587,KwaZakhele,status changed,draft -> supported
+ZA-EC-04589,Linkside,status changed,draft -> supported
+ZA-EC-04590,Linton Grange,status changed,draft -> supported
+ZA-EC-04592,Lorraine,status changed,draft -> supported
+ZA-EC-04593,Lovemore Heights,status changed,draft -> supported
+ZA-EC-04594,Lovemore Park,status changed,draft -> supported
+ZA-EC-04595,Malabar,status changed,draft -> supported
+ZA-EC-04597,Mangold Park,status changed,draft -> supported
+ZA-EC-04605,Mill Park,status changed,draft -> supported
+ZA-EC-04606,Millard Grange,status changed,draft -> supported
+ZA-EC-04607,Miramar,status changed,draft -> supported
+ZA-EC-04608,Missionvale,status changed,draft -> supported
+ZA-EC-04609,Morningside,status changed,draft -> supported
+ZA-EC-04610,Motherwell,status changed,draft -> supported
+ZA-EC-04612,Mount Croix,status changed,draft -> supported
+ZA-EC-04613,Mount Pleasant,status changed,draft -> supported
+ZA-EC-04615,Mountain View,status changed,draft -> supported
+ZA-EC-04678,New Brighton,status changed,draft -> supported
+ZA-EC-04680,Newton Park,status changed,draft -> supported
+ZA-EC-04688,Overbaakens,status changed,draft -> supported
+ZA-EC-04689,Pari Park,status changed,draft -> supported
+ZA-EC-04690,Parkside,status changed,draft -> supported
+ZA-EC-04691,Parsons Hill,status changed,draft -> supported
+ZA-EC-04692,Perridgevale,status changed,draft -> supported
+ZA-EC-04695,Providentia,status changed,draft -> supported
+ZA-EC-04698,Redhouse,status changed,draft -> supported
+ZA-EC-04702,Rowallan Park,status changed,draft -> supported
+ZA-EC-04704,Salsoneville,status changed,draft -> supported
+ZA-EC-04705,Salt Lake,status changed,draft -> supported
+ZA-EC-04706,Sanctor,status changed,draft -> supported
+ZA-EC-04709,Schauderville,status changed,draft -> supported
+ZA-EC-04713,Sherwood,status changed,draft -> supported
+ZA-EC-04714,Sidwell,status changed,draft -> supported
+ZA-EC-04715,Silvertown,status changed,draft -> supported
+ZA-EC-04720,Soweto on Sea,status changed,draft -> supported
+ZA-EC-04721,Springfield,status changed,draft -> supported
+ZA-EC-04723,Struandale,status changed,draft -> supported
+ZA-EC-04724,Summerstrand,status changed,draft -> supported
+ZA-EC-04726,Sunridge Park,status changed,draft -> supported
+ZA-EC-04727,Swartkops,status changed,draft -> supported
+ZA-EC-04729,Sydenham,status changed,draft -> supported
+ZA-EC-04731,Taybank,status changed,draft -> supported
+ZA-EC-04736,Timothy Valley,status changed,draft -> supported
+ZA-EC-04737,Van Der Stel,status changed,draft -> supported
+ZA-EC-04740,Veeplaas,status changed,draft -> supported
+ZA-EC-04741,Walmer,status changed,draft -> supported
+ZA-EC-04742,Walmer Downs,status changed,draft -> supported
+ZA-EC-04743,Walmer Heights,status changed,draft -> supported
+ZA-EC-04745,Wells Estate,status changed,draft -> supported
+ZA-EC-04747,Westering,status changed,draft -> supported
+ZA-EC-04748,Western Hills,status changed,draft -> supported
+ZA-EC-04749,Westville,status changed,draft -> supported
+ZA-EC-04750,Weybridge Park,status changed,draft -> supported
+ZA-EC-04751,Windvogel,status changed,draft -> supported
+ZA-EC-04752,Woodlands,status changed,draft -> supported
+ZA-EC-04753,Young Park,status changed,draft -> supported
+ZA-EC-04754,Zwide,status changed,draft -> supported
+ZA-EC-04761,Baca,status changed,draft -> supported
+ZA-EC-04773,Bellrock,status changed,draft -> supported
+ZA-EC-04778,Bhaziya,status changed,draft -> supported
+ZA-EC-04784,Big Umngazi,status changed,draft -> supported
+ZA-EC-04785,Bityi,status changed,draft -> supported
+ZA-EC-04786,Bizana,status changed,draft -> supported
+ZA-EC-04787,Black Rock,status changed,draft -> supported
+ZA-EC-04790,Buchele,status changed,draft -> supported
+ZA-EC-04791,Buhlanyanga,status changed,draft -> supported
+ZA-EC-04792,Bukazi,status changed,draft -> supported
+ZA-EC-04793,Bulawa,status changed,draft -> supported
+ZA-EC-04794,Bumazi,status changed,draft -> supported
+ZA-EC-04795,Bumazi,status changed,draft -> supported
+ZA-EC-04796,Buntingville,status changed,draft -> supported
+ZA-EC-04803,Caba Vale,status changed,draft -> supported
+ZA-EC-04808,Canzibe,status changed,draft -> supported
+ZA-EC-04824,Culunca,status changed,draft -> supported
+ZA-EC-04833,Darabe,status changed,draft -> supported
+ZA-EC-04841,Double Falls,status changed,draft -> supported
+ZA-EC-04865,Flagstaff,status changed,draft -> supported
+ZA-EC-04867,Fort Gale,status changed,draft -> supported
+ZA-EC-04878,Gemvale,status changed,draft -> supported
+ZA-EC-04883,Golomi,status changed,draft -> supported
+ZA-EC-04885,Goqwana,status changed,draft -> supported
+ZA-EC-04886,Gosshill,status changed,draft -> supported
+ZA-EC-04894,Griebdale,status changed,draft -> supported
+ZA-EC-04900,Gxokoza,status changed,draft -> supported
+ZA-EC-04905,Hillcrest,status changed,draft -> supported
+ZA-EC-04909,Hlabati,status changed,draft -> supported
+ZA-EC-04910,Hlabati,status changed,draft -> supported
+ZA-EC-04912,Hlabatshane,status changed,draft -> supported
+ZA-EC-04915,Hlwahlwazi,status changed,draft -> supported
+ZA-EC-04917,Holy Cross Mission,status changed,draft -> supported
+ZA-EC-04919,Ikwezi,status changed,draft -> supported
+ZA-EC-04951,Inxu Drift,status changed,draft -> supported
+ZA-EC-04952,Ironstone,status changed,draft -> supported
+ZA-EC-04955,Jengce,status changed,draft -> supported
+ZA-EC-04960,Junction Ferry,status changed,draft -> supported
+ZA-EC-04962,Kambi,status changed,draft -> supported
+ZA-EC-05007,Kohlo,status changed,draft -> supported
+ZA-EC-05009,Kohlogolo,status changed,draft -> supported
+ZA-EC-05010,Komkhulu,status changed,draft -> supported
+ZA-EC-05154,Kwam,status changed,draft -> supported
+ZA-EC-05169,Kwanyana,status changed,draft -> supported
+ZA-EC-05170,Kwanyana,status changed,draft -> supported
+ZA-EC-05186,Libode,status changed,draft -> supported
+ZA-EC-05196,Lubanzi,status changed,draft -> supported
+ZA-EC-05200,Ludonga,status changed,draft -> supported
+ZA-EC-05205,Lujizweni,status changed,draft -> supported
+ZA-EC-05206,Lujizweni,status changed,draft -> supported
+ZA-EC-05209,Lukwetu,status changed,draft -> supported
+ZA-EC-05210,Lukwetu,status changed,draft -> supported
+ZA-EC-05218,Lusikisiki,status changed,draft -> supported
+ZA-EC-05221,Lutengele,status changed,draft -> supported
+ZA-EC-05228,Luxolweni,status changed,draft -> supported
+ZA-EC-05229,Luzupu,status changed,draft -> supported
+ZA-EC-05242,Madokodeni,status changed,draft -> supported
+ZA-EC-05244,Madwaleni,status changed,draft -> supported
+ZA-EC-05246,Mafini,status changed,draft -> supported
+ZA-EC-05260,Mahlungulu,status changed,draft -> supported
+ZA-EC-05261,mahlungulu,status changed,draft -> supported
+ZA-EC-05263,Majolantaba,status changed,draft -> supported
+ZA-EC-05268,Malepelepe,status changed,draft -> supported
+ZA-EC-05277,Mancam,status changed,draft -> supported
+ZA-EC-05292,Manteku,status changed,draft -> supported
+ZA-EC-05326,Matombe,status changed,draft -> supported
+ZA-EC-05347,Mbholompo,status changed,draft -> supported
+ZA-EC-05350,Mbokazi,status changed,draft -> supported
+ZA-EC-05354,Mbotyi,status changed,draft -> supported
+ZA-EC-05355,Mbozisa,status changed,draft -> supported
+ZA-EC-05356,Mbozisa,status changed,draft -> supported
+ZA-EC-05357,Mbozisa,status changed,draft -> supported
+ZA-EC-05370,Mdeni,status changed,draft -> supported
+ZA-EC-05382,Mfundeni,status changed,draft -> supported
+ZA-EC-05383,Mfundeni,status changed,draft -> supported
+ZA-EC-05385,Mgodini,status changed,draft -> supported
+ZA-EC-05386,Mgojweni,status changed,draft -> supported
+ZA-EC-05392,Mgwenyana,status changed,draft -> supported
+ZA-EC-05395,Mhlabamnyana,status changed,draft -> supported
+ZA-EC-05433,Middle Mjika,status changed,draft -> supported
+ZA-EC-05435,Mistymount,status changed,draft -> supported
+ZA-EC-05436,Mjaliswa,status changed,draft -> supported
+ZA-EC-05444,Mkambati,status changed,draft -> merged
+ZA-EC-05445,Mkamela,status changed,draft -> supported
+ZA-EC-05450,Mlengana,status changed,draft -> supported
+ZA-EC-05466,Monarch,status changed,draft -> supported
+ZA-EC-05469,Mount Bleak,status changed,draft -> supported
+ZA-EC-05475,Mpako,status changed,draft -> supported
+ZA-EC-05476,Mpamba,status changed,draft -> supported
+ZA-EC-05496,Mqanduli,status changed,draft -> supported
+ZA-EC-05497,Mqekezweni,status changed,draft -> supported
+ZA-EC-05498,Mqekezweni,status changed,draft -> supported
+ZA-EC-05503,Mseleni,status changed,draft -> supported
+ZA-EC-05510,Mtentu,status changed,draft -> supported
+ZA-EC-05511,Mthatha,status changed,draft -> supported
+ZA-EC-05515,Mtombe,status changed,draft -> supported
+ZA-EC-05518,Mtontsasa,status changed,draft -> supported
+ZA-EC-05519,Mtozelo,status changed,draft -> supported
+ZA-EC-05524,Mvasini,status changed,draft -> supported
+ZA-EC-05526,Mvezo,status changed,draft -> merged
+ZA-EC-05529,Mvume Springs,status changed,draft -> supported
+ZA-EC-05538,Mzintlavana,status changed,draft -> supported
+ZA-EC-05539,Mzintlavana,status changed,draft -> supported
+ZA-EC-05541,Mzonyane,status changed,draft -> supported
+ZA-EC-05545,Ncambedlana,status changed,draft -> supported
+ZA-EC-05546,Ncambedlana,status changed,draft -> supported
+ZA-EC-05550,Ncise,status changed,draft -> supported
+ZA-EC-05551,Ncise,status changed,draft -> supported
+ZA-EC-05554,Ncolosi,status changed,draft -> supported
+ZA-EC-05555,Ncoti,status changed,draft -> supported
+ZA-EC-05560,Ndibela,status changed,draft -> supported
+ZA-EC-05563,Ndindini,status changed,draft -> supported
+ZA-EC-05575,Nenga,status changed,draft -> supported
+ZA-EC-05578,Ngangelizwe,status changed,draft -> supported
+ZA-EC-05587,Ngcwanguba,status changed,draft -> supported
+ZA-EC-05599,Ngqeleni,status changed,draft -> supported
+ZA-EC-05603,Ngqubusini,status changed,draft -> supported
+ZA-EC-05607,Ngqungu,status changed,draft -> supported
+ZA-EC-05629,Nkanga,status changed,draft -> supported
+ZA-EC-05635,Nkungwini,status changed,draft -> supported
+ZA-EC-05636,Nkunzimbini,status changed,draft -> supported
+ZA-EC-05640,Nomadolo,status changed,draft -> supported
+ZA-EC-05646,North Crest,status changed,draft -> supported
+ZA-EC-05647,Norwood,status changed,draft -> supported
+ZA-EC-05648,Notintsila,status changed,draft -> supported
+ZA-EC-05651,Nqadu,status changed,draft -> supported
+ZA-EC-05657,Ntabangcuka,status changed,draft -> supported
+ZA-EC-05666,Ntibane,status changed,draft -> supported
+ZA-EC-05667,Ntile,status changed,draft -> supported
+ZA-EC-05676,Ntlaza,status changed,draft -> supported
+ZA-EC-05692,Ntsimbini,status changed,draft -> supported
+ZA-EC-05693,Ntsimbini,status changed,draft -> supported
+ZA-EC-05699,Ntsundwane,status changed,draft -> supported
+ZA-EC-05700,Ntsundwane,status changed,draft -> supported
+ZA-EC-05705,Nyandeni,status changed,draft -> supported
+ZA-EC-05706,Nyandeni,status changed,draft -> supported
+ZA-EC-05739,Nyanisweni,status changed,draft -> supported
+ZA-EC-05744,Old Bunting,status changed,draft -> supported
+ZA-EC-05745,Old Morley,status changed,draft -> supported
+ZA-EC-05749,Palmerton,status changed,draft -> supported
+ZA-EC-05754,Port St Johns,status changed,draft -> supported
+ZA-EC-05781,Qawukeni,status changed,draft -> supported
+ZA-EC-05783,Qhankqu,status changed,draft -> supported
+ZA-EC-05788,Qokama,status changed,draft -> supported
+ZA-EC-05789,Qokolweni,status changed,draft -> supported
+ZA-EC-05800,Qunu,status changed,draft -> supported
+ZA-EC-05824,Shawbury,status changed,draft -> supported
+ZA-EC-05833,Sidwadwa,status changed,draft -> supported
+ZA-EC-05835,Sidwadweni,status changed,draft -> supported
+ZA-EC-05836,Sidwadweni,status changed,draft -> supported
+ZA-EC-05843,Sihlitho,status changed,draft -> supported
+ZA-EC-05853,Sinangwana,status changed,draft -> supported
+ZA-EC-05860,Sithangameni,status changed,draft -> supported
+ZA-EC-05869,Southernwood,status changed,draft -> supported
+ZA-EC-05872,Sulenkama,status changed,draft -> supported
+ZA-EC-05875,Tabase,status changed,draft -> supported
+ZA-EC-05878,Tafani,status changed,draft -> merged
+ZA-EC-05896,Tina Bridge,status changed,draft -> supported
+ZA-EC-05897,Tina Falls,status changed,draft -> supported
+ZA-EC-05900,Tombo,status changed,draft -> supported
+ZA-EC-05901,Tombo,status changed,draft -> supported
+ZA-EC-05907,Tsitsa Bridge,status changed,draft -> supported
+ZA-EC-05908,Tsolo,status changed,draft -> supported
+ZA-EC-05912,Tungwane,status changed,draft -> supported
+ZA-EC-05913,Tunxe,status changed,draft -> supported
+ZA-EC-05916,Twazi,status changed,draft -> supported
+ZA-EC-05918,Tyelebane,status changed,draft -> supported
+ZA-EC-05919,Tyeni,status changed,draft -> supported
+ZA-EC-05920,Tyira,status changed,draft -> supported
+ZA-EC-05925,Umngazana,status changed,draft -> supported
+ZA-EC-05926,Umngazi Mouth,status changed,draft -> supported
+ZA-EC-05939,Vernon’s Post,status changed,draft -> supported
+ZA-EC-05940,Viedgesville,status changed,draft -> supported
+ZA-EC-05945,Wilo,status changed,draft -> supported
+ZA-EC-05949,Xokozweni,status changed,draft -> supported
+ZA-EC-05977,Addo,status changed,draft -> supported
+ZA-EC-05978,Aeroville,status changed,draft -> supported
+ZA-EC-05979,Alexandria,status changed,draft -> supported
+ZA-EC-05980,Alicedale,status changed,draft -> supported
+ZA-EC-05989,Asherville,status changed,draft -> supported
+ZA-EC-05991,Aston Bay,status changed,draft -> supported
+ZA-EC-05995,Bathurst,status changed,draft -> supported
+ZA-EC-06005,Bergendal,status changed,draft -> supported
+ZA-EC-06010,Bishop Limba,status changed,draft -> supported
+ZA-EC-06018,Boesmansriviermond,status changed,draft -> supported
+ZA-EC-06020,Bontrug,status changed,draft -> supported
+ZA-EC-06029,C-Place,status changed,draft -> supported
+ZA-EC-06040,Cannon Rocks,status changed,draft -> supported
+ZA-EC-06041,Cape St. Francis,status changed,draft -> supported
+ZA-EC-06042,Centerton,status changed,draft -> supported
+ZA-EC-06044,Clarkson,status changed,draft -> supported
+ZA-EC-06049,Cookhouse,status changed,draft -> supported
+ZA-EC-06050,Cradock Heights,status changed,draft -> supported
+ZA-EC-06068,Enon,status changed,draft -> supported
+ZA-EC-06080,Fullarton,status changed,draft -> supported
+ZA-EC-06089,Golden Valley,status changed,draft -> supported
+ZA-EC-06090,Graslaagte,status changed,draft -> supported
+ZA-EC-06093,Hankey,status changed,draft -> supported
+ZA-EC-06106,Humansdorp,status changed,draft -> supported
+ZA-EC-06111,Jansenville,status changed,draft -> supported
+ZA-EC-06112,Jeffreys Bay,status changed,draft -> supported
+ZA-EC-06115,Joubertina,status changed,draft -> supported
+ZA-EC-06116,Joza,status changed,draft -> supported
+ZA-EC-06118,Kagiso Heights,status changed,draft -> supported
+ZA-EC-06119,Kareedouw,status changed,draft -> supported
+ZA-EC-06123,Kenton-on-Sea,status changed,draft -> supported
+ZA-EC-06125,Khanyiso,status changed,draft -> supported
+ZA-EC-06131,Kleinemonde,status changed,draft -> supported
+ZA-EC-06132,Kleinemonde,status changed,draft -> supported
+ZA-EC-06133,Kleinpoort,status changed,draft -> supported
+ZA-EC-06139,Klipplaat,status changed,draft -> supported
+ZA-EC-06165,Krakeelrivier,status changed,draft -> supported
+ZA-EC-06169,Kroonvale,status changed,draft -> supported
+ZA-EC-06170,Kruisfontein,status changed,draft -> supported
+ZA-EC-06173,KwaNojoli,status changed,draft -> supported
+ZA-EC-06174,KwaNomzamo,status changed,draft -> supported
+ZA-EC-06178,Loerie,status changed,draft -> supported
+ZA-EC-06185,Lotusville,status changed,draft -> supported
+ZA-EC-06186,Louterwater,status changed,draft -> supported
+ZA-EC-06187,Louterwater,status changed,draft -> merged
+ZA-EC-06203,Makhanda,status changed,draft -> supported
+ZA-EC-06214,Middleton,status changed,draft -> supported
+ZA-EC-06221,Misgund,status changed,draft -> supported
+ZA-EC-06238,Nelsig,status changed,draft -> supported
+ZA-EC-06240,New Town,status changed,draft -> supported
+ZA-EC-06247,Noorsekloof,status changed,draft -> supported
+ZA-EC-06250,Nqweba,status changed,draft -> supported
+ZA-EC-06253,Oatlands,status changed,draft -> supported
+ZA-EC-06254,Oatlands North,status changed,draft -> supported
+ZA-EC-06261,Oyster Bay,status changed,draft -> supported
+ZA-EC-06262,Paradise Beach,status changed,draft -> supported
+ZA-EC-06263,Patensie,status changed,draft -> supported
+ZA-EC-06264,Paterson,status changed,draft -> supported
+ZA-EC-06265,Pearston,status changed,draft -> supported
+ZA-EC-06266,Pellsrus,status changed,draft -> supported
+ZA-EC-06272,Port Alfred,status changed,draft -> supported
+ZA-EC-06277,Ravinia,status changed,draft -> supported
+ZA-EC-06281,Riebeek-Oos,status changed,draft -> supported
+ZA-EC-06282,Rietbron,status changed,draft -> supported
+ZA-EC-06285,Robert Sobukwe Town,status changed,draft -> supported
+ZA-EC-06290,Salem,status changed,draft -> supported
+ZA-EC-06298,Seafield,status changed,draft -> supported
+ZA-EC-06302,Sidbury,status changed,draft -> supported
+ZA-EC-06305,Somerset Heights,status changed,draft -> supported
+ZA-EC-06307,Spandauville,status changed,draft -> supported
+ZA-EC-06311,St. Francis Bay,status changed,draft -> supported
+ZA-EC-06313,Steytlerville,status changed,draft -> supported
+ZA-EC-06315,Stormsrivier,status changed,draft -> supported
+ZA-EC-06326,Sunland,status changed,draft -> supported
+ZA-EC-06327,Sunnyside,status changed,draft -> supported
+ZA-EC-06331,Thembalesizwe,status changed,draft -> supported
+ZA-EC-06333,Thornhill,status changed,draft -> supported
+ZA-EC-06336,Twee Riviere,status changed,draft -> supported
+ZA-EC-06340,Uitkyk,status changed,draft -> supported
+ZA-EC-06341,uMasizakhe,status changed,draft -> supported
+ZA-EC-06343,Valentia,status changed,draft -> supported
+ZA-EC-06350,Wavecrest,status changed,draft -> supported
+ZA-EC-06353,West Bank,status changed,draft -> supported
+ZA-EC-06355,Weston,status changed,draft -> supported
+ZA-EC-06356,Weston,status changed,draft -> supported
+ZA-EC-06359,Willowmore,status changed,draft -> supported
+ZA-EC-06363,Wongalethu,status changed,draft -> supported
+ZA-EC-06365,Xamdeboo,status changed,draft -> supported
+ZA-EC-06368,Fort Hare,added,"neighbourhood, Amathole District Municipality"
+ZA-EC-06369,Glen Stewart,added,"neighbourhood, Amathole District Municipality"
+ZA-EC-06370,Happy Rest,added,"neighbourhood, Amathole District Municipality"
+ZA-EC-06371,Ibika,added,"neighbourhood, Amathole District Municipality"
+ZA-EC-06372,Katikati,added,"neighbourhood, Amathole District Municipality"
+ZA-EC-06373,Mwgalana,added,"neighbourhood, Amathole District Municipality"
+ZA-EC-06374,Thorn Park,added,"neighbourhood, Amathole District Municipality"
+ZA-EC-06375,Cosy Corner,added,"neighbourhood, Buffalo City Metropolitan Municipality"
+ZA-EC-06376,Cove Ridge East,added,"neighbourhood, Buffalo City Metropolitan Municipality"
+ZA-EC-06377,Fort Jackson,added,"neighbourhood, Buffalo City Metropolitan Municipality"
+ZA-EC-06378,Gonubie Palms,added,"neighbourhood, Buffalo City Metropolitan Municipality"
+ZA-EC-06379,James Pearce Park,added,"neighbourhood, Buffalo City Metropolitan Municipality"
+ZA-EC-06380,Settlers,added,"neighbourhood, Buffalo City Metropolitan Municipality"
+ZA-EC-06381,The Beacon,added,"neighbourhood, Buffalo City Metropolitan Municipality"
+ZA-EC-06382,Berry Park,added,"neighbourhood, Chris Hani District Municipality"
+ZA-EC-06383,Kaalfontein,added,"neighbourhood, Chris Hani District Municipality"
+ZA-EC-06384,Madeira Park,added,"neighbourhood, Chris Hani District Municipality"
+ZA-EC-06385,Mzamomhle,added,"neighbourhood, Joe Gqabi District Municipality"
+ZA-EC-06386,Zakhele,added,"neighbourhood, Joe Gqabi District Municipality"
+ZA-EC-06387,Allanridge West,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06388,Azalea Park,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06389,Baywest Village,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06390,Beau Monte Estate,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06391,Campher Park,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06392,Cannon Hill,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06393,Chade Manor,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06394,Chris Hani,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06395,Coega Vulindlela Village,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06396,Daleview,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06397,De Mist,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06398,Dr. Brawn,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06399,Elysee Gardens,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06400,Eric Dodd,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06401,Fairbridge Heights,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06402,Fairview Link,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06403,Finlandia Lifestyle Estate,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06404,Fourleaf Estate,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06405,Gerald Smith,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06406,Greenfields,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06407,Heuwelkruin,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06408,Ikamvelihle,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06409,Janssendal,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06410,Joe Modise Peace Village,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06411,John Gomono,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06412,Joorst Park,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06413,Khayelitsha,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06414,Kwa Langa,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06415,KwaNobuhle Area 10,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06416,Langa,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06417,Lapland,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06418,Levyvale,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06419,Mandelaville,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06420,Manor Heights,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06421,McNaughton,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06422,Mosel,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06423,Mountain View,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06424,Neighbourhood Unit 1,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06425,Neighbourhood Unit 12,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06426,Penford,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06427,Pinelands,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06428,Reservoir Hill,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06429,Retief,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06430,RiverDale,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06431,Rocklands,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06432,Sakhasonke Village,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06433,Scheepershoogte,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06434,Smallville,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06435,Smallville Ridge,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06436,Solomon Mahlangu,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06437,Steve Tshwete Village,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06438,Summerwood Place,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06439,Tamboville,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06440,The Ridge,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06441,The Village on Walker Drive,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06442,Thriftwood,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06443,Tiryville,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06444,Tjoksville,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06445,Valleisig,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06446,Vanes Estate,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06447,Windsor Park,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06448,Winterhoekpark,added,"neighbourhood, Nelson Mandela Bay Metropolitan Municipality"
+ZA-EC-06449,Copper Lake,added,"neighbourhood, O.R. Tambo District Municipality"
+ZA-EC-06450,Mhlakulo,added,"neighbourhood, O.R. Tambo District Municipality"
+ZA-EC-06451,Mthatha Mall,added,"neighbourhood, O.R. Tambo District Municipality"
+ZA-EC-06452,Mthatha Plaza,added,"neighbourhood, O.R. Tambo District Municipality"
+ZA-EC-06453,Old Military Base,added,"neighbourhood, O.R. Tambo District Municipality"
+ZA-EC-06454,Aquapark,added,"neighbourhood, Sarah Baartman District Municipality"
+ZA-EC-06455,Arcadia,added,"neighbourhood, Sarah Baartman District Municipality"
+ZA-EC-06456,Boknesstrand,added,"neighbourhood, Sarah Baartman District Municipality"
+ZA-EC-06457,Ekuphumleni,added,"neighbourhood, Sarah Baartman District Municipality"
+ZA-EC-06458,Endlovini Location,added,"neighbourhood, Sarah Baartman District Municipality"
+ZA-EC-06459,Francisvale,added,"neighbourhood, Sarah Baartman District Municipality"
+ZA-EC-06460,Gavin Relly Post-Grad Village,added,"neighbourhood, Sarah Baartman District Municipality"
+ZA-EC-06461,Hlalani Location,added,"neighbourhood, Sarah Baartman District Municipality"
+ZA-EC-06462,Kariega Heights,added,"neighbourhood, Sarah Baartman District Municipality"
+ZA-EC-06463,Kleinemonde Getaways,added,"neighbourhood, Sarah Baartman District Municipality"
+ZA-EC-06464,KwaNonqubela,added,"neighbourhood, Sarah Baartman District Municipality"
+ZA-EC-06465,KwaZamukucinga,added,"neighbourhood, Sarah Baartman District Municipality"
+ZA-EC-06466,Kwanomzamo,added,"neighbourhood, Sarah Baartman District Municipality"
+ZA-EC-06467,Mpumlani,added,"neighbourhood, Sarah Baartman District Municipality"
+ZA-EC-06468,Nemato,added,"neighbourhood, Sarah Baartman District Municipality"
+ZA-EC-06469,Ocean View,added,"neighbourhood, Sarah Baartman District Municipality"
+ZA-EC-06470,Pienaarsig,added,"neighbourhood, Sarah Baartman District Municipality"
+ZA-EC-06471,Rheboksfontein,added,"neighbourhood, Sarah Baartman District Municipality"
+ZA-EC-06472,Vaaldam,added,"neighbourhood, Sarah Baartman District Municipality"
+ZA-EC-06473,Vukani Location,added,"neighbourhood, Sarah Baartman District Municipality"
+ZA-EC-06474,Zuurberg Mountain Village,added,"neighbourhood, Sarah Baartman District Municipality"

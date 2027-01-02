@@ -790,6 +790,12 @@ dr5hn,174756,NG-AB-00696
 geonames,2320529,NG-AB-00697
 overture,ed3f7ddc-d410-495d-9a26-4fcee345570f,NG-AB-00697
 dr5hn,76769,NG-AB-00698
+cetech,ihite ude|umuahia north,NG-AB-00699
+cetech,ossah ibeku|umuahia north,NG-AB-00700
+cetech,umudiawa autonomouis community|umuahia north,NG-AB-00701
+cetech,umuejehie|umuahia north,NG-AB-00702
+cetech,umuezeama|umuahia north,NG-AB-00703
+cetech,umungasi|umuahia north,NG-AB-00704
 geonames,11209430,NG-AD-00001
 geonames,12497710,NG-AD-00002
 geonames,11210404,NG-AD-00003
@@ -7508,6 +7514,7 @@ dr5hn,77129,NG-AK-01332
 geonames,2319480,NG-AK-01332
 overture,deb87318-5ec2-4cca-a922-137d70954dd2,NG-AK-01332
 dr5hn,161615,NG-AK-01333
+cetech,ghfc|uruan,NG-AK-01335
 geonames,2352671,NG-AN-00001
 overture,7d844a15-0434-4fbb-8b57-35d286e39111,NG-AN-00001
 geonames,2351762,NG-AN-00002
@@ -7960,6 +7967,7 @@ geonames,10420776,NG-AN-00330
 dr5hn,174682,NG-AN-00331
 overture,d9ce086f-b61e-4bb5-baaf-ba8a7d44dbcf,NG-AN-00332
 geonames,2320453,NG-AN-00333
+cetech,millenium city estate|awka south,NG-AN-00334
 geonames,2350394,NG-BA-00001
 overture,0c80f579-6d60-41fb-ac64-977cf1495dd6,NG-BA-00001
 geonames,11258923,NG-BA-00002
@@ -9801,6 +9809,9 @@ geonames,10187745,NG-BA-01487
 overture,efdaa518-9e3e-4b3f-9976-6aec44b7ff43,NG-BA-01488
 geonames,10187779,NG-BA-01489
 dr5hn,174787,NG-BA-01490
+cetech,sabon kaura|bauchi,NG-BA-01491
+cetech,barkeji|katagum,NG-BA-01492
+cetech,makara huta|katagum,NG-BA-01493
 geonames,6914566,NG-BE-00001
 dr5hn,174212,NG-BE-00002
 geonames,6852173,NG-BE-00003
@@ -17836,6 +17847,9 @@ geonames,2319437,NG-BE-07814
 geonames,9638063,NG-BE-07815
 geonames,2317999,NG-BE-07816
 dr5hn,77110,NG-BE-07817
+cetech,hundu village|katsina ala,NG-BE-07818
+cetech,singa village|katsina ala,NG-BE-07819
+cetech,anyake|kwande,NG-BE-07820
 geonames,6786933,NG-BO-00001
 overture,cdb4be2b-88c3-4892-892e-629a2cf7109a,NG-BO-00001
 geonames,2353128,NG-BO-00002
@@ -26333,6 +26347,9 @@ geonames,6837110,NG-BO-06919
 overture,1393ca1a-b4f7-456d-8873-da45bcc9ec2a,NG-BO-06919
 overture,f06a590b-4204-4fc0-baf8-8fb4df16f934,NG-BO-06920
 dr5hn,212803,NG-BO-06921
+cetech,505 housing estate|jere,NG-BO-06922
+cetech,burried village|mafa,NG-BO-06923
+cetech,koloram|marte,NG-BO-06924
 geonames,7040418,NG-BY-00001
 geonames,10220317,NG-BY-00002
 geonames,2352833,NG-BY-00003
@@ -29124,6 +29141,8 @@ geonames,9269792,NG-CR-01125
 geonames,2318990,NG-CR-01126
 geonames,2318960,NG-CR-01127
 dr5hn,174778,NG-CR-01128
+cetech,adagom site|ogoja,NG-CR-01129
+cetech,okende site|ogoja,NG-CR-01130
 geonames,2352699,NG-DE-00001
 overture,1e76ae77-77b6-487f-87d9-b1b1bf9ea9da,NG-DE-00001
 dr5hn,174249,NG-DE-00002
@@ -31505,6 +31524,7 @@ dr5hn,174769,NG-DE-01673
 geonames,11122033,NG-DE-01674
 geonames,7028112,NG-DE-01675
 geonames,11122040,NG-DE-01676
+cetech,ubeji community warri|warri south,NG-DE-01677
 dr5hn,76745,NG-EB-00001
 geonames,2353099,NG-EB-00001
 overture,409c9215-5c74-43c0-8ff7-1cd101db61f3,NG-EB-00001
@@ -32321,6 +32341,7 @@ geonames,2326146,NG-EB-00645
 overture,b646b6b4-9092-4039-bb73-5b4873a7d9be,NG-EB-00645
 geonames,2325597,NG-EB-00646
 geonames,2320805,NG-EB-00647
+cetech,kpirikpiri|ebonyi,NG-EB-00648
 geonames,6834172,NG-ED-00001
 overture,3f7484f9-12eb-4062-86c1-315fe430f12e,NG-ED-00001
 geonames,2351580,NG-ED-00002
@@ -33772,6 +33793,10 @@ geonames,2319505,NG-ED-01079
 geonames,2320892,NG-ED-01080
 geonames,2319476,NG-ED-01081
 geonames,10645980,NG-ED-01082
+cetech,okhoro|egor,NG-ED-01083
+cetech,oliha|egor,NG-ED-01084
+cetech,igiase village|etsako east,NG-ED-01085
+cetech,ikhuen obo community|uhunmwonde,NG-ED-01086
 dr5hn,76752,NG-EK-00001
 geonames,2352379,NG-EK-00001
 overture,001d17f0-3564-4776-876d-2c6ed1f5fe42,NG-EK-00001
@@ -34137,6 +34162,10 @@ geonames,6833154,NG-EK-00260
 dr5hn,174681,NG-EK-00261
 dr5hn,157076,NG-EK-00262
 geonames,2325238,NG-EK-00262
+cetech,ikere town|ikere,NG-EK-00263
+cetech,ile elemoso|ikere,NG-EK-00264
+cetech,oke odo|ise orun,NG-EK-00265
+cetech,aaye oja ekiti|moba,NG-EK-00266
 geonames,7075288,NG-EN-00001
 dr5hn,76762,NG-EN-00002
 geonames,2350296,NG-EN-00003
@@ -34699,6 +34728,8 @@ geonames,6856244,NG-EN-00408
 geonames,2319500,NG-EN-00409
 geonames,2319468,NG-EN-00410
 dr5hn,174762,NG-EN-00411
+cetech,china town|enugu north,NG-EN-00412
+cetech,ngwo asaa|udi,NG-EN-00413
 dr5hn,174204,NG-FC-00001
 geonames,2353104,NG-FC-00001
 overture,1fb38385-104d-4159-b666-6fd7c5f83602,NG-FC-00001
@@ -35270,6 +35301,19 @@ geonames,2317826,NG-FC-00485
 geonames,12513491,NG-FC-00486
 overture,eb38cc1f-6939-4025-b364-7ad043a048c6,NG-FC-00487
 geonames,2591013,NG-FC-00488
+cetech,alpines|municipal area council,NG-FC-00489
+cetech,aso grove estate|municipal area council,NG-FC-00490
+cetech,basic estate|municipal area council,NG-FC-00491
+cetech,cosgrove estate|municipal area council,NG-FC-00492
+cetech,efab global estate|municipal area council,NG-FC-00493
+cetech,efab sun city estate|municipal area council,NG-FC-00494
+cetech,fcda housing estate|municipal area council,NG-FC-00495
+cetech,julius berger lifecamp|municipal area council,NG-FC-00496
+cetech,patnasonic estate|municipal area council,NG-FC-00497
+cetech,royal anchor estate|municipal area council,NG-FC-00498
+cetech,southern bridge city|municipal area council,NG-FC-00499
+cetech,spring meadows estate|municipal area council,NG-FC-00500
+cetech,trademore estate|municipal area council,NG-FC-00501
 geonames,7028343,NG-GO-00001
 geonames,2349333,NG-GO-00002
 dr5hn,76763,NG-GO-00003
@@ -36015,6 +36059,12 @@ overture,bd30a988-bbe9-4239-abff-afa255cc6957,NG-GO-00579
 geonames,2317854,NG-GO-00580
 dr5hn,76794,NG-GO-00581
 dr5hn,212801,NG-GO-00582
+cetech,herwagana|gombe,NG-GO-00583
+cetech,orji estate|gombe,NG-GO-00584
+cetech,shamaki|gombe,NG-GO-00585
+cetech,pokata|kaltungo,NG-GO-00586
+cetech,new investmet quaters|kwami,NG-GO-00587
+cetech,wili|shongom,NG-GO-00588
 geonames,10275569,NG-IM-00001
 overture,a072b594-4a8b-4ed9-b7a3-ee0cd3aff4d2,NG-IM-00001
 dr5hn,174208,NG-IM-00002
@@ -36680,6 +36730,7 @@ geonames,2326790,NG-IM-00505
 dr5hn,174758,NG-IM-00506
 geonames,2320518,NG-IM-00507
 geonames,2320428,NG-IM-00508
+cetech,umuna|orlu,NG-IM-00509
 geonames,2351613,NG-JI-00001
 geonames,2349954,NG-JI-00002
 geonames,2348861,NG-JI-00003
@@ -41191,6 +41242,7 @@ overture,c1ec77ce-b0d7-4ba2-873a-bf11f21712a3,NG-KD-02348
 dr5hn,76819,NG-KD-02349
 dr5hn,212807,NG-KD-02350
 dr5hn,212809,NG-KD-02351
+cetech,gyallesu|zaria,NG-KD-02352
 geonames,2350428,NG-KE-00001
 overture,7b73527e-ee41-458f-9935-bdd98d447111,NG-KE-00001
 dr5hn,174242,NG-KE-00002
@@ -49175,6 +49227,8 @@ dr5hn,174772,NG-KN-03095
 overture,59e8e175-1e67-4402-9f68-7ed3348878fb,NG-KN-03096
 overture,a59af3ce-6f7a-48b0-8b1a-bcc7d606a492,NG-KN-03097
 overture,d3e47ba3-4a7e-45b1-9c0f-0d14c648a4fa,NG-KN-03098
+cetech,ado bayero royal city|tarauni,NG-KN-03099
+cetech,rimin auzinawa|ungongo,NG-KN-03100
 geonames,2352648,NG-KO-00001
 overture,045ab119-e506-45e8-99fd-965c8258b964,NG-KO-00002
 dr5hn,174211,NG-KO-00003
@@ -52339,6 +52393,8 @@ overture,8d0a5f23-11fb-4632-8c9e-36a0135b1d89,NG-KT-01841
 geonames,2317818,NG-KT-01842
 overture,9f4c1c46-8970-41a3-ab7b-3aec85df2ebc,NG-KT-01842
 dr5hn,174788,NG-KT-01843
+cetech,nasarawa|mani,NG-KT-01844
+cetech,kashe naira|mashi,NG-KT-01845
 geonames,2352951,NG-KW-00001
 overture,c384ebcd-48b7-4b19-848c-9439ae9ac433,NG-KW-00001
 geonames,12502013,NG-KW-00002
@@ -54670,6 +54726,7 @@ overture,ab151a0e-8963-4032-bc80-51e9475af59a,NG-KW-01986
 geonames,2323710,NG-KW-01987
 geonames,2319226,NG-KW-01988
 overture,a020530a-9cef-423a-af4f-120e6871b1b0,NG-KW-01988
+cetech,adewole|ilorin west,NG-KW-01989
 dr5hn,153665,NG-LA-00001
 geonames,2351943,NG-LA-00001
 overture,c43b69e3-0d05-4d56-80d5-f7f82ed86a99,NG-LA-00001
@@ -55619,6 +55676,67 @@ overture,bdfd256b-7869-4f19-9f43-1c671b9f34cc,NG-LA-00651
 geonames,2323908,NG-LA-00652
 overture,e15e346d-58a7-4e9a-9e37-7a4baca1db4f,NG-LA-00652
 dr5hn,212802,NG-LA-00653
+cetech,alaba oro|ajeromi ifelodun,NG-LA-00655
+cetech,awodi ora|ajeromi ifelodun,NG-LA-00656
+cetech,olodi|ajeromi ifelodun,NG-LA-00657
+cetech,grace land estate|alimosho,NG-LA-00658
+cetech,orisunmibare community|apapa,NG-LA-00659
+cetech,abraham adesanya estate|eti osa,NG-LA-00660
+cetech,arcadia grove estate|eti osa,NG-LA-00661
+cetech,chevyview estate|eti osa,NG-LA-00662
+cetech,cooplag gardens lekki|eti osa,NG-LA-00663
+cetech,cowrie creek estate|eti osa,NG-LA-00664
+cetech,crown estate|eti osa,NG-LA-00665
+cetech,eleganza gardens|eti osa,NG-LA-00666
+cetech,emerald estate|eti osa,NG-LA-00667
+cetech,fara park estate|eti osa,NG-LA-00668
+cetech,femi okunnu housing estate phase 1|eti osa,NG-LA-00669
+cetech,friends colony estate|eti osa,NG-LA-00670
+cetech,goshen beach estate|eti osa,NG-LA-00671
+cetech,graceland estate|eti osa,NG-LA-00672
+cetech,greenville estate|eti osa,NG-LA-00673
+cetech,hampton bay estate|eti osa,NG-LA-00674
+cetech,ikota|eti osa,NG-LA-00675
+cetech,lekki gardens phase 2|eti osa,NG-LA-00676
+cetech,nicon town estate|eti osa,NG-LA-00677
+cetech,northern foreshore estate|eti osa,NG-LA-00678
+cetech,ocean bay estate|eti osa,NG-LA-00679
+cetech,osborne foreshore estate|eti osa,NG-LA-00680
+cetech,parkview estate|eti osa,NG-LA-00681
+cetech,periwinkle|eti osa,NG-LA-00682
+cetech,pinnock beach estate|eti osa,NG-LA-00683
+cetech,royal gardens estate|eti osa,NG-LA-00684
+cetech,seaside estate|eti osa,NG-LA-00685
+cetech,thomas estate|eti osa,NG-LA-00686
+cetech,treasure gardens|eti osa,NG-LA-00687
+cetech,twin lakes estate|eti osa,NG-LA-00688
+cetech,updc estate|eti osa,NG-LA-00689
+cetech,victoria bay 2 estate|eti osa,NG-LA-00690
+cetech,victory estate|eti osa,NG-LA-00691
+cetech,adiva plainfields estate|ibeju lekki,NG-LA-00692
+cetech,amen estate|ibeju lekki,NG-LA-00693
+cetech,beechwood estate|ibeju lekki,NG-LA-00694
+cetech,mayfair gardens estate|ibeju lekki,NG-LA-00695
+cetech,sapphire gardens estate|ibeju lekki,NG-LA-00696
+cetech,ijaiye ojokoro|ifako ijaye,NG-LA-00697
+cetech,alfred garden estate|ikeja,NG-LA-00698
+cetech,anifowoshe ikeja|ikeja,NG-LA-00699
+cetech,m k o abiola gardens|ikeja,NG-LA-00700
+cetech,ogudu gra estate|kosofe,NG-LA-00701
+cetech,oluwole|lagos island,NG-LA-00702
+cetech,onikan|lagos island,NG-LA-00703
+cetech,alagomeji|lagos mainland,NG-LA-00704
+cetech,ilupeju industrial estate|mushin,NG-LA-00705
+cetech,ojuwoye|mushin,NG-LA-00706
+cetech,olateju|mushin,NG-LA-00707
+cetech,okota|oshodi isolo,NG-LA-00708
+cetech,victory estate|oshodi isolo,NG-LA-00709
+cetech,adeniran ogunsanya|surulere,NG-LA-00710
+cetech,aguda|surulere,NG-LA-00711
+cetech,ayangburen jubilee estate|ikorodu,NG-LA-00712
+cetech,egbin housing estate|ikorodu,NG-LA-00713
+cetech,glory garden|ikorodu,NG-LA-00714
+cetech,ipakodo|ikorodu,NG-LA-00715
 geonames,13428793,NG-NA-00001
 geonames,2352564,NG-NA-00002
 overture,8aff0dec-b84a-48c5-b1af-d9bd2fe3e979,NG-NA-00002
@@ -61154,6 +61272,7 @@ geonames,10336980,NG-NI-03288
 dr5hn,77152,NG-NI-03289
 geonames,2317569,NG-NI-03289
 overture,af05ef13-37e0-44c8-a3e0-b33a3b80e340,NG-NI-03289
+cetech,talba housing estate|bida,NG-NI-03290
 geonames,2353014,NG-OG-00001
 dr5hn,174205,NG-OG-00002
 geonames,2352935,NG-OG-00003
@@ -64432,6 +64551,8 @@ geonames,6826407,NG-OG-02754
 overture,3b344b35-fc19-487a-8884-21cbef315256,NG-OG-02754
 geonames,6969461,NG-OG-02755
 geonames,2318126,NG-OG-02756
+cetech,lafenwa|abeokuta north,NG-OG-02757
+cetech,oke sopin|ijebu north,NG-OG-02758
 dr5hn,174232,NG-ON-00001
 geonames,6833113,NG-ON-00002
 geonames,2348884,NG-ON-00003
@@ -65939,6 +66060,7 @@ geonames,6833003,NG-ON-01272
 overture,d1bb825c-f263-44f3-8c01-9b9ac121133b,NG-ON-01272
 geonames,6832896,NG-ON-01273
 dr5hn,212806,NG-ON-01274
+cetech,ayede ogbese|akure north,NG-ON-01275
 geonames,2353061,NG-OS-00001
 overture,e73ffe85-1dba-4b80-a301-7ecc10a94efe,NG-OS-00001
 geonames,2353060,NG-OS-00002
@@ -68616,6 +68738,8 @@ geonames,12490733,NG-OS-02475
 geonames,2322601,NG-OS-02476
 geonames,12074366,NG-OS-02477
 geonames,12075178,NG-OS-02478
+cetech,ilare ijesa|obokun,NG-OS-02479
+cetech,ayetoro|olorunda,NG-OS-02480
 geonames,12490156,NG-OY-00001
 geonames,12490636,NG-OY-00002
 geonames,12490611,NG-OY-00003
@@ -73430,6 +73554,9 @@ geonames,2325150,NG-OY-04414
 geonames,2322243,NG-OY-04415
 geonames,2319093,NG-OY-04416
 overture,3fbf6107-0e46-47d1-b47c-987260b75861,NG-OY-04416
+cetech,sasa|akinyele,NG-OY-04417
+cetech,olorunsogo|ona ara,NG-OY-04418
+cetech,ajegunle|saki west,NG-OY-04419
 geonames,2348145,NG-PL-00001
 overture,9dbba22b-89e7-4297-8e8d-906cc09c77ca,NG-PL-00001
 overture,bf1f451d-366b-4a64-ae7a-3c5c5ecf8e29,NG-PL-00001
@@ -76279,6 +76406,14 @@ overture,50504311-589d-4627-a757-c370a278eb8e,NG-RI-01221
 geonames,2323007,NG-RI-01222
 dr5hn,174729,NG-RI-01223
 geonames,2320935,NG-RI-01224
+cetech,new workers village|bonny,NG-RI-01225
+cetech,aleto|eleme,NG-RI-01226
+cetech,choba park|obio akpor,NG-RI-01227
+cetech,delta park|obio akpor,NG-RI-01228
+cetech,oro igwe|obio akpor,NG-RI-01229
+cetech,george ama|okrika,NG-RI-01230
+cetech,iwo kalaibiama|opobo nkoro,NG-RI-01231
+cetech,ogbunabali|port harcourt,NG-RI-01232
 geonames,7007374,NG-SO-00001
 geonames,7007357,NG-SO-00002
 overture,4ccd6980-c9f5-4a74-b395-8a0040a9c406,NG-SO-00002
@@ -84632,6 +84767,8 @@ overture,8962f7f7-1ae2-4bda-b92d-3b9c87767df1,NG-YO-01145
 geonames,2317685,NG-YO-01146
 geonames,2317573,NG-YO-01147
 dr5hn,212805,NG-YO-01148
+cetech,sabon fegi|damaturu,NG-YO-01149
+cetech,waziri ibrahim|damaturu,NG-YO-01150
 overture,0262d8a1-5dde-48fc-91dd-d31c31b7039b,NG-ZA-00001
 dr5hn,76773,NG-ZA-00002
 geonames,2349797,NG-ZA-00002

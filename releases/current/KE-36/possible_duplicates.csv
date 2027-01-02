@@ -1,6 +1,6 @@
-place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
-KE-36-00231,Othaya,Othaya,KE-36-00232,Othaya,Othaya,2.54
-KE-36-00153,Gatitu,Nyeri Central,KE-36-00154,Gatitu,Nyeri Central,3.43
-KE-36-00263,Kabage,Tetu,KE-36-00264,Kabage,Tetu,3.76
-KE-36-00216,Kihome,Othaya,KE-36-00217,Kihome,Othaya,3.05
-KE-36-00233,Rukira,Othaya,KE-36-00234,Rukira,Othaya,5.08
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart,listed_apart_by
+KE-36-00231,Othaya,Othaya,KE-36-00232,Othaya,Othaya,2.54,geonames
+KE-36-00153,Gatitu,Nyeri Central,KE-36-00154,Gatitu,Nyeri Central,3.43,geonames
+KE-36-00263,Kabage,Tetu,KE-36-00264,Kabage,Tetu,3.76,geonames
+KE-36-00216,Kihome,Othaya,KE-36-00217,Kihome,Othaya,3.05,geonames
+KE-36-00233,Rukira,Othaya,KE-36-00234,Rukira,Othaya,5.08,geonames

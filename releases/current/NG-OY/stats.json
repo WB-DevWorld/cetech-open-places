@@ -5,15 +5,15 @@
     "geonames": 4388,
     "dr5hn": 48
   },
-  "places": 4416,
+  "places": 4419,
   "by_kind": {
     "town": 4390,
-    "neighbourhood": 11,
+    "neighbourhood": 14,
     "village": 13,
     "suburb": 2
   },
   "by_source_count": {
-    "1": 4063,
+    "1": 4066,
     "2": 341,
     "3": 12
   },

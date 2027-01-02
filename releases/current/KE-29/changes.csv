@@ -1,0 +1,231 @@
+place_id,name,change,detail
+KE-29-00001,Chege,status changed,draft -> supported
+KE-29-00002,Chomo,status changed,draft -> supported
+KE-29-00004,Gatakaini,status changed,draft -> supported
+KE-29-00005,Gatanga,status changed,draft -> supported
+KE-29-00008,Gatunyu,status changed,draft -> supported
+KE-29-00009,Gatura,status changed,draft -> supported
+KE-29-00010,Gituamba,status changed,draft -> supported
+KE-29-00011,Gituru,status changed,draft -> supported
+KE-29-00012,Ithanga,status changed,draft -> supported
+KE-29-00014,Kanunga,status changed,draft -> supported
+KE-29-00015,Karangi,status changed,draft -> supported
+KE-29-00017,Kiarutara,status changed,draft -> supported
+KE-29-00019,Kiganjo,status changed,draft -> supported
+KE-29-00020,Kigio,status changed,draft -> supported
+KE-29-00021,Kigio,status changed,draft -> supported
+KE-29-00022,Kigoro,status changed,draft -> supported
+KE-29-00023,Kihumbuini,status changed,draft -> supported
+KE-29-00025,Kimandi,status changed,draft -> supported
+KE-29-00027,Kirwara,status changed,draft -> supported
+KE-29-00028,Kiunyu,status changed,draft -> supported
+KE-29-00029,Kiunyu,status changed,draft -> supported
+KE-29-00030,Mabanda,status changed,draft -> supported
+KE-29-00033,Mbugiti,status changed,draft -> supported
+KE-29-00035,Mugumoini,status changed,draft -> supported
+KE-29-00036,Mukarara,status changed,draft -> supported
+KE-29-00037,Mukurue,status changed,draft -> supported
+KE-29-00039,Mwagu,status changed,draft -> supported
+KE-29-00040,Ndakaini,status changed,draft -> supported
+KE-29-00041,Ndunyu Chege,status changed,draft -> supported
+KE-29-00043,Rwegetha,status changed,draft -> supported
+KE-29-00044,Thuita,status changed,draft -> supported
+KE-29-00045,Thungururu,status changed,draft -> supported
+KE-29-00046,Wanyaga,status changed,draft -> supported
+KE-29-00048,Gaichanjiru,status changed,draft -> supported
+KE-29-00049,Gakarara,status changed,draft -> supported
+KE-29-00053,Githumu,status changed,draft -> supported
+KE-29-00055,Githuya,status changed,draft -> supported
+KE-29-00056,Gitura,status changed,draft -> supported
+KE-29-00057,Kabati,status changed,draft -> supported
+KE-29-00060,Kaguthi,status changed,draft -> supported
+KE-29-00061,Kandara,status changed,draft -> supported
+KE-29-00064,Kariua,status changed,draft -> supported
+KE-29-00068,Kiranga,status changed,draft -> supported
+KE-29-00073,Mungaria,status changed,draft -> supported
+KE-29-00074,Muruka,status changed,draft -> supported
+KE-29-00077,Ndonga,status changed,draft -> supported
+KE-29-00079,Ngurueni,status changed,draft -> supported
+KE-29-00080,Ruchu,status changed,draft -> supported
+KE-29-00085,Gacharaigu,status changed,draft -> supported
+KE-29-00087,Gikui,status changed,draft -> supported
+KE-29-00088,Githiga,status changed,draft -> supported
+KE-29-00090,Gitugu,status changed,draft -> supported
+KE-29-00091,Ichichi,status changed,draft -> supported
+KE-29-00095,Kangema,status changed,draft -> supported
+KE-29-00096,Kanyenyaini,status changed,draft -> supported
+KE-29-00098,Karirau,status changed,draft -> supported
+KE-29-00099,Karurumo,status changed,draft -> supported
+KE-29-00100,Kiairathe,status changed,draft -> supported
+KE-29-00101,Kiamara,status changed,draft -> supported
+KE-29-00102,Kiawambogo,status changed,draft -> supported
+KE-29-00103,Kibutha,status changed,draft -> supported
+KE-29-00105,Kihoya,status changed,draft -> supported
+KE-29-00106,Kiruri,status changed,draft -> supported
+KE-29-00108,Nyagatugu,status changed,draft -> supported
+KE-29-00109,Nyakahura,status changed,draft -> supported
+KE-29-00111,Rwathia,status changed,draft -> supported
+KE-29-00112,Tuthu,status changed,draft -> supported
+KE-29-00122,Gatumbi,status changed,draft -> supported
+KE-29-00127,Gikomora,status changed,draft -> supported
+KE-29-00128,Githembe,status changed,draft -> supported
+KE-29-00133,Iriguini,status changed,draft -> supported
+KE-29-00135,Kagunduini,status changed,draft -> supported
+KE-29-00137,Kamukabi,status changed,draft -> supported
+KE-29-00139,Kandani,status changed,draft -> supported
+KE-29-00140,Kanderendu,status changed,draft -> supported
+KE-29-00142,Kariaini,status changed,draft -> supported
+KE-29-00144,Kiahiti,status changed,draft -> supported
+KE-29-00145,Kigumo,status changed,draft -> supported
+KE-29-00146,Kigumo,status changed,draft -> merged
+KE-29-00147,Kinyona,status changed,draft -> supported
+KE-29-00148,Kinyona,status changed,draft -> supported
+KE-29-00149,Kirere,status changed,draft -> supported
+KE-29-00150,Kiriangoro,status changed,draft -> supported
+KE-29-00151,Kiringa,status changed,draft -> supported
+KE-29-00153,Mairi,status changed,draft -> supported
+KE-29-00154,Makomboki,status changed,draft -> supported
+KE-29-00156,Mariira,status changed,draft -> supported
+KE-29-00157,Marumi,status changed,draft -> supported
+KE-29-00169,Gacharu,status changed,draft -> supported
+KE-29-00170,Gaitega,status changed,draft -> supported
+KE-29-00171,Gakoe,status changed,draft -> supported
+KE-29-00173,Gatangara,status changed,draft -> supported
+KE-29-00174,Gatara,status changed,draft -> supported
+KE-29-00175,Gathaithi,status changed,draft -> supported
+KE-29-00176,Gatheru,status changed,draft -> supported
+KE-29-00179,Gathukeini,status changed,draft -> supported
+KE-29-00180,Gatundu,status changed,draft -> supported
+KE-29-00181,Gaturi,status changed,draft -> supported
+KE-29-00182,Gatuya,status changed,draft -> supported
+KE-29-00183,Geitwa,status changed,draft -> supported
+KE-29-00184,Gikandu,status changed,draft -> supported
+KE-29-00185,Gikuu,status changed,draft -> supported
+KE-29-00186,Gitaro,status changed,draft -> supported
+KE-29-00191,Githuri,status changed,draft -> supported
+KE-29-00192,Gitige,status changed,draft -> supported
+KE-29-00193,Gitui,status changed,draft -> supported
+KE-29-00200,Kagaa,status changed,draft -> supported
+KE-29-00201,Kaganda,status changed,draft -> supported
+KE-29-00207,Kahuhia,status changed,draft -> supported
+KE-29-00208,Kahuro,status changed,draft -> supported
+KE-29-00209,Kahuti,status changed,draft -> supported
+KE-29-00213,Kariara,status changed,draft -> supported
+KE-29-00218,Kaweru,status changed,draft -> supported
+KE-29-00220,Kianderi,status changed,draft -> supported
+KE-29-00222,Kiangunyi,status changed,draft -> supported
+KE-29-00223,Kiawambeu,status changed,draft -> supported
+KE-29-00226,Kigongo,status changed,draft -> supported
+KE-29-00228,Kimathi,status changed,draft -> supported
+KE-29-00231,Kirogo,status changed,draft -> supported
+KE-29-00235,Maragi,status changed,draft -> supported
+KE-29-00240,Mirira,status changed,draft -> supported
+KE-29-00241,Mjini,status changed,draft -> supported
+KE-29-00242,Muchungucha,status changed,draft -> supported
+KE-29-00243,Mugeka,status changed,draft -> supported
+KE-29-00244,Mugoiri,status changed,draft -> supported
+KE-29-00247,Murang'a,status changed,draft -> supported
+KE-29-00248,Murarandia,status changed,draft -> supported
+KE-29-00250,Muriranjas,status changed,draft -> supported
+KE-29-00252,Ndutumi,status changed,draft -> supported
+KE-29-00256,Nyakihai,status changed,draft -> supported
+KE-29-00261,Theri,status changed,draft -> supported
+KE-29-00262,Wanjengi,status changed,draft -> supported
+KE-29-00263,Weithaga,status changed,draft -> supported
+KE-29-00264,Yamugwe,status changed,draft -> supported
+KE-29-00265,Chui,status changed,draft -> supported
+KE-29-00266,Gacharage-ini,status changed,draft -> supported
+KE-29-00269,Gatunguru,status changed,draft -> supported
+KE-29-00271,Gitugi,status changed,draft -> supported
+KE-29-00272,Iyego,status changed,draft -> supported
+KE-29-00275,Kagumoini,status changed,draft -> supported
+KE-29-00276,Kairo,status changed,draft -> supported
+KE-29-00277,Kamacharia,status changed,draft -> supported
+KE-29-00278,Kambara,status changed,draft -> supported
+KE-29-00279,Kamune,status changed,draft -> supported
+KE-29-00280,Karunge,status changed,draft -> supported
+KE-29-00282,Kiambuthia,status changed,draft -> supported
+KE-29-00283,Kiamuturi,status changed,draft -> supported
+KE-29-00287,Kiru,status changed,draft -> supported
+KE-29-00288,Kora,status changed,draft -> supported
+KE-29-00289,Mihuti,status changed,draft -> supported
+KE-29-00290,Mioro,status changed,draft -> supported
+KE-29-00291,Ngutu,status changed,draft -> supported
+KE-29-00292,Nyakianga,status changed,draft -> supported
+KE-29-00296,Gakoigo,district changed,Murang`a South -> Murang'a South
+KE-29-00296,Gakoigo,status changed,draft -> supported
+KE-29-00297,Gatheri,district changed,Murang`a South -> Murang'a South
+KE-29-00297,Gatheri,status changed,draft -> supported
+KE-29-00298,Gathigio,district changed,Murang`a South -> Murang'a South
+KE-29-00299,Gichugu,district changed,Murang`a South -> Murang'a South
+KE-29-00300,Gikunguru,district changed,Murang`a South -> Murang'a South
+KE-29-00301,Gituamba,district changed,Murang`a South -> Murang'a South
+KE-29-00302,Ichagaki,district changed,Murang`a South -> Murang'a South
+KE-29-00302,Ichagaki,status changed,draft -> supported
+KE-29-00303,Iganjo,district changed,Murang`a South -> Murang'a South
+KE-29-00303,Iganjo,status changed,draft -> supported
+KE-29-00304,Igikiro,district changed,Murang`a South -> Murang'a South
+KE-29-00305,Ikundu,district changed,Murang`a South -> Murang'a South
+KE-29-00306,Itaga,district changed,Murang`a South -> Murang'a South
+KE-29-00307,Itheru,district changed,Murang`a South -> Murang'a South
+KE-29-00308,Kahaini,district changed,Murang`a South -> Murang'a South
+KE-29-00309,Kaharati,district changed,Murang`a South -> Murang'a South
+KE-29-00309,Kaharati,status changed,draft -> supported
+KE-29-00310,Kaharo,district changed,Murang`a South -> Murang'a South
+KE-29-00311,Kamahuha,district changed,Murang`a South -> Murang'a South
+KE-29-00311,Kamahuha,status changed,draft -> supported
+KE-29-00312,Kambiti Town,district changed,Murang`a South -> Murang'a South
+KE-29-00313,Kamira,district changed,Murang`a South -> Murang'a South
+KE-29-00314,Kangenga,district changed,Murang`a South -> Murang'a South
+KE-29-00315,Karua,district changed,Murang`a South -> Murang'a South
+KE-29-00316,Kenol,district changed,Murang`a South -> Murang'a South
+KE-29-00317,Kiangoma,district changed,Murang`a South -> Murang'a South
+KE-29-00318,Kirimaini,district changed,Murang`a South -> Murang'a South
+KE-29-00319,Kirimamwaro,district changed,Murang`a South -> Murang'a South
+KE-29-00320,Kirimiri,district changed,Murang`a South -> Murang'a South
+KE-29-00320,Kirimiri,status changed,draft -> supported
+KE-29-00321,Kiriti,district changed,Murang`a South -> Murang'a South
+KE-29-00321,Kiriti,status changed,draft -> supported
+KE-29-00322,Kirundu,district changed,Murang`a South -> Murang'a South
+KE-29-00323,Kititu,district changed,Murang`a South -> Murang'a South
+KE-29-00324,Lower Tana,district changed,Murang`a South -> Murang'a South
+KE-29-00325,Maganjo,district changed,Murang`a South -> Murang'a South
+KE-29-00326,Makuyu,district changed,Murang`a South -> Murang'a South
+KE-29-00326,Makuyu,status changed,draft -> supported
+KE-29-00327,Makuyu,district changed,Murang`a South -> Murang'a South
+KE-29-00327,Makuyu,status changed,draft -> supported
+KE-29-00328,Manyatta,district changed,Murang`a South -> Murang'a South
+KE-29-00329,Maragua,district changed,Murang`a South -> Murang'a South
+KE-29-00329,Maragua,status changed,draft -> supported
+KE-29-00330,Maranjau,district changed,Murang`a South -> Murang'a South
+KE-29-00330,Maranjau,status changed,draft -> supported
+KE-29-00331,Mitchell’s Post,district changed,Murang`a South -> Murang'a South
+KE-29-00332,Munguini,district changed,Murang`a South -> Murang'a South
+KE-29-00332,Munguini,status changed,draft -> supported
+KE-29-00333,Muthithi,district changed,Murang`a South -> Murang'a South
+KE-29-00333,Muthithi,status changed,draft -> supported
+KE-29-00334,Njora,district changed,Murang`a South -> Murang'a South
+KE-29-00334,Njora,status changed,draft -> supported
+KE-29-00335,Nyagachugu,district changed,Murang`a South -> Murang'a South
+KE-29-00336,Nyati,district changed,Murang`a South -> Murang'a South
+KE-29-00337,Saba Saba,district changed,Murang`a South -> Murang'a South
+KE-29-00337,Saba Saba,status changed,draft -> supported
+KE-29-00338,Tana,district changed,Murang`a South -> Murang'a South
+KE-29-00339,Thaara,district changed,Murang`a South -> Murang'a South
+KE-29-00340,Wanjii,district changed,Murang`a South -> Murang'a South
+KE-29-00341,Bahati Ridge Gated Community,added,"neighbourhood, Gatanga"
+KE-29-00342,Githingiri Estate,added,"neighbourhood, Gatanga"
+KE-29-00343,Kariara,added,"suburb, Gatanga"
+KE-29-00344,Maki Estate,added,"neighbourhood, Gatanga"
+KE-29-00345,Maporomoko Estate,added,"neighbourhood, Gatanga"
+KE-29-00346,Mugumo,added,"neighbourhood, Gatanga"
+KE-29-00347,Ithiru,added,"suburb, Kandara"
+KE-29-00348,Ng'araria,added,"suburb, Kandara"
+KE-29-00349,Kangema Town,added,"neighbourhood, Kangema"
+KE-29-00350,Kahumbu,added,"suburb, Kigumo"
+KE-29-00351,Kangari,added,"suburb, Kigumo"
+KE-29-00352,Kambirwa,added,"neighbourhood, Kiharu"
+KE-29-00353,Wangu,added,"suburb, Kiharu"
+KE-29-00354,Kiru,added,"suburb, Mathioya"
+KE-29-00355,Kambiti,added,"suburb, Murang'a South"
+KE-29-00356,Nginda,added,"suburb, Murang'a South"

@@ -1,6 +1,6 @@
-place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
-KE-43-00045,Kalokol,Turkana Central,KE-43-00046,Kalokol,Turkana Central,2.97
-KE-43-00130,Anglogitat,Turkana South,KE-43-00131,Anglogitat,Turkana South,2.78
-KE-43-00132,Changamatak,Turkana South,KE-43-00149,Loichangamatak,Turkana South,3.16
-KE-43-00013,Kosipirr,Loima,KE-43-00014,Kosipirr,Loima,5.36
-KE-43-00058,Loborot,Turkana Central,KE-43-00059,Loborot,Turkana Central,2.64
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart,listed_apart_by
+KE-43-00045,Kalokol,Turkana Central,KE-43-00046,Kalokol,Turkana Central,2.97,geonames
+KE-43-00130,Anglogitat,Turkana South,KE-43-00131,Anglogitat,Turkana South,2.78,
+KE-43-00132,Changamatak,Turkana South,KE-43-00149,Loichangamatak,Turkana South,3.16,
+KE-43-00013,Kosipirr,Loima,KE-43-00014,Kosipirr,Loima,5.36,
+KE-43-00058,Loborot,Turkana Central,KE-43-00059,Loborot,Turkana Central,2.64,osm

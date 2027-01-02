@@ -1230,6 +1230,18 @@ cetech,taifa burkina|ga east municipal district,GH-AA-00952
 cetech,kwame nkrumah circle|ayawaso central municipal district,GH-AA-00953
 cetech,okaishie|accra metropolitan district,GH-AA-00954
 cetech,south shiashie|ayawaso west municipal district,GH-AA-00955
+cetech,jubilee gate estate|adenta municipal district,GH-AA-00956
+cetech,atomic park|ga east municipal district,GH-AA-00957
+cetech,fortune city|ga south municipal district,GH-AA-00958
+cetech,redrow estate phase ii|kpone katamanso municipal district,GH-AA-00959
+cetech,salem estate|kpone katamanso municipal district,GH-AA-00960
+cetech,au african unity village|la dade kotopon municipal district,GH-AA-00961
+cetech,burma heights|la dade kotopon municipal district,GH-AA-00962
+cetech,switchback park|la dade kotopon municipal district,GH-AA-00963
+cetech,kuottam estates|la nkwantanang madina municipal district,GH-AA-00964
+cetech,regimanuel grey estate|ledzokuku municipal district,GH-AA-00965
+cetech,suncity|shai osudoku district,GH-AA-00966
+cetech,emef estate|tema west municipal district,GH-AA-00967
 overture,4214dee0-1c38-47ce-bfec-162a242576ef,GH-AF-00001
 geonames,11752253,GH-AF-00002
 overture,8c31a48c-df54-4da5-ad8f-ad3881bb121e,GH-AF-00003
@@ -8245,6 +8257,8 @@ overture,94cf6073-8424-41c6-aa0c-de2b5fdffb3a,GH-BE-00677
 dr5hn,149075,GH-BE-00678
 geonames,2294332,GH-BE-00679
 overture,abd7786d-e1bd-4b5a-9eea-88b02bb7e537,GH-BE-00679
+cetech,kajaji town|sene east district,GH-BE-00680
+cetech,mataheko|sene east district,GH-BE-00681
 overture,d8fd60c9-116a-46ba-b48d-4a16ac1a7607,GH-BO-00001
 geonames,12108014,GH-BO-00002
 geonames,12108502,GH-BO-00003
@@ -11820,6 +11834,12 @@ overture,e0572c8c-9514-4581-8e48-a4f590dc2f0e,GH-CP-02053
 geonames,11812910,GH-CP-02054
 geonames,2294009,GH-CP-02055
 overture,c05e24a7-2967-4a6f-91d0-89c0aeab4d12,GH-CP-02055
+cetech,abakem|cape coast metropolitan district,GH-CP-02056
+cetech,gomoa oboase|gomoa east district,GH-CP-02057
+cetech,simiw|komenda edina eguafo abirem municipal district,GH-CP-02058
+cetech,abeadze towoboase|mfantsiman municipal district,GH-CP-02059
+cetech,abuboi|twifo atti morkwa district,GH-CP-02060
+cetech,kenkuase|twifo atti morkwa district,GH-CP-02061
 geonames,2304414,GH-EP-00001
 overture,a033049c-ef64-4690-b1f6-1046240315dc,GH-EP-00001
 overture,dbdfa6a8-24ef-4b84-84d2-4014175136c8,GH-EP-00002
@@ -14376,6 +14396,12 @@ overture,afdb971e-f267-4187-9cd5-0a71d82ccca5,GH-EP-02161
 overture,e838e92f-3170-4eb7-8ecc-67dbc89e8716,GH-EP-02162
 overture,5449490a-a4a6-47f8-836e-6c9cbeda4060,GH-EP-02163
 overture,babadf43-5f57-4cc8-adfe-d1160505b350,GH-EP-02164
+cetech,akokoa|akuapim north municipal district,GH-EP-02165
+cetech,akyem manso|asene manso akroso district,GH-EP-02166
+cetech,edavorkope|kwahu afram plains north district,GH-EP-02167
+cetech,kwahu abetifi|kwahu east district,GH-EP-02168
+cetech,akrusu saisi|upper manya krobo district,GH-EP-02169
+cetech,otrokper|upper manya krobo district,GH-EP-02170
 geonames,2303448,GH-NE-00001
 overture,e460b571-885c-4420-a442-0f617f08c5d0,GH-NE-00001
 geonames,2303442,GH-NE-00002
@@ -16778,6 +16804,16 @@ geonames,2293713,GH-NP-01280
 overture,8ae2ee9d-327f-4e89-9c61-fe37f64561ab,GH-NP-01280
 overture,15178113-d5a2-430d-bce0-b75a4cb30c18,GH-NP-01281
 geonames,2293596,GH-NP-01282
+cetech,bukob|saboba district,GH-NP-01283
+cetech,gbadigbam|saboba district,GH-NP-01284
+cetech,jagridangbando|saboba district,GH-NP-01285
+cetech,mulpido|saboba district,GH-NP-01286
+cetech,n nalog|saboba district,GH-NP-01287
+cetech,nabual|saboba district,GH-NP-01288
+cetech,sangli no 2|saboba district,GH-NP-01289
+cetech,sanguli labaldo|saboba district,GH-NP-01290
+cetech,tingban|saboba district,GH-NP-01291
+cetech,tingban no 2|saboba district,GH-NP-01292
 geonames,2306332,GH-OT-00001
 geonames,2306273,GH-OT-00002
 overture,61fdccc4-eb9b-4013-a8cc-0bafd80d1505,GH-OT-00003
@@ -17225,6 +17261,7 @@ overture,73c9ee88-9660-4dba-ada5-63a70f507750,GH-OT-00376
 overture,820c2f03-decc-4165-8630-606676369e2d,GH-OT-00377
 dr5hn,149109,GH-OT-00378
 dr5hn,149110,GH-OT-00379
+cetech,kessibo wawa danye djodji|kadjebi district,GH-OT-00380
 overture,2cfce6df-bc20-469d-8e5f-8ad5bdaa4345,GH-SV-00001
 geonames,12108510,GH-SV-00002
 geonames,2303534,GH-SV-00003
@@ -19626,6 +19663,7 @@ overture,b893eadb-4dd0-409a-951b-a5ff8cc850d4,GH-TV-01546
 geonames,2293738,GH-TV-01547
 geonames,2293726,GH-TV-01548
 geonames,2293657,GH-TV-01549
+cetech,hove lormnava|afadzato south district,GH-TV-01550
 geonames,2304275,GH-UE-00001
 geonames,2303515,GH-UE-00002
 geonames,2303340,GH-UE-00003
@@ -21611,6 +21649,17 @@ geonames,12087345,GH-UW-00913
 geonames,12087401,GH-UW-00914
 geonames,2293699,GH-UW-00915
 geonames,11751261,GH-UW-00916
+cetech,lang uollo|jirapa municipal district,GH-UW-00917
+cetech,naberi|jirapa municipal district,GH-UW-00918
+cetech,uolkuu|jirapa municipal district,GH-UW-00919
+cetech,vengveng|jirapa municipal district,GH-UW-00920
+cetech,birifoh cha|lawra municipal district,GH-UW-00921
+cetech,songkyeteng|lawra municipal district,GH-UW-00922
+cetech,gyeli|nadowli kaleo district,GH-UW-00923
+cetech,bollu|sissala west district,GH-UW-00924
+cetech,aahiyoo|wa municipal district,GH-UW-00925
+cetech,charia jagiyiri|wa municipal district,GH-UW-00926
+cetech,zanko|wa west district,GH-UW-00927
 geonames,2306213,GH-WN-00001
 overture,b5c8354b-39c1-491a-937d-6ce7971f6b70,GH-WN-00001
 geonames,11751857,GH-WN-00002
@@ -25243,3 +25292,6 @@ geonames,2293941,GH-WP-02200
 geonames,11779595,GH-WP-02201
 geonames,2293862,GH-WP-02202
 geonames,2297892,GH-WP-02203
+cetech,abura ahanta|ahanta west municipal district,GH-WP-02204
+cetech,ankobra|prestea huni valley municipal district,GH-WP-02205
+cetech,abrokyire krobo|wassa amenfi east municipal district,GH-WP-02206

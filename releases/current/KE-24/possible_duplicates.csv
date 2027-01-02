@@ -1,3 +1,3 @@
-place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
-KE-24-00153,Takaba,Mandera West,KE-24-00154,Takaba,Mandera West,4.83
-KE-24-00045,Arabia,Mandera East,KE-24-00046,Arabia,Mandera East,3.77
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart,listed_apart_by
+KE-24-00153,Takaba,Mandera West,KE-24-00154,Takaba,Mandera West,4.83,
+KE-24-00045,Arabia,Mandera East,KE-24-00046,Arabia,Mandera East,3.77,osm
