@@ -86,7 +86,7 @@ NG-FC-00086,Abuchi Gwari,,town,Gwagwalada,,NG-FC,9.19667,7.10444,geonames,geonam
 NG-FC-00087,Anagada,,town,Gwagwalada,,NG-FC,9.03817,7.17351,geonames,geonames,1,,,,2349971,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-FC-00088,Bako,,town,Gwagwalada,,NG-FC,8.91754,7.07212,geonames,geonames,1,,,,12514981,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-FC-00089,Bamburu,Baniburu,town,Gwagwalada,,NG-FC,9.12167,7.14333,geonames,geonames,1,,,,2347928,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-FC-00090,Bamburu,,town,Gwagwalada,,NG-FC,9.1136,7.1096,dr5hn,dr5hn,1,,,,,153362,,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-FC-00090,Bamburu,,town,Gwagwalada,,NG-FC,9.1136,7.1096,dr5hn,dr5hn,1,,,,,153362,,,ODbL-1.0 (dr5hn),merged,NG-FC-00089,,Source comparison (not staff-checked),2027-01-02,,,,"Merge into NG-FC-00089 Bamburu: known only from dr5hn's rough position, same name and district, close by",
 NG-FC-00091,Bangwo,,town,Gwagwalada,,NG-FC,9.09306,7.16667,geonames,geonames,1,,,,2347834,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-FC-00092,Chizako,,town,Gwagwalada,,NG-FC,9.20448,7.05236,geonames,geonames,1,,,,2345975,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-FC-00093,Dadabiri,,town,Gwagwalada,,NG-FC,9.20677,6.98124,geonames,geonames,1,,,,2345823,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
@@ -244,7 +244,7 @@ NG-FC-00244,Koroko,,town,Kwali,,NG-FC,8.79548,6.99227,geonames,geonames,1,,,,233
 NG-FC-00245,Kundu,,town,Kwali,,NG-FC,8.90023,6.92572,geonames,geonames,1,,,,2333388,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-FC-00246,Kwaita,,town,Kwali,,NG-FC,8.666667,6.966667,osm,"osm,geonames",2,,ea76ed2f-0129-4d1d-95da-05882a97eaa8,n501491608@2,2332921,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-FC-00247,Kwakoto,Wako,town,Kwali,,NG-FC,8.583485,6.95056,osm,"osm,geonames",2,,24e69b01-937b-4802-9325-81eefd64210e,n501500539@2,2332909,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-FC-00248,Kwali,,town,Kwali,,NG-FC,8.820577,7.037166,osm,osm,1,,ecc5e67a-530f-4fe2-92ea-87ec34811ec4,n12984989987@1,,,Q6450057,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
+NG-FC-00248,Kwali,,town,Kwali,,NG-FC,8.820577,7.037166,osm,osm,1,,ecc5e67a-530f-4fe2-92ea-87ec34811ec4,n12984989987@1,,,Q6450057,,ODbL-1.0 (OpenStreetMap via Overture),merged,NG-FC-00249,,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-FC-00249 Kwali: both are Wikidata Q6450057,
 NG-FC-00249,Kwali,,town,Kwali,,NG-FC,8.88346,7.01858,geonames,"geonames,dr5hn",2,,,,2332865,76997,Q6450057,6229,CC-BY-4.0 (GeoNames); ODbL-1.0 (dr5hn),draft,,,,,,,,,
 NG-FC-00250,Leda,,town,Kwali,,NG-FC,8.66581,7.05388,geonames,geonames,1,,,,12513265,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-FC-00251,Manderegi,,town,Kwali,,NG-FC,8.818,6.866,geonames,geonames,1,,,,11287599,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
@@ -485,5 +485,5 @@ NG-FC-00485,Zango-Kara,Zango,town,Municipal Area Council,,NG-FC,8.82337,7.34921,
 NG-FC-00486,Zida,,town,Municipal Area Council,,NG-FC,8.90876,7.49661,geonames,geonames,1,,,,12513491,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-FC-00487,Zimbabwe,,neighbourhood,Municipal Area Council,,NG-FC,8.992224,7.425669,osm,osm,1,,eb38cc1f-6939-4025-b364-7ad043a048c6,n9280224521@2,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-FC-00488,Ziona,,town,Municipal Area Council,,NG-FC,8.90889,7.51028,geonames,geonames,1,,,,2591013,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-FC-00002,Abaji,,town,Abaji,,NG-FC,8.84,6.819,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),needs_check,,NG-FC-00001,,,,,,,2027-01-01
-NG-FC-00047,Bwari,,town,Bwari,,NG-FC,9.268235,7.354311,dr5hn,dr5hn,1,,,,,,Q5003670,,ODbL-1.0 (dr5hn),needs_check,,NG-FC-00046,,,,,,,2027-01-01
+NG-FC-00002,Abaji,,town,Abaji,,NG-FC,8.84,6.819,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),merged,NG-FC-00001,NG-FC-00001,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-FC-00001 Abaji: its only source record now belongs to the other place,2027-01-01
+NG-FC-00047,Bwari,,town,Bwari,,NG-FC,9.268235,7.354311,dr5hn,dr5hn,1,,,,,,Q5003670,,ODbL-1.0 (dr5hn),merged,NG-FC-00046,NG-FC-00046,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-FC-00046 Bwari: its only source record now belongs to the other place,2027-01-01

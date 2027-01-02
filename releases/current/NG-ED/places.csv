@@ -48,7 +48,7 @@ NG-ED-00046,Unemenkhua,Unemenakhua,town,Akoko-Edo,,NG-ED,7.3512,6.028,osm,"osm,g
 NG-ED-00047,Agigbigi,,town,Egor,,NG-ED,6.299436,5.550859,osm,"osm,geonames",2,,2b2de33c-f680-4afd-9179-9da9c24862e0,n501517225@3,2351892,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-ED-00048,Ago Osakwe,,town,Egor,,NG-ED,6.35,5.55,geonames,geonames,1,,,,2351785,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-ED-00049,Egor,,town,Egor,,NG-ED,6.381116,5.569791,osm,"osm,geonames",2,,0ecbc4ae-eb77-475c-8f3f-0f5446838c61,n501454535@3,2343862,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-ED-00050,Egor,,town,Egor,,NG-ED,6.357,5.587,dr5hn,dr5hn,1,,,,,174338,Q5348227,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-ED-00050,Egor,,town,Egor,,NG-ED,6.357,5.587,dr5hn,dr5hn,1,,,,,174338,Q5348227,,ODbL-1.0 (dr5hn),merged,NG-ED-00049,,Source comparison (not staff-checked),2027-01-02,,,,"Merge into NG-ED-00049 Egor: known only from dr5hn's rough position, same name and district, close by",
 NG-ED-00051,Evbogida,Evbodia,town,Egor,,NG-ED,6.36693,5.600055,osm,"osm,geonames",2,,c4cf612f-dde3-4590-9fb8-5ee8099b0a9c,n501478958@5,2343030,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-ED-00052,Evegie,Evengie,town,Egor,,NG-ED,6.3,5.55,geonames,geonames,1,,,,2343011,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-ED-00053,Iguasa,,town,Egor,,NG-ED,6.3216,5.57754,geonames,geonames,1,,,,2338577,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,

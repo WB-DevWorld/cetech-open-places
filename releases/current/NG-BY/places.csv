@@ -986,5 +986,5 @@ NG-BY-00986,Yenizue Epie,,town,Yenegoa,,NG-BY,4.927941,6.3013,osm,"osm,geonames"
 NG-BY-00987,Zamara Eple,,town,Yenegoa,,NG-BY,5.11316,6.41914,geonames,geonames,1,,,,7101153,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-BY-00988,Zamara-Yambiri,,town,Yenegoa,,NG-BY,5.10984,6.41432,geonames,geonames,1,,,,7101154,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-BY-00989,Zarama,,town,Yenegoa,,NG-BY,5.085885,6.397848,osm,"osm,geonames",2,,75b10afc-7754-4d59-881b-57dad2e05b56,n501433097@2,2317784,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-BY-00024,Brass,,town,Brass,,NG-BY,4.417,6.106,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),needs_check,,NG-BY-00023,,,,,,,2027-01-01
-NG-BY-00659,Sagbama,,town,Sagbama,,NG-BY,5.096,6.124,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),needs_check,,NG-BY-00658,,,,,,,2027-01-01
+NG-BY-00024,Brass,,town,Brass,,NG-BY,4.417,6.106,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),merged,NG-BY-00023,NG-BY-00023,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-BY-00023 Brass: its only source record now belongs to the other place,2027-01-01
+NG-BY-00659,Sagbama,,town,Sagbama,,NG-BY,5.096,6.124,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),merged,NG-BY-00658,NG-BY-00658,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-BY-00658 Sagbama: its only source record now belongs to the other place,2027-01-01

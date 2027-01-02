@@ -1,5 +1,5 @@
 place_id,name,change,detail
-NG-BA-00444,Gamawa,not in the sources,"kept and marked for checking, needs_check"
-NG-BA-00444,Gamawa,status changed,draft -> needs_check
-NG-BA-01335,Toro,not in the sources,"kept and marked for checking, needs_check"
-NG-BA-01335,Toro,status changed,draft -> needs_check
+NG-BA-00444,Gamawa,status changed,needs_check -> merged
+NG-BA-00656,Giade,status changed,draft -> merged
+NG-BA-00860,Kirfi,status changed,draft -> merged
+NG-BA-01335,Toro,status changed,needs_check -> merged

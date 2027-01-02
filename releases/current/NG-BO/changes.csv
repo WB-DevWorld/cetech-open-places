@@ -1,8 +1,5 @@
 place_id,name,change,detail
-NG-BO-02005,Gubio,not in the sources,"kept and marked for checking, needs_check"
-NG-BO-02005,Gubio,status changed,draft -> needs_check
-NG-BO-03906,Konduga,not in the sources,"kept and marked for checking, needs_check"
-NG-BO-03906,Konduga,status changed,draft -> needs_check
-NG-BO-04568,Mafa,not in the sources,"kept and marked for checking, needs_check"
-NG-BO-04568,Mafa,status changed,draft -> needs_check
-NG-BO-06921,Ngala,added,"town, Ngala"
+NG-BO-01345,Chibok,status changed,draft -> merged
+NG-BO-02005,Gubio,status changed,needs_check -> merged
+NG-BO-03906,Konduga,status changed,needs_check -> merged
+NG-BO-04568,Mafa,status changed,needs_check -> merged

@@ -1,0 +1,24 @@
+{
+  "region": "KE-19",
+  "raw_records": {
+    "osm": 171,
+    "geonames": 256,
+    "dr5hn": 7
+  },
+  "places": 283,
+  "by_kind": {
+    "town": 249,
+    "suburb": 1,
+    "village": 32,
+    "neighbourhood": 1
+  },
+  "by_source_count": {
+    "2": 128,
+    "1": 149,
+    "3": 6
+  },
+  "possible_duplicates": 8,
+  "fuzzy_merges": 8,
+  "no_district": 0,
+  "checklist": {}
+}

@@ -26,7 +26,7 @@ NG-LA-00026,Alagbado,,suburb,Alimosho,,NG-LA,6.659705,3.25577,osm,osm,1,,2b2e6cc
 NG-LA-00027,Alakuko,,suburb,Alimosho,,NG-LA,6.67986,3.25928,geonames,geonames,1,,,,2566705,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-LA-00028,Alimosho,,suburb,Alimosho,,NG-LA,6.630026,3.278232,osm,osm,1,,4c7fbf2d-ae58-4bca-aa01-7cfc3c5b301d,n501517933@4,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-LA-00029,Alimosho,Alimoso,town,Alimosho,,NG-LA,6.60656,3.30235,geonames,geonames,1,,,,2566676,,,308290,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-LA-00030,Alimosho,,town,Alimosho,,NG-LA,6.5889,3.2485,dr5hn,dr5hn,1,,,,,153661,Q3509580,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-LA-00030,Alimosho,,town,Alimosho,,NG-LA,6.5889,3.2485,dr5hn,dr5hn,1,,,,,153661,Q3509580,,ODbL-1.0 (dr5hn),merged,NG-LA-00028,,Source comparison (not staff-checked),2027-01-02,,,,"Merge into NG-LA-00028 Alimosho: known only from dr5hn's rough position, same name and district, close by",
 NG-LA-00031,Arida,,town,Alimosho,,NG-LA,6.56024,3.27075,geonames,geonames,1,,,,2566662,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-LA-00032,Ashipa,Asipa,town,Alimosho,,NG-LA,6.582778,3.255278,osm,"osm,geonames",2,merged by similar spelling: 'Asipa' (geonames) 0.0 km away,12d2975b-fcf4-4eaa-ab6b-4bc7235028cf,n501379075@2,2566666,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-LA-00033,Atan,,town,Alimosho,,NG-LA,6.59786,3.24975,geonames,geonames,1,,,,2566668,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
@@ -217,8 +217,8 @@ NG-LA-00220,Egun,,town,Epe,,NG-LA,6.63784,3.83016,geonames,geonames,1,,,,6826393
 NG-LA-00221,Ejirin,Ejinrin | Euni,town,Epe,,NG-LA,6.614905,3.896432,osm,"osm,geonames,dr5hn",3,,682cdbcd-50e6-415c-bf90-10b09126fd39,n501521745@2,2343776,76857,Q33434763,9204,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames); ODbL-1.0 (dr5hn),draft,,,,,,,,,
 NG-LA-00222,Emina,,town,Epe,,NG-LA,6.546864,4.083602,osm,"osm,geonames",2,,b62e9f4d-8842-45c6-8ad8-b8463dfb53e6,n501457214@2,2343329,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-LA-00223,Enuto,,village,Epe,,NG-LA,6.579633,4.012739,osm,osm,1,,980e418e-0c54-46c5-b414-65b8a0299a1b,n2870966447@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
-NG-LA-00224,Epe,Ehpe | Epeh,town,Epe,,NG-LA,6.585729,3.975694,osm,"osm,geonames,dr5hn",3,,fb818c09-f201-4a72-9c3e-aeee73f4e530,n501496653@8,2343252,76864,Q1023707,181409,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames); ODbL-1.0 (dr5hn),draft,,,,,,,,,
-NG-LA-00653,"Epe, Lagos State",,town,Epe,,NG-LA,6.55727,3.99122,dr5hn,dr5hn,1,,,,,212802,Q1023707,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-LA-00224,Epe,"Ehpe | Epe, Lagos State | Epeh",town,Epe,,NG-LA,6.585729,3.975694,osm,"osm,geonames,dr5hn",3,,fb818c09-f201-4a72-9c3e-aeee73f4e530,n501496653@8,2343252,76864,Q1023707,181409,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames); ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-LA-00653,Epe,"Epe, Lagos State",town,Epe,,NG-LA,6.55727,3.99122,dr5hn,dr5hn,1,,,,,212802,Q1023707,,ODbL-1.0 (dr5hn),merged,NG-LA-00224,,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-LA-00224 Epe: both are Wikidata Q1023707,
 NG-LA-00225,Ere-Ise,,town,Epe,,NG-LA,6.566484,4.026845,osm,"osm,geonames",2,,b6d384bd-1b06-4eac-bf6c-474010a33b73,n501478745@2,6969606,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-LA-00226,Eredo,,town,Epe,,NG-LA,6.642357,3.989839,osm,"osm,geonames",2,,1ccf7d1c-c9de-43c5-a845-7dafd7e7fb95,n501333531@2,6826398,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-LA-00227,Fawosedi,Fowosed,town,Epe,,NG-LA,6.618125,4.048626,osm,"osm,geonames",2,,52cf0cf4-8afe-49d5-ba38-79ca0a651671,n501478741@2,2342670,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
@@ -413,7 +413,7 @@ NG-LA-00415,Akinde,,suburb,Ifako/Ijaye,,NG-LA,6.68444,3.27833,geonames,geonames,
 NG-LA-00416,Alagbado-Ile,,town,Ifako/Ijaye,,NG-LA,6.675,3.27083,geonames,geonames,1,,,,2350705,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-LA-00417,Ifako,,town,Ifako/Ijaye,,NG-LA,6.64423,3.32488,geonames,geonames,1,,,,2566695,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-LA-00418,Ifako-Agege,Coker,suburb,Ifako/Ijaye,,NG-LA,6.64028,3.33139,geonames,geonames,1,,,,2566694,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-LA-00419,Ifako Ijaiye,,town,Ifako/Ijaye,,NG-LA,6.663602,3.289491,osm,"osm,dr5hn",2,,b007395d-83c4-41be-8413-14a920aba113,n501513101@4,,153671,Q5991116,,ODbL-1.0 (OpenStreetMap via Overture); ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-LA-00419,Ifako Ijaiye,The trip-trip,town,Ifako/Ijaye,,NG-LA,6.663602,3.289491,osm,"osm,dr5hn",2,,b007395d-83c4-41be-8413-14a920aba113,n501513101@4,,153671,Q5991116,,ODbL-1.0 (OpenStreetMap via Overture); ODbL-1.0 (dr5hn),draft,,,,,,,,,
 NG-LA-00420,Ijaiye,,suburb,Ifako/Ijaye,,NG-LA,6.6636,3.28949,geonames,geonames,1,,,,2338450,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-LA-00421,Iju,,suburb,Ifako/Ijaye,,NG-LA,6.650746,3.324671,osm,osm,1,,18537086-d926-4cf1-95b7-5cc61c3aaec9,n14161627787@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-LA-00422,Iju Junction,,town,Ifako/Ijaye,,NG-LA,6.65794,3.32316,geonames,geonames,1,,,,2338351,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
@@ -450,7 +450,7 @@ NG-LA-00452,Ikosi-Ketu,,suburb,Kosofe,,NG-LA,6.6074,3.38462,geonames,geonames,1,
 NG-LA-00453,Isheri-Olofin,,town,Kosofe,,NG-LA,6.6329,3.39174,geonames,geonames,1,,,,2566664,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-LA-00454,Ketu,,town,Kosofe,,NG-LA,6.5928,3.391748,osm,"osm,geonames",2,,c0a3c850-5e06-480f-9bdf-74f7d51774d6,n14161693337@1,10419065,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-LA-00455,Kosofe,,suburb,Kosofe,,NG-LA,6.569425,3.380307,osm,osm,1,,007a97d7-95f7-4d1e-85f9-019aa4ed8355,n14161693336@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
-NG-LA-00456,Kosofe,,town,Kosofe,,NG-LA,6.584,3.417,dr5hn,dr5hn,1,,,,,174536,Q6433326,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-LA-00456,Kosofe,,town,Kosofe,,NG-LA,6.584,3.417,dr5hn,dr5hn,1,,,,,174536,Q6433326,,ODbL-1.0 (dr5hn),merged,NG-LA-00455,,Source comparison (not staff-checked),2027-01-02,,,,"Merge into NG-LA-00455 Kosofe: known only from dr5hn's rough position, same name and district, close by",
 NG-LA-00457,Magodo,Magodo II,town,Kosofe,,NG-LA,6.618081,3.377782,osm,"osm,geonames",2,,85e2b76b-c48c-454b-9dda-220e3656e9be,n1484920806@1,2566716,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-LA-00458,Magodo I,,suburb,Kosofe,,NG-LA,6.61258,3.39592,geonames,geonames,1,,,,10419280,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-LA-00459,Mende,,suburb,Kosofe,,NG-LA,6.572724,3.374126,osm,"osm,geonames",2,,4cbb6564-a790-4e47-a23a-f3b881170737,n14161672538@1,10419059,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
@@ -525,9 +525,8 @@ NG-LA-00527,Lasu,,suburb,Ojo,,NG-LA,6.46557,3.20142,geonames,geonames,1,,,,10418
 NG-LA-00528,Lemba,,town,Ojo,,NG-LA,6.45629,3.15394,geonames,geonames,1,,,,6826294,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-LA-00529,Maroko,,town,Ojo,,NG-LA,6.40054,3.09972,geonames,geonames,1,,,,6826293,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-LA-00530,Mebamu,,town,Ojo,,NG-LA,6.47745,3.17299,geonames,geonames,1,,,,6826295,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-LA-00531,Ojo,Awjaw | Ojoh,town,Ojo,,NG-LA,6.464334,3.190241,osm,"osm,geonames",2,,100d456e-5b88-4c43-9ac9-aa2bba1bceab,n501483825@5,2327384,,Q94751046,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-LA-00191,Ojo,,town,Ojo,,NG-LA,6.46508,3.14827,dr5hn,dr5hn,1,,,,,153667,Q623249,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
-NG-LA-00654,"Ojo, Lagos",,town,Ojo,,NG-LA,6.46508,3.14827,dr5hn,dr5hn,1,,,,,212810,Q623249,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-LA-00531,Ojo,"Awjaw | Ojo, Lagos | Ojoh",town,Ojo,,NG-LA,6.464334,3.190241,osm,"osm,geonames",2,,100d456e-5b88-4c43-9ac9-aa2bba1bceab,n501483825@5,2327384,,Q94751046,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
+NG-LA-00191,Ojo,"Ojo, Lagos",town,Ojo,,NG-LA,6.46508,3.14827,dr5hn,dr5hn,1,,,,,153667;212810,Q623249,,ODbL-1.0 (dr5hn),merged,NG-LA-00531,,Source comparison (not staff-checked),2027-01-02,,,,"Merge into NG-LA-00531 Ojo: known only from dr5hn's rough position, same name and district, close by",
 NG-LA-00532,Okokomaiko,,suburb,Ojo,,NG-LA,6.474806,3.190535,osm,"osm,geonames",2,,27ef91fd-f881-4cd5-a8f0-91d6f59ca5ce,n13943393312@1,2327080,,Q20707589,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-LA-00533,Oto,,town,Ojo,,NG-LA,6.49387,3.11137,geonames,geonames,1,,,,2325475,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-LA-00534,Sabo Oniba,,neighbourhood,Ojo,,NG-LA,6.456823,3.168978,osm,osm,1,,1e8f0227-7be8-4b27-9e67-134695971c11,n13943621149@1,,,Q94751048,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
@@ -571,7 +570,7 @@ NG-LA-00572,Iponri,,town,Surulere,,NG-LA,6.4875,3.36611,geonames,geonames,1,,,,2
 NG-LA-00573,New Lagos,,town,Surulere,,NG-LA,6.50278,3.36417,geonames,geonames,1,,,,2566649,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-LA-00574,Oke-Ira,,town,Surulere,,NG-LA,6.4925,3.37083,geonames,geonames,1,,,,2566645,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-LA-00575,Osho,,town,Surulere,,NG-LA,6.48333,3.33333,geonames,geonames,1,,,,2325594,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-LA-00576,Surulere,QSL | Sufu-Lere | Suru-Lere,town,Surulere,,NG-LA,6.500803,3.357116,osm,"osm,geonames,dr5hn",3,,f7aff5c0-3480-4567-9a6f-e22f8a7d5a25,n501527946@7,2322733,153669,Q994119,191920,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames); ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-LA-00576,Surulere,QSL | Sufu-Lere | Suru-Lere | Surulate,town,Surulere,,NG-LA,6.500803,3.357116,osm,"osm,geonames,dr5hn",3,,f7aff5c0-3480-4567-9a6f-e22f8a7d5a25,n501527946@7,2322733,153669,Q994119,191920,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames); ODbL-1.0 (dr5hn),draft,,,,,,,,,
 NG-LA-00578,Abafon,,town,Ìkòròdú,,NG-LA,6.68333,3.51667,geonames,geonames,1,,,,2353124,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-LA-00579,Abule-Eko,,village,Ìkòròdú,,NG-LA,6.58373,3.595072,osm,osm,1,,911d0754-7f0d-40e9-9086-f489a687cea2,n501395906@3,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-LA-00580,Agbaku,Maya,town,Ìkòròdú,,NG-LA,6.65,3.583333,osm,"osm,geonames",2,,6ae77845-3231-468e-a2a3-cba8a0fb6152,n501397491@2,2330564,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
@@ -647,9 +646,10 @@ NG-LA-00649,Ososun,,town,Ìkòròdú,,NG-LA,6.55089,3.48421,geonames,geonames,1,
 NG-LA-00650,Oyewo,Oyewaw,town,Ìkòròdú,,NG-LA,6.56667,3.6,geonames,geonames,1,,,,2325215,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-LA-00651,Parafa,,town,Ìkòròdú,,NG-LA,6.638925,3.547747,osm,"osm,geonames",2,,bdfd256b-7869-4f19-9f43-1c671b9f34cc,n501405944@2,2325012,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-LA-00652,Salabo,Salabaw,town,Ìkòròdú,,NG-LA,6.666667,3.633333,osm,"osm,geonames",2,,e15e346d-58a7-4e9a-9e37-7a4baca1db4f,n501433033@2,2323908,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-LA-00012,Ijora,,town,Ajeromi/Ifelodun,,NG-LA,6.463304,3.340624,dr5hn,dr5hn,1,,,,,,Q28401809,,ODbL-1.0 (dr5hn),needs_check,,NG-LA-00115,,,,,,,2027-01-01
-NG-LA-00016,Abule Egba,,town,Alimosho,,NG-LA,6.650744,3.265545,dr5hn,dr5hn,1,,,,,,Q16733311,,ODbL-1.0 (dr5hn),needs_check,,NG-LA-00015,,,,,,,2027-01-01
-NG-LA-00061,Ipaja,,town,Alimosho,nearest (1.1 km outside boundary),NG-LA,6.609832,3.222999,dr5hn,dr5hn,1,,,,,,Q94751205,,ODbL-1.0 (dr5hn),needs_check,,NG-LA-00060,,,,,,,2027-01-01
-NG-LA-00360,Victoria Island,,town,Eti Osa,,NG-LA,6.429984,3.402245,dr5hn,dr5hn,1,,,,,,Q2522772,,ODbL-1.0 (dr5hn),needs_check,,NG-LA-00359,,,,,,,2027-01-01
-NG-LA-00551,Surulere,Surulate,town,Oshodi/Isolo,,NG-LA,6.490098,3.302514,dr5hn,dr5hn,1,,,,,,Q994119,,ODbL-1.0 (dr5hn),needs_check,,NG-LA-00576,,,,,,,2027-01-01
-NG-LA-00577,Ifako-Ijaiye,The trip-trip,town,,outside all district boundaries,NG-LA,6.683097,3.220792,dr5hn,dr5hn,1,,,,,,Q5991116,,ODbL-1.0 (dr5hn),needs_check,,NG-LA-00419,,,,,,,2027-01-01
+NG-LA-00012,Ijora,,town,Ajeromi/Ifelodun,,NG-LA,6.463304,3.340624,dr5hn,dr5hn,1,,,,,,Q28401809,,ODbL-1.0 (dr5hn),merged,NG-LA-00115,NG-LA-00115,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-LA-00115 Ijora: its only source record now belongs to the other place,2027-01-01
+NG-LA-00016,Abule Egba,,town,Alimosho,,NG-LA,6.650744,3.265545,dr5hn,dr5hn,1,,,,,,Q16733311,,ODbL-1.0 (dr5hn),merged,NG-LA-00015,NG-LA-00015,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-LA-00015 Abule Egba: its only source record now belongs to the other place,2027-01-01
+NG-LA-00061,Ipaja,,town,Alimosho,nearest (1.1 km outside boundary),NG-LA,6.609832,3.222999,dr5hn,dr5hn,1,,,,,,Q94751205,,ODbL-1.0 (dr5hn),merged,NG-LA-00060,NG-LA-00060,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-LA-00060 Ipaja: its only source record now belongs to the other place,2027-01-01
+NG-LA-00360,Victoria Island,,town,Eti Osa,,NG-LA,6.429984,3.402245,dr5hn,dr5hn,1,,,,,,Q2522772,,ODbL-1.0 (dr5hn),merged,NG-LA-00359,NG-LA-00359,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-LA-00359 Victoria Island: its only source record now belongs to the other place,2027-01-01
+NG-LA-00551,Surulere,Surulate,town,Oshodi/Isolo,,NG-LA,6.490098,3.302514,dr5hn,dr5hn,1,,,,,,Q994119,,ODbL-1.0 (dr5hn),merged,NG-LA-00576,NG-LA-00576,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-LA-00576 Surulere: its only source record now belongs to the other place,2027-01-01
+NG-LA-00577,Ifako-Ijaiye,The trip-trip,town,,outside all district boundaries,NG-LA,6.683097,3.220792,dr5hn,dr5hn,1,,,,,,Q5991116,,ODbL-1.0 (dr5hn),merged,NG-LA-00419,NG-LA-00419,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-LA-00419 Ifako Ijaiye: its only source record now belongs to the other place,2027-01-01
+NG-LA-00654,"Ojo, Lagos",,town,Ojo,,NG-LA,6.46508,3.14827,dr5hn,dr5hn,1,,,,,,Q623249,,ODbL-1.0 (dr5hn),merged,NG-LA-00531,NG-LA-00191,Source comparison (not staff-checked),2027-01-02,,,,"Merge into NG-LA-00531 Ojo: its source record, ""Ojo, Lagos"", was a second copy of NG-LA-00191, at the same point with the same Wikidata item",2027-01-02

@@ -964,4 +964,4 @@ NG-PL-00963,Zok,,village,Wase,,NG-PL,9.106707,9.96998,osm,osm,1,,5b1c50db-6bf9-4
 NG-PL-00964,Zok,,town,Wase,,NG-PL,9.27695,10.3513,geonames,geonames,1,,,,2317660,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-PL-00965,Zuku,,town,Wase,,NG-PL,8.9046,10.03405,geonames,geonames,1,,,,10899756,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-PL-00966,Zurak,,town,Wase,,NG-PL,9.19585,10.54791,geonames,geonames,1,,,,13432544,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-PL-00953,Wase,,town,Wase,,NG-PL,9.004,10.244,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),needs_check,,NG-PL-00952,,,,,,,2027-01-01
+NG-PL-00953,Wase,,town,Wase,,NG-PL,9.004,10.244,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),merged,NG-PL-00952,NG-PL-00952,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-PL-00952 Wase: its only source record now belongs to the other place,2027-01-01

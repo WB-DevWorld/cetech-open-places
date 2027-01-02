@@ -1,0 +1,10 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+KE-10-00073,Ngong,Kajiado North,KE-10-00074,Ngong,Kajiado North,2.7
+KE-10-00081,Elangata Wuas,Kajiado West,KE-10-00105,Mile 46,Kajiado West,0.0
+KE-10-00011,Ilpartimaro,Kajiado Central,KE-10-00012,Ilpartimaro,Kajiado Central,2.71
+KE-10-00038,Ilyagaleni,Kajiado East,KE-10-00057,Oloiyangalani,Kajiado East,0.03
+KE-10-00048,Mashuru,Kajiado East,KE-10-00049,Mashuru,Kajiado East,4.91
+KE-10-00106,Mosiro,Kajiado West,KE-10-00107,Mosiro,Kajiado West,4.87
+KE-10-00115,Ole Seni,Kajiado West,KE-10-00117,Olioserri,Kajiado West,0.0
+KE-10-00057,Oloiyangalani,Kajiado East,KE-10-00029,Oloiyangalani,Kajiado Central,3.42
+KE-10-00061,Salengai,Kajiado East,KE-10-00063,Selengai,Kajiado East,0.0

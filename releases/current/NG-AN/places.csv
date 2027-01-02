@@ -1,7 +1,7 @@
 place_id,name,aliases,kind,district,district_check,region,lat,lon,coord_source,sources,source_count,merge_notes,overture_id,osm_id,geonames_id,dr5hn_id,wikidata,population,licences,status,merged_into,linked_id,confirmed_by,confirmed_at,pin_check,research,evidence,staff_notes,left_sources
 NG-AN-00001,Achina,,town,Aguata,,NG-AN,5.95,7.116667,osm,"osm,geonames",2,,7d844a15-0434-4fbb-8b57-35d286e39111,n501500580@3,2352671,,Q4673784,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-AN-00002,Aguata,,town,Aguata,,NG-AN,6.01634,7.08782,geonames,geonames,1,,,,2351762,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-AN-00003,Aguata,,town,Aguata,,NG-AN,5.983,7.093,dr5hn,dr5hn,1,,,,,174219,Q4694513,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-AN-00003,Aguata,,town,Aguata,,NG-AN,5.983,7.093,dr5hn,dr5hn,1,,,,,174219,Q4694513,,ODbL-1.0 (dr5hn),merged,NG-AN-00002,,Source comparison (not staff-checked),2027-01-02,,,,"Merge into NG-AN-00002 Aguata: known only from dr5hn's rough position, same name and district, close by",
 NG-AN-00004,Aguluezechuku,,village,Aguata,,NG-AN,6.016602,7.083186,osm,osm,1,,a1bcf90d-dab3-49ff-b850-689a6833731f,n501518326@2,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-AN-00005,Aguluezechukwu,Agulezechuku | Aguluezechuku,town,Aguata,,NG-AN,6.01489,7.10741,geonames,geonames,1,,,,2351741,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-AN-00006,Aguluzigbo,,town,Aguata,,NG-AN,6.048667,7.033685,osm,osm,1,,bd18dc9c-e11d-4eee-836a-52cf4e4cea48,n14278265415@3,,,,20000,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
@@ -142,7 +142,7 @@ NG-AN-00140,Umudioka,Umudioka Ichi,town,Dunukofia,,NG-AN,6.16228,6.92336,geoname
 NG-AN-00141,Umunachi,,town,Dunukofia,,NG-AN,6.17341,6.93458,geonames,geonames,1,,,,2320425,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-AN-00142,Akwukwu,,town,Ekwusigo,,NG-AN,6.03913,6.81011,geonames,geonames,1,,,,10420786,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-AN-00143,Ekwusigo,,town,Ekwusigo,,NG-AN,5.97146,6.83524,geonames,geonames,1,,,,7098503;7098504,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-AN-00144,Ekwusigo,,town,Ekwusigo,,NG-AN,5.994,6.839,dr5hn,dr5hn,1,,,,,174345,Q5350637,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-AN-00144,Ekwusigo,,town,Ekwusigo,,NG-AN,5.994,6.839,dr5hn,dr5hn,1,,,,,174345,Q5350637,,ODbL-1.0 (dr5hn),merged,NG-AN-00143,,Source comparison (not staff-checked),2027-01-02,,,,"Merge into NG-AN-00143 Ekwusigo: known only from dr5hn's rough position, same name and district, close by",
 NG-AN-00145,Eziora,,town,Ekwusigo,,NG-AN,5.97429,6.82443,geonames,geonames,1,,,,7098501,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-AN-00146,Ichi,,town,Ekwusigo,,NG-AN,6.03583,6.8617,geonames,geonames,1,,,,10420785,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-AN-00147,Ihembosi,,town,Ekwusigo,,NG-AN,5.92364,6.88357,geonames,geonames,1,,,,2338503,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,

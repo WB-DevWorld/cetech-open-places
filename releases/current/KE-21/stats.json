@@ -1,0 +1,24 @@
+{
+  "region": "KE-21",
+  "raw_records": {
+    "osm": 115,
+    "geonames": 97,
+    "dr5hn": 2
+  },
+  "places": 129,
+  "by_kind": {
+    "town": 97,
+    "hamlet": 1,
+    "village": 30,
+    "neighbourhood": 1
+  },
+  "by_source_count": {
+    "2": 72,
+    "1": 55,
+    "3": 2
+  },
+  "possible_duplicates": 7,
+  "fuzzy_merges": 5,
+  "no_district": 1,
+  "checklist": {}
+}

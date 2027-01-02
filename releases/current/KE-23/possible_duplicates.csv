@@ -1,0 +1,17 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+KE-23-00015,Kilala,Kaiti,KE-23-00010,Kaumoni,Kaiti,5.24
+KE-23-00245,Kalawa,Mbooni,KE-23-00267,Makinya,Mbooni,0.0
+KE-23-00137,Kasikeu,Kilome,KE-23-00138,Kasikiu,Kilome,0.0
+KE-23-00053,Kavyongo,Kibwezi East,KE-23-00061,Maikuu,Kibwezi East,0.13
+KE-23-00256,Kithungo,Mbooni,KE-23-00257,Kithungu,Mbooni,0.0
+KE-23-00271,Mbooni,Mbooni,KE-23-00272,Mbooni,Mbooni,5.86
+KE-23-00271,Mbooni,Mbooni,KE-23-00273,Mbooni Mission,Mbooni,5.81
+KE-23-00272,Mbooni,Mbooni,KE-23-00273,Mbooni Mission,Mbooni,0.13
+KE-23-00119,Mbuinzau,Kibwezi West,KE-23-00118,Mbui Nzau,Kibwezi West,2.94
+KE-23-00165,Mukaa,Kilome,KE-23-00166,Mukaa,Kilome,3.47
+KE-23-00072,Thange,Kibwezi East,KE-23-00073,Thange,Kibwezi East,4.72
+KE-23-00189,Kikumini,Makueni Subcounty,KE-23-00190,Kikumini,Makueni Subcounty,4.5
+KE-23-00191,Kilili,Makueni Subcounty,KE-23-00192,Kilili,Makueni Subcounty,3.26
+KE-23-00211,Mandui,Makueni Subcounty,KE-23-00212,Mandui,Makueni Subcounty,4.34
+KE-23-00115,Masumba,Kibwezi West,KE-23-00116,Masumba,Kibwezi West,3.73
+KE-23-00030,Muiu,Kaiti,KE-23-00277,Muiu,Mbooni,3.0

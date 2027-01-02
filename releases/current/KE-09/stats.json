@@ -1,0 +1,23 @@
+{
+  "region": "KE-09",
+  "raw_records": {
+    "osm": 60,
+    "geonames": 28,
+    "dr5hn": 2
+  },
+  "places": 75,
+  "by_kind": {
+    "village": 22,
+    "town": 28,
+    "hamlet": 25
+  },
+  "by_source_count": {
+    "1": 61,
+    "2": 13,
+    "3": 1
+  },
+  "possible_duplicates": 3,
+  "fuzzy_merges": 0,
+  "no_district": 0,
+  "checklist": {}
+}

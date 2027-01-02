@@ -1,0 +1,30 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+KE-40-00161,Hola,Galole,KE-40-00153,Galole,Galole,1.61
+KE-40-00161,Hola,Galole,KE-40-00162,Hola,Galole,2.94
+KE-40-00234,Asa,Garsen,KE-40-00235,Assa,Garsen,3.76
+KE-40-00008,Baleni,Bura,KE-40-00009,Baleni,Bura,3.31
+KE-40-00134,Balguda,Galole,KE-40-00135,Balguda,Galole,3.06
+KE-40-00239,Baomo,Garsen,KE-40-00240,Baymo,Garsen,0.11
+KE-40-00244,Borobini,Garsen,KE-40-00283,Golbanti,Garsen,1.09
+KE-40-00142,Chanani,Galole,KE-40-00143,Chenani,Galole,0.0
+KE-40-00144,Chewani,Galole,KE-40-00210,Mwogahendi,Galole,0.02
+KE-40-00146,Clema Dui,Galole,KE-40-00175,Kilema Dui,Galole,0.0
+KE-40-00272,Fitina,Garsen,KE-40-00369,Nduru,Garsen,1.52
+KE-40-00046,Funi,Bura,KE-40-00047,Funi Dela,Bura,0.05
+KE-40-00047,Funi Dela,Bura,KE-40-00125,Tuni,Bura,0.08
+KE-40-00153,Galole,Galole,KE-40-00162,Hola,Galole,3.34
+KE-40-00191,Makere ya Gwano,Galole,KE-40-00192,Makere Ya Gwano,Galole,2.88
+KE-40-00078,Makini,Bura,KE-40-00079,Makini,Bura,3.38
+KE-40-00194,Malibati,Galole,KE-40-00195,Malibati,Galole,4.7
+KE-40-00196,Malindi,Galole,KE-40-00211,Ngwena,Galole,1.86
+KE-40-00197,Maroni,Galole,KE-40-00198,Maroni,Galole,4.27
+KE-40-00088,Milungani,Bura,KE-40-00206,Milungani,Galole,2.67
+KE-40-00378,Ondara,Garsen,KE-40-00379,Ondara,Garsen,2.85
+KE-40-00384,Ongonyo,Garsen,KE-40-00385,Ongonyo,Garsen,3.84
+KE-40-00402,Samicha,Garsen,KE-40-00403,Samicha,Garsen,2.66
+KE-40-00403,Samicha,Garsen,KE-40-00404,Samicha,Garsen,4.96
+KE-40-00407,Sera,Garsen,KE-40-00408,Sera,Garsen,3.03
+KE-40-00223,Waldena,Galole,KE-40-00166,Kakya,Galole,1.47
+KE-40-00225,Wayu,Galole,KE-40-00226,Wayu,Galole,4.43
+KE-40-00085,Mbalambala,Bura,KE-40-00086,Mbalambala,Bura,5.98
+KE-40-00127,Warable,Bura,KE-40-00128,Warable,Bura,2.57

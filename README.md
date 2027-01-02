@@ -4,17 +4,22 @@ An open, cleaned list of places for delivery: countries, regions, districts, tow
 suburbs and neighbourhoods, starting with Ghana (Greater Accra first). Built from open
 sources, checked by CETECH staff, and published so other sellers can use it.
 
-Status: **release 2026-12-31**, in `releases/current/`. Releases are named by build date from now on; the two builds of 21 December 2026 were labelled 2027.01 and 2027.02. 160,037 places in 7 countries:
+Status: **release 2027-01-02**, in `releases/current/`. Releases are named by build date from now on; the two builds of 21 December 2026 were labelled 2027.01 and 2027.02. 192,781 places in 9 countries:
 
 | Country | Places | Review |
 |---|---|---|
 | Ghana (16 regions) | 21,257 | Greater Accra reviewed by CETECH staff (450 confirmed, 145 supported); other regions are drafts |
-| Nigeria | 70,726 | open-source draft |
+| Nigeria | 70,737 | open-source draft; 104 doubled records joined by comparing the sources, about 2,100 pairs still open |
+| South Africa (9 provinces) | 18,079 | open-source draft, new on 2 January 2027 |
 | Senegal | 16,609 | open-source draft |
 | Benin | 15,871 | open-source draft |
 | Burkina Faso | 15,811 | open-source draft |
+| Kenya (47 counties) | 14,654 | open-source draft, new on 2 January 2027 |
 | Côte d'Ivoire | 14,510 | open-source draft (Abidjan and Yamoussoukro have no district boundaries in open data) |
 | Togo | 5,253 | open-source draft |
+
+Only Ghana has places that a person checked. A draft list is not a finished list: nobody who knows the
+country has looked at it yet.
 
 | Status | Meaning | Shown at checkout by default |
 |---|---|---|
@@ -56,7 +61,7 @@ shopper's country).
 - `<region>/districts.csv`, `possible_duplicates.csv`, `stats.json`
 - `<region>/changes.csv`: what changed since the previous release
 - `packs/<CC>.zip`: each country's list as one file. The CETECH WooCommerce Delivery Engine installs `GH.zip`. The
-  files of the six other countries hold drafts only
+  files of the eight other countries hold drafts only
 - `regions.csv`: the code and name of every region, also old ones that must stay readable, such as Brong-Ahafo
 - `old_ids.csv`: every ID that is no longer offered, with the ID to use now. It is empty where no place takes over
 
@@ -117,6 +122,24 @@ pytest -q
 # optional: --checklist FILE (one name per line) in build_draft.py,
 # and check_districts.py --checklist FILE.csv to compare a district list against open data
 ```
+
+Doubles that the sources themselves settle are joined by `settle_doubles.py`. It writes its answers into
+`regions/<region>/decisions.csv`, signed "Source comparison (not staff-checked)", so a person can overrule them:
+
+```
+python pipeline/settle_doubles.py --release releases/current --regions regions --countries NG KE ZA --date 2027-01-02 --keep-apart ID
+```
+
+It only joins places with the same display name. Two names for one place, such as Bauchi and Yakubu, are left to a person.
+
+Kenya and South Africa (`BOUNDARY_ONLY`, `COUNT_NUMBERS` in `build_draft.py`):
+
+- Kenya's districts are its sub-counties; South Africa's are its district and metropolitan municipalities.
+- Wards (also South Africa's numbered electoral wards), locations and sub-locations are areas on a map, not places people name in an address, so they are left out.
+- Numbers, single letters and Roman numerals must agree before similar names are joined: Extension 1 is not Extension 2.
+  The older countries keep the older rule, because there it would give existing IDs another meaning.
+- The names were compared with the Kenya and South Africa list that the Matlao team made. The neighbourhoods that no open
+  source has wait in `regions/<region>/proposed.csv`.
 
 Merge rules (`build_draft.py`):
 

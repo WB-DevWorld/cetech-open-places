@@ -500,7 +500,7 @@ NG-AB-00498,Ogo-Ubi,,town,Ohafia,,NG-AB,5.73142,7.78328,geonames,geonames,1,,,,2
 NG-AB-00499,Ogo-Ubi,,town,Ohafia,,NG-AB,5.65006,7.76851,geonames,geonames,1,,,,7073276,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-AB-00500,Ogo-Ubi,,town,Ohafia,,NG-AB,5.70031,7.69961,geonames,geonames,1,,,,7075551,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-AB-00501,Ohafia,Ebem | Ebem Ohafia | Isiama | Isiama Ohafia,town,Ohafia,,NG-AB,5.633537,7.828459,osm,"osm,geonames",2,,bc75bece-9f77-47d4-b0b5-67f58fd245a0,n501509753@3,2344131,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-AB-00502,Ohafia,,town,Ohafia,,NG-AB,5.663,7.832,dr5hn,dr5hn,1,,,,,174631,Q7080605,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-AB-00502,Ohafia,,town,Ohafia,,NG-AB,5.663,7.832,dr5hn,dr5hn,1,,,,,174631,Q7080605,,ODbL-1.0 (dr5hn),merged,NG-AB-00501,,Source comparison (not staff-checked),2027-01-02,,,,"Merge into NG-AB-00501 Ohafia: known only from dr5hn's rough position, same name and district, close by",
 NG-AB-00503,Ohafia-Ifigh,,town,Ohafia,,NG-AB,5.61455,7.81191,geonames,"geonames,dr5hn",2,,,,2327494,77057,Q33469000,73355,CC-BY-4.0 (GeoNames); ODbL-1.0 (dr5hn),draft,,,,,,,,,
 NG-AB-00504,Okagwe,,town,Ohafia,,NG-AB,5.68013,7.80455,geonames,geonames,1,,,,2327321,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-AB-00505,Okon,Okoni,town,Ohafia,,NG-AB,5.65,7.883333,osm,"osm,geonames",2,,5251d8e0-ebd2-4805-a0fe-a9a7cc170f75,n501516501@2,2327051,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,

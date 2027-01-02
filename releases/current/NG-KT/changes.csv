@@ -1,5 +1,8 @@
 place_id,name,change,detail
-NG-KT-00362,Charanchi,not in the sources,"kept and marked for checking, needs_check"
-NG-KT-00362,Charanchi,status changed,draft -> needs_check
-NG-KT-00647,Dutsi,not in the sources,"kept and marked for checking, needs_check"
-NG-KT-00647,Dutsi,status changed,draft -> needs_check
+NG-KT-00362,Charanchi,status changed,needs_check -> merged
+NG-KT-00406,Dan Musa,status changed,draft -> merged
+NG-KT-00647,Dutsi,status changed,needs_check -> merged
+NG-KT-00860,Funtua,status changed,draft -> merged
+NG-KT-01018,Kafur,status changed,draft -> merged
+NG-KT-01517,Matazu,status changed,draft -> merged
+NG-KT-01775,Sandamu,status changed,draft -> merged

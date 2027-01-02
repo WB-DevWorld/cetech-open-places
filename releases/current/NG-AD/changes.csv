@@ -1,8 +1,5 @@
 place_id,name,change,detail
-NG-AD-00360,Fufore,not in the sources,"kept and marked for checking, needs_check"
-NG-AD-00360,Fufore,status changed,draft -> needs_check
-NG-AD-01111,Girei,not in the sources,"kept and marked for checking, needs_check"
-NG-AD-01111,Girei,status changed,draft -> needs_check
-NG-AD-02434,Lamurde,not in the sources,"kept and marked for checking, needs_check"
-NG-AD-02434,Lamurde,status changed,draft -> needs_check
-NG-AD-04512,Madagali,added,"town, Madagali"
+NG-AD-00360,Fufore,status changed,needs_check -> merged
+NG-AD-01111,Girei,status changed,needs_check -> merged
+NG-AD-02434,Lamurde,status changed,needs_check -> merged
+NG-AD-03169,Michika,status changed,draft -> merged

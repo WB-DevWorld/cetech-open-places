@@ -1,0 +1,25 @@
+{
+  "region": "ZA-LP",
+  "raw_records": {
+    "osm": 928,
+    "geonames": 1567,
+    "dr5hn": 30
+  },
+  "places": 2096,
+  "by_kind": {
+    "town": 1508,
+    "village": 201,
+    "suburb": 348,
+    "hamlet": 33,
+    "neighbourhood": 6
+  },
+  "by_source_count": {
+    "1": 1736,
+    "2": 342,
+    "3": 18
+  },
+  "possible_duplicates": 52,
+  "fuzzy_merges": 30,
+  "no_district": 1,
+  "checklist": {}
+}

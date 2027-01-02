@@ -37,6 +37,12 @@ KIND_MAP = {
     "village": "village", "hamlet": "hamlet", "isolated_dwelling": "hamlet",
     "PPL": "town", "PPLA": "town", "PPLA2": "town", "PPLA3": "town", "PPLC": "town", "PPLL": "village", "PPLF": "village",
 }
+LANGS = ("en", "ak", "tw", "ee", "gaa", "ha")
+LOCAL_LANGS = {"KE": ("sw",), "ZA": ("af", "zu", "xh", "st", "nso", "tn", "ts", "ve", "ss", "nr")}
+# Here a "locality" without a class is a ward, location or sublocation: a boundary, not a place people name.
+BOUNDARY_ONLY = {"KE", "ZA"}
+WARD = re.compile(r"\bward( \d+)?$", re.I)   # electoral wards, such as "Johannesburg Ward 115"
+COUNT_NUMBERS = {"KE", "ZA"}
 KIND_RANK = {"town": 0, "suburb": 1, "neighbourhood": 2, "village": 3, "hamlet": 4}
 
 
@@ -52,8 +58,16 @@ GENERIC = re.compile(r"\b(residential area|area|estates?|township|community)\b")
 QUALIFIERS = {"north", "south", "east", "west", "new", "old", "central", "upper", "lower", "little", "big"}
 
 
+ROMAN = re.compile(r"[ivx]+")
+
+
 def quals(s):
-    return frozenset(set(norm(s).split()) & QUALIFIERS)
+    """What must agree before two similar names are one place: North, Old... In countries added since 2027 also
+    numbers and single letters, because Extension 1 and Extension 2 are not the same. The older countries keep
+    their first rule: a new one would give an ID that is in use to the neighbour."""
+    w = norm(s).split()
+    return frozenset(x for x in w if x in QUALIFIERS or CC in COUNT_NUMBERS
+                     and (len(x) == 1 or ROMAN.fullmatch(x) or any(ch.isdigit() for ch in x)))
 
 
 def key(s):
@@ -83,7 +97,7 @@ def geom(g):
 def load_region_shapes(data):
     """Land polygons of every region, keyed by ISO 3166-2 code."""
     rows = pq.read_table(os.path.join(data, f"ov_{CC.lower()}_division_area.parquet")).to_pylist()
-    return {r["region"]: geom(r["geometry"]) for r in rows if r["subtype"] == "region" and r["class"] == "land"}
+    return {r["region"]: geom(r["geometry"]) for r in rows if r["subtype"] == "region" and r["class"] == "land" and r["region"]}
 
 
 def region_of(lon, lat, shapes, max_km=1.0):
@@ -117,6 +131,9 @@ def load_overture(data, region):
     for r in pq.read_table(os.path.join(data, f"ov_{CC.lower()}_division.parquet")).to_pylist():
         if FORCED.get(("overture", r["id"]), r["region"]) != region or r["subtype"] not in ("locality", "macrohood", "neighborhood", "microhood"):
             continue
+        if CC in BOUNDARY_ONLY and ((r["subtype"] == "locality" and not r["class"])
+                                    or WARD.search((r["names"] or {}).get("primary") or "")):
+            continue
         g = wkb.loads(r["geometry"]) if isinstance(r["geometry"], (bytes, bytearray)) else r["geometry"]
         p = g.representative_point()
         srcs = r["sources"] or []
@@ -124,11 +141,12 @@ def load_overture(data, region):
         osm_ids = sorted({s["record_id"] for s in srcs if s["dataset"] == "OpenStreetMap"})
         names = r["names"] or {}
         alts = set()
+        langs = LANGS + LOCAL_LANGS.get(CC, ())
         for lang, v in (names.get("common") or []):
-            if lang in ("en", "ak", "tw", "ee", "gaa", "ha") and latin(v):
+            if lang in langs and latin(v):
                 alts.add(v)
         for rule in (names.get("rules") or []):
-            if latin(rule.get("value")) and rule.get("language") in (None, "en", "ak", "tw", "ee", "gaa"):
+            if latin(rule.get("value")) and rule.get("language") in (None, *langs):
                 alts.add(rule["value"])
         local = dict(r["local_type"] or []).get("en")
         kind = KIND_MAP.get(r["class"] or "") or KIND_MAP.get(local or "") or KIND_MAP.get(r["subtype"], "suburb")
@@ -161,7 +179,8 @@ def load_dr5hn(data, region):
     for c in json.load(open(os.path.join(data, "dr5hn", f"{CC.lower()}_cities.json"), encoding="utf-8")):
         if FORCED.get(("dr5hn", str(c["id"])), f"{CC}-" + (c["state_code"] or "")) != region:
             continue
-        out.append({"src": "dr5hn", "src_id": str(c["id"]), "name": c["name"], "alts": {c.get("native") or c["name"]},
+        out.append({"src": "dr5hn", "src_id": str(c["id"]), "name": c["name"].split(",")[0].strip(),   # "Ojo, Lagos" is Ojo
+                    "alts": {c.get("native") or c["name"]},
                     "kind": "town", "lat": float(c["latitude"]), "lon": float(c["longitude"]), "wikidata": c.get("wikiDataId")})
     return out
 

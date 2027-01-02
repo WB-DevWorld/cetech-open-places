@@ -260,4 +260,4 @@ NG-EK-00259,Omu-Ijelu,Omu Ijebu,town,Oye,,NG-EK,7.86313,5.395165,osm,"osm,geonam
 NG-EK-00260,Omu-Titun,,town,Oye,,NG-EK,7.89292,5.40601,geonames,geonames,1,,,,6833154,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-EK-00261,Oye,,town,Oye,,NG-EK,7.881,5.338,dr5hn,dr5hn,1,,,,,174681,,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
 NG-EK-00262,Oye-Ekiti,Oye,town,Oye,,NG-EK,7.79976,5.33242,geonames,"geonames,dr5hn",2,,,,2325238,157076,Q7116252,,CC-BY-4.0 (GeoNames); ODbL-1.0 (dr5hn),draft,,,,,,,,,
-NG-EK-00172,Ikole,,town,Ikole,,NG-EK,7.883,5.516,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),needs_check,,NG-EK-00171,,,,,,,2027-01-01
+NG-EK-00172,Ikole,,town,Ikole,,NG-EK,7.883,5.516,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),merged,NG-EK-00171,NG-EK-00171,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-EK-00171 Ikole: its only source record now belongs to the other place,2027-01-01

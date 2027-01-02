@@ -1054,7 +1054,7 @@ NG-NA-01052,Alagani,,town,Nasarawa Egon,,NG-NA,8.67188,8.49426,geonames,geonames
 NG-NA-01053,Alaru,,town,Nasarawa Egon,,NG-NA,8.65574,8.42556,geonames,geonames,1,,,,12519810,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-NA-01054,Alenwa,,town,Nasarawa Egon,,NG-NA,8.77204,8.53977,geonames,geonames,1,,,,12474497,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-NA-01055,Alizaga,Auzaga,town,Nasarawa Egon,,NG-NA,8.733333,8.55,osm,"osm,geonames",2,,30048fe8-99b0-46a5-84e9-89d6e31a5abc,n501525042@2,2350397,,Q4727566,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-NA-01056,Alizaga,,town,Nasarawa Egon,,NG-NA,8.683333,8.583333,osm,"osm,geonames",2,,e7e26357-2436-4de5-b9ef-364a79c1d78f,n501491436@2,2350398,,Q4727566,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
+NG-NA-01056,Alizaga,,town,Nasarawa Egon,,NG-NA,8.683333,8.583333,osm,"osm,geonames",2,,e7e26357-2436-4de5-b9ef-364a79c1d78f,n501491436@2,2350398,,Q4727566,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),merged,NG-NA-01055,,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-NA-01055 Alizaga: both are Wikidata Q4727566,
 NG-NA-01057,Alogani,,town,Nasarawa Egon,,NG-NA,8.71667,8.53333,geonames,geonames,1,,,,2350355,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-NA-01058,Andom,,town,Nasarawa Egon,,NG-NA,8.59295,8.27922,geonames,geonames,1,,,,12519809,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-NA-01059,Angwan-Dankuruma,,town,Nasarawa Egon,,NG-NA,8.74293,8.24995,geonames,geonames,1,,,,12519834,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
@@ -1179,7 +1179,7 @@ NG-NA-01177,Mada,,town,Obi,,NG-NA,8.42584,8.73012,geonames,geonames,1,,,,1344794
 NG-NA-01178,Mandar,,town,Obi,,NG-NA,8.30353,8.82227,geonames,geonames,1,,,,2330946,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-NA-01179,Mutundaya,,town,Obi,,NG-NA,8.46045,8.63654,geonames,geonames,1,,,,2329633,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-NA-01180,Obi,,town,Obi,,NG-NA,8.36922,8.77383,geonames,geonames,1,,,,2328290,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-NA-01181,Obi,,town,Obi,,NG-NA,8.37,8.736,dr5hn,dr5hn,1,,,,,174607,Q7074909,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-NA-01181,Obi,,town,Obi,,NG-NA,8.37,8.736,dr5hn,dr5hn,1,,,,,174607,Q7074909,,ODbL-1.0 (dr5hn),merged,NG-NA-01180,,Source comparison (not staff-checked),2027-01-02,,,,"Merge into NG-NA-01180 Obi: known only from dr5hn's rough position, same name and district, close by",
 NG-NA-01182,Paar,,town,Obi,,NG-NA,8.41714,8.7215,geonames,geonames,1,,,,12121811,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-NA-01183,Sev,,town,Obi,,NG-NA,8.28721,8.52826,geonames,geonames,1,,,,12121797,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-NA-01184,Shitire,,town,Obi,,NG-NA,8.36119,8.9316,geonames,geonames,1,,,,2323116,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
@@ -1534,4 +1534,4 @@ NG-NA-01533,Wudi-Gambo,,town,Wamba,,NG-NA,8.86205,8.58631,geonames,geonames,1,,,
 NG-NA-01534,Wuji,,town,Wamba,,NG-NA,8.90221,8.61001,geonames,geonames,1,,,,12474212,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-NA-01535,Wujuko,,town,Wamba,,NG-NA,8.93383,8.55603,geonames,geonames,1,,,,12473787,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-NA-01536,Wunju,,town,Wamba,,NG-NA,8.96102,8.67869,geonames,geonames,1,,,,12474196,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-NA-01417,Toto,,town,Toto,,NG-NA,8.262,7.197,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),needs_check,,NG-NA-01416,,,,,,,2027-01-01
+NG-NA-01417,Toto,,town,Toto,,NG-NA,8.262,7.197,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),merged,NG-NA-01416,NG-NA-01416,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-NA-01416 Toto: its only source record now belongs to the other place,2027-01-01

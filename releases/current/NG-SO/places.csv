@@ -950,7 +950,7 @@ NG-SO-00949,Guidan Bawa,Gidan Bawa,town,Isa,,NG-SO,13.222791,6.721457,osm,"osm,g
 NG-SO-00950,Guidan Fadama,Gidan Fadama,town,Isa,,NG-SO,13.124848,6.536051,osm,"osm,geonames",2,,72eaa086-2757-409e-aca1-39c8548afdf3,n501468521@2,2341044,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-SO-00951,Guidan Malijatu,Gidan Malijatu,town,Isa,,NG-SO,13.18886,6.04107,geonames,geonames,1,,,,2340858,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-SO-00952,Isa,,town,Isa,,NG-SO,13.202844,6.405723,osm,"osm,geonames",2,,77a1f2f9-d4a9-4e56-911b-f6900c994406,n501498270@4,2337275,,Q6075662,146103,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-SO-00953,Isa,,town,Isa,,NG-SO,13.205,6.357,dr5hn,dr5hn,1,,,,,174470,Q6075662,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-SO-00953,Isa,,town,Isa,,NG-SO,13.205,6.357,dr5hn,dr5hn,1,,,,,174470,Q6075662,,ODbL-1.0 (dr5hn),merged,NG-SO-00952,,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-SO-00952 Isa: both are Wikidata Q6075662,
 NG-SO-00954,Isa North,,town,Isa,,NG-SO,13.213642,6.39317,osm,osm,1,,6906394f-fc67-4cb7-9f25-b1e7d84ac15f,r3707485@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-SO-00955,Isa South,,town,Isa,,NG-SO,13.166367,6.385775,osm,osm,1,,12cf42ef-b5c4-4ca5-9ff5-81a2d66ce454,r3707486@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-SO-00956,Kaiaji,,town,Isa,,NG-SO,13.137315,6.48319,osm,"osm,geonames",2,,be067f04-9fbd-4ddc-8963-164961cafd3f,n501344856@3,2335598,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
@@ -1946,7 +1946,7 @@ NG-SO-01945,Tunga Woru,,town,Wamako,,NG-SO,13.00882,5.20221,geonames,geonames,1,
 NG-SO-01946,Tungan Baso,Tunga Baso,town,Wamako,,NG-SO,13.033615,5.11264,osm,"osm,geonames",2,,4b007526-3377-4aa8-82cf-0a0873f56273,n501482623@2,7017665,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-SO-01947,Ungwa Ruwa,,town,Wamako,,NG-SO,13.17216,5.17584,geonames,geonames,1,,,,7012979,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-SO-01948,Wamako,Wamakka | Wamakko,town,Wamako,,NG-SO,13.029914,5.09648,osm,"osm,geonames",2,merged by similar spelling: 'Wamako' (osm) 1.1 km away,af4b483d-dbbf-4af7-a5b0-6e82b023eec8;dea705d7-7425-4856-bc93-1533cabafe8d,n501422443@2;r3707632@1,2319258,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-SO-01949,Wamako,,town,Wamako,,NG-SO,13.08,5.078,dr5hn,dr5hn,1,,,,,174764,Q7966899,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-SO-01949,Wamako,,town,Wamako,,NG-SO,13.08,5.078,dr5hn,dr5hn,1,,,,,174764,Q7966899,,ODbL-1.0 (dr5hn),merged,NG-SO-01948,,Source comparison (not staff-checked),2027-01-02,,,,"Merge into NG-SO-01948 Wamako: known only from dr5hn's rough position, same name and district, close by",
 NG-SO-01950,Yaaba,,town,Wamako,,NG-SO,13.000615,5.167959,osm,"osm,geonames",2,,2cd1868f-057b-4e90-b012-938def9446ed,n501495424@4,7013074,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-SO-01951,Yarume,,town,Wamako,,NG-SO,13.008307,4.994111,osm,"osm,geonames",2,,35cda146-c9c4-4dd2-a1d8-ef84b28378a3,n501484300@4,7007774,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-SO-01952,Yarume Rafi,,town,Wamako,,NG-SO,13.00837,4.98509,geonames,geonames,1,,,,7007513,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
@@ -2095,4 +2095,4 @@ NG-SO-02094,Yabo A,,town,Yabo,,NG-SO,12.705751,5.025188,osm,osm,1,,18b650ae-45da
 NG-SO-02095,Yabo B,,town,Yabo,,NG-SO,12.720625,4.989008,osm,osm,1,,a731a744-c9b2-4ee8-a85c-b02aa9728f76,r3707637@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-SO-02096,Yakunari,Yakanari,town,Yabo,,NG-SO,12.835258,4.825122,osm,"osm,geonames",2,,7fcebc5e-de8c-405a-9b34-e86acc0b2ece,n501515456@2,2318476,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-SO-02097,Zezi,,town,Yabo,,NG-SO,12.750398,5.068284,osm,"osm,geonames",2,,764e68f3-1f12-41a3-b3d1-c76301338087,n501521285@2,7021683,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-SO-00266,Gada,,town,Gada,,NG-SO,13.679,5.738,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),needs_check,,NG-SO-00265,,,,,,,2027-01-01
+NG-SO-00266,Gada,,town,Gada,,NG-SO,13.679,5.738,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),merged,NG-SO-00265,NG-SO-00265,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-SO-00265 Gada: its only source record now belongs to the other place,2027-01-01

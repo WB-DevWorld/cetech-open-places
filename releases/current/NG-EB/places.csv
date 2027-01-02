@@ -96,7 +96,7 @@ NG-EB-00094,Uburu-Amachi,,town,Abakaliki,,NG-EB,6.28085,8.20499,geonames,geoname
 NG-EB-00095,Ugbuloke,,town,Abakaliki,,NG-EB,6.27745,8.08878,geonames,geonames,1,,,,2320841,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-EB-00096,Umuome,,town,Abakaliki,,NG-EB,6.19455,8.06967,geonames,geonames,1,,,,9273975,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-EB-00097,Afikpo,Ehugbo,town,Afikpo North,,NG-EB,5.88379,7.937207,osm,"osm,geonames,dr5hn",3,,175fa37b-bb9a-4289-b111-eafa61ff3455,n501493222@5,2352250,76754,Q4689247,71866,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames); ODbL-1.0 (dr5hn),draft,,,,,,,,,
-NG-EB-00098,Afikpo,,town,Afikpo North,,NG-EB,5.858,7.923,dr5hn,dr5hn,1,,,,,174215,Q4689249,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-EB-00098,Afikpo,,town,Afikpo North,,NG-EB,5.858,7.923,dr5hn,dr5hn,1,,,,,174215,Q4689249,,ODbL-1.0 (dr5hn),merged,NG-EB-00097,,Source comparison (not staff-checked),2027-01-02,,,,"Merge into NG-EB-00097 Afikpo: known only from dr5hn's rough position, same name and district, close by",
 NG-EB-00099,Amangbara,,town,Afikpo North,,NG-EB,5.88313,7.95031,geonames,geonames,1,,,,7075490,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-EB-00100,Amaseri,,town,Afikpo North,,NG-EB,5.913953,7.883477,osm,"osm,geonames",2,,a980663c-4d17-483c-b1b3-d71e3dbeb237,n10964112716@1,2350175,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-EB-00101,Amate Enu,,town,Afikpo North,,NG-EB,5.95,7.933333,osm,"osm,geonames",2,,e8e9a086-d6a6-49e1-b721-758785708c4d,n501517093@2,2350168,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,

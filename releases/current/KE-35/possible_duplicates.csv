@@ -1,0 +1,8 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+KE-35-00031,Njabini,Kinangop,KE-35-00040,South Kinangop,Kinangop,1.11
+KE-35-00031,Njabini,Kinangop,KE-35-00032,Njabini,Kinangop,2.84
+KE-35-00036,Ol Aragwai,Kinangop,KE-35-00037,Ol Aragwai Settlement,Kinangop,3.87
+KE-35-00104,Ngorika Settlement,Ol Kalou,KE-35-00105,Ngorika Settlement,Ol Kalou,4.52
+KE-35-00130,Ol Kalou Settlement,Oljoro Orok,KE-35-00087,Ol Kalou Settlement,Ndaragwa,5.57
+KE-35-00136,Silibwet Settlement,Oljoro Orok,KE-35-00137,Silibwet Settlement,Oljoro Orok,5.93
+KE-35-00071,Wanjohi,Kipipiri,KE-35-00072,Wanjohi Settlement,Kipipiri,3.31

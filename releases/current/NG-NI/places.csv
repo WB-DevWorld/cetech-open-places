@@ -3219,7 +3219,7 @@ NG-NI-03218,Kutudibi,,town,Tafa,,NG-NI,9.27668,7.29708,geonames,geonames,1,,,,23
 NG-NI-03219,Kwalada,,town,Tafa,,NG-NI,9.3276,7.28191,geonames,geonames,1,,,,2332883,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-NI-03220,Rafin Kaffi,,town,Tafa,,NG-NI,9.22167,7.21484,geonames,geonames,1,,,,2590106,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-NI-03221,Tafa,,town,Tafa,,NG-NI,9.24549,7.28925,geonames,geonames,1,,,,10400281,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-NI-03222,Tafa,,town,Tafa,,NG-NI,9.248,7.263,dr5hn,dr5hn,1,,,,,174727,Q7674909,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-NI-03222,Tafa,,town,Tafa,,NG-NI,9.248,7.263,dr5hn,dr5hn,1,,,,,174727,Q7674909,,ODbL-1.0 (dr5hn),merged,NG-NI-03221,,Source comparison (not staff-checked),2027-01-02,,,,"Merge into NG-NI-03221 Tafa: known only from dr5hn's rough position, same name and district, close by",
 NG-NI-03223,Tunga Bai,,town,Tafa,,NG-NI,9.22629,7.21046,geonames,geonames,1,,,,2321481,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-NI-03224,Tunga Gwuntu,,town,Tafa,,NG-NI,9.216473,7.22247,osm,"osm,geonames",2,,742db1e5-b4a2-4764-83f1-010dd10d2cfc,n501457465@2,2321461,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-NI-03225,Tunga Mekidi,Tungan Mekidi,town,Tafa,,NG-NI,9.219254,7.22367,osm,"osm,geonames",2,merged by similar spelling: 'Tungan Mekidi' (geonames) 0.3 km away,74d691c4-6333-494b-bf35-15b61e0ec582,n501494538@2,2590107,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
@@ -3287,4 +3287,4 @@ NG-NI-03286,Zanangphausa,,town,Wushishi,,NG-NI,9.65394,6.04896,geonames,geonames
 NG-NI-03287,Zaragi,,town,Wushishi,,NG-NI,9.65606,6.01805,geonames,geonames,1,,,,2317787,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-NI-03288,Zeru,,town,Wushishi,,NG-NI,9.56832,6.08471,geonames,geonames,1,,,,10336980,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-NI-03289,Zungeru,zong gai lu | zwngrw,town,Wushishi,,NG-NI,9.806177,6.1514,osm,"osm,geonames,dr5hn",3,,af05ef13-37e0-44c8-a3e0-b33a3b80e340,n501471076@3,2317569,77152,Q8075286,24447,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames); ODbL-1.0 (dr5hn),draft,,,,,,,,,
-NG-NI-02156,Mokwa,,town,Mokwa,,NG-NI,9.121,5.324,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),needs_check,,NG-NI-02155,,,,,,,2027-01-01
+NG-NI-02156,Mokwa,,town,Mokwa,,NG-NI,9.121,5.324,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),merged,NG-NI-02155,NG-NI-02155,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-NI-02155 Mokwa: its only source record now belongs to the other place,2027-01-01

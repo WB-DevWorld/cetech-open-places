@@ -26,7 +26,7 @@ NG-KO-00024,Adogo,,town,Ajaokuta,,NG-KO,7.51004,6.4798,geonames,geonames,1,,,,23
 NG-KO-00025,Ajaokuta,,town,Ajaokuta,,NG-KO,7.563997,6.629117,osm,osm,1,,aaf49a2b-967d-4c6f-aa81-a33079667f1b,n6251483260@1,,,Q3509230,16039,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-KO-00026,Ajaokuta,,village,Ajaokuta,,NG-KO,7.463157,6.693639,osm,osm,1,,0222eed1-4547-4380-983b-1f512e880b5e,n501522683@2,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-KO-00027,Ajaokuta,QJK,town,Ajaokuta,,NG-KO,7.56229,6.65497,geonames,"geonames,dr5hn",2,,,,2351470,165307,Q33420633,15144,CC-BY-4.0 (GeoNames); ODbL-1.0 (dr5hn),draft,,,,,,,,,
-NG-KO-00722,Ajaokuta,,town,Ajaokuta,,NG-KO,7.52351,6.5813,dr5hn,dr5hn,1,,,,,212811,Q3509230,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-KO-00722,Ajaokuta,,town,Ajaokuta,,NG-KO,7.52351,6.5813,dr5hn,dr5hn,1,,,,,212811,Q3509230,,ODbL-1.0 (dr5hn),merged,NG-KO-00025,,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-KO-00025 Ajaokuta: both are Wikidata Q3509230,
 NG-KO-00028,Eganyi,,village,Ajaokuta,,NG-KO,7.525309,6.462525,osm,osm,1,,e7f06ef7-d516-46eb-9cc1-e745fb6bef97,n501514565@2,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-KO-00029,Ero,,town,Ajaokuta,,NG-KO,7.5793,6.6914,geonames,geonames,1,,,,2343171,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-KO-00030,Gbakel,,town,Ajaokuta,,NG-KO,7.26572,6.66584,geonames,geonames,1,,,,2341502,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,

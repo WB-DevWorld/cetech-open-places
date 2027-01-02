@@ -1,0 +1,25 @@
+{
+  "region": "ZA-MP",
+  "raw_records": {
+    "osm": 498,
+    "geonames": 794,
+    "dr5hn": 35
+  },
+  "places": 1034,
+  "by_kind": {
+    "town": 791,
+    "village": 60,
+    "suburb": 172,
+    "hamlet": 9,
+    "neighbourhood": 2
+  },
+  "by_source_count": {
+    "2": 212,
+    "1": 794,
+    "3": 28
+  },
+  "possible_duplicates": 27,
+  "fuzzy_merges": 15,
+  "no_district": 0,
+  "checklist": {}
+}

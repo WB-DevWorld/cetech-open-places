@@ -1272,4 +1272,4 @@ NG-ON-01270,Sanusi,,town,Ọ̀wọ̀,,NG-ON,7.011,5.6217,geonames,geonames,1,,,,
 NG-ON-01271,Sasere,,town,Ọ̀wọ̀,,NG-ON,7.2498,5.4548,geonames,geonames,1,,,,6832965,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-ON-01272,Shashere,,town,Ọ̀wọ̀,,NG-ON,7.2946,5.6401,osm,"osm,geonames",2,,d1bb825c-f263-44f3-8c01-9b9ac121133b,n501394704@2,6833003,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-ON-01273,Ubale,,town,Ọ̀wọ̀,,NG-ON,7.1821,5.4927,geonames,geonames,1,,,,6832896,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-ON-00788,Irele,,town,Irele,,NG-ON,6.479,4.983,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),needs_check,,NG-ON-00787,,,,,,,2027-01-01
+NG-ON-00788,Irele,,town,Irele,,NG-ON,6.479,4.983,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),merged,NG-ON-00787,NG-ON-00787,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-ON-00787 Irele: its only source record now belongs to the other place,2027-01-01

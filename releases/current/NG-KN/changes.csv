@@ -1,11 +1,19 @@
 place_id,name,change,detail
-NG-KN-00111,Albasu,not in the sources,"kept and marked for checking, needs_check"
-NG-KN-00111,Albasu,status changed,draft -> needs_check
-NG-KN-01662,Kiru,not in the sources,"kept and marked for checking, needs_check"
-NG-KN-01662,Kiru,status changed,draft -> needs_check
-NG-KN-02227,Rano,not in the sources,"kept and marked for checking, needs_check"
-NG-KN-02227,Rano,status changed,draft -> needs_check
-NG-KN-02863,Tudun Wada,not in the sources,"kept and marked for checking, needs_check"
-NG-KN-02863,Tudun Wada,status changed,draft -> needs_check
-NG-KN-02951,Ungogo,not in the sources,"kept and marked for checking, needs_check"
-NG-KN-02951,Ungogo,status changed,draft -> needs_check
+NG-KN-00002,Ajingi,status changed,draft -> merged
+NG-KN-00368,Bunkure,status changed,draft -> merged
+NG-KN-00856,Fagge,status changed,draft -> merged
+NG-KN-00907,Gabasawa,status changed,draft -> merged
+NG-KN-01189,Gezawa,status changed,draft -> merged
+NG-KN-01289,Gwale,status changed,draft -> merged
+NG-KN-01338,Gwarzo,status changed,draft -> merged
+NG-KN-01427,Kabo,status changed,draft -> merged
+NG-KN-01495,Karaye,status changed,draft -> merged
+NG-KN-01662,Kiru,status changed,needs_check -> merged
+NG-KN-01746,Kumbotso,status changed,draft -> merged
+NG-KN-01984,Makoda,status changed,draft -> merged
+NG-KN-02110,Minjibir,status changed,draft -> merged
+NG-KN-02227,Rano,status changed,needs_check -> merged
+NG-KN-02725,Tsanyawa,status changed,draft -> merged
+NG-KN-02863,Tudun Wada,status changed,needs_check -> merged
+NG-KN-03027,Warawa,status changed,draft -> merged
+NG-KN-03095,Wudil,status changed,draft -> merged
