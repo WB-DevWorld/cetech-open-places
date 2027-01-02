@@ -1,0 +1,5 @@
+name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
+Opukushi,Ekeremor,4.91,5.773889,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q124570597,CC0-1.0 (Wikidata),,draft,Check pin,
+Yenogoa,Ogbia,4.865346,6.326045,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q106588814,CC0-1.0 (Wikidata),,draft,Check pin,
+Ikpide,Sagbama,5.305098,6.37562,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q17109069,CC0-1.0 (Wikidata),,draft,Check pin,
+Odawu,Yenegoa,5.170662,6.499391,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q136714056,CC0-1.0 (Wikidata),,draft,Check pin,

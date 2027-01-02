@@ -1,0 +1,5 @@
+name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
+Anna Post Office- Zamfara State,Bakura,12.775699,5.702095,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q113367785,CC0-1.0 (Wikidata),,draft,Check pin,
+Lingyado,Maru,11.785,6.3315,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q12368847,CC0-1.0 (Wikidata),,draft,Check pin,
+Fafara,Zurmi,12.777421,6.780185,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q109907749,CC0-1.0 (Wikidata),,draft,Check pin,
+Kwashbawa,Zurmi,12.85,6.7333,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125908411,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 36/14/06

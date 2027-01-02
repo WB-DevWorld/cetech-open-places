@@ -1,3 +1,20 @@
 name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
 Lafenwa,Abeokuta North,7.165339,3.31517,Position: the middle of 5 businesses whose address names it,Source comparison (not staff-checked),2027-01-02,neighbourhood,,overture places,CDLA-Permissive-2.0 (Overture places),,supported,Check pin,INEC ward 27/01/08
 Oke Sopin,Ijebu North,6.96801,4.0,Position: the middle of 3 businesses whose address names it,Source comparison (not staff-checked),2027-01-02,neighbourhood,,overture places,CDLA-Permissive-2.0 (Overture places),,supported,Check pin,INEC ward 27/09/06
+Onigbado,Abeokuta North,7.336748,3.070846,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q109918206,CC0-1.0 (Wikidata),,draft,Check pin,
+Ago -Ika,Abeokuta South,7.163371,3.333071,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q130493742,CC0-1.0 (Wikidata),,draft,Check pin,
+Ago-Oba,Abeokuta South,7.15,3.35,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q4693314,CC0-1.0 (Wikidata),,draft,Check pin,
+Breadsmith Restaurant,Ado Odo/Ota,6.698524,3.255357,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q112973974,CC0-1.0 (Wikidata),,draft,Check pin,
+Isale ago,Ado Odo/Ota,6.704625,3.140326,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q123216652,CC0-1.0 (Wikidata),,draft,Check pin,
+Oju ore,Ado Odo/Ota,6.692643,3.236561,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q130493588,CC0-1.0 (Wikidata),,draft,Check pin,
+Sango,Ado Odo/Ota,6.7119,3.2533,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q107352094,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 27/03/04
+Aiyepe Post Office- Ogun State,Ifo,6.698886,3.300978,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q113220541,CC0-1.0 (Wikidata),,draft,Check pin,
+Odosenlu Alaro,Ijebu North East,6.8521,3.9682,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q7078048,CC0-1.0 (Wikidata),,draft,Check pin,
+Iwoye-Ketu,Imeko Afon,7.556667,2.749722,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q25052947,CC0-1.0 (Wikidata),,draft,Check pin,
+Aare Village,Obafemi Owode,6.96784,3.585889,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,osm,ODbL-1.0 (OpenStreetMap),,draft,Check pin,
+Arepo,Obafemi Owode,6.6969,3.4197,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q30688309,CC0-1.0 (Wikidata),,draft,Check pin,
+Ikangba,Odogbolu,6.7724,3.8967,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q5995351,CC0-1.0 (Wikidata),,draft,Check pin,
+Irete,Odogbolu,6.701404,3.863623,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,osm,ODbL-1.0 (OpenStreetMap),,draft,Check pin,
+Jobore,Odogbolu,6.709893,3.866488,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,osm,ODbL-1.0 (OpenStreetMap),,draft,Check pin,
+Iwoye Ilogbo,Yewa South,6.800315,3.013818,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q130493701,CC0-1.0 (Wikidata),,draft,Check pin,
+Pahayi,Yewa South,6.846944,2.938056,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q7124539,CC0-1.0 (Wikidata),,draft,Check pin,

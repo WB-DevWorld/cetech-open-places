@@ -1,3 +1,18 @@
 name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
 Ilare Ijesa,Obokun,7.791679,4.786072,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
 Ayetoro,Olorunda,7.783313,4.560631,Position: the middle of 5 businesses whose address names it,Source comparison (not staff-checked),2027-01-02,neighbourhood,,overture places,CDLA-Permissive-2.0 (Overture places),,supported,Check pin,INEC ward 29/27/08
+Iree,Aiyedade,7.55,4.43,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q15043624,CC0-1.0 (Wikidata),,draft,Check pin,
+Ago Ilobu,Egbedore,7.845559,4.492853,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q111234509,CC0-1.0 (Wikidata),,draft,Check pin,
+Oba-Igbomina,Ifedayo,7.9425,4.9548,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q7074537,CC0-1.0 (Wikidata),,draft,Check pin,
+Ora-Igbomina,Ifedayo,8.0401,5.0573,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q7099188,CC0-1.0 (Wikidata),,draft,Check pin,
+Oke Ayo Ilesa,Ilesha East,7.616584,4.739988,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q125524014,CC0-1.0 (Wikidata),,draft,Check pin,
+Ido Ìjèsà,Ilesha West,7.6152,4.7108,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q125524021,CC0-1.0 (Wikidata),,draft,Check pin,
+Okesa Ilesa,Ilesha West,7.611441,4.709809,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q125524017,CC0-1.0 (Wikidata),,draft,Check pin,
+Ada Post Office - Osun State,Odo Otin,7.939674,4.746302,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q113138874,CC0-1.0 (Wikidata),,draft,Check pin,
+Adejare Community Osogbo,Olorunda,7.782671,4.541814,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q114651972,CC0-1.0 (Wikidata),,draft,Check pin,
+Ere ijesa,Oriade,7.721066,4.789219,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q30673976,CC0-1.0 (Wikidata),,draft,Check pin,
+Ikeji-Arakeji,Oriade,7.4278,4.8872,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q5995791,CC0-1.0 (Wikidata),,draft,Check pin,
+Ifon Osun,Orolu,7.8594,4.4697,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q5991235,CC0-1.0 (Wikidata),,draft,Check pin,
+Ayegun Community,Osogbo,7.785734,4.58739,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q114181457,CC0-1.0 (Wikidata),,draft,Check pin,
+Baale Amulegbaro Jagun Oninlo Estate,Osogbo,7.753861,4.595945,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q114681294,CC0-1.0 (Wikidata),,draft,Check pin,
+Oke Baale,Osogbo,7.765872,4.572286,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q114689194,CC0-1.0 (Wikidata),,draft,Check pin,

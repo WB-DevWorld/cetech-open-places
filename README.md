@@ -4,17 +4,17 @@ An open, cleaned list of places for delivery: countries, regions, districts, tow
 suburbs and neighbourhoods, starting with Ghana (Greater Accra first). Built from open
 sources, checked by CETECH staff, and published so other sellers can use it.
 
-Status: **release 2027-01-02.2**, in `releases/current/`. Releases are named by build date from now on; the two builds of 21 December 2026 were labelled 2027.01 and 2027.02. 194,684 places in 9 countries:
+Status: **release 2027-01-02.3**, in `releases/current/`. Releases are named by build date from now on; the two builds of 21 December 2026 were labelled 2027.01 and 2027.02. 197,976 places in 9 countries:
 
 | Country | Places | Review |
 |---|---|---|
-| Ghana (16 regions) | 21,309 | 478 confirmed by CETECH staff, almost all in Greater Accra; 5,013 backed by a public record or the owner's approval |
-| Nigeria | 70,874 | 14,308 backed by an official record; 417 doubled records joined, 168 pairs still open |
-| South Africa (9 provinces) | 19,121 | 4,694 backed by an official record; new on 2 January 2027 |
+| Ghana (16 regions) | 21,486 | 478 confirmed by CETECH staff, almost all in Greater Accra; 5,013 backed by a public record or the owner's approval |
+| Nigeria | 73,567 | 14,492 backed by an official record; 417 doubled records joined, 168 pairs still open |
+| South Africa (9 provinces) | 19,496 | 4,830 backed by an official record; new on 2 January 2027 |
 | Senegal | 16,609 | open-source draft |
 | Benin | 15,871 | open-source draft |
 | Burkina Faso | 15,811 | open-source draft |
-| Kenya (47 counties) | 15,326 | 4,066 backed by an official record; new on 2 January 2027 |
+| Kenya (47 counties) | 15,373 | 4,113 backed by an official record; new on 2 January 2027 |
 | Côte d'Ivoire | 14,510 | open-source draft (Abidjan and Yamoussoukro have no district boundaries in open data) |
 | Togo | 5,253 | open-source draft |
 
@@ -41,7 +41,7 @@ or Central and keep their `GH-AA-` IDs.
 | Countries, regions (ISO 3166-2, 16 regions) | dr5hn countries-states-cities | ODbL 1.0 |
 | Districts (29 in Greater Accra) with boundaries | OpenStreetMap via Overture Maps divisions | ODbL 1.0 |
 | Towns, suburbs, neighbourhoods | OpenStreetMap via Overture, GeoNames, dr5hn | ODbL 1.0, CC BY 4.0 |
-| Missing areas, 2 January 2027 | Named residential areas of OpenStreetMap; the middle of businesses whose address names the area (Overture places) | ODbL 1.0, CDLA-Permissive 2.0 |
+| Missing areas, 2 January 2027 | Named residential areas of OpenStreetMap; settlements of Wikidata; the middle of businesses whose address names the area (Overture places) | ODbL 1.0, CC0, CDLA-Permissive 2.0 |
 | Confirmations, fixes, missing places | CETECH staff and riders | ODbL 1.0 |
 | A few points for staff-added places | Open Admin Data | CC BY 4.0 |
 | Evidence keys (not data) | Nigeria: INEC wards and polling units. Kenya: the 2019 census (KNBS) and the wards and polling stations of the IEBC. South Africa: the postcode list of the Post Office. Ghana: Electoral Commission polling stations, Ministry of Finance assembly register and budgets, district plans | cited in `regions/*/references.csv` |
@@ -144,7 +144,8 @@ python pipeline/compare_records.py --country NG --data data/NG --records records
 - It needs two more files per country in `data/`: `ov_land_use.parquet` and `ov_place.parquet` (Overture, named residential
   areas and businesses). The record files are made by hand from the official lists and are not published here.
 - A name counts only in its own district, or near its own town. Names of common words, such as New Market, prove nothing.
-- A missing official name gets a position only when 3 or more businesses close together have it in their address.
+- A missing official name gets a position from Wikidata, from the OpenStreetMap export of the UN's data site, or when 3 or
+  more businesses close together have it in their address. Settlements of Wikidata that are nowhere near are added as drafts.
 - `regions/district_names.csv` corrects districts that the map names wrongly (Katsina was "Muhammadu Dikko Stadium").
 
 What the official lists have, and how much of it this list has (2 January 2027):
@@ -153,11 +154,11 @@ What the official lists have, and how much of it this list has (2 January 2027):
 |---|---|---|
 | Ghana: metropolitan, municipal and district assemblies | 261 | 261 |
 | Nigeria: local government areas (INEC) | 774 | 773, without Bakassi, which the map doesn't draw |
-| Nigeria: electoral wards (INEC; numbered wards of one name count once) | 7,576 | 3,714 |
-| Kenya: counties / wards (IEBC) | 47 / 1,450 | 47 / 1,015 |
-| Kenya: locations and sub-locations (2019 census) | 10,116 | 3,712 |
+| Nigeria: electoral wards (INEC; numbered wards of one name count once) | 7,576 | 3,906 |
+| Kenya: counties / wards (IEBC) | 47 / 1,450 | 47 / 1,016 |
+| Kenya: locations and sub-locations (2019 census) | 10,116 | 3,729 |
 | South Africa: provinces / districts and metros | 9 / 52 | 9 / 52 |
-| South Africa: postcode places (Post Office; extensions count once) | 10,889 | 4,821 |
+| South Africa: postcode places (Post Office; extensions count once) | 10,889 | 4,978 |
 
 Most names that are missing are villages or parts of a place that no open source gives a position for.
 

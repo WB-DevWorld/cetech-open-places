@@ -1,0 +1,17 @@
+name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
+Alim Gora,Ardo-Kola,8.98044,11.105713,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q116041857,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 34/01/01
+Zongon Kombi,Ardo-Kola,8.710445,11.075159,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q116042075,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 34/01/10
+Bali Post Office - Taraba State,Bali,7.863176,10.973454,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q113522209,CC0-1.0 (Wikidata),,draft,Check pin,
+Lara,Bali,7.907611,10.411767,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q115908043,CC0-1.0 (Wikidata),,draft,Check pin,
+Abbare Yelwa,Jalingo,9.008817,11.239578,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q116026017,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 34/07/01
+Barade,Jalingo,8.890771,11.313398,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q116026048,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 34/07/02
+Kachalla Sembe,Jalingo,8.8701,11.3906,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q116026055,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 34/07/03
+Majidadi,Jalingo,8.881176,11.322539,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q116025964,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 34/07/05
+Mayo Goi,Jalingo,8.912068,11.352131,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q116026099,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 34/07/06
+Sarkin Dawaki,Jalingo,8.886898,11.355881,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q116026141,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 34/07/07
+Sintali,Jalingo,8.893755,11.362528,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q116026033,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 34/07/08
+Turaki A,Jalingo,8.893041,11.365289,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q116026181,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 34/07/09
+Muri Emirate,Karim Lamido,9.229792,10.812699,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q123697052,CC0-1.0 (Wikidata),,draft,Check pin,
+Baissa Post Office - Taraba State,Kurmi,7.229121,10.628305,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q113520748,CC0-1.0 (Wikidata),,draft,Check pin,
+Manta Takum,Takum,7.26667,9.98333,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q142381296,CC0-1.0 (Wikidata),,draft,Check pin,
+Tola-Binyeri District,Zing,8.75005,11.8333,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q7814081,CC0-1.0 (Wikidata),,draft,Check pin,

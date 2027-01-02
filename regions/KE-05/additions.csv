@@ -1,0 +1,4 @@
+name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
+Korkitony,Keiyo North,0.841111,35.498333,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q6432331,CC0-1.0 (Wikidata),,supported,Check pin,KNBS 2019 vol. II p. 151
+Changach,Keiyo South,0.433333,35.583333,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q2805865,CC0-1.0 (Wikidata),,supported,Check pin,KNBS 2019 vol. II p. 152
+Embobut,Marakwet West,1.216667,35.633333,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q5370100,CC0-1.0 (Wikidata),,supported,Check pin,KNBS 2019 vol. II p. 153

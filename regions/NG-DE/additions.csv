@@ -1,2 +1,60 @@
 name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
 Ubeji Community Warri,Warri South,5.573,5.695207,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Ugboba,Aniocha North,6.417863,6.489297,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q28402286,CC0-1.0 (Wikidata),,draft,Check pin,
+Ewulu,Aniocha South,6.039172,6.546316,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q139311446,CC0-1.0 (Wikidata),,draft,Check pin,
+Ikelike,Aniocha South,6.1792,6.5255,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q121359310,CC0-1.0 (Wikidata),,draft,Check pin,
+Ishekpe,Aniocha South,6.1792,6.5255,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q121359355,CC0-1.0 (Wikidata),,draft,Check pin,
+Odoghu,Aniocha South,6.1195,6.5065,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q139540248,CC0-1.0 (Wikidata),,draft,Check pin,
+Agbodobiri,Burutu,5.37,5.54,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q139497173,CC0-1.0 (Wikidata),,draft,Check pin,
+Makanima,Burutu,5.3,5.5,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q139552514,CC0-1.0 (Wikidata),,draft,Check pin,
+Ngbilebiri,Burutu,5.32,5.49,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q139504596,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 10/04/07
+Nuwalogye,Burutu,5.28,5.47,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q139556186,CC0-1.0 (Wikidata),,draft,Check pin,
+Ogbeingbene,Burutu,5.31,5.48,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q139499437,CC0-1.0 (Wikidata),,draft,Check pin,
+Ogbolubiri,Burutu,5.34,5.5,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q139499454,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 10/04/09
+Aragba Orogun,Ethiope East,5.6502,5.9603,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q125207966,CC0-1.0 (Wikidata),,draft,Check pin,
+Ugodor,Ethiope East,5.65,6.05,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q139549141,CC0-1.0 (Wikidata),,draft,Check pin,
+Mosogar,Ethiope West,5.9182,5.7749,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q139346471,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 10/06/01
+Owa-Aliro,Ika North East,6.185555,6.200438,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q139426836,CC0-1.0 (Wikidata),,draft,Check pin,
+Umunede Umunya,Ika North East,6.268797,6.306659,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q135153000,CC0-1.0 (Wikidata),,draft,Check pin,
+Ute-Okpu,Ika North East,6.147568,6.290714,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q139436847,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 10/07/09
+Alihame,Ika South,6.248456,6.174844,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q139418731,CC0-1.0 (Wikidata),,draft,Check pin,
+Boji-Boji Agbor,Ika South,6.248923,6.200438,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q139376398,CC0-1.0 (Wikidata),,draft,Check pin,
+Okaigben,Ika South,6.12,6.2,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q139540271,CC0-1.0 (Wikidata),,draft,Check pin,
+Aku Ozoro,Isoko North,5.538333,6.216111,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q7116654,CC0-1.0 (Wikidata),,draft,Check pin,
+Lyede,Isoko North,5.439416,6.104667,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q13140702,CC0-1.0 (Wikidata),,draft,Check pin,
+Okpe-Isoko,Isoko North,5.475605,6.354517,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q139495843,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 10/09/08
+Otor Owhe,Isoko North,5.518359,6.14212,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q139378894,CC0-1.0 (Wikidata),,draft,Check pin,
+Otor-Iyede,Isoko North,5.487005,6.080918,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q139495782,CC0-1.0 (Wikidata),,draft,Check pin,
+Otovwodo,Isoko North,5.477791,6.067298,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q139493079,CC0-1.0 (Wikidata),,draft,Check pin,
+Owhelogbo,Isoko North,5.602693,6.184521,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q30672310,CC0-1.0 (Wikidata),,draft,Check pin,
+Oyede,Isoko North,5.45634,6.43432,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q7116259,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 10/09/12
+Okpolo-Enhwe,Isoko South,5.374334,6.11609,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q139495893,CC0-1.0 (Wikidata),,draft,Check pin,
+Urhobo,Isoko South,5.271071,6.249428,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q107351799,CC0-1.0 (Wikidata),,draft,Check pin,
+Edugberi,Ndokwa East,5.85,6.65,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q141612053,CC0-1.0 (Wikidata),,draft,Check pin,
+Umuekete,Ndokwa East,5.9137,6.4772,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q121359252,CC0-1.0 (Wikidata),,draft,Check pin,
+Umuolu,Ndokwa East,5.431865,6.485097,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q139482727,CC0-1.0 (Wikidata),,draft,Check pin,
+Atuma-Ugiliamai,Ndokwa West,5.860398,6.443684,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q139437446,CC0-1.0 (Wikidata),,draft,Check pin,
+Onicha-Ukwuani,Ndokwa West,5.833634,6.396446,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q139470816,CC0-1.0 (Wikidata),,draft,Check pin,
+Urua anwa,Ndokwa West,5.7667,6.4167,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q7901387,CC0-1.0 (Wikidata),,draft,Check pin,
+Agidiase,Oshimili North,6.2,6.62,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q121359226,CC0-1.0 (Wikidata),,draft,Check pin,
+Igbuzo,Oshimili North,6.183333,6.633333,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q5991617,CC0-1.0 (Wikidata),,draft,Check pin,
+Asaba Post Office Delta,Oshimili South,6.198317,6.739493,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q113367893,CC0-1.0 (Wikidata),,draft,Check pin,
+Cable point,Oshimili South,6.186759,6.752076,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q139441144,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 10/15/10
+Umuagu,Oshimili South,6.203123,6.709266,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q139457188,CC0-1.0 (Wikidata),,draft,Check pin,
+Umuaji,Oshimili South,6.168678,6.722641,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q139458292,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 10/15/05
+Umuezei,Oshimili South,6.193538,6.737357,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q139457765,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 10/15/04
+Umuonaje,Oshimili South,6.19751,6.736019,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q139457425,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 10/15/06
+Asaba-Asa,Patani,5.21158,6.15999,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q85743249,CC0-1.0 (Wikidata),,draft,Check pin,
+Aku Oghara,Udu,5.452139,5.868753,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q7109007,CC0-1.0 (Wikidata),,draft,Check pin,
+Orhuwhorun,Udu,5.502598,5.83502,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q7102198,CC0-1.0 (Wikidata),,draft,Check pin,
+Iwhreko,Ughelli North,5.496027,5.991142,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q139493062,CC0-1.0 (Wikidata),,draft,Check pin,
+Akoku,Ukwuani,5.84092,6.29593,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q139549031,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 10/21/02
+Akoku-Uno,Ukwuani,5.831478,6.293632,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q139489291,CC0-1.0 (Wikidata),,draft,Check pin,
+Ebedei,Ukwuani,5.83243,6.248215,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q139483724,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 10/21/03
+Ugbomro,Uvwie,5.564826,5.829453,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q139494150,CC0-1.0 (Wikidata),,draft,Check pin,
+Ukpiovwin,Uvwie,5.558346,5.780127,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q139494088,CC0-1.0 (Wikidata),,draft,Check pin,
+Okotomu Community,Warri South,5.488333,5.702778,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q96397136,CC0-1.0 (Wikidata),,draft,Check pin,
+Ovwor-Olomu,Warri South,5.530152,5.738547,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q139493403,CC0-1.0 (Wikidata),,draft,Check pin,
+Ugbodede,Warri South,5.528597,5.675785,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q139546630,CC0-1.0 (Wikidata),,draft,Check pin,
+Escravos,Warri South-West,5.575314,5.195029,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q139546041,CC0-1.0 (Wikidata),,draft,Check pin,
+Ogbe ijaw,Warri South-West,5.603028,5.458017,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q7079874,CC0-1.0 (Wikidata),,draft,Check pin,

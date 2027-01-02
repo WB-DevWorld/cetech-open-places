@@ -1,0 +1,5 @@
+name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
+Kortwia-Abodom,Amansie West District,6.41667,-1.81667,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q6432724,CC0-1.0 (Wikidata),,draft,Check pin,
+Jachie-Pramso,Atwima-Kwanwoma District,6.6,-1.73333,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q6110708,CC0-1.0 (Wikidata),,draft,Check pin,
+Suame Magazine,Atwima-Nwabiagya Municipal District,6.75,-1.7,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q7630464,CC0-1.0 (Wikidata),,draft,Check pin,
+Adoato-Adomanu,Kwadaso Municipal District,6.706562,-1.65511,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q140374585,CC0-1.0 (Wikidata),,draft,Check pin,

@@ -2,3 +2,8 @@ name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_sou
 505 Housing Estate,Jere,11.853282,13.202805,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
 Burried Village,Mafa,11.900903,13.524127,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
 Koloram,Marte,12.667804,13.959399,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Izghe,Gwoza,10.999565,13.328409,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q18352654,CC0-1.0 (Wikidata),,draft,Check pin,
+Munapeyi Kasa,Gwoza,11.016667,13.666667,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q138979327,CC0-1.0 (Wikidata),,draft,Check pin,
+Tribes bura in Adamawa,Hawul,10.53875,12.123417,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q119981709,CC0-1.0 (Wikidata),,draft,Check pin,
+Limanti,Mafa,12.187916,13.707851,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap),,supported,Check pin,INEC ward 08/19/06
+Mile,Nganzai,12.3798,13.1534,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,osm,ODbL-1.0 (OpenStreetMap),,draft,Check pin,

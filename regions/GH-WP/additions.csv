@@ -2,3 +2,8 @@ name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_sou
 Abura-Ahanta,Ahanta West Municipal District,4.908984,-2.057462,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
 Ankobra,Prestea-Huni Valley Municipal District,5.447686,-2.125735,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
 Abrokyire Krobo,Wassa Amenfi East Municipal District,5.941564,-2.090372,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Petronia City,Ahanta West Municipal District,4.90462,-1.86216,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q16734017,CC0-1.0 (Wikidata),,draft,Check pin,
+Yabew,Mpohor District,5.060468,-1.730902,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q132398874,CC0-1.0 (Wikidata),,draft,Check pin,
+Anto Aboso,Prestea-Huni Valley Municipal District,5.363394,-1.9478,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q122548446,CC0-1.0 (Wikidata),,draft,Check pin,
+Botumagyabu,Sekondi Takoradi Metropolitan District,4.94611,-1.73889,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q4949193,CC0-1.0 (Wikidata),,draft,Check pin,
+Nsuta Wassa,Tarkwa-Nsuaem Municipal District,5.271964,-1.981292,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q15123114,CC0-1.0 (Wikidata),,draft,Check pin,

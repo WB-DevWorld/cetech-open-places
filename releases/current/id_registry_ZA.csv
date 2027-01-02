@@ -6362,6 +6362,51 @@ cetech,rheboksfontein|sarah baartman district municipality,ZA-EC-06471
 cetech,vaaldam|sarah baartman district municipality,ZA-EC-06472
 cetech,vukani location|sarah baartman district municipality,ZA-EC-06473
 cetech,zuurberg mountain village|sarah baartman district municipality,ZA-EC-06474
+cetech,areena|amathole district municipality,ZA-EC-06475
+cetech,bekruipkop|amathole district municipality,ZA-EC-06476
+cetech,belekumntwana|amathole district municipality,ZA-EC-06477
+cetech,chakatha|amathole district municipality,ZA-EC-06478
+cetech,chicargo|amathole district municipality,ZA-EC-06479
+cetech,dambile|amathole district municipality,ZA-EC-06480
+cetech,gubeni kwasilatsha|amathole district municipality,ZA-EC-06481
+cetech,hertzog|amathole district municipality,ZA-EC-06482
+cetech,kwajongilanga|amathole district municipality,ZA-EC-06483
+cetech,kwanokola|amathole district municipality,ZA-EC-06484
+cetech,layitemeni|amathole district municipality,ZA-EC-06485
+cetech,lujiko|amathole district municipality,ZA-EC-06486
+cetech,luphindweni|amathole district municipality,ZA-EC-06487
+cetech,manqukela|amathole district municipality,ZA-EC-06488
+cetech,mgcogo|amathole district municipality,ZA-EC-06489
+cetech,mpofu|amathole district municipality,ZA-EC-06490
+cetech,nyara|amathole district municipality,ZA-EC-06491
+cetech,qugqwala|amathole district municipality,ZA-EC-06492
+cetech,sihota|amathole district municipality,ZA-EC-06493
+cetech,wooldridge|amathole district municipality,ZA-EC-06494
+cetech,yellowsands|amathole district municipality,ZA-EC-06495
+cetech,ziphunzana|amathole district municipality,ZA-EC-06496
+cetech,zweledinga|amathole district municipality,ZA-EC-06497
+cetech,inglewood|buffalo city metropolitan municipality,ZA-EC-06498
+cetech,mbewuleni|chris hani district municipality,ZA-EC-06499
+cetech,tentergate|chris hani district municipality,ZA-EC-06500
+cetech,tsolwana local municipality|chris hani district municipality,ZA-EC-06501
+cetech,dili|joe gqabi district municipality,ZA-EC-06502
+cetech,khayamnandi|joe gqabi district municipality,ZA-EC-06503
+cetech,magalagaleni|joe gqabi district municipality,ZA-EC-06504
+cetech,mdlokovana|joe gqabi district municipality,ZA-EC-06505
+cetech,mfinco|joe gqabi district municipality,ZA-EC-06506
+cetech,mtunzini|joe gqabi district municipality,ZA-EC-06507
+cetech,new england|joe gqabi district municipality,ZA-EC-06508
+cetech,nozizwe|joe gqabi district municipality,ZA-EC-06509
+cetech,sekotong|joe gqabi district municipality,ZA-EC-06510
+cetech,skroon|joe gqabi district municipality,ZA-EC-06511
+cetech,tembisa|joe gqabi district municipality,ZA-EC-06512
+cetech,tienbank|joe gqabi district municipality,ZA-EC-06513
+cetech,mgxotyeni|o r tambo district municipality,ZA-EC-06514
+cetech,erasmuskloof|sarah baartman district municipality,ZA-EC-06515
+cetech,gamtoosmond|sarah baartman district municipality,ZA-EC-06516
+cetech,kommadagga|sarah baartman district municipality,ZA-EC-06517
+cetech,kwazenzele|sarah baartman district municipality,ZA-EC-06518
+cetech,trappes valley|sarah baartman district municipality,ZA-EC-06519
 geonames,1020202,ZA-FS-00001
 geonames,1019847,ZA-FS-00002
 overture,87e66aa2-ac94-4e1b-bb6b-980d17dec9b0,ZA-FS-00002
@@ -8195,6 +8240,17 @@ cetech,thembalihle|thabo mofutsanyana district municipality,ZA-FS-01882
 cetech,tshiame a|thabo mofutsanyana district municipality,ZA-FS-01883
 cetech,bolokanang|xhariep district municipality,ZA-FS-01884
 cetech,kanana|xhariep district municipality,ZA-FS-01885
+cetech,baysvalley|mangaung metropolitan municipality,ZA-FS-01886
+cetech,bloemside|mangaung metropolitan municipality,ZA-FS-01887
+cetech,ehrlich park|mangaung metropolitan municipality,ZA-FS-01888
+cetech,danielsrus|thabo mofutsanyana district municipality,ZA-FS-01889
+cetech,makwane|thabo mofutsanyana district municipality,ZA-FS-01890
+cetech,matsieng|thabo mofutsanyana district municipality,ZA-FS-01891
+cetech,thaba bosiu|thabo mofutsanyana district municipality,ZA-FS-01892
+cetech,thaba phatswa|thabo mofutsanyana district municipality,ZA-FS-01893
+cetech,thaba tshweu|thabo mofutsanyana district municipality,ZA-FS-01894
+cetech,thibela|thabo mofutsanyana district municipality,ZA-FS-01895
+cetech,emmaus|xhariep district municipality,ZA-FS-01896
 overture,50502659-0a23-4fc3-8e90-382247e6c58d,ZA-GP-00001
 geonames,11282015,ZA-GP-00002
 overture,7c8e1e5d-3323-4429-86bf-270cbc428b03,ZA-GP-00002
@@ -10627,6 +10683,121 @@ cetech,pinehaven country estate|west rand district municipality,ZA-GP-02418
 cetech,silver valley estate|west rand district municipality,ZA-GP-02419
 cetech,swaneville|west rand district municipality,ZA-GP-02420
 cetech,wilbotsdal|west rand district municipality,ZA-GP-02421
+cetech,bassonia rock|city of ekurhuleni metropolitan municipality,ZA-GP-02422
+cetech,grootvlei|city of ekurhuleni metropolitan municipality,ZA-GP-02423
+cetech,modderfontein east|city of ekurhuleni metropolitan municipality,ZA-GP-02424
+cetech,tsakane mall|city of ekurhuleni metropolitan municipality,ZA-GP-02425
+cetech,witfontein|city of ekurhuleni metropolitan municipality,ZA-GP-02426
+cetech,airdlin|city of johannesburg metropolitan municipality,ZA-GP-02427
+cetech,alveda|city of johannesburg metropolitan municipality,ZA-GP-02428
+cetech,atholhurst|city of johannesburg metropolitan municipality,ZA-GP-02429
+cetech,atholl|city of johannesburg metropolitan municipality,ZA-GP-02430
+cetech,bagleyston|city of johannesburg metropolitan municipality,ZA-GP-02431
+cetech,barbeque downs business park|city of johannesburg metropolitan municipality,ZA-GP-02432
+cetech,belgravia|city of johannesburg metropolitan municipality,ZA-GP-02433
+cetech,bridle park|city of johannesburg metropolitan municipality,ZA-GP-02434
+cetech,bryanbrink|city of johannesburg metropolitan municipality,ZA-GP-02435
+cetech,cheltondale|city of johannesburg metropolitan municipality,ZA-GP-02436
+cetech,chislehurston|city of johannesburg metropolitan municipality,ZA-GP-02437
+cetech,city and suburban|city of johannesburg metropolitan municipality,ZA-GP-02438
+cetech,clynton|city of johannesburg metropolitan municipality,ZA-GP-02439
+cetech,country life park|city of johannesburg metropolitan municipality,ZA-GP-02440
+cetech,cowdray park|city of johannesburg metropolitan municipality,ZA-GP-02441
+cetech,cramerview|city of johannesburg metropolitan municipality,ZA-GP-02442
+cetech,daniel brink park|city of johannesburg metropolitan municipality,ZA-GP-02443
+cetech,diepmeadow|city of johannesburg metropolitan municipality,ZA-GP-02444
+cetech,droste park|city of johannesburg metropolitan municipality,ZA-GP-02445
+cetech,dunhill|city of johannesburg metropolitan municipality,ZA-GP-02446
+cetech,eagles nest|city of johannesburg metropolitan municipality,ZA-GP-02447
+cetech,elcedes|city of johannesburg metropolitan municipality,ZA-GP-02448
+cetech,elladoone|city of johannesburg metropolitan municipality,ZA-GP-02449
+cetech,evans park|city of johannesburg metropolitan municipality,ZA-GP-02450
+cetech,fairway|city of johannesburg metropolitan municipality,ZA-GP-02451
+cetech,fairwood|city of johannesburg metropolitan municipality,ZA-GP-02452
+cetech,fellside|city of johannesburg metropolitan municipality,ZA-GP-02453
+cetech,forbesdale|city of johannesburg metropolitan municipality,ZA-GP-02454
+cetech,framton|city of johannesburg metropolitan municipality,ZA-GP-02455
+cetech,george goch|city of johannesburg metropolitan municipality,ZA-GP-02456
+cetech,glen athol|city of johannesburg metropolitan municipality,ZA-GP-02457
+cetech,glenesk|city of johannesburg metropolitan municipality,ZA-GP-02458
+cetech,glenferness|city of johannesburg metropolitan municipality,ZA-GP-02459
+cetech,gleniffer|city of johannesburg metropolitan municipality,ZA-GP-02460
+cetech,hawkins estate|city of johannesburg metropolitan municipality,ZA-GP-02461
+cetech,houtkoppen|city of johannesburg metropolitan municipality,ZA-GP-02462
+cetech,hurl park|city of johannesburg metropolitan municipality,ZA-GP-02463
+cetech,jan hofmeyer|city of johannesburg metropolitan municipality,ZA-GP-02464
+cetech,kentview|city of johannesburg metropolitan municipality,ZA-GP-02465
+cetech,khyber rock|city of johannesburg metropolitan municipality,ZA-GP-02466
+cetech,klipriviersberg|city of johannesburg metropolitan municipality,ZA-GP-02467
+cetech,liefde en vrede|city of johannesburg metropolitan municipality,ZA-GP-02468
+cetech,littlefillan|city of johannesburg metropolitan municipality,ZA-GP-02469
+cetech,magalies view|city of johannesburg metropolitan municipality,ZA-GP-02470
+cetech,marlboro gardens|city of johannesburg metropolitan municipality,ZA-GP-02471
+cetech,maryvale|city of johannesburg metropolitan municipality,ZA-GP-02472
+cetech,mayfield park|city of johannesburg metropolitan municipality,ZA-GP-02473
+cetech,meredale|city of johannesburg metropolitan municipality,ZA-GP-02474
+cetech,midridge park|city of johannesburg metropolitan municipality,ZA-GP-02475
+cetech,nasrec|city of johannesburg metropolitan municipality,ZA-GP-02476
+cetech,new brighton|city of johannesburg metropolitan municipality,ZA-GP-02477
+cetech,nietgedacht|city of johannesburg metropolitan municipality,ZA-GP-02478
+cetech,north champayne estates|city of johannesburg metropolitan municipality,ZA-GP-02479
+cetech,northern acres|city of johannesburg metropolitan municipality,ZA-GP-02480
+cetech,oerder park|city of johannesburg metropolitan municipality,ZA-GP-02481
+cetech,osummit|city of johannesburg metropolitan municipality,ZA-GP-02482
+cetech,percelia estate|city of johannesburg metropolitan municipality,ZA-GP-02483
+cetech,phiri|city of johannesburg metropolitan municipality,ZA-GP-02484
+cetech,plooysville|city of johannesburg metropolitan municipality,ZA-GP-02485
+cetech,prolecon|city of johannesburg metropolitan municipality,ZA-GP-02486
+cetech,raedene estate|city of johannesburg metropolitan municipality,ZA-GP-02487
+cetech,randview|city of johannesburg metropolitan municipality,ZA-GP-02488
+cetech,raumarais park|city of johannesburg metropolitan municipality,ZA-GP-02489
+cetech,regency park estate|city of johannesburg metropolitan municipality,ZA-GP-02490
+cetech,rewlatch|city of johannesburg metropolitan municipality,ZA-GP-02491
+cetech,reynolds view|city of johannesburg metropolitan municipality,ZA-GP-02492
+cetech,riepen park|city of johannesburg metropolitan municipality,ZA-GP-02493
+cetech,river bend|city of johannesburg metropolitan municipality,ZA-GP-02494
+cetech,rouxville|city of johannesburg metropolitan municipality,ZA-GP-02495
+cetech,salfred|city of johannesburg metropolitan municipality,ZA-GP-02496
+cetech,salisbury claims|city of johannesburg metropolitan municipality,ZA-GP-02497
+cetech,simba|city of johannesburg metropolitan municipality,ZA-GP-02498
+cetech,solridge|city of johannesburg metropolitan municipality,ZA-GP-02499
+cetech,spes bona|city of johannesburg metropolitan municipality,ZA-GP-02500
+cetech,springfield|city of johannesburg metropolitan municipality,ZA-GP-02501
+cetech,stafford|city of johannesburg metropolitan municipality,ZA-GP-02502
+cetech,sumatra|city of johannesburg metropolitan municipality,ZA-GP-02503
+cetech,sunningdale|city of johannesburg metropolitan municipality,ZA-GP-02504
+cetech,sunrella|city of johannesburg metropolitan municipality,ZA-GP-02505
+cetech,sunset acres|city of johannesburg metropolitan municipality,ZA-GP-02506
+cetech,talboton|city of johannesburg metropolitan municipality,ZA-GP-02507
+cetech,the gables|city of johannesburg metropolitan municipality,ZA-GP-02508
+cetech,trojan|city of johannesburg metropolitan municipality,ZA-GP-02509
+cetech,unigray|city of johannesburg metropolitan municipality,ZA-GP-02510
+cetech,victoria|city of johannesburg metropolitan municipality,ZA-GP-02511
+cetech,village deep|city of johannesburg metropolitan municipality,ZA-GP-02512
+cetech,wanderers view|city of johannesburg metropolitan municipality,ZA-GP-02513
+cetech,willaway|city of johannesburg metropolitan municipality,ZA-GP-02514
+cetech,winston ridge|city of johannesburg metropolitan municipality,ZA-GP-02515
+cetech,witpoort|city of johannesburg metropolitan municipality,ZA-GP-02516
+cetech,wolhuter|city of johannesburg metropolitan municipality,ZA-GP-02517
+cetech,zandspruit|city of johannesburg metropolitan municipality,ZA-GP-02518
+cetech,zuurbekom|city of johannesburg metropolitan municipality,ZA-GP-02519
+cetech,blue valley gholflandgoed|city of tshwane metropolitan municipality,ZA-GP-02520
+cetech,centurion gholflandgoed|city of tshwane metropolitan municipality,ZA-GP-02521
+cetech,fairview|city of tshwane metropolitan municipality,ZA-GP-02522
+cetech,goedehoop|city of tshwane metropolitan municipality,ZA-GP-02523
+cetech,hartbeesfontein|city of tshwane metropolitan municipality,ZA-GP-02524
+cetech,irene glen|city of tshwane metropolitan municipality,ZA-GP-02525
+cetech,olievenhoutbosch|city of tshwane metropolitan municipality,ZA-GP-02526
+cetech,olympus|city of tshwane metropolitan municipality,ZA-GP-02527
+cetech,willow park manor|city of tshwane metropolitan municipality,ZA-GP-02528
+cetech,zwavelpoort|city of tshwane metropolitan municipality,ZA-GP-02529
+cetech,three rivers proper|sedibeng district municipality,ZA-GP-02530
+cetech,boikarabelo|west rand district municipality,ZA-GP-02531
+cetech,east driefontein|west rand district municipality,ZA-GP-02532
+cetech,elandsrand|west rand district municipality,ZA-GP-02533
+cetech,hereford village|west rand district municipality,ZA-GP-02534
+cetech,lindley|west rand district municipality,ZA-GP-02535
+cetech,west driefontein|west rand district municipality,ZA-GP-02536
 geonames,1023414,ZA-KZN-00001
 dr5hn,131022,ZA-KZN-00002
 overture,f9ae4fda-1fcc-41c5-a936-f83e493a7a9d,ZA-KZN-00003
@@ -13414,6 +13585,47 @@ cetech,tamboville|umgungundlovu district municipality,ZA-KZN-03096
 cetech,thembalihle|umgungundlovu district municipality,ZA-KZN-03097
 cetech,thokozani|umgungundlovu district municipality,ZA-KZN-03098
 cetech,waltdorf|umgungundlovu district municipality,ZA-KZN-03099
+cetech,bhucanana|king cetswayo district municipality,ZA-KZN-03100
+cetech,eston|sisonke district municipality,ZA-KZN-03101
+cetech,hlabeni|sisonke district municipality,ZA-KZN-03102
+cetech,ncwadi|sisonke district municipality,ZA-KZN-03103
+cetech,pevensey|sisonke district municipality,ZA-KZN-03104
+cetech,rondedraai|sisonke district municipality,ZA-KZN-03105
+cetech,bazley|ugu district municipality,ZA-KZN-03106
+cetech,mahlabathini|ugu district municipality,ZA-KZN-03107
+cetech,mathulini|ugu district municipality,ZA-KZN-03108
+cetech,mayfield|ugu district municipality,ZA-KZN-03109
+cetech,nkwifa|ugu district municipality,ZA-KZN-03110
+cetech,bhekindoda|umkhanyakude district municipality,ZA-KZN-03111
+cetech,hoho|umkhanyakude district municipality,ZA-KZN-03112
+cetech,munywana|umkhanyakude district municipality,ZA-KZN-03113
+cetech,mzinene|umkhanyakude district municipality,ZA-KZN-03114
+cetech,ngonyameni|umkhanyakude district municipality,ZA-KZN-03115
+cetech,oshabeni|umkhanyakude district municipality,ZA-KZN-03116
+cetech,shikishela|umkhanyakude district municipality,ZA-KZN-03117
+cetech,st lucia estuary|umkhanyakude district municipality,ZA-KZN-03118
+cetech,barklieside|umzinyathi district municipality,ZA-KZN-03119
+cetech,kwasizabantu|umzinyathi district municipality,ZA-KZN-03120
+cetech,mkhize|umzinyathi district municipality,ZA-KZN-03121
+cetech,talana|umzinyathi district municipality,ZA-KZN-03122
+cetech,cornfields|uthukela district municipality,ZA-KZN-03123
+cetech,goodhome|uthukela district municipality,ZA-KZN-03124
+cetech,moyeni|uthukela district municipality,ZA-KZN-03125
+cetech,belgrade|zululand district municipality,ZA-KZN-03126
+cetech,blinkwater|zululand district municipality,ZA-KZN-03127
+cetech,dingaanstat|zululand district municipality,ZA-KZN-03128
+cetech,eersteling|zululand district municipality,ZA-KZN-03129
+cetech,kambula|zululand district municipality,ZA-KZN-03130
+cetech,ntabamhlophe|zululand district municipality,ZA-KZN-03131
+cetech,pivaanspoort|zululand district municipality,ZA-KZN-03132
+cetech,tamboekiesdraai|zululand district municipality,ZA-KZN-03133
+cetech,ekuphakameni|ethekwini metropolitan municipality,ZA-KZN-03134
+cetech,emacambini|ilembe district municipality,ZA-KZN-03135
+cetech,glendale heights|ilembe district municipality,ZA-KZN-03136
+cetech,maphumulo|ilembe district municipality,ZA-KZN-03137
+cetech,ozwathini|ilembe district municipality,ZA-KZN-03138
+cetech,sans souci|ilembe district municipality,ZA-KZN-03139
+cetech,dargle|umgungundlovu district municipality,ZA-KZN-03140
 geonames,1023675,ZA-LP-00001
 geonames,1023281,ZA-LP-00021
 overture,d4efbac0-a7d9-4e6d-80c4-ee62186766ac,ZA-LP-00021
@@ -15991,6 +16203,76 @@ cetech,sediba|waterberg district municipality,ZA-LP-02685
 cetech,sekala|waterberg district municipality,ZA-LP-02686
 cetech,setaria|waterberg district municipality,ZA-LP-02687
 cetech,waterfront estate phase 4|waterberg district municipality,ZA-LP-02688
+cetech,chuniespoort|capricorn district municipality,ZA-LP-02689
+cetech,de villiersdale|capricorn district municipality,ZA-LP-02690
+cetech,ga mahoai|capricorn district municipality,ZA-LP-02691
+cetech,ga ramalapa|capricorn district municipality,ZA-LP-02692
+cetech,kalkspruit|capricorn district municipality,ZA-LP-02693
+cetech,kameelkop|capricorn district municipality,ZA-LP-02694
+cetech,klipheuvel|capricorn district municipality,ZA-LP-02695
+cetech,mabokelele|capricorn district municipality,ZA-LP-02696
+cetech,nuwe smitsdorp|capricorn district municipality,ZA-LP-02697
+cetech,polokwane ext|capricorn district municipality,ZA-LP-02698
+cetech,schuinsrand|capricorn district municipality,ZA-LP-02699
+cetech,balloon|mopani district municipality,ZA-LP-02700
+cetech,bordeaux|mopani district municipality,ZA-LP-02701
+cetech,calais|mopani district municipality,ZA-LP-02702
+cetech,joppie|mopani district municipality,ZA-LP-02703
+cetech,klipkraal|mopani district municipality,ZA-LP-02704
+cetech,mafarana|mopani district municipality,ZA-LP-02705
+cetech,mapayeni village|mopani district municipality,ZA-LP-02706
+cetech,maseke|mopani district municipality,ZA-LP-02707
+cetech,mavele|mopani district municipality,ZA-LP-02708
+cetech,modjadji head kraal|mopani district municipality,ZA-LP-02709
+cetech,mohlaba|mopani district municipality,ZA-LP-02710
+cetech,mooketsi|mopani district municipality,ZA-LP-02711
+cetech,sadawa|mopani district municipality,ZA-LP-02712
+cetech,sefikeng|mopani district municipality,ZA-LP-02713
+cetech,shivulani|mopani district municipality,ZA-LP-02714
+cetech,sofaya|mopani district municipality,ZA-LP-02715
+cetech,the willows|mopani district municipality,ZA-LP-02716
+cetech,turkey|mopani district municipality,ZA-LP-02717
+cetech,apiesdoring|sekhukhune district municipality,ZA-LP-02718
+cetech,ditholong|sekhukhune district municipality,ZA-LP-02719
+cetech,glen cowie|sekhukhune district municipality,ZA-LP-02720
+cetech,katlegong|sekhukhune district municipality,ZA-LP-02721
+cetech,kromdraai|sekhukhune district municipality,ZA-LP-02722
+cetech,kutupu|sekhukhune district municipality,ZA-LP-02723
+cetech,magneetshoogte|sekhukhune district municipality,ZA-LP-02724
+cetech,mecklenburg|sekhukhune district municipality,ZA-LP-02725
+cetech,saaiplaas|sekhukhune district municipality,ZA-LP-02726
+cetech,tweefontein|sekhukhune district municipality,ZA-LP-02727
+cetech,dinga|vhembe district municipality,ZA-LP-02728
+cetech,duthuni|vhembe district municipality,ZA-LP-02729
+cetech,ha davhana|vhembe district municipality,ZA-LP-02730
+cetech,honingfontein|vhembe district municipality,ZA-LP-02731
+cetech,jimmy jones|vhembe district municipality,ZA-LP-02732
+cetech,josefa village|vhembe district municipality,ZA-LP-02733
+cetech,kranspoort|vhembe district municipality,ZA-LP-02734
+cetech,kutama|vhembe district municipality,ZA-LP-02735
+cetech,laatsgevonden|vhembe district municipality,ZA-LP-02736
+cetech,makumeke|vhembe district municipality,ZA-LP-02737
+cetech,makushu|vhembe district municipality,ZA-LP-02738
+cetech,maranzhe|vhembe district municipality,ZA-LP-02739
+cetech,masakona|vhembe district municipality,ZA-LP-02740
+cetech,mudimeli|vhembe district municipality,ZA-LP-02741
+cetech,shakadza|vhembe district municipality,ZA-LP-02742
+cetech,tiyani|vhembe district municipality,ZA-LP-02743
+cetech,tshikota|vhembe district municipality,ZA-LP-02744
+cetech,zoutpansberg|vhembe district municipality,ZA-LP-02745
+cetech,bokwidi|waterberg district municipality,ZA-LP-02746
+cetech,dipere|waterberg district municipality,ZA-LP-02747
+cetech,eseldrift|waterberg district municipality,ZA-LP-02748
+cetech,ga lekalakala|waterberg district municipality,ZA-LP-02749
+cetech,jakkalskuil|waterberg district municipality,ZA-LP-02750
+cetech,lyden|waterberg district municipality,ZA-LP-02751
+cetech,masehlaneng|waterberg district municipality,ZA-LP-02752
+cetech,matjitjileng|waterberg district municipality,ZA-LP-02753
+cetech,middeldrift|waterberg district municipality,ZA-LP-02754
+cetech,mosesetjane|waterberg district municipality,ZA-LP-02755
+cetech,sepharane|waterberg district municipality,ZA-LP-02756
+cetech,skrikfontein|waterberg district municipality,ZA-LP-02757
+cetech,wydhoek|waterberg district municipality,ZA-LP-02758
 geonames,1023713,ZA-MP-00001
 overture,1653b542-d6de-4027-9ea0-511678084fa3,ZA-MP-00001
 geonames,1023553,ZA-MP-00002
@@ -17370,6 +17652,24 @@ cetech,highveld view estate|nkangala,ZA-MP-01484
 cetech,lankloof|nkangala,ZA-MP-01485
 cetech,lithuli|nkangala,ZA-MP-01486
 cetech,mthambothini|nkangala,ZA-MP-01487
+cetech,kabokweni|ehlanzeni,ZA-MP-01488
+cetech,krokodilpoort|ehlanzeni,ZA-MP-01489
+cetech,krugerspos|ehlanzeni,ZA-MP-01490
+cetech,maartenshoop|ehlanzeni,ZA-MP-01491
+cetech,riverside|ehlanzeni,ZA-MP-01492
+cetech,simile|ehlanzeni,ZA-MP-01493
+cetech,valencia park|ehlanzeni,ZA-MP-01494
+cetech,verulam|ehlanzeni,ZA-MP-01495
+cetech,allemansdrift|gert sibande,ZA-MP-01496
+cetech,eerstehoek|gert sibande,ZA-MP-01497
+cetech,manaar|gert sibande,ZA-MP-01498
+cetech,moddergat|gert sibande,ZA-MP-01499
+cetech,nerston|gert sibande,ZA-MP-01500
+cetech,dalmanutha|nkangala,ZA-MP-01501
+cetech,loopspruit|nkangala,ZA-MP-01502
+cetech,mbibana|nkangala,ZA-MP-01503
+cetech,toitskraal|nkangala,ZA-MP-01504
+cetech,vrieskraal|nkangala,ZA-MP-01505
 overture,fbdcf5b4-500f-4abc-bc32-55d29d193a4c,ZA-NC-00001
 geonames,1023378,ZA-NC-00002
 overture,ecd4cdd9-5470-4129-a875-fe605f618993,ZA-NC-00003
@@ -18823,6 +19123,12 @@ cetech,laboria|zf mgcawu district municipality,ZA-NC-01409
 cetech,middedorp|zf mgcawu district municipality,ZA-NC-01410
 cetech,postdene|zf mgcawu district municipality,ZA-NC-01411
 cetech,vredesvallei|zf mgcawu district municipality,ZA-NC-01412
+cetech,dingleton|john taolo gaetsewe district municipality,ZA-NC-01413
+cetech,heuningvlei|john taolo gaetsewe district municipality,ZA-NC-01414
+cetech,henkries|namakwa district municipality,ZA-NC-01415
+cetech,bovenendvankeelafsnysleegte|zf mgcawu district municipality,ZA-NC-01416
+cetech,goedgedacht|zf mgcawu district municipality,ZA-NC-01417
+cetech,nakop|zf mgcawu district municipality,ZA-NC-01418
 geonames,1023837,ZA-NW-00001
 geonames,1022113,ZA-NW-00002
 geonames,1022065,ZA-NW-00003
@@ -20374,6 +20680,33 @@ cetech,lekoko|ngaka modiri molema district municipality,ZA-NW-01593
 cetech,mmabatho unit 1|ngaka modiri molema district municipality,ZA-NW-01594
 cetech,setlopo village|ngaka modiri molema district municipality,ZA-NW-01595
 cetech,shalimar park|ngaka modiri molema district municipality,ZA-NW-01596
+cetech,goedehoop|bojanala platinum district municipality,ZA-NW-01597
+cetech,hani view|bojanala platinum district municipality,ZA-NW-01598
+cetech,mabalstad|bojanala platinum district municipality,ZA-NW-01599
+cetech,ngobi|bojanala platinum district municipality,ZA-NW-01600
+cetech,ramaphosa|bojanala platinum district municipality,ZA-NW-01601
+cetech,rankotea|bojanala platinum district municipality,ZA-NW-01602
+cetech,sespond|bojanala platinum district municipality,ZA-NW-01603
+cetech,skeerpoort|bojanala platinum district municipality,ZA-NW-01604
+cetech,syferskuil|bojanala platinum district municipality,ZA-NW-01605
+cetech,vleischfontein|bojanala platinum district municipality,ZA-NW-01606
+cetech,walman|bojanala platinum district municipality,ZA-NW-01607
+cetech,appeldraai|dr kenneth kaunda district municipality,ZA-NW-01608
+cetech,bruidegomskraal|dr kenneth kaunda district municipality,ZA-NW-01609
+cetech,doornkop|dr kenneth kaunda district municipality,ZA-NW-01610
+cetech,frederikstad|dr kenneth kaunda district municipality,ZA-NW-01611
+cetech,matlwang|dr kenneth kaunda district municipality,ZA-NW-01612
+cetech,vlieger|dr kenneth kaunda district municipality,ZA-NW-01613
+cetech,welgevonden|dr kenneth kaunda district municipality,ZA-NW-01614
+cetech,dipudi|dr ruth segomotsi mompati district municipality,ZA-NW-01615
+cetech,kameelputs|dr ruth segomotsi mompati district municipality,ZA-NW-01616
+cetech,kokwane|dr ruth segomotsi mompati district municipality,ZA-NW-01617
+cetech,lokgeng|dr ruth segomotsi mompati district municipality,ZA-NW-01618
+cetech,manthe|dr ruth segomotsi mompati district municipality,ZA-NW-01619
+cetech,barberspan bird sanctuary|ngaka modiri molema district municipality,ZA-NW-01620
+cetech,ramatlabama|ngaka modiri molema district municipality,ZA-NW-01621
+cetech,skilpadshek|ngaka modiri molema district municipality,ZA-NW-01622
+cetech,springbokfontein|ngaka modiri molema district municipality,ZA-NW-01623
 overture,69a6fd93-6040-4637-944c-b4ce09b55693,ZA-WC-00001
 geonames,3370634,ZA-WC-00002
 overture,e45eaaff-2c7e-4192-bfca-6ab45fdfb53a,ZA-WC-00003
@@ -22902,3 +23235,45 @@ cetech,country club|west coast district municipality,ZA-WC-02326
 cetech,langbome|west coast district municipality,ZA-WC-02327
 cetech,langebaan country estate|west coast district municipality,ZA-WC-02328
 cetech,weskus mall|west coast district municipality,ZA-WC-02329
+cetech,de groene oewers|cape winelands district municipality,ZA-WC-02330
+cetech,dwarsrivier|cape winelands district municipality,ZA-WC-02331
+cetech,jonkerspark|cape winelands district municipality,ZA-WC-02332
+cetech,molteno park|cape winelands district municipality,ZA-WC-02333
+cetech,parkview|cape winelands district municipality,ZA-WC-02334
+cetech,dwyka|central karoo district municipality,ZA-WC-02335
+cetech,ascot village|city of cape town,ZA-WC-02336
+cetech,bella vista|city of cape town,ZA-WC-02337
+cetech,bergstroom|city of cape town,ZA-WC-02338
+cetech,bergzicht|city of cape town,ZA-WC-02339
+cetech,city bowl|city of cape town,ZA-WC-02340
+cetech,colorado|city of cape town,ZA-WC-02341
+cetech,dassenberg|city of cape town,ZA-WC-02342
+cetech,dreyersdal|city of cape town,ZA-WC-02343
+cetech,duckpond village|city of cape town,ZA-WC-02344
+cetech,fairtrees estate|city of cape town,ZA-WC-02345
+cetech,farmside|city of cape town,ZA-WC-02346
+cetech,freedom park|city of cape town,ZA-WC-02347
+cetech,gleneagles|city of cape town,ZA-WC-02348
+cetech,green oaks estate|city of cape town,ZA-WC-02349
+cetech,guldenpark|city of cape town,ZA-WC-02350
+cetech,high cape|city of cape town,ZA-WC-02351
+cetech,highlands|city of cape town,ZA-WC-02352
+cetech,joe slovo|city of cape town,ZA-WC-02353
+cetech,klein welgemoed|city of cape town,ZA-WC-02354
+cetech,la paloma|city of cape town,ZA-WC-02355
+cetech,montserrat|city of cape town,ZA-WC-02356
+cetech,northern suburbs|city of cape town,ZA-WC-02357
+cetech,portland park|city of cape town,ZA-WC-02358
+cetech,simonsberg|city of cape town,ZA-WC-02359
+cetech,southern suburbs|city of cape town,ZA-WC-02360
+cetech,summerville|city of cape town,ZA-WC-02361
+cetech,the oaks|city of cape town,ZA-WC-02362
+cetech,tygerberg|city of cape town,ZA-WC-02363
+cetech,vierbergen|city of cape town,ZA-WC-02364
+cetech,vredekloof park|city of cape town,ZA-WC-02365
+cetech,garcia|garden route district municipality,ZA-WC-02366
+cetech,twee rivieren|garden route district municipality,ZA-WC-02367
+cetech,birkenhead|overberg district municipality,ZA-WC-02368
+cetech,grotto bay|west coast district municipality,ZA-WC-02369
+cetech,jakkalsfontein|west coast district municipality,ZA-WC-02370
+cetech,oukloof|west coast district municipality,ZA-WC-02371

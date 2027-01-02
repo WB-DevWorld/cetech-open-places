@@ -1,428 +1,59 @@
 place_id,name,change,detail
-NG-DE-00003,Aniofu,status changed,draft -> supported
-NG-DE-00004,Anioma,status changed,draft -> supported
-NG-DE-00007,Idumujuno,status changed,draft -> supported
-NG-DE-00008,Issele Mkpitime,status changed,draft -> supported
-NG-DE-00009,Issele Uku,status changed,draft -> supported
-NG-DE-00010,Obior,status changed,draft -> supported
-NG-DE-00011,Obomkpa,status changed,draft -> supported
-NG-DE-00013,Onicha-Olona,status changed,draft -> supported
-NG-DE-00015,Onitsha Ugbo,status changed,draft -> supported
-NG-DE-00017,Ugbodu,status changed,draft -> supported
-NG-DE-00018,Uku-Nzu,status changed,draft -> supported
-NG-DE-00023,Abuedo,status changed,draft -> supported
-NG-DE-00025,Agbonta,status changed,draft -> supported
-NG-DE-00030,Aniocha South,status changed,draft -> supported
-NG-DE-00037,Azamu,status changed,draft -> supported
-NG-DE-00043,Enugu Iyi,status changed,draft -> supported
-NG-DE-00053,Nsukwa,status changed,draft -> supported
-NG-DE-00066,Ogwashi-Uku,status changed,draft -> supported
-NG-DE-00070,Otulu,status changed,draft -> supported
-NG-DE-00071,Ubulo Okiti,status changed,draft -> supported
-NG-DE-00072,Ubulu-uku,status changed,draft -> supported
-NG-DE-00073,Ubulu-Unor,status changed,draft -> supported
-NG-DE-00078,Umute,status changed,draft -> supported
-NG-DE-00082,Akugbene,status changed,draft -> supported
-NG-DE-00086,Bomadi,status changed,draft -> supported
-NG-DE-00088,Esanma,status changed,draft -> supported
-NG-DE-00092,Kpakiama,status changed,draft -> supported
-NG-DE-00096,Ogodobiri,status changed,draft -> supported
-NG-DE-00097,Okoloba,status changed,draft -> supported
-NG-DE-00101,Abadiama,status changed,draft -> supported
-NG-DE-00120,Bolou-Ndoro,status changed,draft -> supported
-NG-DE-00126,Ebeberegbene,status changed,draft -> supported
-NG-DE-00129,Ekogbene,status changed,draft -> supported
-NG-DE-00156,Keremo,status changed,draft -> supported
-NG-DE-00169,Obotebe,status changed,draft -> supported
-NG-DE-00174,Ogborogbene,status changed,draft -> supported
-NG-DE-00181,Ogulagha,status changed,draft -> supported
-NG-DE-00187,Okuntu,status changed,draft -> supported
-NG-DE-00193,Orugbene,status changed,draft -> supported
-NG-DE-00200,Oyangbene,status changed,draft -> supported
-NG-DE-00201,Oyangbene,status changed,draft -> supported
-NG-DE-00202,Oyangbene,status changed,draft -> supported
-NG-DE-00208,Sokebolou,status changed,draft -> supported
-NG-DE-00210,Tamigbe,status changed,draft -> supported
-NG-DE-00211,Tamigbe,status changed,draft -> supported
-NG-DE-00214,Torugbene,status changed,draft -> supported
-NG-DE-00215,Tubegbe,status changed,draft -> supported
-NG-DE-00217,Tuomo,status changed,draft -> supported
-NG-DE-00227,Abraka,status changed,draft -> supported
-NG-DE-00228,Abraka,status changed,draft -> supported
-NG-DE-00229,Agborhoro,status changed,draft -> supported
-NG-DE-00230,Asoro,status changed,draft -> supported
-NG-DE-00233,Ekpagha,status changed,draft -> supported
-NG-DE-00234,Ekpagha,status changed,draft -> supported
-NG-DE-00235,Ekpan,status changed,draft -> supported
-NG-DE-00237,Ekraka,status changed,draft -> supported
-NG-DE-00241,Emaka,status changed,draft -> supported
-NG-DE-00245,Erhomeghwu,status changed,draft -> supported
-NG-DE-00251,Imodje,status changed,draft -> supported
-NG-DE-00255,Kokori,status changed,draft -> supported
-NG-DE-00268,Okpara Inland,status changed,draft -> supported
-NG-DE-00269,Okpara Waterside,status changed,draft -> supported
-NG-DE-00274,Okurekpo,status changed,draft -> supported
-NG-DE-00285,Otumara,status changed,draft -> supported
-NG-DE-00286,Oviorie,status changed,draft -> supported
-NG-DE-00290,Samagidi,status changed,draft -> supported
-NG-DE-00294,Urhodo,status changed,draft -> supported
-NG-DE-00303,Ajatitor,status changed,draft -> supported
-NG-DE-00306,Akpobome,status changed,draft -> supported
-NG-DE-00318,Ekroda,status changed,draft -> supported
-NG-DE-00324,Ijomi,status changed,draft -> supported
-NG-DE-00326,Jesse,status changed,draft -> supported
-NG-DE-00328,Obromudu,status changed,draft -> supported
-NG-DE-00330,Oghara,status changed,draft -> supported
-NG-DE-00334,Okueka,status changed,draft -> supported
-NG-DE-00336,Okunigho,status changed,draft -> supported
-NG-DE-00338,Okuodibo,status changed,draft -> supported
-NG-DE-00344,Onyobru,status changed,draft -> supported
-NG-DE-00345,Onyobru,status changed,draft -> supported
-NG-DE-00346,Onyobru Inland,status changed,draft -> supported
-NG-DE-00348,Onyobru Waterside,status changed,draft -> supported
-NG-DE-00349,Osoguo,status changed,draft -> supported
-NG-DE-00350,Otefe,status changed,draft -> supported
-NG-DE-00351,Otefe,status changed,draft -> supported
-NG-DE-00352,Otefe,status changed,draft -> supported
-NG-DE-00353,Otumara,status changed,draft -> supported
-NG-DE-00354,Ovade,status changed,draft -> supported
-NG-DE-00360,Ugbenu,status changed,draft -> supported
-NG-DE-00361,Ugbevwe,status changed,draft -> supported
-NG-DE-00365,Akumazi,status changed,draft -> supported
-NG-DE-00371,Idumuesah,status changed,draft -> supported
-NG-DE-00372,Igbodo,status changed,draft -> supported
-NG-DE-00375,Mbiri,status changed,draft -> supported
-NG-DE-00378,Otolokpo,status changed,draft -> supported
-NG-DE-00379,Owa-Alero,status changed,draft -> supported
-NG-DE-00386,Owerre Olubor,status changed,draft -> supported
-NG-DE-00387,Umunede,status changed,draft -> supported
-NG-DE-00391,Uteogbeje,status changed,draft -> supported
-NG-DE-00392,Abavo,status changed,draft -> supported
-NG-DE-00393,Abavo,status changed,draft -> supported
-NG-DE-00395,Agbor,status changed,draft -> supported
-NG-DE-00396,Agbor,status changed,draft -> supported
-NG-DE-00400,Akuku Agbor,status changed,draft -> supported
-NG-DE-00410,Alisor,status changed,draft -> supported
-NG-DE-00411,Amahia,status changed,draft -> supported
-NG-DE-00412,Azuowa,status changed,draft -> supported
-NG-DE-00414,Boji-Boji,status changed,draft -> supported
-NG-DE-00419,Ewuru,status changed,draft -> supported
-NG-DE-00437,Oyoko,status changed,draft -> supported
-NG-DE-00444,Alagba,status changed,draft -> supported
-NG-DE-00445,Aradhe,status changed,draft -> supported
-NG-DE-00448,Bethel,status changed,draft -> supported
-NG-DE-00451,Egbahe,status changed,draft -> supported
-NG-DE-00457,Emevor,status changed,draft -> supported
-NG-DE-00467,Igbuku,status changed,draft -> supported
-NG-DE-00469,Ilue-Ologbo,status changed,draft -> supported
-NG-DE-00474,Ivrogbo,status changed,draft -> supported
-NG-DE-00478,Iyede,status changed,draft -> supported
-NG-DE-00479,Iyede,status changed,draft -> supported
-NG-DE-00484,Ofagbe,status changed,draft -> supported
-NG-DE-00495,Otibio,status changed,draft -> supported
-NG-DE-00496,Ovrode,status changed,draft -> supported
-NG-DE-00498,Ozoro,status changed,draft -> supported
-NG-DE-00505,Abari,status changed,draft -> merged
-NG-DE-00513,Araya,status changed,draft -> supported
-NG-DE-00523,Aviara,status changed,draft -> supported
-NG-DE-00528,Edherie,status changed,draft -> supported
-NG-DE-00538,Idheze,status changed,draft -> supported
-NG-DE-00539,Igbide,status changed,draft -> supported
-NG-DE-00540,Igbide,status changed,draft -> supported
-NG-DE-00543,Irri,status changed,draft -> supported
-NG-DE-00565,Okpare,status changed,draft -> supported
-NG-DE-00570,Olecha,status changed,draft -> supported
-NG-DE-00571,Oleh,status changed,draft -> supported
-NG-DE-00572,Olomoro,status changed,draft -> supported
-NG-DE-00577,Oteri,status changed,draft -> supported
-NG-DE-00578,Otoka,status changed,draft -> supported
-NG-DE-00579,Otoka,status changed,draft -> supported
-NG-DE-00588,Ughelli,status changed,draft -> supported
-NG-DE-00589,Ukpude,status changed,draft -> supported
-NG-DE-00597,Uru Emede,status changed,draft -> supported
-NG-DE-00598,Uzere,status changed,draft -> supported
-NG-DE-00623,Anieze,status changed,draft -> supported
-NG-DE-00629,Asafo,status changed,draft -> supported
-NG-DE-00631,Ashaka,status changed,draft -> supported
-NG-DE-00637,Azagba,status changed,draft -> supported
-NG-DE-00646,Egbeme,status changed,draft -> supported
-NG-DE-00662,Ewhogu,status changed,draft -> merged
-NG-DE-00667,Ibrede,status changed,draft -> supported
-NG-DE-00668,Ibredeni,status changed,draft -> supported
-NG-DE-00670,Igbuku,status changed,draft -> supported
-NG-DE-00686,Iselegu,status changed,draft -> supported
-NG-DE-00709,Obeze,status changed,draft -> supported
-NG-DE-00711,Obikwele,status changed,draft -> supported
-NG-DE-00712,Obiofu,status changed,draft -> supported
-NG-DE-00720,Ogbetiti,status changed,draft -> supported
-NG-DE-00725,Okpai,status changed,draft -> supported
-NG-DE-00726,Okpai Oluchi,status changed,draft -> supported
-NG-DE-00737,Onyah,status changed,draft -> supported
-NG-DE-00744,Ossissa,status changed,draft -> supported
-NG-DE-00745,Ossissa-Stat,status changed,draft -> supported
-NG-DE-00763,Umuachi Afor,status changed,draft -> supported
-NG-DE-00771,Umueze,status changed,draft -> supported
-NG-DE-00778,Umuochi Utchi,status changed,draft -> supported
-NG-DE-00783,Umuti,status changed,draft -> supported
-NG-DE-00784,Ushie,status changed,draft -> supported
-NG-DE-00786,Utchi,status changed,draft -> supported
-NG-DE-00787,Utchi,status changed,draft -> supported
-NG-DE-00788,Utuoku,status changed,draft -> supported
-NG-DE-00789,Warri,status changed,draft -> supported
-NG-DE-00790,Warri Irri,status changed,draft -> supported
-NG-DE-00791,Abbi,status changed,draft -> supported
-NG-DE-00803,Kwale,status changed,draft -> supported
-NG-DE-00813,Ogume,status changed,draft -> supported
-NG-DE-00814,Onicha,status changed,draft -> supported
-NG-DE-00818,Ugiliamai,status changed,draft -> supported
-NG-DE-00824,Umusadege,status changed,draft -> supported
-NG-DE-00827,Utagba,status changed,draft -> supported
-NG-DE-00828,Utagba Uno,status changed,draft -> supported
-NG-DE-00829,Utue-Ogume,status changed,draft -> supported
-NG-DE-00831,Adagbrassa,status changed,draft -> supported
-NG-DE-00833,Adeje,status changed,draft -> supported
-NG-DE-00834,Aghalokpe,status changed,draft -> supported
-NG-DE-00842,Egbeleku,status changed,draft -> supported
-NG-DE-00843,Egborode,status changed,draft -> supported
-NG-DE-00844,Evwriyen,status changed,draft -> supported
-NG-DE-00846,Ikpokpogri,status changed,draft -> supported
-NG-DE-00848,Iriama,status changed,draft -> supported
-NG-DE-00849,Jakpa,status changed,draft -> supported
-NG-DE-00850,Jeddo,status changed,draft -> supported
-NG-DE-00852,Mereje,status changed,draft -> supported
-NG-DE-00854,Odjedi,status changed,draft -> supported
-NG-DE-00856,Okobia,status changed,draft -> supported
-NG-DE-00857,Okolovu,status changed,draft -> supported
-NG-DE-00858,Okorowhe,status changed,draft -> supported
-NG-DE-00860,Okuabude,status changed,draft -> supported
-NG-DE-00864,Okuetolor,status changed,draft -> supported
-NG-DE-00867,Okuighele,status changed,draft -> supported
-NG-DE-00873,Okuogholo,status changed,draft -> supported
-NG-DE-00880,Okwokolo,status changed,draft -> supported
-NG-DE-00883,Opuraja,status changed,draft -> supported
-NG-DE-00884,Orerokpe,status changed,draft -> supported
-NG-DE-00885,Osubi,status changed,draft -> supported
-NG-DE-00886,Oviri-Court,status changed,draft -> supported
-NG-DE-00887,Oviri-Okpe,status changed,draft -> supported
-NG-DE-00888,Ovwori,status changed,draft -> supported
-NG-DE-00889,Oyenke,status changed,draft -> supported
-NG-DE-00890,Ugolo,status changed,draft -> supported
-NG-DE-00893,Umiaghwa,status changed,draft -> supported
-NG-DE-00895,Akwukwu Igbo,status changed,draft -> supported
-NG-DE-00905,Ibusa,status changed,draft -> supported
-NG-DE-00906,Illah,status changed,draft -> supported
-NG-DE-00907,Illah,status changed,draft -> supported
-NG-DE-00909,Illah Waterside,status changed,draft -> merged
-NG-DE-00912,Ngegwu,status changed,draft -> supported
-NG-DE-00914,Odozienu,status changed,draft -> supported
-NG-DE-00920,Okpanam,status changed,draft -> supported
-NG-DE-00922,Oshimili North,status changed,draft -> supported
-NG-DE-00924,Ugbolu,status changed,draft -> supported
-NG-DE-00931,Akpako,status changed,draft -> supported
-NG-DE-00932,Anwai,status changed,draft -> supported
-NG-DE-00933,Asaba,status changed,draft -> supported
-NG-DE-00936,Oko Amakom,status changed,draft -> supported
-NG-DE-00937,Oko Anala,status changed,draft -> supported
-NG-DE-00940,Okwe,status changed,draft -> supported
-NG-DE-00941,Oshimili South,status changed,draft -> supported
-NG-DE-00943,Adobu,status changed,draft -> supported
-NG-DE-00950,Akpogbene,status changed,draft -> supported
-NG-DE-00952,Angiama,status changed,draft -> supported
-NG-DE-00963,Bolu Angiama,status changed,draft -> supported
-NG-DE-00984,Koloware,status changed,draft -> supported
-NG-DE-00993,Oduophori,status changed,draft -> supported
-NG-DE-01008,Patani,status changed,draft -> supported
-NG-DE-01012,Toru-Angiama,status changed,draft -> supported
-NG-DE-01025,Amukpe,status changed,draft -> supported
-NG-DE-01034,Elume,status changed,draft -> supported
-NG-DE-01035,Elume,status changed,draft -> supported
-NG-DE-01037,Ibada,status changed,draft -> supported
-NG-DE-01041,Ituru,status changed,draft -> supported
-NG-DE-01042,Jakpa,status changed,draft -> supported
-NG-DE-01046,Obotie,status changed,draft -> supported
-NG-DE-01050,Ogorode,status changed,draft -> supported
-NG-DE-01056,Okuodede,status changed,draft -> supported
-NG-DE-01064,Sapele,status changed,draft -> supported
-NG-DE-01068,Ugbukurusu,status changed,draft -> supported
-NG-DE-01070,Aladja,status changed,draft -> supported
-NG-DE-01073,Egiegi,status changed,draft -> supported
-NG-DE-01074,Egini,status changed,draft -> supported
-NG-DE-01077,Igbogidi,status changed,draft -> supported
-NG-DE-01081,Ogbe-Udu,status changed,draft -> supported
-NG-DE-01082,Oghior,status changed,draft -> supported
-NG-DE-01086,Okpaka,status changed,draft -> supported
-NG-DE-01087,Opete,status changed,draft -> supported
-NG-DE-01088,Otor Udu,status changed,draft -> supported
-NG-DE-01089,Ovwian,status changed,draft -> supported
-NG-DE-01090,Ovwodokpokpor,status changed,draft -> supported
-NG-DE-01091,Owhrode,status changed,draft -> supported
-NG-DE-01092,Ubogo,status changed,draft -> supported
-NG-DE-01094,Ugbisi,status changed,draft -> supported
-NG-DE-01095,Ujevwu,status changed,draft -> supported
-NG-DE-01099,Afiesere,status changed,draft -> supported
-NG-DE-01100,Agadama,status changed,draft -> supported
-NG-DE-01103,Agbarho,status changed,draft -> supported
-NG-DE-01104,Agor,status changed,draft -> supported
-NG-DE-01108,Aragba,status changed,draft -> supported
-NG-DE-01109,Awirhe,status changed,draft -> supported
-NG-DE-01111,Edoide,status changed,draft -> supported
-NG-DE-01112,Ehwahwa,status changed,draft -> supported
-NG-DE-01113,Ehwerhe,status changed,draft -> supported
-NG-DE-01115,Ekiugbo,status changed,draft -> supported
-NG-DE-01118,Emonu,status changed,draft -> supported
-NG-DE-01127,Evereni,status changed,draft -> supported
-NG-DE-01128,Evwreni,status changed,draft -> supported
-NG-DE-01129,Idjere,status changed,draft -> supported
-NG-DE-01131,Igbuku,status changed,draft -> supported
-NG-DE-01133,Ighwremaro,status changed,draft -> supported
-NG-DE-01134,Ighwrenene,status changed,draft -> supported
-NG-DE-01137,Imodje,status changed,draft -> supported
-NG-DE-01147,Obodeti,status changed,draft -> supported
-NG-DE-01150,Odovie,status changed,draft -> supported
-NG-DE-01151,Ofuoma,status changed,draft -> supported
-NG-DE-01152,Oghara,status changed,draft -> supported
-NG-DE-01153,Oghara,status changed,draft -> supported
-NG-DE-01155,Ogode,status changed,draft -> supported
-NG-DE-01156,Ogor,status changed,draft -> supported
-NG-DE-01159,Ohoro,status changed,draft -> supported
-NG-DE-01160,Ohrerhe,status changed,draft -> supported
-NG-DE-01165,Okpara,status changed,draft -> supported
-NG-DE-01167,Omavovwe,status changed,draft -> supported
-NG-DE-01170,Onyobru,status changed,draft -> supported
-NG-DE-01172,Ophori,status changed,draft -> supported
-NG-DE-01174,Oreba,status changed,draft -> supported
-NG-DE-01175,Orhokpokpo,status changed,draft -> supported
-NG-DE-01177,Orogun,status changed,draft -> supported
-NG-DE-01180,Oteri,status changed,draft -> supported
-NG-DE-01185,Ovara-Umusu,status changed,draft -> supported
-NG-DE-01186,Ovara-Unukpo,status changed,draft -> supported
-NG-DE-01188,Oviri Ogor,status changed,draft -> supported
-NG-DE-01190,Owerun,status changed,draft -> supported
-NG-DE-01191,Owevwe,status changed,draft -> supported
-NG-DE-01192,Samagidi,status changed,draft -> supported
-NG-DE-01193,Sanubi,status changed,draft -> supported
-NG-DE-01194,Uduere,status changed,draft -> supported
-NG-DE-01196,Ughelli,status changed,draft -> supported
-NG-DE-01197,Ughelli North,status changed,draft -> supported
-NG-DE-01199,Ugono,status changed,draft -> supported
-NG-DE-01200,Ujode,status changed,draft -> supported
-NG-DE-01201,Unenurhie,status changed,draft -> supported
-NG-DE-01206,Uvwiama,status changed,draft -> supported
-NG-DE-01207,Uvwiamuge,status changed,draft -> supported
-NG-DE-01209,Uwheru,status changed,draft -> supported
-NG-DE-01214,Agbon,status changed,draft -> supported
-NG-DE-01215,Agbowhiame,status changed,draft -> supported
-NG-DE-01217,Akperhe,status changed,draft -> supported
-NG-DE-01219,Aloba,status changed,draft -> supported
-NG-DE-01221,Aragba,status changed,draft -> supported
-NG-DE-01222,Arhavwarien,status changed,draft -> supported
-NG-DE-01227,Ayagha,status changed,draft -> supported
-NG-DE-01228,Effurun Otor,status changed,draft -> supported
-NG-DE-01231,Ekakpamre,status changed,draft -> supported
-NG-DE-01233,Ekrejegbe,status changed,draft -> supported
-NG-DE-01234,Ekrokpe,status changed,draft -> supported
-NG-DE-01237,Esaba,status changed,draft -> supported
-NG-DE-01241,Eyara,status changed,draft -> supported
-NG-DE-01243,Imode,status changed,draft -> supported
-NG-DE-01269,Oginibo I,status changed,draft -> supported
-NG-DE-01270,Ogoda,status changed,draft -> supported
-NG-DE-01271,Ogoni,status changed,draft -> supported
-NG-DE-01272,Oguname,status changed,draft -> supported
-NG-DE-01273,Oguname,status changed,draft -> supported
-NG-DE-01275,Okparabe,status changed,draft -> supported
-NG-DE-01277,Okpavuerhe,status changed,draft -> supported
-NG-DE-01280,Okwagbe,status changed,draft -> supported
-NG-DE-01282,Okwemor,status changed,draft -> supported
-NG-DE-01283,Olota,status changed,draft -> supported
-NG-DE-01284,Orere,status changed,draft -> supported
-NG-DE-01285,Orere,status changed,draft -> supported
-NG-DE-01287,Otegbo,status changed,draft -> supported
-NG-DE-01289,Otokutu,status changed,draft -> supported
-NG-DE-01290,Otor-Edo,status changed,draft -> supported
-NG-DE-01292,Otutuama,status changed,draft -> supported
-NG-DE-01294,Oviri-Olomu,status changed,draft -> supported
-NG-DE-01306,Usiefrun,status changed,draft -> supported
-NG-DE-01311,Eziokpor,status changed,draft -> supported
-NG-DE-01312,Ghana Quarters,status changed,draft -> supported
-NG-DE-01315,Obiaruku,status changed,draft -> supported
-NG-DE-01316,Obinomba,status changed,draft -> supported
-NG-DE-01322,Umuebu,status changed,draft -> supported
-NG-DE-01324,Umukwata,status changed,draft -> supported
-NG-DE-01326,Umutu,status changed,draft -> supported
-NG-DE-01327,Effurun,status changed,draft -> supported
-NG-DE-01329,Ekpan,status changed,draft -> supported
-NG-DE-01330,Enerhe,status changed,draft -> supported
-NG-DE-01339,Ugbolokposo,status changed,draft -> supported
-NG-DE-01340,Ugborikoko,status changed,draft -> supported
-NG-DE-01341,Ugboroke,status changed,draft -> supported
-NG-DE-01342,Uvwie,status changed,draft -> supported
-NG-DE-01373,Brohimi,status changed,draft -> supported
-NG-DE-01381,Ebokiti,status changed,draft -> supported
-NG-DE-01383,Eghoro,status changed,draft -> supported
-NG-DE-01394,Gbokoda,status changed,draft -> supported
-NG-DE-01403,Jakpa,status changed,draft -> supported
-NG-DE-01406,Koko,status changed,draft -> supported
-NG-DE-01407,Koko Beach,status changed,draft -> supported
-NG-DE-01408,Kolokolo,status changed,draft -> supported
-NG-DE-01409,Kolokolo (II),status changed,draft -> supported
-NG-DE-01411,Obaghoro,status changed,draft -> supported
-NG-DE-01412,Oboghoro,status changed,draft -> supported
-NG-DE-01419,Ogbudugbudu,status changed,draft -> supported
-NG-DE-01420,Ogheye,status changed,draft -> supported
-NG-DE-01429,Opuama,status changed,draft -> supported
-NG-DE-01436,Tebu I,status changed,draft -> supported
-NG-DE-01437,Tebu II,status changed,draft -> supported
-NG-DE-01449,Ubagboro,status changed,draft -> supported
-NG-DE-01455,Ugbege,status changed,draft -> supported
-NG-DE-01456,Ugbege,status changed,draft -> supported
-NG-DE-01472,Agbassa,status changed,draft -> supported
-NG-DE-01477,Ajamimogha,status changed,draft -> supported
-NG-DE-01486,Edukugho,status changed,draft -> supported
-NG-DE-01488,Ejeba,status changed,draft -> supported
-NG-DE-01493,Ekurede-Urhobo,status changed,draft -> supported
-NG-DE-01500,Ifie-kporo,status changed,draft -> supported
-NG-DE-01501,Igbudu,status changed,draft -> supported
-NG-DE-01504,Inorin,status changed,draft -> supported
-NG-DE-01512,Merogun,status changed,draft -> supported
-NG-DE-01514,Obodo,status changed,draft -> supported
-NG-DE-01516,Ode Itsekiri,status changed,draft -> supported
-NG-DE-01518,Odion,status changed,draft -> supported
-NG-DE-01521,Ogunu,status changed,draft -> supported
-NG-DE-01522,Okere Community,status changed,draft -> supported
-NG-DE-01525,Okumagba Layout,status changed,draft -> supported
-NG-DE-01529,Omadino,status changed,draft -> supported
-NG-DE-01530,Orere,status changed,draft -> supported
-NG-DE-01532,Orugbo,status changed,draft -> supported
-NG-DE-01535,Oteghele,status changed,draft -> supported
-NG-DE-01536,Oteghele,status changed,draft -> supported
-NG-DE-01537,Pessu,status changed,draft -> supported
-NG-DE-01541,Ubeji,status changed,draft -> supported
-NG-DE-01544,Ugbori,status changed,draft -> supported
-NG-DE-01546,Ugbuwangue,status changed,draft -> supported
-NG-DE-01549,Ukpokiti,status changed,draft -> supported
-NG-DE-01552,Warri,status changed,draft -> supported
-NG-DE-01558,Aja-Udaibo,status changed,draft -> supported
-NG-DE-01559,Ajatition,status changed,draft -> supported
-NG-DE-01563,Ajusobo,status changed,draft -> supported
-NG-DE-01568,Ayama,status changed,draft -> supported
-NG-DE-01570,Azama,status changed,draft -> supported
-NG-DE-01576,Benikrukru,status changed,draft -> supported
-NG-DE-01596,Gbodoro,status changed,draft -> supported
-NG-DE-01599,Ikpokpo,status changed,draft -> supported
-NG-DE-01601,Inikorogha,status changed,draft -> supported
-NG-DE-01602,Isaba,status changed,draft -> supported
-NG-DE-01605,Kantu,status changed,draft -> supported
-NG-DE-01611,Madangho,status changed,draft -> supported
-NG-DE-01617,Odidi,status changed,draft -> supported
-NG-DE-01619,Ogbe-Ijoh,status changed,draft -> supported
-NG-DE-01623,Ogidigben,status changed,draft -> supported
-NG-DE-01625,Ogoba,status changed,draft -> merged
-NG-DE-01626,Ogogoro,status changed,draft -> supported
-NG-DE-01628,Okegbe,status changed,draft -> supported
-NG-DE-01631,Okerenkoko,status changed,draft -> supported
-NG-DE-01644,Opuede,status changed,draft -> supported
-NG-DE-01646,Otumara,status changed,draft -> supported
-NG-DE-01650,Saghara,status changed,draft -> supported
-NG-DE-01668,Ugbegin,status changed,draft -> supported
-NG-DE-01670,Ugborodo,status changed,draft -> supported
-NG-DE-01677,Ubeji Community Warri,added,"neighbourhood, Warri South"
+NG-DE-01678,Ugboba,added,"town, Aniocha North"
+NG-DE-01679,Ewulu,added,"village, Aniocha South"
+NG-DE-01680,Ikelike,added,"village, Aniocha South"
+NG-DE-01681,Ishekpe,added,"village, Aniocha South"
+NG-DE-01682,Odoghu,added,"village, Aniocha South"
+NG-DE-01683,Agbodobiri,added,"village, Burutu"
+NG-DE-01684,Makanima,added,"village, Burutu"
+NG-DE-01685,Ngbilebiri,added,"village, Burutu"
+NG-DE-01686,Nuwalogye,added,"village, Burutu"
+NG-DE-01687,Ogbeingbene,added,"village, Burutu"
+NG-DE-01688,Ogbolubiri,added,"village, Burutu"
+NG-DE-01689,Aragba Orogun,added,"village, Ethiope East"
+NG-DE-01690,Ugodor,added,"village, Ethiope East"
+NG-DE-01691,Mosogar,added,"village, Ethiope West"
+NG-DE-01692,Owa-Aliro,added,"town, Ika North East"
+NG-DE-01693,Umunede Umunya,added,"village, Ika North East"
+NG-DE-01694,Ute-Okpu,added,"town, Ika North East"
+NG-DE-01695,Alihame,added,"neighbourhood, Ika South"
+NG-DE-01696,Boji-Boji Agbor,added,"village, Ika South"
+NG-DE-01697,Okaigben,added,"village, Ika South"
+NG-DE-01698,Aku Ozoro,added,"town, Isoko North"
+NG-DE-01699,Lyede,added,"town, Isoko North"
+NG-DE-01700,Okpe-Isoko,added,"neighbourhood, Isoko North"
+NG-DE-01701,Otor Owhe,added,"town, Isoko North"
+NG-DE-01702,Otor-Iyede,added,"neighbourhood, Isoko North"
+NG-DE-01703,Otovwodo,added,"neighbourhood, Isoko North"
+NG-DE-01704,Owhelogbo,added,"town, Isoko North"
+NG-DE-01705,Oyede,added,"village, Isoko North"
+NG-DE-01706,Okpolo-Enhwe,added,"neighbourhood, Isoko South"
+NG-DE-01707,Urhobo,added,"town, Isoko South"
+NG-DE-01708,Edugberi,added,"village, Ndokwa East"
+NG-DE-01709,Umuekete,added,"village, Ndokwa East"
+NG-DE-01710,Umuolu,added,"neighbourhood, Ndokwa East"
+NG-DE-01711,Atuma-Ugiliamai,added,"neighbourhood, Ndokwa West"
+NG-DE-01712,Onicha-Ukwuani,added,"neighbourhood, Ndokwa West"
+NG-DE-01713,Urua anwa,added,"village, Ndokwa West"
+NG-DE-01714,Agidiase,added,"village, Oshimili North"
+NG-DE-01715,Igbuzo,added,"village, Oshimili North"
+NG-DE-01716,Asaba Post Office Delta,added,"village, Oshimili South"
+NG-DE-01717,Cable point,added,"village, Oshimili South"
+NG-DE-01718,Umuagu,added,"neighbourhood, Oshimili South"
+NG-DE-01719,Umuaji,added,"neighbourhood, Oshimili South"
+NG-DE-01720,Umuezei,added,"neighbourhood, Oshimili South"
+NG-DE-01721,Umuonaje,added,"neighbourhood, Oshimili South"
+NG-DE-01722,Asaba-Asa,added,"town, Patani"
+NG-DE-01723,Aku Oghara,added,"village, Udu"
+NG-DE-01724,Orhuwhorun,added,"town, Udu"
+NG-DE-01725,Iwhreko,added,"neighbourhood, Ughelli North"
+NG-DE-01726,Akoku,added,"village, Ukwuani"
+NG-DE-01727,Akoku-Uno,added,"neighbourhood, Ukwuani"
+NG-DE-01728,Ebedei,added,"neighbourhood, Ukwuani"
+NG-DE-01729,Ugbomro,added,"neighbourhood, Uvwie"
+NG-DE-01730,Ukpiovwin,added,"neighbourhood, Uvwie"
+NG-DE-01731,Okotomu Community,added,"neighbourhood, Warri South"
+NG-DE-01732,Ovwor-Olomu,added,"neighbourhood, Warri South"
+NG-DE-01733,Ugbodede,added,"neighbourhood, Warri South"
+NG-DE-01734,Escravos,added,"neighbourhood, Warri South-West"
+NG-DE-01735,Ogbe ijaw,added,"village, Warri South-West"

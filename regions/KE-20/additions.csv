@@ -1,2 +1,5 @@
 name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
 Igwamiti,Laikipia West,0.037606,36.36462,Position: the middle of 7 businesses whose address names it,Source comparison (not staff-checked),2027-01-02,neighbourhood,,overture places,CDLA-Permissive-2.0 (Overture places),,supported,Check pin,KNBS 2019 vol. II p. 172
+Kuhora Twana,Laikipia East,0.0,37.07,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q6442179,CC0-1.0 (Wikidata),,draft,Check pin,
+Mogwooni,Laikipia North,0.18,36.98,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q6890777,CC0-1.0 (Wikidata),,draft,Check pin,
+Kampi ya Simba,Laikipia West,0.18,36.45,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q6359241,CC0-1.0 (Wikidata),,draft,Check pin,

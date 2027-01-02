@@ -2,3 +2,55 @@ name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_sou
 Hundu Village,Katsina-Ala,7.343208,9.707241,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
 Singa Village,Katsina-Ala,7.444587,9.790335,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
 Anyake,Kwande,6.739356,9.342406,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Allan Post Office - Benue State,Ado,7.011664,8.08825,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q113367157,CC0-1.0 (Wikidata),,draft,Check pin,
+Ekile,Ado,6.819893,8.14478,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q139488263,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/01/03
+Ukwonyo,Ado,6.949731,8.013794,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q139495285,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/01/09
+Ogwule Kaduna,Agatu,7.898133,7.788202,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q125744592,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/02/06
+Ogwule Ogbaulu,Agatu,7.840557,7.726607,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125744462,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/02/07
+Utugolugu,Agatu,7.855,7.946,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q142463701,CC0-1.0 (Wikidata),,draft,Check pin,
+Akpanta,Apa,7.720792,7.960308,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q137645304,CC0-1.0 (Wikidata),,draft,Check pin,
+Igoro,Apa,7.690792,7.840354,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125747501,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/03/06
+Ofoke,Apa,7.625561,7.797514,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125747519,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/03/09
+Binev,Buruku,7.486509,9.236276,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125747608,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/04/01
+Mbaakura,Buruku,7.200493,9.206476,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125748956,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/04/04
+Mbaapen,Buruku,7.533667,9.105574,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125753490,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/04/05
+Mbaatirkyaa,Buruku,7.218094,9.204287,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125753552,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/04/06
+Mbaya,Buruku,7.59785,8.963745,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125754761,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/04/11
+Dei-die,Gboko,7.322479,9.084111,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q139255272,CC0-1.0 (Wikidata),,draft,Check pin,
+ModeMbaafon Forest Rese,Gboko,7.336902,8.740369,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q109923142,CC0-1.0 (Wikidata),,draft,Check pin,
+Kaambe,Guma,7.751345,8.9216,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125754797,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/06/02
+Mbabai,Guma,7.9339,8.6821,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125754865,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/06/03
+Mbawa,Guma,8.08865,8.603447,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125757336,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/06/05
+Nyiev,Guma,8.06435,8.470864,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125757346,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/06/07
+Nzorov,Guma,7.8852,8.9466,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125757949,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/06/08
+Avihijime,Gwer West,7.5147,8.112,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125757992,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/08/01
+Ikyaghev,Gwer West,7.5669,8.1885,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125758005,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/08/04
+Mbachohon,Gwer West,7.696,8.1885,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125758034,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/08/07
+Sengev,Gwer West,7.8151,8.1557,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125759121,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/08/12
+Ikurav Tiev,Katsina-Ala,7.2651,9.3784,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125759182,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/09/01
+Tiir,Katsina-Ala,7.447048,9.537171,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125768662,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/09/10
+Mbaikyase,Konshisha,7.1624,8.6381,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125768724,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/10/03
+Mbatsen,Konshisha,7.0212,8.7812,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125768770,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/10/07
+Kwade,Kwande,6.9126,9.4562,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q109910432,CC0-1.0 (Wikidata),,draft,Check pin,
+Mbadura,Kwande,6.8593,9.4673,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125769386,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/11/04
+Mbaikyor,Kwande,6.8394,9.4006,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125769413,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/11/06
+Yaav,Kwande,6.912557,9.515511,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125777062,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/11/13
+Mbagber,Logo,7.7819,9.2453,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125782718,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/12/02
+Awume,Ohimini,7.2516,7.8395,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q126199519,CC0-1.0 (Wikidata),,draft,Check pin,
+Itogo-Ekingo,Oju,6.9118,8.3582,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q6094817,CC0-1.0 (Wikidata),,draft,Check pin,
+Royongo,Oju,6.958706,8.112012,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q139495282,CC0-1.0 (Wikidata),,draft,Check pin,
+Ojapo,Okpokwu,7.02739,7.922396,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q135939882,CC0-1.0 (Wikidata),,draft,Check pin,
+Okpale-Otta,Okpokwu,6.9903,7.8706,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q16918286,CC0-1.0 (Wikidata),,draft,Check pin,
+Otobi-ogege,Okpokwu,7.070106,7.828637,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q130789445,CC0-1.0 (Wikidata),,draft,Check pin,
+Ategba,Ushongo,7.141202,8.928329,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q110058307,CC0-1.0 (Wikidata),,draft,Check pin,
+Kaakya,Ushongo,7.094147,8.816896,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q109923356,CC0-1.0 (Wikidata),,draft,Check pin,
+Nienga,Ushongo,7.137942,8.916083,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q110058771,CC0-1.0 (Wikidata),,draft,Check pin,
+River Abeba,Ushongo,7.239856,8.915307,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q109923387,CC0-1.0 (Wikidata),,draft,Check pin,
+River Atyaregh,Ushongo,7.247508,8.920568,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q109923408,CC0-1.0 (Wikidata),,draft,Check pin,
+Ukyoha,Ushongo,7.142999,8.938679,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q110058870,CC0-1.0 (Wikidata),,draft,Check pin,
+Abep,Vandeikya,6.688887,9.017382,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q109919055,CC0-1.0 (Wikidata),,draft,Check pin,
+Gbagbongom,Vandeikya,6.925361,9.172222,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q5529301,CC0-1.0 (Wikidata),,draft,Check pin,
+Mbaakon Forest Resettlement,Vandeikya,6.899043,9.138078,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q109923178,CC0-1.0 (Wikidata),,draft,Check pin,
+Mbadede,Vandeikya,7.0131,9.0262,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q131152626,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/23/01
+Mbanyumangbagh,Vandeikya,6.654505,9.090613,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q131152636,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 07/23/12
+Vinienger,Vandeikya,7.022349,8.914531,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q109920146,CC0-1.0 (Wikidata),,draft,Check pin,

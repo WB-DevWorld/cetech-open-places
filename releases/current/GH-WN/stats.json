@@ -5,17 +5,17 @@
     "geonames": 871,
     "dr5hn": 10
   },
-  "places": 1021,
+  "places": 1023,
   "by_kind": {
     "town": 865,
-    "village": 118,
+    "village": 120,
     "suburb": 13,
     "hamlet": 24,
     "neighbourhood": 1
   },
   "by_source_count": {
     "2": 110,
-    "1": 907,
+    "1": 909,
     "3": 4
   },
   "possible_duplicates": 17,

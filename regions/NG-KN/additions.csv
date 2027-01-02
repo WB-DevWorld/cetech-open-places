@@ -1,3 +1,8 @@
 name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
 Ado Bayero Royal City,Tarauni,11.945443,8.549773,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
 Rimin auzinawa,Ungongo,11.99677,8.461289,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Gwanki,Bagwai,12.166925,8.050312,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q25706352,CC0-1.0 (Wikidata),,draft,Check pin,
+Kodon Hayi,Fagge,12.02,8.52,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q137442711,CC0-1.0 (Wikidata),,draft,Check pin,
+Yanwawa,Fagge,12.05,8.5,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q136404933,CC0-1.0 (Wikidata),,draft,Check pin,
+Single Resident,Gezawa,12.067685,8.704076,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,osm,ODbL-1.0 (OpenStreetMap),,draft,Check pin,
+Zambeinawa,Minjibir,12.167682,8.525073,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q109914657,CC0-1.0 (Wikidata),,draft,Check pin,

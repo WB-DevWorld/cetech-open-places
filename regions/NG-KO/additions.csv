@@ -1,0 +1,19 @@
+name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
+Bako,Adavi,7.5742,6.23123,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q126122554,CC0-1.0 (Wikidata),,draft,Check pin,
+Anyigba,Dekina,7.493366,7.173639,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q59816007,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 22/05/10
+Ejule Ojebe,Ibaji,6.975934,6.847968,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q136190704,CC0-1.0 (Wikidata),,draft,Check pin,
+Ejule Onu,Ibaji,6.941121,6.778186,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q136812868,CC0-1.0 (Wikidata),,draft,Check pin,
+Oshina,Ibaji,6.870987,6.780641,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q139498829,CC0-1.0 (Wikidata),,draft,Check pin,
+Ayegunle Gbede,Ijumu,7.8361,5.9236,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q4831136,CC0-1.0 (Wikidata),,draft,Check pin,
+Ekinrin-Adde,Ijumu,7.833333,5.868333,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q107452057,CC0-1.0 (Wikidata),,draft,Check pin,
+Ife-Ijumu,Ijumu,7.837325,5.915061,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q28408234,CC0-1.0 (Wikidata),,draft,Check pin,
+Iyah-Gbede,Ijumu,8.018735,5.995858,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q105085958,CC0-1.0 (Wikidata),,draft,Check pin,
+Ogidi,Ijumu,7.75996,6.02357,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q7080029,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 22/09/07
+Agila Town,Omala,7.8,7.65,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q4692530,CC0-1.0 (Wikidata),,draft,Check pin,
+Atan Ikot-Okoro,Omala,7.67599,7.67599,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q141814838,CC0-1.0 (Wikidata),,draft,Check pin,
+Idofin Odo-Ase,Yagba East,8.26115,5.726033,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q129275138,CC0-1.0 (Wikidata),,draft,Check pin,
+Ife-Olukotun,Yagba East,8.09,5.73,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q137673152,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 22/20/01
+Okeagi,Yagba East,8.155556,5.734722,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q137271435,CC0-1.0 (Wikidata),,draft,Check pin,
+Omowa,Yagba East,8.260275,5.837817,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,osm,ODbL-1.0 (OpenStreetMap),,draft,Check pin,
+Oranre,Yagba East,8.129167,5.690278,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q137271437,CC0-1.0 (Wikidata),,draft,Check pin,
+Takete- Isao,Yagba East,8.166667,5.7,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q25247614,CC0-1.0 (Wikidata),,draft,Check pin,

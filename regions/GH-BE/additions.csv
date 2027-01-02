@@ -1,3 +1,5 @@
 name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
 Kajaji Town,Sene East District,7.784611,-0.229405,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
 Mataheko,Sene East District,7.20335,-0.009082,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Nyambo Junction,Atebubu-Amantin Municipal District,7.955012,-1.031819,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q140347175,CC0-1.0 (Wikidata),,draft,Check pin,
+Nyambo,Kintampo North Municipal District,8.58333,-1.58333,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q140346085,CC0-1.0 (Wikidata),,draft,Check pin,

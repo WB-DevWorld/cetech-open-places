@@ -1,2 +1,17 @@
 name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
 Ayede Ogbese,Akure North,7.2724,5.2101,Position: the middle of 5 businesses whose address names it,Source comparison (not staff-checked),2027-01-02,neighbourhood,,overture places,CDLA-Permissive-2.0 (Overture places),,supported,Check pin,INEC ward 28/05/02
+Ajowa Akoko,Akoko North West,7.685776,5.908967,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q131598352,CC0-1.0 (Wikidata),,draft,Check pin,
+Arigidi Akoko,Akoko North West,7.587218,5.812187,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q25056618,CC0-1.0 (Wikidata),,draft,Check pin,
+Ipe-Akoko,Akoko South East,7.414591,5.856058,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q121359373,CC0-1.0 (Wikidata),,draft,Check pin,
+Akungba Akoko,Akoko South West,7.473,5.736,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q20707397,CC0-1.0 (Wikidata),,draft,Check pin,
+Ugbe Akoko,Akoko South West,7.488333,5.823056,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q121026966,CC0-1.0 (Wikidata),,draft,Check pin,
+Upenmen,Akure North,7.1525,5.3728,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q135618136,CC0-1.0 (Wikidata),,draft,Check pin,
+Isinkan,Akure South,7.249494,5.182693,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q104835623,CC0-1.0 (Wikidata),,draft,Check pin,
+Ibule-Soro,Ifedore,7.31004,5.117027,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q25043499,CC0-1.0 (Wikidata),,draft,Check pin,
+Supare Akoko,Ondo West,7.08872,4.83876,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q7641907,CC0-1.0 (Wikidata),,draft,Check pin,
+Ehinogbe,Ọ̀wọ̀,7.1911,5.5696,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q135618225,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 28/18/01
+Idasan,Ọ̀wọ̀,7.198851,5.593239,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q135625523,CC0-1.0 (Wikidata),,draft,Check pin,
+Ijebu,Ọ̀wọ̀,7.183333,5.583333,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q25052673,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 28/18/04
+Iloro,Ọ̀wọ̀,7.190218,5.586016,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q135618414,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 28/18/06
+Ipaso,Ọ̀wọ̀,7.28563,5.425373,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q109917981,CC0-1.0 (Wikidata),,draft,Check pin,
+River Ipaso,Ọ̀wọ̀,7.285392,5.421185,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q109917951,CC0-1.0 (Wikidata),,draft,Check pin,

@@ -1,30 +1,4 @@
 place_id,name,change,detail
-KE-20-00005,Nanyuki,status changed,draft -> supported
-KE-20-00006,Ngobit,status changed,draft -> supported
-KE-20-00008,Ongobit,status changed,draft -> supported
-KE-20-00009,Solio,status changed,draft -> supported
-KE-20-00012,Umande,status changed,draft -> supported
-KE-20-00013,Wiyumiririe,status changed,draft -> supported
-KE-20-00020,Ewaso,status changed,draft -> supported
-KE-20-00022,Il Polei,status changed,draft -> supported
-KE-20-00029,Maundu Meri,status changed,draft -> supported
-KE-20-00034,Naibor,status changed,draft -> supported
-KE-20-00039,Ol Moran,status changed,draft -> supported
-KE-20-00042,Sang'a,status changed,draft -> supported
-KE-20-00043,Sosian,status changed,draft -> supported
-KE-20-00045,Tura,status changed,draft -> supported
-KE-20-00052,Kabati,status changed,draft -> supported
-KE-20-00054,Kiamariga,status changed,draft -> supported
-KE-20-00056,Kinamba,status changed,draft -> supported
-KE-20-00057,Kirima,status changed,draft -> supported
-KE-20-00060,Maina,status changed,draft -> supported
-KE-20-00061,Marmanet,status changed,draft -> supported
-KE-20-00063,Mathira,status changed,draft -> supported
-KE-20-00064,Muthengera,status changed,draft -> supported
-KE-20-00066,Nyahururu,status changed,draft -> supported
-KE-20-00069,Ol Jabet,status changed,draft -> supported
-KE-20-00071,Rumuruti,status changed,draft -> supported
-KE-20-00072,Rumuruti,status changed,draft -> supported
-KE-20-00075,Sipili,status changed,draft -> supported
-KE-20-00079,Thome,status changed,draft -> supported
-KE-20-00080,Igwamiti,added,"neighbourhood, Laikipia West"
+KE-20-00081,Kuhora Twana,added,"village, Laikipia East"
+KE-20-00082,Mogwooni,added,"village, Laikipia North"
+KE-20-00083,Kampi ya Simba,added,"village, Laikipia West"
