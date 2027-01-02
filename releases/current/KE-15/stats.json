@@ -1,0 +1,22 @@
+{
+  "region": "KE-15",
+  "raw_records": {
+    "osm": 56,
+    "geonames": 144,
+    "dr5hn": 3
+  },
+  "places": 154,
+  "by_kind": {
+    "town": 145,
+    "village": 9
+  },
+  "by_source_count": {
+    "1": 109,
+    "3": 3,
+    "2": 42
+  },
+  "possible_duplicates": 8,
+  "fuzzy_merges": 1,
+  "no_district": 0,
+  "checklist": {}
+}

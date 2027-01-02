@@ -1,3 +1,2 @@
 place_id,name,change,detail
-NG-EK-00172,Ikole,not in the sources,"kept and marked for checking, needs_check"
-NG-EK-00172,Ikole,status changed,draft -> needs_check
+NG-EK-00172,Ikole,status changed,needs_check -> merged

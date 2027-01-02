@@ -1,0 +1,23 @@
+{
+  "region": "KE-23",
+  "raw_records": {
+    "osm": 126,
+    "geonames": 269,
+    "dr5hn": 5
+  },
+  "places": 299,
+  "by_kind": {
+    "town": 268,
+    "village": 29,
+    "neighbourhood": 2
+  },
+  "by_source_count": {
+    "1": 208,
+    "2": 86,
+    "3": 5
+  },
+  "possible_duplicates": 16,
+  "fuzzy_merges": 0,
+  "no_district": 0,
+  "checklist": {}
+}

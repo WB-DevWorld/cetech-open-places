@@ -1343,7 +1343,7 @@ NG-BO-01341,Bwalagyang Bila Kyari,,hamlet,Chibok,,NG-BO,10.873204,12.766304,osm,
 NG-BO-01342,Bwalakila Bilayahi,,village,Chibok,,NG-BO,10.9253,12.8899,osm,osm,1,,33cb65b8-dd74-4a4f-a863-416ed0d5a0f8,n3396911939@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-BO-01343,Chachanu,,hamlet,Chibok,,NG-BO,10.689948,12.969701,osm,osm,1,,c7ad663b-563b-4a97-b30f-f2aac7a7acf0,n3611345486@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-BO-01344,Chibok,Chibuk,town,Chibok,,NG-BO,10.869046,12.848031,osm,"osm,geonames",2,,56425b8a-e195-4029-8df2-a9914d2a6114,n501518804@5,2346076,,Q5095348,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-BO-01345,Chibok,,town,Chibok,,NG-BO,10.856,12.823,dr5hn,dr5hn,1,,,,,174311,Q5095348,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-BO-01345,Chibok,,town,Chibok,,NG-BO,10.856,12.823,dr5hn,dr5hn,1,,,,,174311,Q5095348,,ODbL-1.0 (dr5hn),merged,NG-BO-01344,,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-BO-01344 Chibok: both are Wikidata Q5095348,
 NG-BO-01346,Chibok Bible School,,neighbourhood,Chibok,,NG-BO,10.864721,12.857892,osm,osm,1,,e39efa18-33c3-492b-ac2c-ad0447f2937b,n3609959208@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-BO-01347,Chigarker,,town,Chibok,,NG-BO,10.80049,12.77969,geonames,geonames,1,,,,2346062,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-BO-01348,Chigarker Mumzu-Kutsa,,town,Chibok,,NG-BO,10.78153,12.7787,geonames,geonames,1,,,,2346061,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
@@ -6917,6 +6917,6 @@ NG-BO-06917,Zamfarawa B,Zamfarawa C,hamlet,Shani,,NG-BO,10.169232,12.088362,osm,
 NG-BO-06918,Zamma,,hamlet,Shani,,NG-BO,10.360993,12.236844,osm,osm,1,,54dff45a-14fc-444c-95c4-44d86308322f,n3642937231@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-BO-06919,Zona,,town,Shani,,NG-BO,10.295732,11.993598,osm,"osm,geonames",2,,1393ca1a-b4f7-456d-8873-da45bcc9ec2a,n501527569@2,6837110,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-BO-06920,Zona,,village,Shani,,NG-BO,10.23873,12.131493,osm,osm,1,,f06a590b-4204-4fc0-baf8-8fb4df16f934,n3630254923@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
-NG-BO-02005,Gubio,,town,Gubio,,NG-BO,12.709,12.76,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),needs_check,,NG-BO-02004,,,,,,,2027-01-01
-NG-BO-03906,Konduga,,town,Konduga,,NG-BO,11.687,13.183,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),needs_check,,NG-BO-03905,,,,,,,2027-01-01
-NG-BO-04568,Mafa,,town,Mafa,,NG-BO,12.046,13.541,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),needs_check,,NG-BO-04567,,,,,,,2027-01-01
+NG-BO-02005,Gubio,,town,Gubio,,NG-BO,12.709,12.76,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),merged,NG-BO-02004,NG-BO-02004,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-BO-02004 Gubio: its only source record now belongs to the other place,2027-01-01
+NG-BO-03906,Konduga,,town,Konduga,,NG-BO,11.687,13.183,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),merged,NG-BO-03905,NG-BO-03905,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-BO-03905 Konduga: its only source record now belongs to the other place,2027-01-01
+NG-BO-04568,Mafa,,town,Mafa,,NG-BO,12.046,13.541,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),merged,NG-BO-04567,NG-BO-04567,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-BO-04567 Mafa: its only source record now belongs to the other place,2027-01-01

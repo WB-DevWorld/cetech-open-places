@@ -384,7 +384,7 @@ NG-CR-00382,Wula I,,village,Boki,,NG-CR,6.390947,9.108034,osm,osm,1,,8e92c6b1-2a
 NG-CR-00383,Wula II,,village,Boki,,NG-CR,6.378115,9.114123,osm,osm,1,,104d3d5e-7e77-410f-89ae-670ff97be383,n14106822450@2,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-CR-00384,Akabo,,town,Calabar Municipal,,NG-CR,5.07033,8.39321,geonames,geonames,1,,,,2351253,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-CR-00385,Atimbo,Esuk Atimbo | Esuk Ekpo Eyo,town,Calabar Municipal,,NG-CR,4.947075,8.387795,osm,"osm,geonames",2,,5f4264c1-402d-40dc-9cd9-4df80b3632b2,n501494315@2,2348965;6915248,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-CR-00386,Calabar,,town,Calabar Municipal,,NG-CR,4.9796,8.33736,osm,osm,1,,c0f136f5-c02a-4abc-ba2e-8e40bcb71b54,n251608378@10,,,Q844091,371022,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
+NG-CR-00386,Calabar,,town,Calabar Municipal,,NG-CR,4.9796,8.33736,osm,osm,1,,c0f136f5-c02a-4abc-ba2e-8e40bcb71b54,n251608378@10,,,Q844091,371022,ODbL-1.0 (OpenStreetMap via Overture),merged,NG-CR-00387,,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-CR-00387 Calabar: both are Wikidata Q844091,
 NG-CR-00387,Calabar,CBQ | ka la ba er | Kalabar | kalabar | kalabara | Kalabaras | kalabari | Kalabaro | kallabaleu | karabaru,town,Calabar Municipal,,NG-CR,4.95893,8.32695,geonames,"geonames,dr5hn",2,,,,2346229,76821,Q844091,540000,CC-BY-4.0 (GeoNames); ODbL-1.0 (dr5hn),draft,,,,,,,,,
 NG-CR-00388,Calabar-Municipal,,town,Calabar Municipal,,NG-CR,5.019,8.347,dr5hn,dr5hn,1,,,,,174307,Q5018280,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
 NG-CR-00389,Duke Town,,town,Calabar Municipal,,NG-CR,4.966676,8.316676,osm,"osm,geonames",2,,19b81edb-7ebb-460a-9e1c-a6df75b0fb98,n501530297@3,2344422,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
@@ -474,7 +474,7 @@ NG-CR-00472,Etako,,town,Ikom,,NG-CR,6.05097,8.57349,geonames,geonames,1,,,,23430
 NG-CR-00473,Etara,,town,Ikom,,NG-CR,5.78333,8.53333,geonames,geonames,1,,,,2343077,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-CR-00474,Four Corners,,town,Ikom,,NG-CR,5.97498,8.72667,geonames,geonames,1,,,,6854867,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-CR-00475,Ikom,,town,Ikom,,NG-CR,5.962765,8.723969,osm,"osm,geonames",2,,9be107d5-bb5c-4b84-b7fe-eba3cf480f76,n501431670@4,2338242,,Q5996091,79103,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-CR-00476,Ikom,,town,Ikom,,NG-CR,6.061,8.668,dr5hn,dr5hn,1,,,,,174447,Q5996091,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-CR-00476,Ikom,,town,Ikom,,NG-CR,6.061,8.668,dr5hn,dr5hn,1,,,,,174447,Q5996091,,ODbL-1.0 (dr5hn),merged,NG-CR-00475,,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-CR-00475 Ikom: both are Wikidata Q5996091,
 NG-CR-00477,Itekpe,,town,Ikom,,NG-CR,6.33403,8.73808,geonames,geonames,1,,,,2337033,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-CR-00478,Itibe,,town,Ikom,,NG-CR,6.34401,8.66023,geonames,geonames,1,,,,2337023,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-CR-00479,Itinta,,town,Ikom,,NG-CR,6.18579,8.47303,geonames,geonames,1,,,,6914591,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
@@ -1125,5 +1125,5 @@ NG-CR-01125,Wanudu,,town,Yala,,NG-CR,6.69634,8.43909,geonames,geonames,1,,,,9269
 NG-CR-01126,Woda,,town,Yala,,NG-CR,6.67875,8.66438,geonames,geonames,1,,,,2318990,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-CR-01127,Wonye,,town,Yala,,NG-CR,6.82761,8.86289,geonames,geonames,1,,,,2318960,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-CR-01128,Yala,,town,Yala,,NG-CR,6.587,8.512,dr5hn,dr5hn,1,,,,,174778,Q8047286,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
-NG-CR-00612,Obubra,,town,Obubra,,NG-CR,6.015,8.415,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),needs_check,,NG-CR-00611,,,,,,,2027-01-01
-NG-CR-00663,Obudu,,town,Obudu,,NG-CR,6.56,9.08,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),needs_check,,NG-CR-00662,,,,,,,2027-01-01
+NG-CR-00612,Obubra,,town,Obubra,,NG-CR,6.015,8.415,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),merged,NG-CR-00611,NG-CR-00611,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-CR-00611 Obubra: its only source record now belongs to the other place,2027-01-01
+NG-CR-00663,Obudu,,town,Obudu,,NG-CR,6.56,9.08,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),merged,NG-CR-00662,NG-CR-00662,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-CR-00662 Obudu: its only source record now belongs to the other place,2027-01-01

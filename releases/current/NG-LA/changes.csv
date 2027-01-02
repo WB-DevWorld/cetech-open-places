@@ -1,21 +1,14 @@
 place_id,name,change,detail
-NG-LA-00012,Ijora,not in the sources,"kept and marked for checking, needs_check"
-NG-LA-00012,Ijora,status changed,draft -> needs_check
-NG-LA-00016,Abule Egba,not in the sources,"kept and marked for checking, needs_check"
-NG-LA-00016,Abule Egba,status changed,draft -> needs_check
-NG-LA-00061,Ipaja,not in the sources,"kept and marked for checking, needs_check"
-NG-LA-00061,Ipaja,status changed,draft -> needs_check
-NG-LA-00113,Eti-Osa,district changed,Apapa -> Eti Osa
-NG-LA-00113,Eti-Osa,moved,21.7 km
-NG-LA-00191,Ojo,district changed,Badagry -> Ojo
-NG-LA-00191,Ojo,moved,7.6 km
-NG-LA-00318,Ibeju-Lekki,district changed,Eti Osa -> Ibeju Lekki
-NG-LA-00318,Ibeju-Lekki,moved,35.4 km
-NG-LA-00360,Victoria Island,not in the sources,"kept and marked for checking, needs_check"
-NG-LA-00360,Victoria Island,status changed,draft -> needs_check
-NG-LA-00551,Surulere,not in the sources,"kept and marked for checking, needs_check"
-NG-LA-00551,Surulere,status changed,draft -> needs_check
-NG-LA-00577,Ifako-Ijaiye,not in the sources,"kept and marked for checking, needs_check"
-NG-LA-00577,Ifako-Ijaiye,status changed,draft -> needs_check
-NG-LA-00653,"Epe, Lagos State",added,"town, Epe"
-NG-LA-00654,"Ojo, Lagos",added,"town, Ojo"
+NG-LA-00012,Ijora,status changed,needs_check -> merged
+NG-LA-00016,Abule Egba,status changed,needs_check -> merged
+NG-LA-00030,Alimosho,status changed,draft -> merged
+NG-LA-00061,Ipaja,status changed,needs_check -> merged
+NG-LA-00191,Ojo,status changed,draft -> merged
+NG-LA-00360,Victoria Island,status changed,needs_check -> merged
+NG-LA-00456,Kosofe,status changed,draft -> merged
+NG-LA-00551,Surulere,status changed,needs_check -> merged
+NG-LA-00577,Ifako-Ijaiye,status changed,needs_check -> merged
+NG-LA-00653,Epe,renamed,"Epe, Lagos State -> Epe"
+NG-LA-00653,Epe,status changed,draft -> merged
+NG-LA-00654,"Ojo, Lagos",not in the sources,"kept and marked for checking, merged"
+NG-LA-00654,"Ojo, Lagos",status changed,draft -> merged

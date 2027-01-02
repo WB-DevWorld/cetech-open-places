@@ -1,0 +1,12 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+KE-03-00068,Bungoma,Kanduyi,KE-03-00069,Bungoma,Kanduyi,2.93
+KE-03-00022,Chepkube,Cheptais,KE-03-00023,Chepkube,Cheptais,2.95
+KE-03-00020,Chelebe,Cheptais,KE-03-00021,Chelebei,Cheptais,3.03
+KE-03-00041,Chwele,Kabuchai,KE-03-00125,Chwele,Sirisia,4.48
+KE-03-00050,Kuywa,Kabuchai,KE-03-00049,Kuyua,Kabuchai,3.48
+KE-03-00053,Mabanga,Kabuchai,KE-03-00054,Mabanga,Kabuchai,2.84
+KE-03-00178,Sichei,Webuye West,KE-03-00063,Sichei,Kabuchai,3.03
+KE-03-00002,Kabula,Bumula,KE-03-00003,Kabula,Bumula,3.41
+KE-03-00045,Kibichori,Kabuchai,KE-03-00046,Kibichori,Kabuchai,2.89
+KE-03-00100,Kibingai,Kimilili,KE-03-00101,Kibingei,Kimilili,4.93
+KE-03-00174,Misikhu,Webuye West,KE-03-00152,Misikhu,Webuye East,5.26

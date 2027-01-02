@@ -1062,7 +1062,7 @@ NG-OG-01060,Imule Olaore,,town,Ipokia,,NG-OG,6.833291,2.783342,osm,"osm,geonames
 NG-OG-01061,Inoka,,town,Ipokia,,NG-OG,6.49649,2.80858,geonames,geonames,1,,,,12083329,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-OG-01062,Ipokia,,town,Ipokia,,NG-OG,6.649518,2.753363,osm,osm,1,,bb76e25f-2ecc-4ced-9f71-235ec8883dd4,n7643451440@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-OG-01063,Ipokia,,town,Ipokia,,NG-OG,6.52499,2.84246,geonames,geonames,1,,,,2337365,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-OG-01064,Ipokia,,town,Ipokia,,NG-OG,6.653,2.793,dr5hn,dr5hn,1,,,,,174463,Q6065226,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-OG-01064,Ipokia,,town,Ipokia,,NG-OG,6.653,2.793,dr5hn,dr5hn,1,,,,,174463,Q6065226,,ODbL-1.0 (dr5hn),merged,NG-OG-01062,,Source comparison (not staff-checked),2027-01-02,,,,"Merge into NG-OG-01062 Ipokia: known only from dr5hn's rough position, same name and district, close by",
 NG-OG-01065,Iropo,,town,Ipokia,,NG-OG,6.816638,2.7673,osm,"osm,geonames",2,,c75f57b2-fec9-40e9-9bd9-3ca6bf18ef86,n501520218@5,2337293,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-OG-01066,Iropo Elefa,,town,Ipokia,,NG-OG,6.833291,2.783231,osm,"osm,geonames",2,,dec089f8-ce2e-4f93-a2c9-af661db06185,n501509802@3,2337292,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-OG-01067,Isalegbodo Ekesa,,town,Ipokia,,NG-OG,6.70733,2.79264,geonames,geonames,1,,,,12095293,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
@@ -2754,4 +2754,4 @@ NG-OG-02753,Okenla,,town,Ìjẹ̀bú Òde,,NG-OG,6.70563,4.05549,geonames,geonam
 NG-OG-02754,Otta,,town,Ìjẹ̀bú Òde,,NG-OG,6.726015,3.9997,osm,"osm,geonames",2,,3b344b35-fc19-487a-8884-21cbef315256,n501465045@2,6826407,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-OG-02755,Tomoba,,town,Ìjẹ̀bú Òde,,NG-OG,6.68947,4.06069,geonames,geonames,1,,,,6969461,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-OG-02756,Yemoji,,town,Ìjẹ̀bú Òde,,NG-OG,6.76667,3.96667,geonames,geonames,1,,,,2318126,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-OG-01970,Odeda,,town,Odeda,,NG-OG,7.317,3.52,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),needs_check,,NG-OG-01968,,,,,,,2027-01-01
+NG-OG-01970,Odeda,,town,Odeda,,NG-OG,7.317,3.52,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),merged,NG-OG-01968,NG-OG-01968,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-OG-01968 Odeda: its only source record now belongs to the other place,2027-01-01

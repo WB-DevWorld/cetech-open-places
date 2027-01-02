@@ -1,4 +1,2 @@
 place_id,name,change,detail
-NG-ON-00788,Irele,not in the sources,"kept and marked for checking, needs_check"
-NG-ON-00788,Irele,status changed,draft -> needs_check
-NG-ON-01274,Idanre,added,"town, Idanre"
+NG-ON-00788,Irele,status changed,needs_check -> merged

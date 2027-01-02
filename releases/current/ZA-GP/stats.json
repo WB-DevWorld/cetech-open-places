@@ -1,0 +1,24 @@
+{
+  "region": "ZA-GP",
+  "raw_records": {
+    "osm": 1226,
+    "geonames": 799,
+    "dr5hn": 45
+  },
+  "places": 1557,
+  "by_kind": {
+    "suburb": 946,
+    "town": 532,
+    "village": 31,
+    "neighbourhood": 48
+  },
+  "by_source_count": {
+    "1": 1106,
+    "2": 424,
+    "3": 27
+  },
+  "possible_duplicates": 41,
+  "fuzzy_merges": 14,
+  "no_district": 0,
+  "checklist": {}
+}

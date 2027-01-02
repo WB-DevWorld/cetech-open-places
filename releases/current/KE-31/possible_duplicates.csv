@@ -1,0 +1,83 @@
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
+KE-31-02368,Nakuru,Nakuru West,KE-31-02252,Nakuru,Nakuru East,3.0
+KE-31-03446,Subukia,Subukia,KE-31-03448,Subukia,Subukia,3.15
+KE-31-01020,Ambusket,Kuresoi South,KE-31-01021,Ambusket,Kuresoi South,2.65
+KE-31-01460,Atebwo,Molo,KE-31-02851,Atebwo,Rongai,5.83
+KE-31-00610,Baraka,Kuresoi North,KE-31-00611,Baraka,Kuresoi North,3.32
+KE-31-01032,Barao,Kuresoi South,KE-31-01033,Barao,Kuresoi South,5.89
+KE-31-01040,Bondet,Kuresoi South,KE-31-01042,Bondet,Kuresoi South,5.65
+KE-31-02873,Boror,Rongai,KE-31-02874,Boror,Rongai,2.89
+KE-31-00628,Burgei,Kuresoi North,KE-31-00629,Burgei,Kuresoi North,3.3
+KE-31-01468,Canaan,Molo,KE-31-01469,Canaan,Molo,3.38
+KE-31-02468,Gachuhi,Njoro,KE-31-02469,Gachuhi,Njoro,2.55
+KE-31-00320,Gachuma,Gilgil,KE-31-00321,Gachuma,Gilgil,3.47
+KE-31-00047,Gatitu,Bahati,KE-31-00048,Gatitu,Bahati,5.18
+KE-31-00052,Githioro,Bahati,KE-31-00053,Githioro,Bahati,4.99
+KE-31-02488,Gitwamba,Njoro,KE-31-02489,Gitwamba,Njoro,5.07
+KE-31-02490,Gitwamba A,Njoro,KE-31-02491,Gitwamba A,Njoro,4.16
+KE-31-02492,Gitwamba B,Njoro,KE-31-02493,Gitwamba B,Njoro,4.37
+KE-31-02500,Highlands,Njoro,KE-31-02501,Highlands,Njoro,5.94
+KE-31-02182,Judea,Nakuru East,KE-31-00069,Judea,Bahati,4.06
+KE-31-00688,Kahuho,Kuresoi North,KE-31-00689,Kahuho,Kuresoi North,5.41
+KE-31-00689,Kahuho,Kuresoi North,KE-31-01528,Kahuho,Molo,3.93
+KE-31-01528,Kahuho,Molo,KE-31-00690,Kahuho,Kuresoi North,5.44
+KE-31-01189,Kaptembwo,Kuresoi South,KE-31-01193,Kaptembwo,Kuresoi South,5.29
+KE-31-01191,Kaptembwo,Kuresoi South,KE-31-01192,Kaptembwo,Kuresoi South,5.3
+KE-31-01191,Kaptembwo,Kuresoi South,KE-31-01193,Kaptembwo,Kuresoi South,3.1
+KE-31-03292,Kariuwa,Subukia,KE-31-03293,Kariuwa,Subukia,3.04
+KE-31-01561,Kati Kati,Molo,KE-31-01562,Katikati,Molo,3.67
+KE-31-01204,Keringet,Kuresoi South,KE-31-01325,Mukuki,Kuresoi South,4.44
+KE-31-00735,Kerisa,Kuresoi North,KE-31-00736,Kerisa,Kuresoi North,2.86
+KE-31-00754,Kimkasa,Kuresoi North,KE-31-00755,Kimkasa,Kuresoi North,3.82
+KE-31-00759,Kimugul,Kuresoi North,KE-31-00760,Kimugul,Kuresoi North,3.86
+KE-31-00759,Kimugul,Kuresoi North,KE-31-01223,Kimugul,Kuresoi South,5.78
+KE-31-00759,Kimugul,Kuresoi North,KE-31-01224,Kimugul,Kuresoi South,5.26
+KE-31-01223,Kimugul,Kuresoi South,KE-31-01224,Kimugul,Kuresoi South,4.03
+KE-31-01224,Kimugul,Kuresoi South,KE-31-01227,Kimugul,Kuresoi South,4.99
+KE-31-01225,Kimugul,Kuresoi South,KE-31-01226,Kimugul,Kuresoi South,4.1
+KE-31-01228,Kimugul,Kuresoi South,KE-31-01231,Kimugul,Kuresoi South,5.5
+KE-31-01229,Kimugul,Kuresoi South,KE-31-01230,Kimugul,Kuresoi South,2.79
+KE-31-01230,Kimugul,Kuresoi South,KE-31-01231,Kimugul,Kuresoi South,4.43
+KE-31-01230,Kimugul,Kuresoi South,KE-31-01232,Kimugul,Kuresoi South,5.14
+KE-31-01231,Kimugul,Kuresoi South,KE-31-01232,Kimugul,Kuresoi South,2.68
+KE-31-00778,Kiptenden,Kuresoi North,KE-31-00779,Kiptenden,Kuresoi North,3.0
+KE-31-02592,Kiptenden,Njoro,KE-31-02593,Kiptenden,Njoro,3.03
+KE-31-01258,Kiptenden,Kuresoi South,KE-31-01261,Kiptenden,Kuresoi South,5.44
+KE-31-02594,Kiptenden,Njoro,KE-31-02595,Kiptenden,Njoro,4.05
+KE-31-01260,Kiptenden,Kuresoi South,KE-31-00781,Kiptenden,Kuresoi North,3.29
+KE-31-00781,Kiptenden,Kuresoi North,KE-31-01262,Kiptenden,Kuresoi South,4.53
+KE-31-00115,Kirima,Bahati,KE-31-00116,Kirima,Bahati,5.19
+KE-31-00794,Kondamet,Kuresoi North,KE-31-00795,Kondamet,Kuresoi North,3.33
+KE-31-01281,Kondamet,Kuresoi South,KE-31-01282,Kondamet,Kuresoi South,4.49
+KE-31-03331,Kware,Subukia,KE-31-03332,Kware,Subukia,3.54
+KE-31-02627,Lelechwet,Njoro,KE-31-02628,Lelechwet,Njoro,4.88
+KE-31-02628,Lelechwet,Njoro,KE-31-02629,Lelechwet,Njoro,5.07
+KE-31-00433,Loldia,Gilgil,KE-31-00434,Loldia,Gilgil,2.74
+KE-31-00441,Malewa,Gilgil,KE-31-00461,Melewa,Gilgil,0.41
+KE-31-00441,Malewa,Gilgil,KE-31-00443,Malewa,Gilgil,3.4
+KE-31-03062,Mbama,Rongai,KE-31-03063,Mbama,Rongai,2.52
+KE-31-00461,Melewa,Gilgil,KE-31-00443,Malewa,Gilgil,3.77
+KE-31-00843,Mnanda,Kuresoi North,KE-31-00844,Mnanda,Kuresoi North,5.67
+KE-31-01325,Mukuki,Kuresoi South,KE-31-01205,Keringet,Kuresoi South,4.68
+KE-31-00174,Munanda,Bahati,KE-31-00175,Munanda,Bahati,4.13
+KE-31-03385,Mutitu,Subukia,KE-31-03386,Mutitu,Subukia,5.18
+KE-31-03396,Nairobi,Subukia,KE-31-03091,Nairobi,Rongai,4.72
+KE-31-01668,Ndenderu B,Molo,KE-31-01669,Ndenderu B,Molo,4.18
+KE-31-02712,Ndoswa,Njoro,KE-31-01672,Ndoswa,Molo,4.64
+KE-31-02028,Nyondia,Naivasha,KE-31-00529,Nyondia,Gilgil,3.01
+KE-31-02752,Rurii,Njoro,KE-31-02753,Rurii,Njoro,5.7
+KE-31-00907,Saino,Kuresoi North,KE-31-00908,Saino,Kuresoi North,5.46
+KE-31-01363,Saoset,Kuresoi South,KE-31-01364,Saoset,Kuresoi South,4.05
+KE-31-00926,Silibwet,Kuresoi North,KE-31-00927,Silibwet,Kuresoi North,4.67
+KE-31-02776,Simotwet,Njoro,KE-31-02777,Simotwet,Njoro,2.97
+KE-31-02793,Subuku,Njoro,KE-31-02794,Subuku,Njoro,5.22
+KE-31-01405,Tachasis,Kuresoi South,KE-31-01406,Tachasis,Kuresoi South,5.5
+KE-31-01406,Tachasis,Kuresoi South,KE-31-01407,Tachasis,Kuresoi South,5.26
+KE-31-02806,Tarakwa,Njoro,KE-31-02807,Tarakwa,Njoro,4.92
+KE-31-00246,Tuinuane,Bahati,KE-31-00247,Tuinuane,Bahati,3.78
+KE-31-02829,Tuiyobei,Njoro,KE-31-02830,Tuiyobei,Njoro,4.33
+KE-31-02830,Tuiyobei,Njoro,KE-31-02831,Tuiyobei,Njoro,3.65
+KE-31-02290,Upendo,Nakuru East,KE-31-00251,Upendo,Bahati,5.8
+KE-31-01749,Witima,Molo,KE-31-01750,Witima,Molo,2.61
+KE-31-00307,Eburru,Gilgil,KE-31-00308,Eburru,Gilgil,3.91
+KE-31-00422,Landhies,Gilgil,KE-31-01932,Landhies,Naivasha,5.48

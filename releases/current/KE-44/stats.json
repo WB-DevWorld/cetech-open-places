@@ -1,0 +1,24 @@
+{
+  "region": "KE-44",
+  "raw_records": {
+    "osm": 88,
+    "geonames": 83,
+    "dr5hn": 2
+  },
+  "places": 161,
+  "by_kind": {
+    "town": 80,
+    "village": 18,
+    "suburb": 55,
+    "hamlet": 8
+  },
+  "by_source_count": {
+    "1": 152,
+    "2": 7,
+    "3": 2
+  },
+  "possible_duplicates": 2,
+  "fuzzy_merges": 0,
+  "no_district": 0,
+  "checklist": {}
+}

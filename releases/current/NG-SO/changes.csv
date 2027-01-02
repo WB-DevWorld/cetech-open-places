@@ -1,3 +1,4 @@
 place_id,name,change,detail
-NG-SO-00266,Gada,not in the sources,"kept and marked for checking, needs_check"
-NG-SO-00266,Gada,status changed,draft -> needs_check
+NG-SO-00266,Gada,status changed,needs_check -> merged
+NG-SO-00953,Isa,status changed,draft -> merged
+NG-SO-01949,Wamako,status changed,draft -> merged

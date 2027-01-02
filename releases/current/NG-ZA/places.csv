@@ -36,7 +36,7 @@ NG-ZA-00034,Wuya,,town,Anka,,NG-ZA,12.070234,6.09543,osm,"osm,geonames",2,,31268
 NG-ZA-00035,Yarsabaya,,town,Anka,,NG-ZA,12.1178,6.054907,osm,osm,1,,2f5c0e17-328a-4e17-9d85-856fd6d711bd,r3707113@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-ZA-00036,Bakura,,town,Bakura,,NG-ZA,12.703667,5.876667,osm,"osm,geonames",2,,20490d24-38d9-4e46-9ae5-c7e818c35e63,r3706974@1,2348106,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-ZA-00037,Bakura,,village,Bakura,,NG-ZA,12.604229,5.873968,osm,osm,1,,f75fff7d-1249-4037-b0a2-fe0e25e456d3,n5836503404@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
-NG-ZA-00038,Bakura,,town,Bakura,,NG-ZA,12.555,5.866,dr5hn,dr5hn,1,,,,,174271,Q4849604,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-ZA-00038,Bakura,,town,Bakura,,NG-ZA,12.555,5.866,dr5hn,dr5hn,1,,,,,174271,Q4849604,,ODbL-1.0 (dr5hn),merged,NG-ZA-00037,,Source comparison (not staff-checked),2027-01-02,,,,"Merge into NG-ZA-00037 Bakura: known only from dr5hn's rough position, same name and district, close by",
 NG-ZA-00039,Balela,,village,Bakura,,NG-ZA,12.35514,5.819579,osm,osm,1,,b2b100f5-df5b-447a-882b-ca35cde8ff15,n5825113431@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-ZA-00040,Birnin Tudu,,town,Bakura,,NG-ZA,12.678677,6.028046,osm,osm,1,,6ae22356-b1cc-4bf5-8323-c967d08fe15c,r3706986@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-ZA-00041,Dakko,Dikko,town,Bakura,,NG-ZA,12.309458,5.766761,osm,"osm,geonames",2,,fbb92a54-847c-4a50-9cac-e73241e942b0,n501529443@4;r3706993@1,2345639,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,

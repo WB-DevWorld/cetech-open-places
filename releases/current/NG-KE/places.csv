@@ -1,6 +1,6 @@
 place_id,name,aliases,kind,district,district_check,region,lat,lon,coord_source,sources,source_count,merge_notes,overture_id,osm_id,geonames_id,dr5hn_id,wikidata,population,licences,status,merged_into,linked_id,confirmed_by,confirmed_at,pin_check,research,evidence,staff_notes,left_sources
 NG-KE-00001,Aliero,Aleiro | Aleru,town,Aleiro,,NG-KE,12.288258,4.470692,osm,"osm,geonames",2,,7b73527e-ee41-458f-9935-bdd98d447111,n501341610@3,2350428,,Q4726540,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-KE-00002,Aliero,,town,Aleiro,,NG-KE,12.32,4.457,dr5hn,dr5hn,1,,,,,174242,Q4714427,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-KE-00002,Aliero,,town,Aleiro,,NG-KE,12.32,4.457,dr5hn,dr5hn,1,,,,,174242,Q4714427,,ODbL-1.0 (dr5hn),merged,NG-KE-00001,,Source comparison (not staff-checked),2027-01-02,,,,"Merge into NG-KE-00001 Aliero: known only from dr5hn's rough position, same name and district, close by",
 NG-KE-00003,Aliero Dangaladima I,,town,Aleiro,,NG-KE,12.263148,4.487575,osm,osm,1,,19b93417-682d-4e6d-9259-4b2b6394ca2b,r3707957@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-KE-00004,Aliero Dangaladima II,,town,Aleiro,,NG-KE,12.245418,4.455244,osm,osm,1,,733fb56f-00fa-4024-9f48-746de75b5441,r3707958@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-KE-00005,Aliero S Fada I,,town,Aleiro,,NG-KE,12.281701,4.495872,osm,osm,1,,9de60227-8c51-4c4e-8592-bde75249922f,r3707959@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
@@ -2372,4 +2372,4 @@ NG-KE-02371,Shagiya,,town,Zuru,,NG-KE,11.393946,4.988682,osm,"osm,geonames",2,,f
 NG-KE-02372,Tadurga,,town,Zuru,,NG-KE,11.542492,5.365617,osm,"osm,geonames",2,,77e0bf50-63af-44fb-93be-7e121d872099,n501513013@2;r3708149@1,2322662,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-KE-02373,Zodi,,town,Zuru,,NG-KE,11.516854,5.440627,osm,osm,1,,a58acf01-e7f5-4974-ae56-bc582369c27d,r3708177@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-KE-02374,Zuru,,town,Zuru,,NG-KE,11.433435,5.238934,osm,"osm,geonames,dr5hn",3,,ccf70c1c-6f67-4bcb-baf9-7496507212fd,n501463537@2,2317548,77153,Q8075416,24338,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames); ODbL-1.0 (dr5hn),draft,,,,,,,,,
-NG-KE-00861,Bunza,,town,Bunza,,NG-KE,12.193,3.938,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),needs_check,,NG-KE-00860,,,,,,,2027-01-01
+NG-KE-00861,Bunza,,town,Bunza,,NG-KE,12.193,3.938,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),merged,NG-KE-00860,NG-KE-00860,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-KE-00860 Bunza: its only source record now belongs to the other place,2027-01-01

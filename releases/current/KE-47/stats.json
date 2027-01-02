@@ -1,0 +1,23 @@
+{
+  "region": "KE-47",
+  "raw_records": {
+    "osm": 51,
+    "geonames": 106,
+    "dr5hn": 2
+  },
+  "places": 130,
+  "by_kind": {
+    "town": 107,
+    "village": 20,
+    "hamlet": 3
+  },
+  "by_source_count": {
+    "1": 103,
+    "2": 26,
+    "3": 1
+  },
+  "possible_duplicates": 3,
+  "fuzzy_merges": 2,
+  "no_district": 0,
+  "checklist": {}
+}

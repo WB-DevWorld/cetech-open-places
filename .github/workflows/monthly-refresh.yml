@@ -9,14 +9,14 @@ on:
     inputs:
       countries:
         description: "Countries to rebuild (space separated)"
-        default: "GH NG CI TG BJ BF SN"
+        default: "GH NG CI TG BJ BF SN KE ZA"
 permissions:
   contents: write
   pull-requests: write
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

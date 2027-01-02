@@ -6428,7 +6428,7 @@ NG-BE-06427,Sawrugba,,town,Tarka,,NG-BE,7.59531,8.8145,geonames,geonames,1,,,,23
 NG-BE-06428,Sendem,,town,Tarka,,NG-BE,7.63333,8.82369,geonames,geonames,1,,,,2323500,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-BE-06429,Shango,,town,Tarka,,NG-BE,7.55555,8.85593,geonames,geonames,1,,,,2323345,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-BE-06430,Tarka,,town,Tarka,,NG-BE,7.56809,8.8886,geonames,geonames,1,,,,10321766,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-BE-06431,Tarka,,town,Tarka,,NG-BE,7.605,8.859,dr5hn,dr5hn,1,,,,,174735,Q7686233,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-BE-06431,Tarka,,town,Tarka,,NG-BE,7.605,8.859,dr5hn,dr5hn,1,,,,,174735,Q7686233,,ODbL-1.0 (dr5hn),merged,NG-BE-06430,,Source comparison (not staff-checked),2027-01-02,,,,"Merge into NG-BE-06430 Tarka: known only from dr5hn's rough position, same name and district, close by",
 NG-BE-06432,Tengle,,town,Tarka,,NG-BE,7.65739,8.8394,geonames,geonames,1,,,,2322222,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-BE-06433,Tseke,,town,Tarka,,NG-BE,7.67399,8.86861,geonames,geonames,1,,,,2321799,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-BE-06434,Uchi Mbakor,,town,Tarka,,NG-BE,7.68354,8.81723,geonames,geonames,1,,,,9915505,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
@@ -7815,4 +7815,4 @@ NG-BE-07814,Velegh,,town,Vandeikya,,NG-BE,7.02205,8.94572,geonames,geonames,1,,,
 NG-BE-07815,Yaor,,town,Vandeikya,,NG-BE,7.02948,9.06348,geonames,geonames,1,,,,9638063,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-BE-07816,Yough,,town,Vandeikya,,NG-BE,7.03083,8.94046,geonames,geonames,1,,,,2317999,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-BE-07817,Takum,,town,,outside all district boundaries,NG-BE,7.26667,9.98333,dr5hn,dr5hn,1,,,,,77110,,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
-NG-BE-01580,Gboko,,town,Gboko,,NG-BE,7.331595,8.976007,dr5hn,dr5hn,1,,,,,,Q2425179,,ODbL-1.0 (dr5hn),needs_check,,NG-BE-01579,,,,,,,2027-01-01
+NG-BE-01580,Gboko,,town,Gboko,,NG-BE,7.331595,8.976007,dr5hn,dr5hn,1,,,,,,Q2425179,,ODbL-1.0 (dr5hn),merged,NG-BE-01579,NG-BE-01579,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-BE-01579 Gboko: its only source record now belongs to the other place,2027-01-01

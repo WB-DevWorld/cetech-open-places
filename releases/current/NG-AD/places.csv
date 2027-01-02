@@ -3165,7 +3165,7 @@ NG-AD-03165,Mbirazuwe,,town,Michika,,NG-AD,10.617655,13.425038,osm,"osm,geonames
 NG-AD-03166,Mbororo,,town,Michika,,NG-AD,10.649081,13.45325,osm,"osm,geonames",2,,81ec6365-4062-4dd7-8178-22a8c7d7e38f,n501495161@2,6760505,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-AD-03167,Mezeo Clan,,town,Michika,,NG-AD,10.55489,13.38817,geonames,geonames,1,,,,2330191,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-AD-03168,Michika,,town,Michika,,NG-AD,10.620489,13.38878,osm,"osm,geonames",2,,62e8553f-6358-4c7c-8df2-79ac163cb378,n501450343@2,2330157,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-AD-03169,Michika,,town,Michika,,NG-AD,10.579,13.384,dr5hn,dr5hn,1,,,,,174573,Q6837873,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-AD-03169,Michika,,town,Michika,,NG-AD,10.579,13.384,dr5hn,dr5hn,1,,,,,174573,Q6837873,,ODbL-1.0 (dr5hn),merged,NG-AD-03168,,Source comparison (not staff-checked),2027-01-02,,,,"Merge into NG-AD-03168 Michika: known only from dr5hn's rough position, same name and district, close by",
 NG-AD-03170,Mihtakwa,,town,Michika,,NG-AD,10.54373,13.255475,osm,"osm,geonames",2,,05212e81-f006-4b77-a7e7-dde21f52f71a,n501518110@2,6760392,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-AD-03171,Mildla,,town,Michika,,NG-AD,10.61103,13.51462,geonames,geonames,1,,,,9073822,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-AD-03172,Minkis,,town,Michika,,NG-AD,10.639439,13.426109,osm,"osm,geonames",2,,a097af2c-34f0-4783-be10-72ba605b462f,n501449709@2,6760504,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
@@ -4508,6 +4508,6 @@ NG-AD-04508,Wuro Dole Yakamle,,town,Yola South,,NG-AD,9.23518,12.44821,geonames,
 NG-AD-04509,Yakamle,,town,Yola South,,NG-AD,9.23241,12.44367,geonames,geonames,1,,,,11189720,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-AD-04510,Yola North,,town,Yola South,,NG-AD,9.258,12.44,dr5hn,dr5hn,1,,,,,174782,Q8054712,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
 NG-AD-04511,Yoldere,,town,Yola South,,NG-AD,9.25349,12.43926,geonames,geonames,1,,,,11189710,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-AD-00360,Fufore,,town,Fufore,,NG-AD,9.247,12.755,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),needs_check,,NG-AD-00359,,,,,,,2027-01-01
-NG-AD-01111,Girei,,town,Girei,,NG-AD,9.42,12.46,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),needs_check,,NG-AD-01110,,,,,,,2027-01-01
-NG-AD-02434,Lamurde,,town,Larmurde,,NG-AD,9.554,11.701,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),needs_check,,NG-AD-02433,,,,,,,2027-01-01
+NG-AD-00360,Fufore,,town,Fufore,,NG-AD,9.247,12.755,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),merged,NG-AD-00359,NG-AD-00359,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-AD-00359 Fufore: its only source record now belongs to the other place,2027-01-01
+NG-AD-01111,Girei,,town,Girei,,NG-AD,9.42,12.46,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),merged,NG-AD-01110,NG-AD-01110,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-AD-01110 Girei: its only source record now belongs to the other place,2027-01-01
+NG-AD-02434,Lamurde,,town,Larmurde,,NG-AD,9.554,11.701,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),merged,NG-AD-02433,NG-AD-02433,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-AD-02433 Lamurde: its only source record now belongs to the other place,2027-01-01

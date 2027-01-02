@@ -653,7 +653,7 @@ NG-BA-00652,Chinkani,,town,Giade,,NG-BA,11.321769,10.262668,osm,osm,1,,b9e14139-
 NG-BA-00653,Doguwa,,town,Giade,,NG-BA,11.368087,10.166787,osm,"osm,geonames",2,,a48eaea7-08f5-470a-b47a-e5bef77b84e3,r3722332@1,2344653,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-BA-00654,Faguji,,town,Giade,,NG-BA,11.524853,10.2441,osm,osm,1,,6af3fad6-8928-48bd-9374-08f607861c17,r3722343@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-BA-00655,Ganduha,,town,Giade,,NG-BA,11.5951,10.2438,geonames,geonames,1,,,,2342110,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-BA-00656,Giade,,town,Giade,,NG-BA,11.408,10.242,dr5hn,dr5hn,1,,,,,174385,Q5557957,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-BA-00656,Giade,,town,Giade,,NG-BA,11.408,10.242,dr5hn,dr5hn,1,,,,,174385,Q5557957,,ODbL-1.0 (dr5hn),merged,NG-BA-00657,,Source comparison (not staff-checked),2027-01-02,,,,"Merge into NG-BA-00657 Giade: known only from dr5hn's rough position, same name and district, close by",
 NG-BA-00657,Giade A,Giade,town,Giade,,NG-BA,11.397333,10.201468,osm,"osm,geonames",2,merged by similar spelling: 'Giade' (geonames) 0.7 km away,30f74d5e-8d69-4145-ab56-d5da64a0c814,r3722365@1,2341212,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-BA-00658,Giade B,,town,Giade,,NG-BA,11.427605,10.233619,osm,osm,1,,86592add-272a-476e-9e9d-aecdc9b8abb8,r3722366@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-BA-00659,Isawa,,town,Giade,,NG-BA,11.569289,10.241157,osm,osm,1,,f32dca4b-74c6-43d5-a8a1-eb8b668c8b6f,r3722387@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
@@ -857,7 +857,7 @@ NG-BA-00856,Kesu,,town,Kirfi,,NG-BA,10.47929,10.45228,geonames,geonames,1,,,,233
 NG-BA-00857,Kesun Badara,,hamlet,Kirfi,,NG-BA,10.338202,10.363806,osm,osm,1,,22313b9c-0cee-4063-94ed-1cf3331cd464,n12959820357@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-BA-00858,Kilari,,town,Kirfi,,NG-BA,10.562459,10.417856,osm,"osm,geonames",2,,794196ab-f597-4225-bab1-5cf5d93a93b4,n501438425@2,2334464,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-BA-00859,Kirfi,,town,Kirfi,,NG-BA,10.425471,10.543492,osm,osm,1,,84971128-4123-4f65-9174-87ccedc31529,r3722419@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
-NG-BA-00860,Kirfi,,town,Kirfi,,NG-BA,10.442,10.525,dr5hn,dr5hn,1,,,,,174527,Q6415063,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-BA-00860,Kirfi,,town,Kirfi,,NG-BA,10.442,10.525,dr5hn,dr5hn,1,,,,,174527,Q6415063,,ODbL-1.0 (dr5hn),merged,NG-BA-00859,,Source comparison (not staff-checked),2027-01-02,,,,"Merge into NG-BA-00859 Kirfi: known only from dr5hn's rough position, same name and district, close by",
 NG-BA-00861,Kirfin Kasa,Kirfi | Kirifi,town,Kirfi,,NG-BA,10.405059,10.403287,osm,"osm,geonames",2,,86de1649-198e-4ddf-8204-b88eb18ca741,n501515860@3,2334369,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-BA-00862,Kirfin Sama,,village,Kirfi,,NG-BA,10.40845,10.421328,osm,osm,1,,5d8eca3d-8684-4789-a1f6-3d13cf0f53a3,n11564464424@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-BA-00863,Kochiyel,Kociyel,town,Kirfi,,NG-BA,10.323221,10.614228,osm,"osm,geonames",2,,49e3718d-3493-48ab-b172-612fe15f1fbe,n501436650@2,2334264,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
@@ -1487,5 +1487,5 @@ NG-BA-01487,Togoyo,,town,Zaki,,NG-BA,12.21076,10.30369,geonames,geonames,1,,,,10
 NG-BA-01488,X,,village,Zaki,,NG-BA,12.3906,10.5824,osm,osm,1,,efdaa518-9e3e-4b3f-9976-6aec44b7ff43,n501430743@2,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 NG-BA-01489,Yola,,town,Zaki,,NG-BA,12.07004,10.28806,geonames,geonames,1,,,,10187779,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-BA-01490,Zaki,,town,Zaki,,NG-BA,12.212,10.241,dr5hn,dr5hn,1,,,,,174787,Q8065082,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
-NG-BA-00444,Gamawa,,town,Gamawa,,NG-BA,12.029,10.608,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),needs_check,,NG-BA-00443,,,,,,,2027-01-01
-NG-BA-01335,Toro,,town,Toro,,NG-BA,10.368,9.252,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),needs_check,,NG-BA-01334,,,,,,,2027-01-01
+NG-BA-00444,Gamawa,,town,Gamawa,,NG-BA,12.029,10.608,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),merged,NG-BA-00443,NG-BA-00443,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-BA-00443 Gamawa: its only source record now belongs to the other place,2027-01-01
+NG-BA-01335,Toro,,town,Toro,,NG-BA,10.368,9.252,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),merged,NG-BA-01334,NG-BA-01334,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-BA-01334 Toro: its only source record now belongs to the other place,2027-01-01

@@ -1,0 +1,25 @@
+{
+  "region": "ZA-FS",
+  "raw_records": {
+    "osm": 484,
+    "geonames": 1270,
+    "dr5hn": 47
+  },
+  "places": 1538,
+  "by_kind": {
+    "town": 1236,
+    "suburb": 259,
+    "village": 35,
+    "neighbourhood": 5,
+    "hamlet": 3
+  },
+  "by_source_count": {
+    "1": 1335,
+    "2": 163,
+    "3": 40
+  },
+  "possible_duplicates": 13,
+  "fuzzy_merges": 7,
+  "no_district": 0,
+  "checklist": {}
+}

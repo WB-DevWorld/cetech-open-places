@@ -1330,6 +1330,6 @@ NG-AK-01329,Ukap Itak,Ukpap-Itak,town,Uyo,,NG-AK,5.066667,7.816667,osm,"osm,geon
 NG-AK-01330,Use Ikot Ebio,,town,Uyo,,NG-AK,5.019,7.86269,geonames,geonames,1,,,,2319627,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-AK-01331,Use Offot,,town,Uyo,,NG-AK,5.02256,7.97112,geonames,geonames,1,,,,2319620,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-AK-01332,Uyo,awyw | ayw | QUO | Ujo | yuyo | yww,town,Uyo,,NG-AK,5.032245,7.924791,osm,"osm,geonames,dr5hn",3,,deb87318-5ec2-4cca-a922-137d70954dd2,n501193829@9,2319480,77129,Q1999000;Q49109832,436606,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames); ODbL-1.0 (dr5hn),draft,,,,,,,,,
-NG-AK-00046,Mkpat-Enin,,town,Abak,,NG-AK,5.0333,7.75,dr5hn,dr5hn,1,,,,,,Q6885516,,ODbL-1.0 (dr5hn),needs_check,,NG-AK-00883,,,,,,,2027-01-01
-NG-AK-00297,Etinan,,town,Ibesikpo Asutan,,NG-AK,4.9,7.95,dr5hn,dr5hn,1,,,,,,Q5404600,,ODbL-1.0 (dr5hn),needs_check,,NG-AK-00259,,,,,,,2027-01-01
-NG-AK-01334,Udung-Uko,,town,,outside all district boundaries,NG-AK,4.4333,7.95,dr5hn,dr5hn,1,,,,,,Q7877346,,ODbL-1.0 (dr5hn),needs_check,,NG-AK-01171,,,,,,,2027-01-01
+NG-AK-00046,Mkpat-Enin,,town,Abak,,NG-AK,5.0333,7.75,dr5hn,dr5hn,1,,,,,,Q6885516,,ODbL-1.0 (dr5hn),merged,NG-AK-00883,NG-AK-00883,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-AK-00883 Mkpat Enin: its only source record now belongs to the other place,2027-01-01
+NG-AK-00297,Etinan,,town,Ibesikpo Asutan,,NG-AK,4.9,7.95,dr5hn,dr5hn,1,,,,,,Q5404600,,ODbL-1.0 (dr5hn),merged,NG-AK-00259,NG-AK-00259,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-AK-00259 Etinan: its only source record now belongs to the other place,2027-01-01
+NG-AK-01334,Udung-Uko,,town,,outside all district boundaries,NG-AK,4.4333,7.95,dr5hn,dr5hn,1,,,,,,Q7877346,,ODbL-1.0 (dr5hn),merged,NG-AK-01171,NG-AK-01171,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-AK-01171 Udung Uko: its only source record now belongs to the other place,2027-01-01

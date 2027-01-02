@@ -1,0 +1,25 @@
+{
+  "region": "ZA-KZN",
+  "raw_records": {
+    "osm": 1084,
+    "geonames": 1542,
+    "dr5hn": 54
+  },
+  "places": 2171,
+  "by_kind": {
+    "town": 1382,
+    "suburb": 570,
+    "village": 92,
+    "neighbourhood": 16,
+    "hamlet": 111
+  },
+  "by_source_count": {
+    "1": 1735,
+    "2": 398,
+    "3": 38
+  },
+  "possible_duplicates": 36,
+  "fuzzy_merges": 20,
+  "no_district": 0,
+  "checklist": {}
+}

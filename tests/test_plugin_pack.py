@@ -10,7 +10,7 @@ RELEASE = os.path.join(ROOT, "releases", "current")
 
 
 REGIONS = os.path.join(ROOT, "regions")
-COUNTRIES = {"GH": 16, "NG": 37, "CI": 14, "TG": 5, "BJ": 12, "BF": 13, "SN": 14}
+COUNTRIES = {"GH": 16, "NG": 37, "CI": 14, "TG": 5, "BJ": 12, "BF": 13, "SN": 14, "KE": 47, "ZA": 9}
 _text = {}
 
 

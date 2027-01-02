@@ -4,7 +4,7 @@
 # Staff decisions in regions/ are re-applied; IDs come from releases/current/id_registry_<CC>.csv.
 set -euo pipefail
 VERSION="$1"; OVERTURE="$2"; shift 2
-COUNTRIES="${*:-GH NG CI TG BJ BF SN}"
+COUNTRIES="${*:-GH NG CI TG BJ BF SN KE ZA}"
 WORK="${WORK:-$(mktemp -d)}"; mkdir -p "$WORK"
 cp -r releases/current "$WORK/previous"
 for CC in $COUNTRIES; do

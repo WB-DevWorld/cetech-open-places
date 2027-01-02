@@ -3140,7 +3140,7 @@ NG-TA-03138,Yerima Tanvo,,town,Yorro,,NG-TA,8.90152,11.39829,geonames,geonames,1
 NG-TA-03139,Yisa,,town,Yorro,,NG-TA,8.97029,11.35975,geonames,geonames,1,,,,10871178,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-TA-03140,Yorro,,town,Yorro,,NG-TA,8.8802,11.54431,geonames,geonames,1,,,,2318003,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-TA-03141,Yorro,,town,Yorro,,NG-TA,8.71996,11.61915,geonames,geonames,1,,,,2318004,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-TA-03142,Yorro,,town,Yorro,,NG-TA,8.88,11.507,dr5hn,dr5hn,1,,,,,174784,Q8055852,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
+NG-TA-03142,Yorro,,town,Yorro,,NG-TA,8.88,11.507,dr5hn,dr5hn,1,,,,,174784,Q8055852,,ODbL-1.0 (dr5hn),merged,NG-TA-03140,,Source comparison (not staff-checked),2027-01-02,,,,"Merge into NG-TA-03140 Yorro: known only from dr5hn's rough position, same name and district, close by",
 NG-TA-03143,Zampa,,town,Yorro,,NG-TA,8.82138,11.51046,geonames,geonames,1,,,,2317848,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-TA-03144,Zanzara,Zanzala,town,Yorro,,NG-TA,8.91596,11.50591,geonames,geonames,1,,,,2317796,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-TA-03145,Zanzi,,town,Yorro,,NG-TA,8.95794,11.38305,geonames,geonames,1,,,,2317795,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
@@ -3258,4 +3258,4 @@ NG-TA-03256,Zandi,,town,Zing,,NG-TA,9.005765,11.731001,osm,"osm,geonames",2,,8f6
 NG-TA-03257,Zang,,town,Zing,,NG-TA,8.89613,11.7023,geonames,geonames,1,,,,2317837,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 NG-TA-03258,Zing,,town,Zing,,NG-TA,8.859,11.765,dr5hn,dr5hn,1,,,,,174790,Q8072371,,ODbL-1.0 (dr5hn),draft,,,,,,,,,
 NG-TA-03259,Zinna,Zing,town,Zing,,NG-TA,8.991608,11.748161,osm,"osm,geonames",2,,1828c009-50e4-47fc-873b-9ac74866415d,n501520185@2,2317675,,,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
-NG-TA-00323,Bali,,town,Bali,,NG-TA,8.091,10.952,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),needs_check,,NG-TA-00322,,,,,,,2027-01-01
+NG-TA-00323,Bali,,town,Bali,,NG-TA,8.091,10.952,dr5hn,dr5hn,1,,,,,,,,ODbL-1.0 (dr5hn),merged,NG-TA-00322,NG-TA-00322,Source comparison (not staff-checked),2027-01-02,,,,Merge into NG-TA-00322 Bali: its only source record now belongs to the other place,2027-01-01
