@@ -9,6 +9,8 @@ Writes, for each region:
   regions/<R>/additions.csv   places that were missing, each with a position from open data:
       residential  a named residential area in OpenStreetMap (at least 5 hectares)
       ward         Kenya only: a ward of OpenStreetMap whose name an official record also has
+      settlement   a settlement of Wikidata or of the OpenStreetMap export, from --positions; also an official name
+                   that stands there with a position, such as a ward of Nigeria
       businesses   a name in an official record, placed at the middle of 3 or more businesses whose
                    address names it (Overture places), close together and in the same district
   <out>/gaps-<CC>.csv         official names that are still missing, for the report (not in the release)
@@ -43,10 +45,10 @@ dispensary nursery academy polytechnic university college hostel barracks prison
 NOT_AREA = re.compile(r"\b(apartments?|aparments?|court|residences?|residential area|towers?|flats?|villas?|house|houses|housing unit|hostels?|dormitor\w+|"
                       r"quarters?|barracks|lodge|hotel|resort|school|college|university|campus|home|homes|homestead|complex|mansions?|suites?|staff|"
                       r"block|plot|boundary|digitized|density|headquarters?|facility|national park|authority|institute|mission|minusipal|aftree|village (\d+|in \w+)|res|plaza|palace|camp|farm|boma|unknown|unkown|unnamed|hospital|church|mosque|clinic|police|army|navy|retirement|"
-                      r"mews|prison|club|council|airport|rounabout|roundabout|wfp|lng|refiner\w+|legacy|girls|boys|street|service|reserve|properties|settlements?|residencial|qtrs|low cost|market|bungalow|lofts?|condos?|guest|bnb|student|parking|construction|demolished|proposed|ward|section \w+|erf|stand|test|compound|rentals?)\b", re.I)
+                      r"mews|prison|club|council|airport|rounabout|roundabout|wfp|lng|refiner\w+|legacy|girls|boys|street|service|reserve|properties|settlements?|residencial|qtrs|low cost|market|bungalow|lofts?|condos?|guest|bnb|student|parking|construction|demolished|proposed|ward|section \w+|erf|stand|test|neighbou?rhoods|region|stadium|border post|inland port|dynasty|rights|government|compound|rentals?)\b", re.I)
 
 
-NOT_NAME = re.compile(r"\b(street|road|avenue|walk|drive|university|unisa|post office|centre|hospital|prison|airport|station)$", re.I)
+NOT_NAME = re.compile(r"\b(street|road|avenue|walk|drive|university|unisa|post office|centre|hospital|prison|airport|station|river|hills?|shrine|ranch|government|farms?|mountain|halt|agricultural holdings|beach|islands?|boulevard)$", re.I)
 
 
 def tidy(s):
@@ -198,6 +200,7 @@ def main():
     for x in ("--country", "--data", "--records", "--release", "--regions", "--out", "--date"):
         ap.add_argument(x, required=x != "--records")
     ap.add_argument("--texts", help="region,district,text,ref: polling units or stations, where the name stands inside a text")
+    ap.add_argument("--positions", help="name,lat,lon,kind,source,licence,always: open data with positions; always=0 is used only for an official name")
     a = ap.parse_args()
     cc = b.CC = a.country
     places = [p for f in sorted(glob.glob(os.path.join(a.release, f"{cc}-*", "places.csv"))) for p in read(f)]
@@ -241,10 +244,9 @@ def main():
     if cc != "GH":   # Ghana's research was made by hand
         for reg in by_region:
             path = os.path.join(a.regions, reg, "research.csv")
+            old = {r["place_id"]: r for r in read(path)} if os.path.exists(path) else {}   # an answer that was found stays
             if rows[reg]:
-                write(path, rows[reg], FIELDS)
-            elif os.path.exists(path):
-                os.remove(path)
+                write(path, sorted({**{r["place_id"]: r for r in rows[reg]}, **old}.values(), key=lambda r: r["place_id"]), FIELDS)
     # ---- gaps
     shapes = b.load_region_shapes(a.data)
     codes, geoms = [], []
@@ -299,6 +301,32 @@ def main():
             w = where(pt.y, pt.x)
             if w and tellable(name) and official.get((w[0], rkey(name))) and not near.has(name, pt.y, pt.x):
                 n["ward"] += add("suburb", name, pt.y, pt.x, w, "osm", osm, official[w[0], rkey(name)], "Ward of this name on OpenStreetMap; the position is the middle of the ward")
+    towns = collections.defaultdict(list)
+    for p in places:
+        if p["lat"] and (p["kind"] == "town" or p["population"]):
+            towns[b.key(p["name"])].append(pos(p))
+    known = collections.defaultdict(list)   # a position that is far off gives a known place a second time
+    for p in places:
+        for x in [p["name"], *p["aliases"].split(" | ")]:
+            if x and p["lat"]:
+                known[b.key(x)].append((p["region"], pos(p)))
+    by_key = collections.defaultdict(list)
+    for r in records:
+        by_key[rkey(r["name"])].append(r)
+    for r in sorted(read(a.positions), key=lambda r: (r["always"] != "1", r["source"] != "osm", r["name"])) if a.positions else []:
+        la, lo = float(r["lat"]), float(r["lon"])
+        name = re.sub(r"\s+(ward|([a-d]|[ivx]+|\d+))$", "", tidy(r["name"]), flags=re.I)
+        w = where(la, lo) if b.latin(name) and 3 < len(name) <= 45 and tellable(name) and not re.search(r"[#?_*/\d]", name) else None
+        if not w or NOT_AREA.search(name) or NOT_NAME.search(name) or near.has(name, la, lo):
+            continue
+        k = b.key(name)
+        far = known[k] + known[b.key(re.sub(r"\b(town|village|community|old)\b", "", name, flags=re.I))]
+        if any(b.km((la, lo), q) <= 40 for _, q in far):
+            continue
+        ref = next((q["ref"] for q in by_key[rkey(name)] if q["region"] in ("", w[0]) and q["district"] in ("", w[1])
+                    and (not q["near"] or any(b.km((la, lo), t) <= 40 for t in towns[b.key(q["near"])]))), None)
+        if ref or r["always"] == "1" and not any(reg == w[0] for reg, _ in far):
+            n["settlement, official" if ref else "settlement"] += add(r["kind"], name, la, lo, w, r["source"], r["licence"], ref, "Settlement in open data")
     # businesses whose address names a missing area
     missing = collections.defaultdict(dict)
     for i, r in enumerate(records):
@@ -310,10 +338,6 @@ def main():
             for ph in phrases(ad.get("freeform") or "") | phrases(ad.get("locality") or ""):
                 if ph in missing:
                     points[ph].append((r["bbox"]["ymin"], r["bbox"]["xmin"], (r["names"] or {}).get("primary")))
-    towns = collections.defaultdict(list)
-    for p in places:
-        if p["lat"] and (p["kind"] == "town" or p["population"]):
-            towns[b.key(p["name"])].append(pos(p))
     filled = set()
     for ph, wants in sorted(missing.items()):
         for (reg, d, nr), r in wants.items():
@@ -338,7 +362,7 @@ def main():
                     n["businesses"] += 1; filled.add(id(r))
     for reg, extra in new.items():
         path = os.path.join(a.regions, reg, "additions.csv")
-        old = [x for x in (read(path) if os.path.exists(path) else []) if x["reviewed_by"] != BY or x["reviewed_at"] != a.date]
+        old = [x for x in (read(path) if os.path.exists(path) else []) if x["name"]]
         write(path, old + sorted(extra, key=lambda x: (x["district"], x["name"])), ADD)
     left = [{**{k: r[k] for k in ("region", "district", "near", "name", "ref")}} for i, r in enumerate(records) if i not in hit and id(r) not in filled]
     write(os.path.join(a.out, f"gaps-{cc}.csv"), left, ["region", "district", "near", "name", "ref"])

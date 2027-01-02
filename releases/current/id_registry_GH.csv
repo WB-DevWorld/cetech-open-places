@@ -1242,6 +1242,16 @@ cetech,kuottam estates|la nkwantanang madina municipal district,GH-AA-00964
 cetech,regimanuel grey estate|ledzokuku municipal district,GH-AA-00965
 cetech,suncity|shai osudoku district,GH-AA-00966
 cetech,emef estate|tema west municipal district,GH-AA-00967
+cetech,ga mashie|accra metropolitan district,GH-AA-00968
+cetech,makola|accra metropolitan district,GH-AA-00969
+cetech,masaka|adenta municipal district,GH-AA-00970
+cetech,bansa|ayawaso west municipal district,GH-AA-00971
+cetech,opah|ga central municipal district,GH-AA-00972
+cetech,asoprochona|kpone katamanso municipal district,GH-AA-00973
+cetech,ghana planetarium|la dade kotopon municipal district,GH-AA-00974
+cetech,teshie lascala|ledzokuku municipal district,GH-AA-00975
+cetech,tsui bleoo|ledzokuku municipal district,GH-AA-00976
+cetech,abeka lapaz|okaikwei north municipal district,GH-AA-00977
 overture,4214dee0-1c38-47ce-bfec-162a242576ef,GH-AF-00001
 geonames,11752253,GH-AF-00002
 overture,8c31a48c-df54-4da5-ad8f-ad3881bb121e,GH-AF-00003
@@ -7442,6 +7452,10 @@ geonames,2302598,GH-AH-04149
 overture,7e871a9a-66cc-402a-87d3-aabfc7a10c22,GH-AH-04149
 overture,440a74dc-2ac0-406b-883b-0f59f533e571,GH-AH-04150
 geonames,2298611,GH-AH-04151
+cetech,kortwia abodom|amansie west district,GH-AH-04152
+cetech,jachie pramso|atwima kwanwoma district,GH-AH-04153
+cetech,suame magazine|atwima nwabiagya municipal district,GH-AH-04154
+cetech,adoato adomanu|kwadaso municipal district,GH-AH-04155
 geonames,2306451,GH-BE-00001
 overture,d723a929-c746-4c63-9ebd-e55b83b5c564,GH-BE-00001
 overture,5c0017be-0cc0-45e1-9d05-98971b9bc0da,GH-BE-00002
@@ -8259,6 +8273,8 @@ geonames,2294332,GH-BE-00679
 overture,abd7786d-e1bd-4b5a-9eea-88b02bb7e537,GH-BE-00679
 cetech,kajaji town|sene east district,GH-BE-00680
 cetech,mataheko|sene east district,GH-BE-00681
+cetech,nyambo junction|atebubu amantin municipal district,GH-BE-00682
+cetech,nyambo|kintampo north municipal district,GH-BE-00683
 overture,d8fd60c9-116a-46ba-b48d-4a16ac1a7607,GH-BO-00001
 geonames,12108014,GH-BO-00002
 geonames,12108502,GH-BO-00003
@@ -11840,6 +11856,15 @@ cetech,simiw|komenda edina eguafo abirem municipal district,GH-CP-02058
 cetech,abeadze towoboase|mfantsiman municipal district,GH-CP-02059
 cetech,abuboi|twifo atti morkwa district,GH-CP-02060
 cetech,kenkuase|twifo atti morkwa district,GH-CP-02061
+cetech,santeo|agona west municipal district,GH-CP-02062
+cetech,ablekuma constituency|gomoa east district,GH-CP-02063
+cetech,gomoa amoanda|gomoa east district,GH-CP-02064
+cetech,gomoa nsuaem|gomoa east district,GH-CP-02065
+cetech,gomoa pomadze|gomoa east district,GH-CP-02066
+cetech,kasoa kakraba|gomoa east district,GH-CP-02067
+cetech,kasoa suncity|gomoa east district,GH-CP-02068
+cetech,millennium city|gomoa east district,GH-CP-02069
+cetech,abeadzi kyiakor|mfantsiman municipal district,GH-CP-02070
 geonames,2304414,GH-EP-00001
 overture,a033049c-ef64-4690-b1f6-1046240315dc,GH-EP-00001
 overture,dbdfa6a8-24ef-4b84-84d2-4014175136c8,GH-EP-00002
@@ -14402,6 +14427,20 @@ cetech,edavorkope|kwahu afram plains north district,GH-EP-02167
 cetech,kwahu abetifi|kwahu east district,GH-EP-02168
 cetech,akrusu saisi|upper manya krobo district,GH-EP-02169
 cetech,otrokper|upper manya krobo district,GH-EP-02170
+cetech,akim tafo|abuakwa north municipal district,GH-EP-02171
+cetech,asafo akyem|abuakwa south municipal district,GH-EP-02172
+cetech,bomponso|abuakwa south municipal district,GH-EP-02173
+cetech,dawu state|akuapim north municipal district,GH-EP-02174
+cetech,mamfe akuapem|akuapim north municipal district,GH-EP-02175
+cetech,patasi|akyemansa district,GH-EP-02176
+cetech,boankra|asuogyaman district,GH-EP-02177
+cetech,akyem kotoku|birim central municipal district,GH-EP-02178
+cetech,adiemmra|kwahu afram plains north district,GH-EP-02179
+cetech,abrewankor|kwahu afram plains south district,GH-EP-02180
+cetech,nkwatia kwahu|kwahu east district,GH-EP-02181
+cetech,akuapim mampong|lower manya krobo municipal district,GH-EP-02182
+cetech,krobo odumase|lower manya krobo municipal district,GH-EP-02183
+cetech,pokrom|nsawam adoagyire municipal district,GH-EP-02184
 geonames,2303448,GH-NE-00001
 overture,e460b571-885c-4420-a442-0f617f08c5d0,GH-NE-00001
 geonames,2303442,GH-NE-00002
@@ -15255,6 +15294,7 @@ geonames,2293721,GH-NE-00636
 geonames,2293719,GH-NE-00637
 overture,e2e29a4e-efc9-49d9-9fab-3056a98d9b32,GH-NE-00637
 dr5hn,149103,GH-NE-00638
+cetech,benagmado|west mamprusi municipal district,GH-NE-00639
 geonames,2303475,GH-NP-00001
 geonames,2303438,GH-NP-00002
 geonames,2303390,GH-NP-00003
@@ -16814,6 +16854,111 @@ cetech,sangli no 2|saboba district,GH-NP-01289
 cetech,sanguli labaldo|saboba district,GH-NP-01290
 cetech,tingban|saboba district,GH-NP-01291
 cetech,tingban no 2|saboba district,GH-NP-01292
+cetech,chereponi|karaga district,GH-NP-01293
+cetech,gbutuga|karaga district,GH-NP-01294
+cetech,jilo|karaga district,GH-NP-01295
+cetech,kpubo|karaga district,GH-NP-01296
+cetech,kupali|karaga district,GH-NP-01297
+cetech,langogu|karaga district,GH-NP-01298
+cetech,monkula|karaga district,GH-NP-01299
+cetech,nangunayili|karaga district,GH-NP-01300
+cetech,nyensobga|karaga district,GH-NP-01301
+cetech,zinindo|karaga district,GH-NP-01302
+cetech,zinyeli|karaga district,GH-NP-01303
+cetech,abrewanko junction|kpandai district,GH-NP-01304
+cetech,mbowura|kpandai district,GH-NP-01305
+cetech,bontanga|kumbungu district,GH-NP-01306
+cetech,ganvilga|kumbungu district,GH-NP-01307
+cetech,golazoli|kumbungu district,GH-NP-01308
+cetech,jagbo|kumbungu district,GH-NP-01309
+cetech,jagbo gbulahigu|kumbungu district,GH-NP-01310
+cetech,kochem|kumbungu district,GH-NP-01311
+cetech,kpring|kumbungu district,GH-NP-01312
+cetech,lugshegu|kumbungu district,GH-NP-01313
+cetech,nyarizegu|kumbungu district,GH-NP-01314
+cetech,shiigbuni|kumbungu district,GH-NP-01315
+cetech,tibu tiring|kumbungu district,GH-NP-01316
+cetech,voggu bihinaayili|kumbungu district,GH-NP-01317
+cetech,voggu kushibo|kumbungu district,GH-NP-01318
+cetech,bugandiya|mion district,GH-NP-01319
+cetech,dabogni|mion district,GH-NP-01320
+cetech,dagbon|mion district,GH-NP-01321
+cetech,jamboai|mion district,GH-NP-01322
+cetech,jimli|mion district,GH-NP-01323
+cetech,kpalkori|mion district,GH-NP-01324
+cetech,kpalmanga|mion district,GH-NP-01325
+cetech,kpilginni|mion district,GH-NP-01326
+cetech,kpimi|mion district,GH-NP-01327
+cetech,kulinkpegu yepala|mion district,GH-NP-01328
+cetech,maalido|mion district,GH-NP-01329
+cetech,mahikpi|mion district,GH-NP-01330
+cetech,nyantoo|mion district,GH-NP-01331
+cetech,parishenaa kura|mion district,GH-NP-01332
+cetech,tindana tua|mion district,GH-NP-01333
+cetech,warivi|mion district,GH-NP-01334
+cetech,zakpalisi|mion district,GH-NP-01335
+cetech,zuro|mion district,GH-NP-01336
+cetech,dohi|nanton district,GH-NP-01337
+cetech,nyerigiyili|nanton district,GH-NP-01338
+cetech,zogu ghana|nanton district,GH-NP-01339
+cetech,jilima|saboba district,GH-NP-01340
+cetech,bonbonaayili|sagnarigu municipal district,GH-NP-01341
+cetech,cherefoyili|sagnarigu municipal district,GH-NP-01342
+cetech,choggu mmanaayili|sagnarigu municipal district,GH-NP-01343
+cetech,dagbanjado|sagnarigu municipal district,GH-NP-01344
+cetech,gani|sagnarigu municipal district,GH-NP-01345
+cetech,gbulo kpalsi|sagnarigu municipal district,GH-NP-01346
+cetech,kamonaayili|sagnarigu municipal district,GH-NP-01347
+cetech,kanvili tuunaayili|sagnarigu municipal district,GH-NP-01348
+cetech,kpalisi|sagnarigu municipal district,GH-NP-01349
+cetech,nanton kpawumo|sagnarigu municipal district,GH-NP-01350
+cetech,norrip village|sagnarigu municipal district,GH-NP-01351
+cetech,sognaayilli|sagnarigu municipal district,GH-NP-01352
+cetech,chankpem|savelugu municipal district,GH-NP-01353
+cetech,diare|savelugu municipal district,GH-NP-01354
+cetech,naabogu|savelugu municipal district,GH-NP-01355
+cetech,nakpanzoo|savelugu municipal district,GH-NP-01356
+cetech,aboabo|tamale metropolitan district,GH-NP-01357
+cetech,adubiliyili|tamale metropolitan district,GH-NP-01358
+cetech,banvim|tamale metropolitan district,GH-NP-01359
+cetech,banvim dohini|tamale metropolitan district,GH-NP-01360
+cetech,banvim manguli|tamale metropolitan district,GH-NP-01361
+cetech,dungu asawaba|tamale metropolitan district,GH-NP-01362
+cetech,education ridge|tamale metropolitan district,GH-NP-01363
+cetech,gbewaa|tamale metropolitan district,GH-NP-01364
+cetech,gukpegu|tamale metropolitan district,GH-NP-01365
+cetech,gukpegu tua|tamale metropolitan district,GH-NP-01366
+cetech,gumbehini|tamale metropolitan district,GH-NP-01367
+cetech,jakarayili|tamale metropolitan district,GH-NP-01368
+cetech,kalariga|tamale metropolitan district,GH-NP-01369
+cetech,kobilimahagu|tamale metropolitan district,GH-NP-01370
+cetech,kpaanvo|tamale metropolitan district,GH-NP-01371
+cetech,nakpanzoo|tamale metropolitan district,GH-NP-01372
+cetech,poloya fong|tamale metropolitan district,GH-NP-01373
+cetech,tishigu|tamale metropolitan district,GH-NP-01374
+cetech,tuutingli|tamale metropolitan district,GH-NP-01375
+cetech,vitin dabogse|tamale metropolitan district,GH-NP-01376
+cetech,wovugu|tamale metropolitan district,GH-NP-01377
+cetech,zakaliyili|tamale metropolitan district,GH-NP-01378
+cetech,zibogo|tamale metropolitan district,GH-NP-01379
+cetech,nabol|tatale sangule district,GH-NP-01380
+cetech,digu|tolon district,GH-NP-01381
+cetech,dimabi|tolon district,GH-NP-01382
+cetech,gbambaya|tolon district,GH-NP-01383
+cetech,gbanjogla|tolon district,GH-NP-01384
+cetech,gizaa gundaa|tolon district,GH-NP-01385
+cetech,koblimahigu|tolon district,GH-NP-01386
+cetech,kugulogu|tolon district,GH-NP-01387
+cetech,lingbunga gundaa|tolon district,GH-NP-01388
+cetech,ngaba|tolon district,GH-NP-01389
+cetech,nlaalaayil|tolon district,GH-NP-01390
+cetech,vawagiri|tolon district,GH-NP-01391
+cetech,waribogu|tolon district,GH-NP-01392
+cetech,waribogu kukoo|tolon district,GH-NP-01393
+cetech,yobzeri|tolon district,GH-NP-01394
+cetech,yuguyili|tolon district,GH-NP-01395
+cetech,zaguwa|tolon district,GH-NP-01396
+cetech,zali|tolon district,GH-NP-01397
 geonames,2306332,GH-OT-00001
 geonames,2306273,GH-OT-00002
 overture,61fdccc4-eb9b-4013-a8cc-0bafd80d1505,GH-OT-00003
@@ -17262,6 +17407,8 @@ overture,820c2f03-decc-4165-8630-606676369e2d,GH-OT-00377
 dr5hn,149109,GH-OT-00378
 dr5hn,149110,GH-OT-00379
 cetech,kessibo wawa danye djodji|kadjebi district,GH-OT-00380
+cetech,nkonya|biakoye district,GH-OT-00381
+cetech,nyambong|nkwanta south district,GH-OT-00382
 overture,2cfce6df-bc20-469d-8e5f-8ad5bdaa4345,GH-SV-00001
 geonames,12108510,GH-SV-00002
 geonames,2303534,GH-SV-00003
@@ -17955,6 +18102,9 @@ geonames,2295000,GH-SV-00581
 geonames,11816668,GH-SV-00582
 overture,5a0e1446-7272-406c-9035-b94a32d9299c,GH-SV-00582
 dr5hn,149117,GH-SV-00583
+cetech,bimbila masaka|east gonja municipal district,GH-SV-00584
+cetech,jirandogo|east gonja municipal district,GH-SV-00585
+cetech,lukula|north gonja district,GH-SV-00586
 geonames,2306354,GH-TV-00001
 overture,510efb7b-a56e-49ba-9715-c9788a62d04a,GH-TV-00001
 geonames,2306162,GH-TV-00002
@@ -19664,6 +19814,18 @@ geonames,2293738,GH-TV-01547
 geonames,2293726,GH-TV-01548
 geonames,2293657,GH-TV-01549
 cetech,hove lormnava|afadzato south district,GH-TV-01550
+cetech,tsriefe|adaklu district,GH-TV-01551
+cetech,agortime kpetoe|agotime ziope district,GH-TV-01552
+cetech,sarakope|agotime ziope district,GH-TV-01553
+cetech,dagbamatey|akatsi south district,GH-TV-01554
+cetech,klefe|ho municipal district,GH-TV-01555
+cetech,kpale ga|ho west district,GH-TV-01556
+cetech,kpale kpalime|ho west district,GH-TV-01557
+cetech,alavanyo|hohoe municipal district,GH-TV-01558
+cetech,oseim|north tongu district,GH-TV-01559
+cetech,kpalime duga|south dayi district,GH-TV-01560
+cetech,to kpalime|south dayi district,GH-TV-01561
+cetech,ziavi|south dayi district,GH-TV-01562
 geonames,2304275,GH-UE-00001
 geonames,2303515,GH-UE-00002
 geonames,2303340,GH-UE-00003
@@ -20562,6 +20724,12 @@ geonames,2294091,GH-UE-00798
 geonames,2293934,GH-UE-00799
 geonames,2293705,GH-UE-00800
 geonames,2295238,GH-UE-00801
+cetech,agatuse|bawku west district,GH-UE-00802
+cetech,gowrie|bongo district,GH-UE-00803
+cetech,dabila|garu district,GH-UE-00804
+cetech,navrongo pungu|kassena nankana municipal district,GH-UE-00805
+cetech,datuko|talensi district,GH-UE-00806
+cetech,talensi traditional area|talensi district,GH-UE-00807
 geonames,11751404,GH-UW-00001
 geonames,12124963,GH-UW-00002
 geonames,12124948,GH-UW-00003
@@ -21660,6 +21828,8 @@ cetech,bollu|sissala west district,GH-UW-00924
 cetech,aahiyoo|wa municipal district,GH-UW-00925
 cetech,charia jagiyiri|wa municipal district,GH-UW-00926
 cetech,zanko|wa west district,GH-UW-00927
+cetech,kpankole|wa east district,GH-UW-00928
+cetech,mojong|wa east district,GH-UW-00929
 geonames,2306213,GH-WN-00001
 overture,b5c8354b-39c1-491a-937d-6ce7971f6b70,GH-WN-00001
 geonames,11751857,GH-WN-00002
@@ -22821,6 +22991,8 @@ overture,0d67ed07-82e4-44d8-a5a6-eeb13f80bf36,GH-WN-01018
 geonames,11751960,GH-WN-01019
 geonames,11751956,GH-WN-01020
 geonames,11751967,GH-WN-01021
+cetech,sefwi bodi|bodi district,GH-WN-01022
+cetech,mile|sefwi wiawso municipal district,GH-WN-01023
 geonames,2306439,GH-WP-00001
 geonames,11793593,GH-WP-00002
 geonames,2306312,GH-WP-00003
@@ -25295,3 +25467,8 @@ geonames,2297892,GH-WP-02203
 cetech,abura ahanta|ahanta west municipal district,GH-WP-02204
 cetech,ankobra|prestea huni valley municipal district,GH-WP-02205
 cetech,abrokyire krobo|wassa amenfi east municipal district,GH-WP-02206
+cetech,petronia city|ahanta west municipal district,GH-WP-02207
+cetech,yabew|mpohor district,GH-WP-02208
+cetech,anto aboso|prestea huni valley municipal district,GH-WP-02209
+cetech,botumagyabu|sekondi takoradi metropolitan district,GH-WP-02210
+cetech,nsuta wassa|tarkwa nsuaem municipal district,GH-WP-02211

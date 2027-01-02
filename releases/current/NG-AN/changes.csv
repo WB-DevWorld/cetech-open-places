@@ -1,141 +1,253 @@
 place_id,name,change,detail
-NG-AN-00001,Achina,status changed,draft -> supported
-NG-AN-00005,Aguluezechukwu,status changed,draft -> supported
-NG-AN-00007,Akpo,status changed,draft -> supported
-NG-AN-00011,Ekwulobia,status changed,draft -> supported
-NG-AN-00013,Ibughubu,status changed,draft -> supported
-NG-AN-00014,Igbo-Ukwu,status changed,draft -> supported
-NG-AN-00017,Isuofia,status changed,draft -> supported
-NG-AN-00018,Nkpologwu,status changed,draft -> supported
-NG-AN-00021,Ora-Eri,status changed,draft -> supported
-NG-AN-00024,Umuchu,status changed,draft -> supported
-NG-AN-00025,Abata,status changed,draft -> supported
-NG-AN-00026,Aguleri,status changed,draft -> supported
-NG-AN-00030,Igbariam,status changed,draft -> supported
-NG-AN-00032,Ikenga-Umuleri,status changed,draft -> supported
-NG-AN-00034,Nando,status changed,draft -> supported
-NG-AN-00035,Nando,status changed,draft -> supported
-NG-AN-00039,Nnadi,status changed,draft -> supported
-NG-AN-00040,Nneyi-Umuleri,status changed,draft -> supported
-NG-AN-00041,Nsugbe,status changed,draft -> supported
-NG-AN-00042,Nsugbe,status changed,draft -> merged
-NG-AN-00044,Otuocha,status changed,draft -> supported
-NG-AN-00057,Iyiora,status changed,draft -> supported
-NG-AN-00060,Nzam,status changed,draft -> supported
-NG-AN-00063,Odekpe,status changed,draft -> supported
-NG-AN-00071,Umueze Anam,status changed,draft -> supported
-NG-AN-00074,Adazi,status changed,draft -> supported
-NG-AN-00075,Adazi Ani,status changed,draft -> supported
-NG-AN-00076,Adazi-Enu,status changed,draft -> supported
-NG-AN-00077,Adazi Nnukwu,status changed,draft -> supported
-NG-AN-00079,Agulu,status changed,draft -> supported
-NG-AN-00080,Akwaeze,status changed,draft -> supported
-NG-AN-00083,Ichida,status changed,draft -> supported
-NG-AN-00084,Ichida,status changed,draft -> merged
-NG-AN-00085,Ichuda,status changed,draft -> supported
-NG-AN-00086,Ifite Village,status changed,draft -> supported
-NG-AN-00088,Neni,status changed,draft -> supported
-NG-AN-00089,Neni,status changed,draft -> merged
-NG-AN-00091,Obeledu,status changed,draft -> supported
-NG-AN-00092,Achalla,status changed,draft -> supported
-NG-AN-00097,Amanuke,status changed,draft -> supported
-NG-AN-00101,Mgbakwu,status changed,draft -> supported
-NG-AN-00104,Ugbene,status changed,draft -> supported
-NG-AN-00107,Urum,status changed,draft -> supported
-NG-AN-00109,Awka,status changed,draft -> supported
-NG-AN-00112,Mgbaukwu,status changed,draft -> supported
-NG-AN-00114,Nibo,status changed,draft -> supported
-NG-AN-00115,Nise,status changed,draft -> supported
-NG-AN-00116,Okpuno-Awka,status changed,draft -> supported
-NG-AN-00117,Umuawulu,status changed,draft -> supported
-NG-AN-00118,Umuokpu,status changed,draft -> supported
-NG-AN-00120,Anaku,status changed,draft -> supported
-NG-AN-00124,Ifute,status changed,draft -> supported
-NG-AN-00125,Igbaku,status changed,draft -> supported
-NG-AN-00127,Omasi Agu,status changed,draft -> supported
-NG-AN-00129,Omor,status changed,draft -> supported
-NG-AN-00130,Omor,status changed,draft -> supported
-NG-AN-00131,Umabu,status changed,draft -> supported
-NG-AN-00132,Umueje,status changed,draft -> supported
-NG-AN-00133,Umuelem,status changed,draft -> supported
-NG-AN-00134,Umuelum,status changed,draft -> supported
-NG-AN-00139,Ukwulu,status changed,draft -> supported
-NG-AN-00140,Umudioka,status changed,draft -> supported
-NG-AN-00141,Umunachi,status changed,draft -> supported
-NG-AN-00145,Eziora,status changed,draft -> supported
-NG-AN-00146,Ichi,status changed,draft -> supported
-NG-AN-00152,Ozubulu,status changed,draft -> supported
-NG-AN-00153,Abatete,status changed,draft -> supported
-NG-AN-00155,Ideani,status changed,draft -> supported
-NG-AN-00157,Ikenga,status changed,draft -> supported
-NG-AN-00158,Nkpor,status changed,draft -> supported
-NG-AN-00159,Nkpor,status changed,draft -> supported
-NG-AN-00160,Obosi,status changed,draft -> supported
-NG-AN-00161,Odida,status changed,draft -> supported
-NG-AN-00163,Ogidi,status changed,draft -> supported
-NG-AN-00166,Umuoji,status changed,draft -> supported
-NG-AN-00169,Alor,status changed,draft -> supported
-NG-AN-00171,Nnobi,status changed,draft -> supported
-NG-AN-00176,Ojoto,status changed,draft -> supported
-NG-AN-00177,Ojoto,status changed,draft -> supported
-NG-AN-00184,Amorka,status changed,draft -> supported
-NG-AN-00186,Azia,status changed,draft -> supported
-NG-AN-00188,Eziama,status changed,draft -> supported
-NG-AN-00192,Isieke,status changed,draft -> supported
-NG-AN-00193,Lilu,status changed,draft -> supported
-NG-AN-00194,Mbosi,status changed,draft -> supported
-NG-AN-00197,Okija,status changed,draft -> supported
-NG-AN-00198,Orsumoghu,status changed,draft -> supported
-NG-AN-00207,Abagana,status changed,draft -> supported
-NG-AN-00208,Abba,status changed,draft -> supported
-NG-AN-00209,Enugu-Agidi,status changed,draft -> supported
-NG-AN-00210,Enugwu-Ukwu,status changed,draft -> supported
-NG-AN-00211,Nawfia,status changed,draft -> supported
-NG-AN-00212,Nimo,status changed,draft -> supported
-NG-AN-00220,Okofia,status changed,draft -> supported
-NG-AN-00221,Umudim,status changed,draft -> supported
-NG-AN-00222,Uruagu,status changed,draft -> supported
-NG-AN-00224,Amichi,status changed,draft -> supported
-NG-AN-00225,Azigbo,status changed,draft -> supported
-NG-AN-00226,Ebenator,status changed,draft -> supported
-NG-AN-00228,Ekwulumili,status changed,draft -> supported
-NG-AN-00229,Ezinifite,status changed,draft -> supported
-NG-AN-00237,Udene,status changed,draft -> supported
-NG-AN-00238,Ukpor,status changed,draft -> supported
-NG-AN-00239,Unubi,status changed,draft -> supported
-NG-AN-00243,Akili-Ozizor,status changed,draft -> supported
-NG-AN-00251,Atani,status changed,draft -> supported
-NG-AN-00252,Atani,status changed,draft -> supported
-NG-AN-00264,Odekpe,status changed,draft -> supported
-NG-AN-00267,Ogbaru,status changed,draft -> supported
-NG-AN-00271,Ogwu Ikpele,status changed,draft -> supported
-NG-AN-00272,Okpoko,status changed,draft -> supported
-NG-AN-00279,Umunankwo,status changed,draft -> supported
-NG-AN-00280,Awada,status changed,draft -> supported
-NG-AN-00284,Omagba Phase II,status changed,draft -> supported
-NG-AN-00285,Onitsha,status changed,draft -> supported
-NG-AN-00286,Onitsha North,status changed,draft -> supported
-NG-AN-00288,Bridgehead,status changed,draft -> supported
-NG-AN-00289,Fegge,status changed,draft -> supported
-NG-AN-00290,Onitsha South,status changed,draft -> supported
-NG-AN-00291,Ajalli,status changed,draft -> supported
-NG-AN-00294,Nanka,status changed,draft -> supported
-NG-AN-00295,Ndikelionwu,status changed,draft -> supported
-NG-AN-00298,Ndiopaleze,status changed,draft -> supported
-NG-AN-00299,Ndiowu,status changed,draft -> supported
-NG-AN-00305,Ufuma,status changed,draft -> supported
-NG-AN-00306,Umuogem,status changed,draft -> supported
-NG-AN-00307,Agbudu,status changed,draft -> supported
-NG-AN-00308,Akpu,status changed,draft -> supported
-NG-AN-00309,Eziagu,status changed,draft -> supported
-NG-AN-00310,Ezira,status changed,draft -> supported
-NG-AN-00315,Nawfija,status changed,draft -> supported
-NG-AN-00317,Ogbunka,status changed,draft -> supported
-NG-AN-00321,Owere-Ezukala,status changed,draft -> supported
-NG-AN-00323,Umunze,status changed,draft -> supported
-NG-AN-00326,Awkuzu,status changed,draft -> supported
-NG-AN-00328,Nteje,status changed,draft -> supported
-NG-AN-00329,Ogbunike,status changed,draft -> supported
-NG-AN-00332,Umudioka,status changed,draft -> supported
-NG-AN-00333,Umunya,status changed,draft -> supported
-NG-AN-00334,Millenium City Estate,added,"neighbourhood, Awka South"
+NG-AN-00335,Amaokpalla,added,"town, Aguata"
+NG-AN-00336,Awgbu,added,"town, Aguata"
+NG-AN-00337,Ayama,added,"village, Aguata"
+NG-AN-00338,Enugwu-Umuonyia,added,"village, Aguata"
+NG-AN-00339,Umuchi,added,"village, Aguata"
+NG-AN-00340,Umueji,added,"village, Aguata"
+NG-AN-00341,Enugwu Aguleri,added,"village, Anambra East"
+NG-AN-00342,Eziagulu otu Aguleri,added,"village, Anambra East"
+NG-AN-00343,Ikem,added,"village, Anambra East"
+NG-AN-00344,Ikem ivite nando,added,"village, Anambra East"
+NG-AN-00345,Isinyi,added,"village, Anambra East"
+NG-AN-00346,Ivite,added,"village, Anambra East"
+NG-AN-00347,Maryland nkwelle ezunaka onitsha,added,"village, Anambra East"
+NG-AN-00348,Nkwelle-Ezunaka,added,"village, Anambra East"
+NG-AN-00349,Obunagu-etiti,added,"village, Anambra East"
+NG-AN-00350,Owelle,added,"neighbourhood, Anambra East"
+NG-AN-00351,Umueri village,added,"village, Anambra East"
+NG-AN-00352,Umuoba Anam,added,"village, Anambra East"
+NG-AN-00353,Umuomaku,added,"village, Anambra East"
+NG-AN-00354,Igbedor,added,"neighbourhood, Anambra West"
+NG-AN-00355,Igbokenyi,added,"neighbourhood, Anambra West"
+NG-AN-00356,Iyiora Anam,added,"village, Anambra West"
+NG-AN-00357,Mmiata Anam,added,"village, Anambra West"
+NG-AN-00358,Onono Umuikwu Anam,added,"village, Anambra West"
+NG-AN-00359,Ukwalla,added,"neighbourhood, Anambra West"
+NG-AN-00360,Umudora Anam,added,"neighbourhood, Anambra West"
+NG-AN-00361,Umuenwelum Anam,added,"neighbourhood, Anambra West"
+NG-AN-00362,Isamoyi,added,"village, Anaocha"
+NG-AN-00363,Achalla Enugwu-Agidi,added,"village, Awka North"
+NG-AN-00364,Ajali,added,"town, Awka North"
+NG-AN-00365,Akpana village,added,"village, Awka North"
+NG-AN-00366,Awba ofemili,added,"village, Awka North"
+NG-AN-00367,Ebenebe,added,"village, Awka North"
+NG-AN-00368,Enu-ifite village,added,"village, Awka North"
+NG-AN-00369,Ezike village,added,"village, Awka North"
+NG-AN-00370,Ikoro-ekiti,added,"village, Awka North"
+NG-AN-00371,Isu aniocha,added,"village, Awka North"
+NG-AN-00372,Nkwelle-Umunachi,added,"village, Awka North"
+NG-AN-00373,Agbana ifite village,added,"village, Awka South"
+NG-AN-00374,Akwueso-Nawgu,added,"village, Awka South"
+NG-AN-00375,Amachala,added,"village, Awka South"
+NG-AN-00376,Amachalla village,added,"village, Awka South"
+NG-AN-00377,Amawabia,added,"village, Awka South"
+NG-AN-00378,Amikwo village,added,"village, Awka South"
+NG-AN-00379,Amudo village,added,"village, Awka South"
+NG-AN-00380,Aroma,added,"village, Awka South"
+NG-AN-00381,Awka city,added,"village, Awka South"
+NG-AN-00382,Bank of industry,added,"village, Awka South"
+NG-AN-00383,Edede-Nawgu,added,"village, Awka South"
+NG-AN-00384,Everyday Supermarket,added,"village, Awka South"
+NG-AN-00385,Ezeawulu village,added,"village, Awka South"
+NG-AN-00386,Ezimezi-Nawgu,added,"village, Awka South"
+NG-AN-00387,Ezinato ifite village,added,"village, Awka South"
+NG-AN-00388,FIDES Media,added,"village, Awka South"
+NG-AN-00389,First Bank Nigeria,added,"village, Awka South"
+NG-AN-00390,General Post Office Awka,added,"village, Awka South"
+NG-AN-00391,Goodwill junction Okpuno Awka South,added,"village, Awka South"
+NG-AN-00392,Ifite-Nibo,added,"village, Awka South"
+NG-AN-00393,Ifiteora-Nawgu,added,"village, Awka South"
+NG-AN-00394,Igwedimma Lane Mopol base Okpuno,added,"village, Awka South"
+NG-AN-00395,Igweogige village,added,"village, Awka South"
+NG-AN-00396,Inec Awka,added,"village, Awka South"
+NG-AN-00397,Iruokwumene-Oranto,added,"village, Awka South"
+NG-AN-00398,Isiagu,added,"town, Awka South"
+NG-AN-00399,Isiagu village,added,"village, Awka South"
+NG-AN-00400,Juhel pharmacitical company,added,"village, Awka South"
+NG-AN-00401,Nodu Okpuno,added,"village, Awka South"
+NG-AN-00402,Odogwu Awka Close,added,"village, Awka South"
+NG-AN-00403,Olor-Nwagu,added,"village, Awka South"
+NG-AN-00404,Onitsha Express Way,added,"village, Awka South"
+NG-AN-00405,Regina Junction,added,"village, Awka South"
+NG-AN-00406,Roban stores Awka,added,"village, Awka South"
+NG-AN-00407,Roselife Bar,added,"village, Awka South"
+NG-AN-00408,Umuanum village,added,"village, Awka South"
+NG-AN-00409,Umubele,added,"village, Awka South"
+NG-AN-00410,Umudara,added,"neighbourhood, Awka South"
+NG-AN-00411,Umudiana village,added,"village, Awka South"
+NG-AN-00412,Umuike,added,"village, Awka South"
+NG-AN-00413,Umuike village,added,"village, Awka South"
+NG-AN-00414,Umujagwo village,added,"village, Awka South"
+NG-AN-00415,Umukwa village,added,"village, Awka South"
+NG-AN-00416,Umunamoke village,added,"village, Awka South"
+NG-AN-00417,Umunneoke,added,"village, Awka South"
+NG-AN-00418,Umuogbunu,added,"village, Awka South"
+NG-AN-00419,Umuogbunu village,added,"village, Awka South"
+NG-AN-00420,Umuorama village,added,"village, Awka South"
+NG-AN-00421,Unizik Junction,added,"village, Awka South"
+NG-AN-00422,Uruana-Umuanu,added,"village, Awka South"
+NG-AN-00423,Umorum,added,"town, Ayamelum"
+NG-AN-00424,Abacha,added,"town, Dunukofia"
+NG-AN-00425,Adagde-Ukwulu,added,"village, Dunukofia"
+NG-AN-00426,Akameneto-Nawgu,added,"village, Dunukofia"
+NG-AN-00427,Akean-Umudioka,added,"village, Dunukofia"
+NG-AN-00428,Akpu-Ukpo,added,"village, Dunukofia"
+NG-AN-00429,Etiti-Ukwulu,added,"village, Dunukofia"
+NG-AN-00430,Iruanika-Oranto,added,"village, Dunukofia"
+NG-AN-00431,Irubuike,added,"village, Dunukofia"
+NG-AN-00432,Iruezeagu-Ukwulu,added,"village, Dunukofia"
+NG-AN-00433,Iruzu-Oranto,added,"village, Dunukofia"
+NG-AN-00434,Nawgu,added,"town, Dunukofia"
+NG-AN-00435,Okpuru-Umudioka,added,"village, Dunukofia"
+NG-AN-00436,Ugwu-Umudioka,added,"village, Dunukofia"
+NG-AN-00437,Umajana-Umudioka,added,"village, Dunukofia"
+NG-AN-00438,Umudama-Ukwulu,added,"village, Dunukofia"
+NG-AN-00439,Umuechigbo-Umudioka,added,"village, Dunukofia"
+NG-AN-00440,Umueze-Nimo,added,"village, Dunukofia"
+NG-AN-00441,Umuezechia-Umudioka,added,"village, Dunukofia"
+NG-AN-00442,Umuezekweo-Umudioka,added,"village, Dunukofia"
+NG-AN-00443,Umugha-Umudioka,added,"village, Dunukofia"
+NG-AN-00444,Umuokpe village,added,"village, Dunukofia"
+NG-AN-00445,Uruagu-Umudioka,added,"village, Dunukofia"
+NG-AN-00446,Uruowelle-Umudioka,added,"village, Dunukofia"
+NG-AN-00447,Amaakwa,added,"village, Ekwusigo"
+NG-AN-00448,Ezumeri,added,"village, Ekwusigo"
+NG-AN-00449,Irefi,added,"village, Ekwusigo"
+NG-AN-00450,Okperi village,added,"village, Ekwusigo"
+NG-AN-00451,Ubulu Uno,added,"village, Ekwusigo"
+NG-AN-00452,Umuohi,added,"village, Ekwusigo"
+NG-AN-00453,Ideoma Village Umuoji,added,"village, Idemili North"
+NG-AN-00454,Nigeria Post office Ogidi,added,"village, Idemili North"
+NG-AN-00455,Sacred heart medical laboratory,added,"village, Idemili North"
+NG-AN-00456,Ubahi,added,"village, Idemili North"
+NG-AN-00457,Ubahudara,added,"village, Idemili North"
+NG-AN-00458,Ubahuezike,added,"village, Idemili North"
+NG-AN-00459,Ubahuofemiri,added,"village, Idemili North"
+NG-AN-00460,Umuakporom,added,"village, Idemili North"
+NG-AN-00461,Umuapani,added,"village, Idemili North"
+NG-AN-00462,Umudala,added,"village, Idemili North"
+NG-AN-00463,Umuezeawala,added,"village, Idemili North"
+NG-AN-00464,Umuezedam,added,"village, Idemili North"
+NG-AN-00465,Umuezeotutu,added,"village, Idemili North"
+NG-AN-00466,Umuka,added,"village, Idemili North"
+NG-AN-00467,Umuogbueri,added,"village, Idemili North"
+NG-AN-00468,Umuoji-Ogidi,added,"village, Idemili North"
+NG-AN-00469,Umuonyiba,added,"village, Idemili North"
+NG-AN-00470,Umuzu,added,"village, Idemili North"
+NG-AN-00471,Agbana village,added,"village, Idemili South"
+NG-AN-00472,Idemili South Umuezema,added,"village, Idemili South"
+NG-AN-00473,Omuko village,added,"village, Idemili South"
+NG-AN-00474,Umuenechi village,added,"village, Idemili South"
+NG-AN-00475,Umuoruka village,added,"village, Idemili South"
+NG-AN-00476,Awgbu,added,"village, Ihiala"
+NG-AN-00477,Eziama Uli,added,"village, Ihiala"
+NG-AN-00478,Isseke,added,"town, Ihiala"
+NG-AN-00479,Ndiatughobi,added,"village, Ihiala"
+NG-AN-00480,Ndiegungwu,added,"village, Ihiala"
+NG-AN-00481,Obodo - Okolie,added,"village, Ihiala"
+NG-AN-00482,Ohukabia,added,"village, Ihiala"
+NG-AN-00483,Olumbanasa,added,"neighbourhood, Ihiala"
+NG-AN-00484,Umuawa,added,"village, Ihiala"
+NG-AN-00485,Umudara,added,"village, Ihiala"
+NG-AN-00486,Umuezeogu,added,"village, Ihiala"
+NG-AN-00487,Umummeri,added,"village, Ihiala"
+NG-AN-00488,Umuoma Uli,added,"village, Ihiala"
+NG-AN-00489,Achallaoji village,added,"village, Njikoka"
+NG-AN-00490,Adagbe-Avomimi,added,"village, Njikoka"
+NG-AN-00491,Agbuani,added,"village, Njikoka"
+NG-AN-00492,Akiyi,added,"village, Njikoka"
+NG-AN-00493,Akpu-Abagana,added,"village, Njikoka"
+NG-AN-00494,Amuenuye-Abagana,added,"village, Njikoka"
+NG-AN-00495,Anunwa,added,"village, Njikoka"
+NG-AN-00496,Avomimi,added,"village, Njikoka"
+NG-AN-00497,Egbedeani,added,"village, Njikoka"
+NG-AN-00498,Enuagu,added,"village, Njikoka"
+NG-AN-00499,Enuora-Abagana,added,"village, Njikoka"
+NG-AN-00500,Etiti Enugwu-Agidi,added,"village, Njikoka"
+NG-AN-00501,Ezeoye village,added,"village, Njikoka"
+NG-AN-00502,Ezieke,added,"village, Njikoka"
+NG-AN-00503,Ezikegesi,added,"village, Njikoka"
+NG-AN-00504,Ezikempaji,added,"village, Njikoka"
+NG-AN-00505,Ezikeodinaka,added,"village, Njikoka"
+NG-AN-00506,Ezikulu,added,"village, Njikoka"
+NG-AN-00507,Ifite Enugwu-Agidi,added,"village, Njikoka"
+NG-AN-00508,Ifitedunu,added,"town, Njikoka"
+NG-AN-00509,Irunebo,added,"village, Njikoka"
+NG-AN-00510,Iruobieli,added,"village, Njikoka"
+NG-AN-00511,Mbarakpaka,added,"village, Njikoka"
+NG-AN-00512,Nahuru-Abagana,added,"village, Njikoka"
+NG-AN-00513,Obeagwe,added,"village, Njikoka"
+NG-AN-00514,Obunagu village,added,"village, Njikoka"
+NG-AN-00515,Obunagu-etiti,added,"village, Njikoka"
+NG-AN-00516,Okparadike,added,"village, Njikoka"
+NG-AN-00517,Okpeze,added,"village, Njikoka"
+NG-AN-00518,Oranto,added,"town, Njikoka"
+NG-AN-00519,Orofia,added,"village, Njikoka"
+NG-AN-00520,Ubahuagboba,added,"village, Njikoka"
+NG-AN-00521,Ubahuekwem,added,"village, Njikoka"
+NG-AN-00522,Ubahueze,added,"village, Njikoka"
+NG-AN-00523,Ubahuogwu,added,"village, Njikoka"
+NG-AN-00524,Umuabanike,added,"village, Njikoka"
+NG-AN-00525,Umuadobihe,added,"village, Njikoka"
+NG-AN-00526,Umuagbasike,added,"village, Njikoka"
+NG-AN-00527,Umuaguisibe,added,"village, Njikoka"
+NG-AN-00528,Umuatulu,added,"village, Njikoka"
+NG-AN-00529,Umuchibu village,added,"village, Njikoka"
+NG-AN-00530,Umudaraegwu,added,"village, Njikoka"
+NG-AN-00531,Umudaraigwe,added,"village, Njikoka"
+NG-AN-00532,Umudike,added,"village, Njikoka"
+NG-AN-00533,Umudumanya,added,"village, Njikoka"
+NG-AN-00534,Umudunu-Abagana,added,"village, Njikoka"
+NG-AN-00535,Umudunu-Nimo,added,"village, Njikoka"
+NG-AN-00536,Umueze,added,"village, Njikoka"
+NG-AN-00537,Umuezeahaunu,added,"village, Njikoka"
+NG-AN-00538,Umuezelimpi,added,"village, Njikoka"
+NG-AN-00539,Umuezike,added,"village, Njikoka"
+NG-AN-00540,Umuezuru,added,"village, Njikoka"
+NG-AN-00541,Umunebo,added,"village, Njikoka"
+NG-AN-00542,Umunnoke,added,"village, Njikoka"
+NG-AN-00543,Umuogbu village,added,"village, Njikoka"
+NG-AN-00544,Umuokpara,added,"village, Njikoka"
+NG-AN-00545,Umuosobe,added,"village, Njikoka"
+NG-AN-00546,Umuriam-Nawfia,added,"village, Njikoka"
+NG-AN-00547,Umuzocha village,added,"village, Njikoka"
+NG-AN-00548,Urualor,added,"village, Njikoka"
+NG-AN-00549,Uruani-Nimo,added,"village, Njikoka"
+NG-AN-00550,Uruogbo,added,"village, Njikoka"
+NG-AN-00551,Uruokpala-Abagana,added,"village, Njikoka"
+NG-AN-00552,Uruokwe,added,"village, Njikoka"
+NG-AN-00553,Nnewi-ichi,added,"town, Nnewi North"
+NG-AN-00554,Obiofia,added,"village, Nnewi North"
+NG-AN-00555,Umubele village,added,"village, Nnewi North"
+NG-AN-00556,Umuopkaa development union,added,"village, Nnewi North"
+NG-AN-00557,Umuora,added,"village, Nnewi North"
+NG-AN-00558,Uru Umudim Nnewi,added,"village, Nnewi North"
+NG-AN-00559,Akwaihedi,added,"village, Nnewi South"
+NG-AN-00560,Isanlu,added,"village, Nnewi South"
+NG-AN-00561,Osumenyi,added,"village, Nnewi South"
+NG-AN-00562,Umuagu,added,"village, Nnewi South"
+NG-AN-00563,Umuanga village,added,"village, Nnewi South"
+NG-AN-00564,Umudiaba village,added,"village, Nnewi South"
+NG-AN-00565,Umuogwal village,added,"village, Nnewi South"
+NG-AN-00566,Ogbakugba,added,"village, Ogbaru"
+NG-AN-00567,Enu-Avomimi,added,"village, Onitsha North"
+NG-AN-00568,Iyawu,added,"village, Onitsha North"
+NG-AN-00569,Obikporo,added,"village, Onitsha North"
+NG-AN-00570,Odojele,added,"village, Onitsha North"
+NG-AN-00571,Amaetiti,added,"village, Orumba North"
+NG-AN-00572,Enugwu Abor-Ufuma,added,"village, Orumba North"
+NG-AN-00573,General Post office Agulu Anambra State,added,"village, Orumba North"
+NG-AN-00574,Omogho,added,"village, Orumba North"
+NG-AN-00575,Owerre-Ezukala,added,"village, Orumba North"
+NG-AN-00576,Umuogem-Ufuma,added,"village, Orumba North"
+NG-AN-00577,Ihite,added,"village, Orumba South"
+NG-AN-00578,Obuluhu,added,"village, Orumba South"
+NG-AN-00579,Onneh,added,"village, Orumba South"
+NG-AN-00580,Umunebonato,added,"village, Orumba South"
+NG-AN-00581,Umuzu,added,"village, Orumba South"
+NG-AN-00582,Adagbe-Abagana,added,"village, Oyi"
+NG-AN-00583,Mgbuke-Umunachi,added,"village, Oyi"
+NG-AN-00584,Nagbana-Umunachi,added,"village, Oyi"
+NG-AN-00585,Nwkelle village,added,"village, Oyi"
+NG-AN-00586,Ozzah-Umunachi,added,"village, Oyi"

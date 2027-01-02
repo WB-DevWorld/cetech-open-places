@@ -1,0 +1,6 @@
+name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
+Kiliuli Lake,Binji,13.178952,4.852226,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q109916322,CC0-1.0 (Wikidata),,draft,Check pin,
+Toidi Lake,Binji,13.240278,4.936389,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q109916368,CC0-1.0 (Wikidata),,draft,Check pin,
+Surame Cultural Landscape,Silame,13.0875,4.898611,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q201345,CC0-1.0 (Wikidata),,draft,Check pin,
+Guiouaé,Sokoto North,13.083333,5.25,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q24260573,CC0-1.0 (Wikidata),,draft,Check pin,
+Tsugugi,Tangaza,13.4683,5.0183,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q142433768,CC0-1.0 (Wikidata),,draft,Check pin,

@@ -1,0 +1,47 @@
+name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
+Gwamba,Demsa,9.523182,12.203017,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125757349,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/01/07
+Kpasham,Demsa,9.214587,11.725632,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125757698,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/01/08
+Mbula Kuli,Demsa,9.512488,12.18819,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125757783,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/01/09
+Nassarawo Demsa,Demsa,9.322173,12.059247,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125757846,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/01/10
+Gurum,Ganye,8.443427,11.882707,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125839855,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/03/05
+Adamawa,Girei,9.347192,12.494315,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q116502420,CC0-1.0 (Wikidata),,draft,Check pin,
+Dakri,Girei,9.396256,12.468491,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125848478,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/04/01
+General Post Office Mubi,Girei,9.28239,12.48005,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q113457744,CC0-1.0 (Wikidata),,draft,Check pin,
+General Post Office Yola,Girei,9.28037,12.46002,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q113453588,CC0-1.0 (Wikidata),,draft,Check pin,
+Tambo,Girei,9.545549,12.346857,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125857204,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/04/09
+Chikila,Guyuk,9.782147,11.901841,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125860444,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/06/04
+Dukul,Guyuk,9.844536,11.89074,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125860485,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/06/05
+Kola,Guyuk,9.708788,11.930235,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125860654,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/06/08
+Lokoro,Guyuk,9.848249,11.925113,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125862100,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/06/09
+Daksiri,Hong,10.097214,12.931315,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125865677,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/07/02
+Gaya,Hong,10.477341,12.884039,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125865826,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/07/04
+Hushere Zum,Hong,10.123738,13.048625,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125866007,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/07/07
+Kwarhi,Hong,10.328789,13.104593,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125866087,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/07/08
+Shangui,Hong,10.266977,12.845968,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125869081,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/07/10
+Thilbang,Hong,10.095178,12.834513,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125874526,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/07/11
+Dubwangun,Larmurde,9.614875,11.852778,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125880341,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/09/01
+Mgbebongun,Larmurde,9.594763,11.655742,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125885715,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/09/05
+Ngbakowo,Larmurde,9.51485,11.772374,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125885664,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/09/06
+Shukur cultural landscape,Madagali,10.737019,13.568882,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q108908131,CC0-1.0 (Wikidata),,draft,Check pin,
+Shuwa Madagali,Madagali,10.746944,13.415833,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q115802633,CC0-1.0 (Wikidata),,draft,Check pin,
+Sukur Kingdom,Madagali,10.737008,13.566227,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q130482220,CC0-1.0 (Wikidata),,draft,Check pin,
+Konkol,Maiha,9.652606,13.101712,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125911886,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/11/03
+Maiha Gari,Maiha,9.993061,13.21919,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125911939,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/11/04
+Manjekin,Maiha,10.049337,13.130659,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125911973,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/11/05
+Sorau 'A,Maiha,9.959628,13.140909,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125916812,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/11/08
+Yoffo,Mayo-Belwa,9.014164,12.015803,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125918537,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/12/12
+Betso,Mubi North,10.459503,13.335348,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125919796,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/14/02
+Mararaba Mubi,Mubi North,10.266667,13.266667,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q6754850,CC0-1.0 (Wikidata),,draft,Check pin,
+Yelwa,Mubi North,10.231939,13.201083,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125923092,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/14/11
+Kwaja,Mubi South,10.108968,13.310775,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125936560,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/15/05
+Mujara,Mubi South,10.165645,13.393098,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125939890,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/15/07
+Sabon Pegi,Numan,9.473867,12.042084,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125951845,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/16/09
+Ketembere,Shelleng,9.959922,11.984246,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125957387,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/17/06
+General Post Office Dumne Town,Song,9.78699,12.40073,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q113457569,CC0-1.0 (Wikidata),,draft,Check pin,
+Kilange Funa,Song,9.927617,12.771778,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125957560,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/18/04
+Kilange Hirna,Song,9.766888,12.683557,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125957835,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/18/05
+Song Gari,Song,9.769454,12.58253,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125958343,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/18/08
+Song Waje,Song,9.694601,12.674212,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125958357,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/18/09
+Suktu,Song,9.661722,12.351041,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125958326,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/18/07
+Dawo,Toungo,8.299491,11.636971,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125958480,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/19/01
+Kongin Baba,Toungo,7.908406,11.433693,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q125959005,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 02/19/06

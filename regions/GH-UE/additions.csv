@@ -1,0 +1,7 @@
+name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
+Agatuse,Bawku West District,10.91667,-0.51667,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q140369492,CC0-1.0 (Wikidata),,draft,Check pin,
+Gowrie,Bongo District,10.883333,-0.85,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q1935795,CC0-1.0 (Wikidata),,draft,Check pin,
+Dabila,Garu District,10.756944,-0.18,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q111913366,CC0-1.0 (Wikidata),,draft,Check pin,
+Navrongo-Pungu,Kassena-Nankana Municipal District,10.911111,-1.066667,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q111543316,CC0-1.0 (Wikidata),,draft,Check pin,
+Datuko,Talensi District,10.71529,-0.64861,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q140597752,CC0-1.0 (Wikidata),,draft,Check pin,
+Talensi Traditional Area,Talensi District,10.708,-0.854,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q7680102,CC0-1.0 (Wikidata),,draft,Check pin,

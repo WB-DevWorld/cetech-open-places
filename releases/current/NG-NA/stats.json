@@ -5,14 +5,14 @@
     "geonames": 1526,
     "dr5hn": 14
   },
-  "places": 1536,
+  "places": 1570,
   "by_kind": {
     "town": 1518,
-    "village": 14,
+    "village": 48,
     "hamlet": 4
   },
   "by_source_count": {
-    "1": 1413,
+    "1": 1447,
     "2": 118,
     "3": 5
   },

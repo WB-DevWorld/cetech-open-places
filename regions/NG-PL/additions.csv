@@ -1,0 +1,13 @@
+name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
+Otokutu,Bassa,9.75,8.716667,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q17109286,CC0-1.0 (Wikidata),,draft,Check pin,
+Ambul,Bokkos,9.22019,8.87752,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q126098494,CC0-1.0 (Wikidata),,draft,Check pin,
+Bicizà,Jos East,9.85,9.2,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q104866770,CC0-1.0 (Wikidata),,draft,Check pin,
+Apata,Jos North,9.9231,8.8824,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q121359305,CC0-1.0 (Wikidata),,draft,Check pin,
+Lamingo,Jos North,9.903486,8.93544,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q107288029,CC0-1.0 (Wikidata),,draft,Check pin,
+Rukuba,Jos North,9.927869,8.901771,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q104859691,CC0-1.0 (Wikidata),,draft,Check pin,
+Atén,Jos South,9.683333,8.7,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q126122632,CC0-1.0 (Wikidata),,draft,Check pin,
+Gura Topp Rayfield,Jos South,9.820031,8.899136,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q125789714,CC0-1.0 (Wikidata),,draft,Check pin,
+Dadur,Langtang North,9.226568,9.82561,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q125983982,CC0-1.0 (Wikidata),,draft,Check pin,
+Tarok people,Langtang North,9.13333,9.78333,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q7686522,CC0-1.0 (Wikidata),,draft,Check pin,
+Piyanku,Qua'An Pan,8.8159,9.1502,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q142533494,CC0-1.0 (Wikidata),,draft,Check pin,
+Danto,Riyom,9.616389,8.756944,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q131152793,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 31/15/03

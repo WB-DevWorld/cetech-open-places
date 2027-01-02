@@ -1,0 +1,4 @@
+name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
+Bimbila Masaka,East Gonja Municipal District,8.644302,-0.52434,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q113543513,CC0-1.0 (Wikidata),,draft,Check pin,
+Jirandogo,East Gonja Municipal District,8.348187,-0.352762,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q140393394,CC0-1.0 (Wikidata),,draft,Check pin,
+Lukula,North Gonja District,9.530278,-1.382222,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q119023919,CC0-1.0 (Wikidata),,draft,Check pin,

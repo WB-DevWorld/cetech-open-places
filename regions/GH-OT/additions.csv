@@ -1,2 +1,4 @@
 name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
 Kessibo Wawa/Danyé-Djodji,Kadjebi District,7.678925,0.574694,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Nkonya,Biakoye District,7.18,0.33,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q15045857,CC0-1.0 (Wikidata),,draft,Check pin,
+Nyambong,Nkwanta South District,8.3599,0.4803,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q108683876,CC0-1.0 (Wikidata),,draft,Check pin,

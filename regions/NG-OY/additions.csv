@@ -2,3 +2,13 @@ name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_sou
 Sasa,Akinyele,7.484323,3.906897,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
 Olorunsogo,Ona Ara,7.376799,3.93327,Position: the middle of 7 businesses whose address names it,Source comparison (not staff-checked),2027-01-02,neighbourhood,,overture places,CDLA-Permissive-2.0 (Overture places),,supported,Check pin,INEC ward 30/26/09
 Ajegunle,Saki West,8.662057,3.39715,Position: the middle of 7 businesses whose address names it,Source comparison (not staff-checked),2027-01-02,neighbourhood,,overture places,CDLA-Permissive-2.0 (Overture places),,supported,Check pin,INEC ward 30/32/02
+Agala,Ibadan North,7.399167,3.895833,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q137187514,CC0-1.0 (Wikidata),,draft,Check pin,
+Ajetunmobi,Ibadan North,7.410168,3.916459,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q137291081,CC0-1.0 (Wikidata),,draft,Check pin,
+Bodija,Ibadan North,7.417237,3.898206,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q16255048,CC0-1.0 (Wikidata),,draft,Check pin,
+Mokola,Ibadan North,7.405056,3.88969,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q115915490,CC0-1.0 (Wikidata),,draft,Check pin,
+Nalende,Ibadan North,7.3982,3.8956,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q137208014,CC0-1.0 (Wikidata),,draft,Check pin,
+Iyaganku,Ibadan South West,7.3755,3.8681,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q115727770,CC0-1.0 (Wikidata),,draft,Check pin,
+Ologuneru,Ido,7.430755,3.842652,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q115727958,CC0-1.0 (Wikidata),,draft,Check pin,
+Ofa Meta,Ogo Oluwa,7.896572,4.098459,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q115937529,CC0-1.0 (Wikidata),,draft,Check pin,
+Management of environmental pollution,Ona Ara,7.377535,3.94704,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q130718660,CC0-1.0 (Wikidata),,draft,Check pin,
+Awra,Ori Ire,8.039922,4.155855,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q109916342,CC0-1.0 (Wikidata),,draft,Check pin,

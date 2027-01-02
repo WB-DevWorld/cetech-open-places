@@ -1,2 +1,21 @@
 name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
 Kpirikpiri,Ebonyi,6.344735,8.085368,Position: the middle of 3 businesses whose address names it,Source comparison (not staff-checked),2027-01-02,neighbourhood,,overture places,CDLA-Permissive-2.0 (Overture places),,supported,Check pin,INEC ward 11/04/08
+Amankwo,Afikpo North,5.8867,7.9377,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q121359353,CC0-1.0 (Wikidata),,draft,Check pin,
+Amaobolobo,Afikpo North,5.8903,7.9258,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q121359381,CC0-1.0 (Wikidata),,draft,Check pin,
+Egeburu,Afikpo North,5.886164,7.943234,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q121359492,CC0-1.0 (Wikidata),,draft,Check pin,
+Enohia itim,Afikpo North,5.92,7.98,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q121359537,CC0-1.0 (Wikidata),,draft,Check pin,
+Evuma,Afikpo North,5.8904,7.928,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q121359433,CC0-1.0 (Wikidata),,draft,Check pin,
+Kpogirikpo,Afikpo North,5.878736,7.932246,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q121359464,CC0-1.0 (Wikidata),,draft,Check pin,
+Nkanu,Afikpo North,5.862346,7.948563,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,osm,ODbL-1.0 (OpenStreetMap),,draft,Check pin,
+Nkpoghoro,Afikpo North,5.873053,7.947837,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q141863556,CC0-1.0 (Wikidata),,draft,Check pin,
+Ugwuegu,Afikpo North,5.885592,7.949399,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q121359128,CC0-1.0 (Wikidata),,draft,Check pin,
+Unwana city,Afikpo North,5.8625,7.948611,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q25056931,CC0-1.0 (Wikidata),,draft,Check pin,
+Abakpa,Ebonyi,6.3312,8.1135,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q139763413,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 11/04/01
+Umuogudu-oshia,Ebonyi,6.3246,8.1132,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q121359525,CC0-1.0 (Wikidata),,draft,Check pin,
+Amelu agu,Ezza North,6.264923,8.01373,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q121359645,CC0-1.0 (Wikidata),,draft,Check pin,
+Ekwashi,Ezza North,6.178,7.9593,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q121358938,CC0-1.0 (Wikidata),,draft,Check pin,
+Obuagu onuaviankwo okposi,Ezza North,6.278568,8.0191,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q133460379,CC0-1.0 (Wikidata),,draft,Check pin,
+Enyibuchiri,Ikwo,6.1,8.1,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q121359457,CC0-1.0 (Wikidata),,draft,Check pin,
+Onoji nkalagu,Ishielu,6.4785,7.779,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q121358952,CC0-1.0 (Wikidata),,draft,Check pin,
+Akpoha,Onicha,5.972139,7.947694,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q55639132,CC0-1.0 (Wikidata),,draft,Check pin,
+Ukwagba,Onicha,6.05,8.0,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q121359504,CC0-1.0 (Wikidata),,draft,Check pin,

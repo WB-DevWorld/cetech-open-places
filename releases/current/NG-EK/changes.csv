@@ -1,87 +1,9 @@
 place_id,name,change,detail
-NG-EK-00001,Ado Ekiti,status changed,draft -> supported
-NG-EK-00002,Aduloju,status changed,draft -> supported
-NG-EK-00003,Ago Aduloju,status changed,draft -> supported
-NG-EK-00004,Ago-Araromi,status changed,draft -> supported
-NG-EK-00005,Ago-Igbira,status changed,draft -> supported
-NG-EK-00006,Ago-Igbira,status changed,draft -> supported
-NG-EK-00007,Ago-Igbira,status changed,draft -> supported
-NG-EK-00009,Ago Ologunja,status changed,draft -> supported
-NG-EK-00013,Emirin,status changed,draft -> supported
-NG-EK-00018,Igbogun,status changed,draft -> supported
-NG-EK-00019,Igirigiri,status changed,draft -> supported
-NG-EK-00020,Ireje,status changed,draft -> supported
-NG-EK-00021,Ita-Eku,status changed,draft -> supported
-NG-EK-00022,Kajola,status changed,draft -> supported
-NG-EK-00027,Omi-Oloko,status changed,draft -> supported
-NG-EK-00029,Alawaye,status changed,draft -> supported
-NG-EK-00031,Effon Alaiye,status changed,draft -> supported
-NG-EK-00032,Efon,status changed,draft -> supported
-NG-EK-00033,Elemo,status changed,draft -> supported
-NG-EK-00037,Itawure,status changed,draft -> supported
-NG-EK-00038,Iwaji,status changed,draft -> supported
-NG-EK-00043,Oko-Adagba,status changed,draft -> supported
-NG-EK-00051,Omuo-Oke,status changed,draft -> supported
-NG-EK-00053,Edetedo,status changed,draft -> supported
-NG-EK-00056,Igbara-Odo,status changed,draft -> supported
-NG-EK-00058,Ilawe-Ekiti,status changed,draft -> supported
-NG-EK-00059,Ogotun,status changed,draft -> supported
-NG-EK-00065,Aramoko-Ekiti,status changed,draft -> supported
-NG-EK-00069,Erinjiyan,status changed,draft -> supported
-NG-EK-00074,Ikogosi,status changed,draft -> supported
-NG-EK-00079,Oke Mesi,status changed,draft -> supported
-NG-EK-00082,Adeyemo,status changed,draft -> supported
-NG-EK-00090,Akeye,status changed,draft -> supported
-NG-EK-00094,Eporo,status changed,draft -> supported
-NG-EK-00096,Agbado,status changed,draft -> supported
-NG-EK-00098,Aisegba,status changed,draft -> supported
-NG-EK-00101,Ijan,status changed,draft -> supported
-NG-EK-00102,Ijan-Ekiti,status changed,draft -> supported
-NG-EK-00103,Ilu-Omoba,status changed,draft -> supported
-NG-EK-00104,Ilupeju,status changed,draft -> supported
-NG-EK-00108,Aiyetoro,status changed,draft -> supported
-NG-EK-00110,Ido Ekiti,status changed,draft -> supported
-NG-EK-00112,Ifaki,status changed,draft -> supported
-NG-EK-00113,Ifisin,status changed,draft -> supported
-NG-EK-00115,Ilogbo,status changed,draft -> supported
-NG-EK-00127,Arapate,status changed,draft -> supported
-NG-EK-00132,Ijero-Ekiti,status changed,draft -> supported
-NG-EK-00135,Ikoro,status changed,draft -> supported
-NG-EK-00137,Iloro,status changed,draft -> supported
-NG-EK-00138,Ipoti,status changed,draft -> supported
-NG-EK-00139,Iroko,status changed,draft -> supported
-NG-EK-00141,Kajola,status changed,draft -> supported
-NG-EK-00144,Odo-Owa,status changed,draft -> supported
-NG-EK-00145,Ofale,status changed,draft -> supported
-NG-EK-00146,Ogboni,status changed,draft -> supported
-NG-EK-00149,Oke-Igi,status changed,draft -> supported
-NG-EK-00154,Ologun,status changed,draft -> supported
-NG-EK-00156,Omolewa,status changed,draft -> supported
-NG-EK-00160,Saloro,status changed,draft -> supported
-NG-EK-00169,Bolorunduro,status changed,draft -> supported
-NG-EK-00175,Itapaji,status changed,draft -> supported
-NG-EK-00181,Eda-Oniyo,status changed,draft -> supported
-NG-EK-00185,Ipere,status changed,draft -> supported
-NG-EK-00187,Afao-Ekiti,status changed,draft -> supported
-NG-EK-00193,Esure,status changed,draft -> supported
-NG-EK-00196,Igede-Ekiti,status changed,draft -> supported
-NG-EK-00202,Iworoko,status changed,draft -> supported
-NG-EK-00218,Asolo,status changed,draft -> supported
-NG-EK-00221,Bolorunduro,status changed,draft -> supported
-NG-EK-00222,Iereke,status changed,draft -> supported
-NG-EK-00226,Odofin,status changed,draft -> supported
-NG-EK-00227,Odofin,status changed,draft -> supported
-NG-EK-00238,Erinmope Ekiti,status changed,draft -> supported
-NG-EK-00239,Igogo,status changed,draft -> supported
-NG-EK-00240,Ikosu,status changed,draft -> supported
-NG-EK-00241,Ikun,status changed,draft -> supported
-NG-EK-00244,Osan,status changed,draft -> supported
-NG-EK-00246,Osun,status changed,draft -> supported
-NG-EK-00247,Otun,status changed,draft -> supported
-NG-EK-00250,Ayegbaju,status changed,draft -> supported
-NG-EK-00251,Egosi,status changed,draft -> supported
-NG-EK-00254,Imojo,status changed,draft -> supported
-NG-EK-00263,Ikere Town,added,"neighbourhood, Ikere"
-NG-EK-00264,Ile-Elemoso,added,"neighbourhood, Ikere"
-NG-EK-00265,Oke-Odo,added,"neighbourhood, Ise/Orun"
-NG-EK-00266,Aaye-Oja Ekiti,added,"neighbourhood, Moba"
+NG-EK-00267,Imesi-Ekiti,added,"town, Gbonyin"
+NG-EK-00268,Usi-Ekiti,added,"village, Ido-Osi"
+NG-EK-00269,Ara-Ekiti,added,"town, Ijero"
+NG-EK-00270,Araromi-Ekiti,added,"village, Ijero"
+NG-EK-00271,Awo Post Office Ekiti State,added,"village, Irepodun/Ifelodun"
+NG-EK-00272,Koto,added,"village, Irepodun/Ifelodun"
+NG-EK-00273,Ilemosho Ekiti,added,"village, Oye"
+NG-EK-00274,Ishan-Aiyede forest,added,"village, Oye"

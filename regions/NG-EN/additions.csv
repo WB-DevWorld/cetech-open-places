@@ -1,3 +1,36 @@
 name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
 China Town,Enugu North,6.454385,7.507383,Position: the middle of 4 businesses whose address names it,Source comparison (not staff-checked),2027-01-02,neighbourhood,,overture places,CDLA-Permissive-2.0 (Overture places),,supported,Check pin,INEC ward 14/04/09
 Ngwo-Asaa,Udi,6.430185,7.435989,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Aguenyi Mpu,Aninri,5.999512,7.632453,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q129327789,CC0-1.0 (Wikidata),,draft,Check pin,
+Amagu Mpu,Aninri,5.957258,7.683086,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q129328888,CC0-1.0 (Wikidata),,draft,Check pin,
+Ezza-Mpu,Aninri,6.005525,7.615696,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q129328101,CC0-1.0 (Wikidata),,draft,Check pin,
+Akpawfu,Enugu East,6.5333,7.6333,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q4701578,CC0-1.0 (Wikidata),,draft,Check pin,
+Alulu Nike,Enugu East,6.506726,7.507097,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q129347872,CC0-1.0 (Wikidata),,draft,Check pin,
+Iruodinma-Oranto,Enugu East,6.46912,7.564724,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q129262837,CC0-1.0 (Wikidata),,draft,Check pin,
+Ugwuogo Nike,Enugu East,6.626992,7.558077,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q129347709,CC0-1.0 (Wikidata),,draft,Check pin,
+Ugwuorie Nike,Enugu East,6.501798,7.522835,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q129333114,CC0-1.0 (Wikidata),,draft,Check pin,
+Umuchigbo Nike,Enugu East,6.498453,7.532928,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q129332853,CC0-1.0 (Wikidata),,draft,Check pin,
+East Central State,Enugu North,6.440278,7.494167,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q3511658,CC0-1.0 (Wikidata),,draft,Check pin,
+Iyede-Ame,Enugu North,6.4497,7.4661,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q6101280,CC0-1.0 (Wikidata),,draft,Check pin,
+Umuana-ndiuno,Ezeagu,6.35,7.316667,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q7881832,CC0-1.0 (Wikidata),,draft,Check pin,
+Isiokolo,Igbo-Etiti,6.675413,7.37571,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q6081145,CC0-1.0 (Wikidata),,draft,Check pin,
+Ozara,Igbo-Etiti,6.730869,7.400287,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q7116462,CC0-1.0 (Wikidata),,draft,Check pin,
+Ukopi ekwegbe,Igbo-Etiti,6.713174,7.428696,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q121358736,CC0-1.0 (Wikidata),,draft,Check pin,
+Unadu,Igbo-Eze-North,7.00852,7.44117,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q16902307,CC0-1.0 (Wikidata),,draft,Check pin,
+Neke,Isi-Uzo,6.7623,7.6604,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q56063109,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 14/10/03
+Nkerefi,Nkanu East,6.150402,7.687371,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q120750981,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 14/11/07
+Ukobu,Nkanu East,6.33333,7.65,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q16902279,CC0-1.0 (Wikidata),,draft,Check pin,
+Akegbe Ugwu,Nkanu West,6.337139,7.458972,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q143054545,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 14/12/03
+Amodu,Nkanu West,6.3423,7.5356,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q111336346,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 14/12/04
+Ihenyi,Nkanu West,6.35,7.45,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q138848374,CC0-1.0 (Wikidata),,draft,Check pin,
+Ajuona- reji,Nsukka,6.795908,7.330106,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q133460812,CC0-1.0 (Wikidata),,draft,Check pin,
+Akpotoro,Nsukka,6.800054,7.350981,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q16250355,CC0-1.0 (Wikidata),,draft,Check pin,
+Edem,Nsukka,6.861944,7.339167,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q25247417,CC0-1.0 (Wikidata),,draft,Check pin,
+Ezema Nru,Nsukka,6.856667,7.395833,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q28403155,CC0-1.0 (Wikidata),,draft,Check pin,
+Nru Nsukka,Nsukka,6.856667,7.395833,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q28403125,CC0-1.0 (Wikidata),,draft,Check pin,
+Obollo-Etiti,Udenu,6.892624,7.600579,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q129256745,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 14/15/05
+Oghu,Udi,6.48175,7.394882,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q121359166,CC0-1.0 (Wikidata),,draft,Check pin,
+Agarabe,Uzo-Uwani,6.8361,7.2294,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q55639122,CC0-1.0 (Wikidata),,draft,Check pin,
+Akiyi,Uzo-Uwani,6.506111,7.100278,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q30624813,CC0-1.0 (Wikidata),,draft,Check pin,
+Nimbo massacre,Uzo-Uwani,6.75,7.2,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q24908750,CC0-1.0 (Wikidata),,draft,Check pin,
+Uvuru-Agada,Uzo-Uwani,6.695556,7.181111,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q25110750,CC0-1.0 (Wikidata),,draft,Check pin,

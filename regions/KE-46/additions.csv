@@ -1,0 +1,4 @@
+name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
+Dugo,Wajir North,3.418016,39.444397,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap),,supported,Check pin,KNBS 2019 vol. II p. 55
+Jima,Wajir North,3.4,39.416667,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q39046321,CC0-1.0 (Wikidata),,draft,Check pin,
+Shakahola,Wajir North,3.111,39.551,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q142073645,CC0-1.0 (Wikidata),,draft,Check pin,

@@ -1,114 +1,193 @@
 place_id,name,change,detail
-NG-FC-00001,Abaji,status changed,draft -> supported
-NG-FC-00006,Bassa,status changed,draft -> supported
-NG-FC-00011,Gawu,status changed,draft -> supported
-NG-FC-00016,Kwakwa,status changed,draft -> supported
-NG-FC-00021,Nanda,status changed,draft -> supported
-NG-FC-00022,Nuku,status changed,draft -> supported
-NG-FC-00038,Yaba,status changed,draft -> supported
-NG-FC-00046,Bwari,status changed,draft -> supported
-NG-FC-00051,Durumi,status changed,draft -> supported
-NG-FC-00061,Kaima,status changed,draft -> supported
-NG-FC-00062,Karako,status changed,draft -> supported
-NG-FC-00072,Padan-Gwari,status changed,draft -> supported
-NG-FC-00075,Runji,status changed,draft -> supported
-NG-FC-00077,Sagwari,status changed,draft -> supported
-NG-FC-00079,Share,status changed,draft -> supported
-NG-FC-00087,Anagada,status changed,draft -> supported
-NG-FC-00097,Dobi,status changed,draft -> supported
-NG-FC-00098,Dobi,status changed,draft -> supported
-NG-FC-00110,Gurfata,status changed,draft -> supported
-NG-FC-00118,ikwa,status changed,draft -> supported
-NG-FC-00122,Kaida,status changed,draft -> supported
-NG-FC-00128,Paiko,status changed,draft -> supported
-NG-FC-00135,Tunga Maje,status changed,draft -> supported
-NG-FC-00138,Zuba,status changed,draft -> supported
-NG-FC-00148,Dafara,status changed,draft -> supported
-NG-FC-00156,Gashe,status changed,draft -> supported
-NG-FC-00158,Gaube,status changed,draft -> supported
-NG-FC-00167,Gwargwada,status changed,draft -> supported
-NG-FC-00168,Gwargwada,status changed,draft -> supported
-NG-FC-00169,Gwari,status changed,draft -> supported
-NG-FC-00171,Kabi,status changed,draft -> supported
-NG-FC-00176,Kasada,status changed,draft -> supported
-NG-FC-00177,Kashimoro,status changed,draft -> supported
-NG-FC-00179,Kpako,status changed,draft -> supported
-NG-FC-00180,Kuje,status changed,draft -> supported
-NG-FC-00184,Kusaki,status changed,draft -> supported
-NG-FC-00196,Rubochi,status changed,draft -> supported
-NG-FC-00206,Tukuba,status changed,draft -> supported
-NG-FC-00216,Zagabutu,status changed,draft -> supported
-NG-FC-00219,Zongo,status changed,draft -> supported
-NG-FC-00225,Dafa,status changed,draft -> supported
-NG-FC-00226,Dafa,status changed,draft -> supported
-NG-FC-00237,Gomani,status changed,draft -> supported
-NG-FC-00241,Kamadi,status changed,draft -> supported
-NG-FC-00245,Kundu,status changed,draft -> supported
-NG-FC-00246,Kwaita,status changed,draft -> supported
-NG-FC-00247,Kwakoto,status changed,draft -> supported
-NG-FC-00249,Kwali,status changed,draft -> supported
-NG-FC-00259,Sheda,status changed,draft -> supported
-NG-FC-00260,Sukuku,status changed,draft -> supported
-NG-FC-00261,Sukuku,status changed,draft -> supported
-NG-FC-00264,Tampe,status changed,draft -> supported
-NG-FC-00268,Wako,status changed,draft -> supported
-NG-FC-00271,Yangoji,status changed,draft -> supported
-NG-FC-00272,Yebu,status changed,draft -> supported
-NG-FC-00273,Abuja,status changed,draft -> supported
-NG-FC-00277,Anguwan Bako,status changed,draft -> supported
-NG-FC-00283,Asokoro,status changed,draft -> supported
-NG-FC-00288,Barwa,status changed,draft -> supported
-NG-FC-00289,Bassa,status changed,draft -> supported
-NG-FC-00302,Durumi,status changed,draft -> supported
-NG-FC-00311,Galadimawa,status changed,draft -> supported
-NG-FC-00314,Garki,status changed,draft -> supported
-NG-FC-00315,Garki,status changed,draft -> merged
-NG-FC-00318,Garki II,status changed,draft -> supported
-NG-FC-00337,Guidna,status changed,draft -> supported
-NG-FC-00339,Guzape,status changed,draft -> supported
-NG-FC-00341,Gwagwa,status changed,draft -> supported
-NG-FC-00345,Gwari,status changed,draft -> supported
-NG-FC-00346,Gwarinpa,status changed,draft -> supported
-NG-FC-00363,Jikoyi,status changed,draft -> supported
-NG-FC-00364,Jikwoyi,status changed,draft -> supported
-NG-FC-00370,Kabusa,status changed,draft -> supported
-NG-FC-00373,Kado,status changed,draft -> merged
-NG-FC-00376,Kagini,status changed,draft -> supported
-NG-FC-00377,Karmajiji,status changed,draft -> supported
-NG-FC-00379,Karsana,status changed,draft -> supported
-NG-FC-00380,Karshi,status changed,draft -> supported
-NG-FC-00381,Karshi,status changed,draft -> supported
-NG-FC-00382,Karu,status changed,draft -> supported
-NG-FC-00386,Katampe,status changed,draft -> supported
-NG-FC-00388,Kaura,status changed,draft -> supported
-NG-FC-00391,Ketti,status changed,draft -> supported
-NG-FC-00400,Kugbo,status changed,draft -> supported
-NG-FC-00405,Kurudu,status changed,draft -> supported
-NG-FC-00406,Kurunduma,status changed,draft -> supported
-NG-FC-00412,Lugbe,status changed,draft -> supported
-NG-FC-00414,Mabushi,status changed,draft -> supported
-NG-FC-00416,Maitama,status changed,draft -> supported
-NG-FC-00427,Nyanya,status changed,draft -> supported
-NG-FC-00429,Orozo,status changed,draft -> supported
-NG-FC-00430,Paipe,status changed,draft -> supported
-NG-FC-00433,Pasali,status changed,draft -> supported
-NG-FC-00437,Pyakasa,status changed,draft -> supported
-NG-FC-00459,Tasha,status changed,draft -> supported
-NG-FC-00468,Utako,status changed,draft -> supported
-NG-FC-00473,Wumba,status changed,draft -> supported
-NG-FC-00476,Wuse,status changed,draft -> supported
-NG-FC-00478,Wuse II,status changed,draft -> supported
-NG-FC-00487,Zimbabwe,status changed,draft -> supported
-NG-FC-00489,Alpines,added,"neighbourhood, Municipal Area Council"
-NG-FC-00490,Aso Grove Estate,added,"neighbourhood, Municipal Area Council"
-NG-FC-00491,Basic Estate,added,"neighbourhood, Municipal Area Council"
-NG-FC-00492,Cosgrove Estate,added,"neighbourhood, Municipal Area Council"
-NG-FC-00493,Efab Global Estate,added,"neighbourhood, Municipal Area Council"
-NG-FC-00494,Efab Sun City Estate,added,"neighbourhood, Municipal Area Council"
-NG-FC-00495,FCDA Housing Estate,added,"neighbourhood, Municipal Area Council"
-NG-FC-00496,Julius Berger Lifecamp,added,"neighbourhood, Municipal Area Council"
-NG-FC-00497,Patnasonic Estate,added,"neighbourhood, Municipal Area Council"
-NG-FC-00498,Royal Anchor Estate,added,"neighbourhood, Municipal Area Council"
-NG-FC-00499,Southern Bridge City,added,"neighbourhood, Municipal Area Council"
-NG-FC-00500,Spring Meadows Estate,added,"neighbourhood, Municipal Area Council"
-NG-FC-00501,Trademore Estate,added,"neighbourhood, Municipal Area Council"
+NG-FC-00502,Chundugo,added,"village, Abaji"
+NG-FC-00503,Nah.Tosho,added,"village, Abaji"
+NG-FC-00504,Nahalati Sabo,added,"village, Abaji"
+NG-FC-00505,Nowog,added,"village, Abaji"
+NG-FC-00506,Yawule,added,"village, Abaji"
+NG-FC-00507,Yelwa Gawu,added,"village, Abaji"
+NG-FC-00508,Apugye,added,"village, Bwari"
+NG-FC-00509,Barago,added,"village, Bwari"
+NG-FC-00510,Baran Rafi,added,"village, Bwari"
+NG-FC-00511,Barangoni,added,"village, Bwari"
+NG-FC-00512,Barangoni villege abuja,added,"village, Bwari"
+NG-FC-00513,Barapa,added,"village, Bwari"
+NG-FC-00514,Bunko,added,"village, Bwari"
+NG-FC-00515,Bwari Post office Bwari,added,"village, Bwari"
+NG-FC-00516,Byazhi,added,"village, Bwari"
+NG-FC-00517,Chikale,added,"village, Bwari"
+NG-FC-00518,Dankoru,added,"village, Bwari"
+NG-FC-00519,Dauda,added,"village, Bwari"
+NG-FC-00520,Donabayi,added,"village, Bwari"
+NG-FC-00521,Dutse Alhaji,added,"village, Bwari"
+NG-FC-00522,Gbogbogo,added,"village, Bwari"
+NG-FC-00523,Gudupe,added,"village, Bwari"
+NG-FC-00524,Idu Gwari,added,"village, Bwari"
+NG-FC-00525,Karawa village abuja,added,"village, Bwari"
+NG-FC-00526,Kikumi,added,"village, Bwari"
+NG-FC-00527,Kogo,added,"village, Bwari"
+NG-FC-00528,Kubwa Community in Abuja,added,"neighbourhood, Bwari"
+NG-FC-00529,Piko,added,"village, Bwari"
+NG-FC-00530,Ruriji,added,"village, Bwari"
+NG-FC-00531,Sumpe,added,"village, Bwari"
+NG-FC-00532,Tunga Bijimi,added,"village, Bwari"
+NG-FC-00533,Wurumbi,added,"village, Bwari"
+NG-FC-00534,Yajida,added,"village, Bwari"
+NG-FC-00535,Yaupe,added,"village, Bwari"
+NG-FC-00536,Auguwar madaki,added,"village, Gwagwalada"
+NG-FC-00537,Bargada Bassa,added,"village, Gwagwalada"
+NG-FC-00538,Chukuku,added,"village, Gwagwalada"
+NG-FC-00539,Dada Gongo,added,"village, Gwagwalada"
+NG-FC-00540,Damin Kara,added,"village, Gwagwalada"
+NG-FC-00541,Dikwa Gwari,added,"village, Gwagwalada"
+NG-FC-00542,Dikwa Kotwa,added,"village, Gwagwalada"
+NG-FC-00543,Garin Godoso,added,"village, Gwagwalada"
+NG-FC-00544,General Post Office G\lada,added,"village, Gwagwalada"
+NG-FC-00545,Gwaywalada,added,"village, Gwagwalada"
+NG-FC-00546,Gyabiri,added,"village, Gwagwalada"
+NG-FC-00547,Kace Sarki village Abuja,added,"village, Gwagwalada"
+NG-FC-00548,Kalangu Village Abuja,added,"village, Gwagwalada"
+NG-FC-00549,Kwalikuzi village Abuja,added,"village, Gwagwalada"
+NG-FC-00550,Madaki Abuche village Abuja,added,"village, Gwagwalada"
+NG-FC-00551,Momo Sabo village Abuja,added,"village, Gwagwalada"
+NG-FC-00552,Paiken Korce village Abuja,added,"village, Gwagwalada"
+NG-FC-00553,Pako Base,added,"village, Gwagwalada"
+NG-FC-00554,Sabon Ganuwa Village Abuja,added,"village, Gwagwalada"
+NG-FC-00555,Saburi,added,"village, Gwagwalada"
+NG-FC-00556,Shara Bassa Village Abuja,added,"village, Gwagwalada"
+NG-FC-00557,Tsaunia Kura Village Abuja,added,"village, Gwagwalada"
+NG-FC-00558,Tunga Makeri,added,"village, Gwagwalada"
+NG-FC-00559,Tungan Adamu,added,"village, Gwagwalada"
+NG-FC-00560,Tungan Maikasuwa,added,"village, Gwagwalada"
+NG-FC-00561,Tungan kakaki village abuja,added,"village, Gwagwalada"
+NG-FC-00562,Wagu Wase-Gyan,added,"village, Gwagwalada"
+NG-FC-00563,Gidid Gwari village Abuja,added,"village, Kuje"
+NG-FC-00564,Jigwa Isoho,added,"village, Kuje"
+NG-FC-00565,Kahodahanmu,added,"village, Kuje"
+NG-FC-00566,Kahodahanmu village Abuja,added,"village, Kuje"
+NG-FC-00567,Kamo G,added,"village, Kuje"
+NG-FC-00568,Kamo G village Abuja,added,"village, Kuje"
+NG-FC-00569,Kiyi Ganara village Abuja,added,"village, Kuje"
+NG-FC-00570,Maugi,added,"village, Kuje"
+NG-FC-00571,Tika village Abuja,added,"village, Kuje"
+NG-FC-00572,Zagabutu Village Abuja,added,"village, Kuje"
+NG-FC-00573,Agyana,added,"village, Kwali"
+NG-FC-00574,Alampa village Abuja,added,"village, Kwali"
+NG-FC-00575,Anini village Abuja,added,"village, Kwali"
+NG-FC-00576,Bago in abaji,added,"village, Kwali"
+NG-FC-00577,Bazi-Bezi,added,"village, Kwali"
+NG-FC-00578,Bonugo,added,"village, Kwali"
+NG-FC-00579,Chakun village Abuja,added,"village, Kwali"
+NG-FC-00580,Chundugo village Abuja,added,"village, Kwali"
+NG-FC-00581,Dafara in abuja,added,"village, Kwali"
+NG-FC-00582,Dapala Ebagi village Abuja,added,"village, Kwali"
+NG-FC-00583,Ebo in kwali,added,"village, Kwali"
+NG-FC-00584,Fakon Tando village Abuja,added,"village, Kwali"
+NG-FC-00585,Farakuti,added,"village, Kwali"
+NG-FC-00586,Fulani in kwali,added,"village, Kwali"
+NG-FC-00587,Galo village Abuja,added,"village, Kwali"
+NG-FC-00588,Gidan Duniya village Abuja,added,"village, Kwali"
+NG-FC-00589,Iddo Sarki,added,"village, Kwali"
+NG-FC-00590,Kamadi village Abuja,added,"village, Kwali"
+NG-FC-00591,Kangon Adamu Village Abuja,added,"village, Kwali"
+NG-FC-00592,Kilankwa Village,added,"village, Kwali"
+NG-FC-00593,Koda in kwali,added,"village, Kwali"
+NG-FC-00594,Kularida,added,"village, Kwali"
+NG-FC-00595,Kwago,added,"village, Kwali"
+NG-FC-00596,Kwaida Tsoho,added,"village, Kwali"
+NG-FC-00597,Kwaita Hausa village Abuja,added,"village, Kwali"
+NG-FC-00598,Lukoda vellage Abuja,added,"village, Kwali"
+NG-FC-00599,Nyembo,added,"village, Kwali"
+NG-FC-00600,Panagana,added,"village, Kwali"
+NG-FC-00601,Panagana village Abuja,added,"village, Kwali"
+NG-FC-00602,Pankuru,added,"village, Kwali"
+NG-FC-00603,Pankuru Village Abuja,added,"village, Kwali"
+NG-FC-00604,Peri vellage Abuja,added,"village, Kwali"
+NG-FC-00605,Rimba,added,"village, Kwali"
+NG-FC-00606,Sarowo-Abdu,added,"village, Kwali"
+NG-FC-00607,Selifulyu,added,"village, Kwali"
+NG-FC-00608,Selifulyu village Abuja,added,"village, Kwali"
+NG-FC-00609,Shadad village Abuja,added,"village, Kwali"
+NG-FC-00610,Shepikati village abuja,added,"village, Kwali"
+NG-FC-00611,Takpeshi village Abuja,added,"village, Kwali"
+NG-FC-00612,Talpa,added,"village, Kwali"
+NG-FC-00613,Tungan Guli village Abuja,added,"village, Kwali"
+NG-FC-00614,Ajata village abuja,added,"village, Municipal Area Council"
+NG-FC-00615,Akori village Abuja,added,"village, Municipal Area Council"
+NG-FC-00616,Angwan village Abuja,added,"village, Municipal Area Council"
+NG-FC-00617,Apo Resettlement,added,"village, Municipal Area Council"
+NG-FC-00618,Bagusa,added,"village, Municipal Area Council"
+NG-FC-00619,Barowa,added,"village, Municipal Area Council"
+NG-FC-00620,Bazango,added,"village, Municipal Area Council"
+NG-FC-00621,Centenary City Nigeria,added,"town, Municipal Area Council"
+NG-FC-00622,Chika,added,"village, Municipal Area Council"
+NG-FC-00623,Dabbare village Abuja,added,"village, Municipal Area Council"
+NG-FC-00624,Damagaza,added,"village, Municipal Area Council"
+NG-FC-00625,Damakasa village Abuja,added,"village, Municipal Area Council"
+NG-FC-00626,Damakuba,added,"village, Municipal Area Council"
+NG-FC-00627,Fed. Sect. Post office Fed. Sec. & Enviros,added,"village, Municipal Area Council"
+NG-FC-00628,Filin Dabo,added,"village, Municipal Area Council"
+NG-FC-00629,Gbenduniya,added,"village, Municipal Area Council"
+NG-FC-00630,Gbessa,added,"village, Municipal Area Council"
+NG-FC-00631,General Post Office Garki,added,"village, Municipal Area Council"
+NG-FC-00632,General Post Office Wuse H O,added,"village, Municipal Area Council"
+NG-FC-00633,Genge,added,"village, Municipal Area Council"
+NG-FC-00634,Gidan Maisaye,added,"village, Municipal Area Council"
+NG-FC-00635,Gidan Makaniki village Abuja,added,"village, Municipal Area Council"
+NG-FC-00636,Gugwa village Abuja,added,"village, Municipal Area Council"
+NG-FC-00637,Gwarinpa Federal Housing,added,"village, Municipal Area Council"
+NG-FC-00638,Hulumi,added,"village, Municipal Area Council"
+NG-FC-00639,Iddo Sabo,added,"village, Municipal Area Council"
+NG-FC-00640,Iddo Tudunwada village Abuja,added,"village, Municipal Area Council"
+NG-FC-00641,Jalita Gongo Village Abuja,added,"village, Municipal Area Council"
+NG-FC-00642,Jamigbe,added,"village, Municipal Area Council"
+NG-FC-00643,Jeli,added,"village, Municipal Area Council"
+NG-FC-00644,Kabikasa,added,"village, Municipal Area Council"
+NG-FC-00645,Karshi Abuja,added,"town, Municipal Area Council"
+NG-FC-00646,Koloke,added,"village, Municipal Area Council"
+NG-FC-00647,Koloke village Abuja,added,"village, Municipal Area Council"
+NG-FC-00648,Kwaso,added,"village, Municipal Area Council"
+NG-FC-00649,Lafia Yaba,added,"village, Municipal Area Council"
+NG-FC-00650,Makana,added,"village, Municipal Area Council"
+NG-FC-00651,Mogada,added,"village, Municipal Area Council"
+NG-FC-00652,NEPA Village,added,"village, Municipal Area Council"
+NG-FC-00653,Nadichi,added,"village, Municipal Area Council"
+NG-FC-00654,Nagun,added,"village, Municipal Area Council"
+NG-FC-00655,Nepa Village Abuja,added,"village, Municipal Area Council"
+NG-FC-00656,New Karshi,added,"town, Municipal Area Council"
+NG-FC-00657,Nufawa,added,"village, Municipal Area Council"
+NG-FC-00658,Nzakpara,added,"village, Municipal Area Council"
+NG-FC-00659,Odun Bisa village Abuja,added,"village, Municipal Area Council"
+NG-FC-00660,Odun Kasa village Abuja,added,"village, Municipal Area Council"
+NG-FC-00661,Padahi,added,"village, Municipal Area Council"
+NG-FC-00662,Paggi,added,"village, Municipal Area Council"
+NG-FC-00663,Panagu,added,"village, Municipal Area Council"
+NG-FC-00664,Panunuki,added,"village, Municipal Area Council"
+NG-FC-00665,Payi,added,"village, Municipal Area Council"
+NG-FC-00666,Sauka,added,"village, Municipal Area Council"
+NG-FC-00667,Shadad,added,"village, Municipal Area Council"
+NG-FC-00668,Shaji,added,"village, Municipal Area Council"
+NG-FC-00669,Sketuko,added,"village, Municipal Area Council"
+NG-FC-00670,Soitan,added,"village, Municipal Area Council"
+NG-FC-00671,Takilogo,added,"village, Municipal Area Council"
+NG-FC-00672,Takpeshi,added,"village, Municipal Area Council"
+NG-FC-00673,Takwa Gwari,added,"village, Municipal Area Council"
+NG-FC-00674,Takwa Hausawa,added,"village, Municipal Area Council"
+NG-FC-00675,Talpa village Abuja,added,"village, Municipal Area Council"
+NG-FC-00676,Tanaga,added,"village, Municipal Area Council"
+NG-FC-00677,Taruga,added,"village, Municipal Area Council"
+NG-FC-00678,Toge,added,"village, Municipal Area Council"
+NG-FC-00679,Tuage,added,"village, Municipal Area Council"
+NG-FC-00680,Tudun Danzaria,added,"village, Municipal Area Council"
+NG-FC-00681,Tudun Wada,added,"village, Municipal Area Council"
+NG-FC-00682,Tungan Galadimai village Abuja,added,"village, Municipal Area Council"
+NG-FC-00683,Tungan Jika,added,"village, Municipal Area Council"
+NG-FC-00684,Tungan Sarkin,added,"village, Municipal Area Council"
+NG-FC-00685,Tungan Wakili Isa,added,"village, Municipal Area Council"
+NG-FC-00686,Tuturutu village Abuja,added,"village, Municipal Area Council"
+NG-FC-00687,Uboshenu village Abuja,added,"village, Municipal Area Council"
+NG-FC-00688,Wakili Isa village Abuja,added,"village, Municipal Area Council"
+NG-FC-00689,Yayidna,added,"village, Municipal Area Council"
+NG-FC-00690,Zaudna,added,"village, Municipal Area Council"
+NG-FC-00691,Zoge Village Abuja,added,"village, Municipal Area Council"
+NG-FC-00692,Zokutu Village Abuja,added,"village, Municipal Area Council"
+NG-FC-00693,Zuma,added,"village, Municipal Area Council"

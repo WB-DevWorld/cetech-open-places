@@ -5,16 +5,16 @@
     "geonames": 141,
     "dr5hn": 3
   },
-  "places": 223,
+  "places": 224,
   "by_kind": {
     "town": 141,
-    "village": 54,
+    "village": 55,
     "hamlet": 23,
     "suburb": 4,
     "neighbourhood": 1
   },
   "by_source_count": {
-    "1": 154,
+    "1": 155,
     "3": 2,
     "2": 67
   },

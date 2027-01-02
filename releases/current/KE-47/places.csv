@@ -39,7 +39,7 @@ KE-47-00037,Kanyerus,Kanyeru,town,Pokot North,,KE-47,1.35864,34.8047,geonames,ge
 KE-47-00038,Kapitero,,town,Pokot North,,KE-47,1.83611,35.18007,geonames,geonames,1,,,,11817205,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 KE-47-00039,Kaptolomwa,,town,Pokot North,,KE-47,1.99734,35.24489,geonames,geonames,1,,,,11817248,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 KE-47-00040,Karita,,hamlet,Pokot North,,KE-47,1.5675,34.93056,osm,osm,1,,64897cd0-a9a8-4c49-8e57-9ea92b835394,n1841551590@1,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
-KE-47-00041,Kasei,,village,Pokot North,,KE-47,2.010622,35.210553,osm,osm,1,,6daa602b-0ed3-47a0-b5b1-5ac165e69ee3,n44997111@3,,,Q6374097,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
+KE-47-00041,Kasei,,village,Pokot North,,KE-47,2.010622,35.210553,osm,osm,1,,6daa602b-0ed3-47a0-b5b1-5ac165e69ee3,n44997111@3,,,Q6374097,,ODbL-1.0 (OpenStreetMap via Overture),supported,,,,,No map alert,Document-supported name,KNBS 2019 vol. II p. 140,,
 KE-47-00042,Kasei,,town,Pokot North,,KE-47,1.97343,35.20563,geonames,geonames,1,,,,193574,,,,CC-BY-4.0 (GeoNames),merged,KE-47-00041,,Source comparison (not staff-checked),2027-01-02,,,,"Merge into KE-47-00041 Kasei: each map has this name once here, 4.2 km apart, and none has both",
 KE-47-00043,Kasikiroi,,village,Pokot North,,KE-47,1.886707,35.02203,osm,osm,1,,cccb20c1-6e3d-4be5-bed9-4cf2742409c2,n10202089443@2,,,,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
 KE-47-00044,Kataier,,town,Pokot North,,KE-47,2.35706,34.94599,geonames,geonames,1,,,,193492,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,

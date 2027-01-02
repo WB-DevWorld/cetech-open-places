@@ -1,691 +1,1077 @@
 place_id,name,change,detail
-NG-AK-00002,Abia Okpo Otoro,status changed,draft -> supported
-NG-AK-00004,Afahan Obong,status changed,draft -> supported
-NG-AK-00006,Ediene,status changed,draft -> supported
-NG-AK-00010,Ibiakpan,status changed,draft -> supported
-NG-AK-00011,Ibiakpan,status changed,draft -> supported
-NG-AK-00012,Ibong,status changed,draft -> supported
-NG-AK-00014,Ikot Akpan,status changed,draft -> supported
-NG-AK-00017,Ikot Ekang,status changed,draft -> supported
-NG-AK-00020,Ikot Etuk Udo,status changed,draft -> supported
-NG-AK-00021,Ikot Imo,status changed,draft -> supported
-NG-AK-00022,Ikot Inyang,status changed,draft -> supported
-NG-AK-00025,Ikot Obio Ikpa,status changed,draft -> supported
-NG-AK-00027,Ikot Obioko,status changed,draft -> supported
-NG-AK-00028,Ikot Obong,status changed,draft -> supported
-NG-AK-00029,Ikot Odon,status changed,draft -> supported
-NG-AK-00031,Ikot Oku Mfang,status changed,draft -> supported
-NG-AK-00032,Ikot Osom,status changed,draft -> supported
-NG-AK-00033,Ikot Ubom,status changed,draft -> supported
-NG-AK-00034,Ikot Udo,status changed,draft -> supported
-NG-AK-00035,Ikot Udo Udom,status changed,draft -> supported
-NG-AK-00036,Ikot Ufen,status changed,draft -> supported
-NG-AK-00039,Ikwek,status changed,draft -> supported
-NG-AK-00041,Itung,status changed,draft -> supported
-NG-AK-00042,Manta,status changed,draft -> supported
-NG-AK-00043,Midim,status changed,draft -> supported
-NG-AK-00044,Midim,status changed,draft -> supported
-NG-AK-00047,Nko Otoro,status changed,draft -> supported
-NG-AK-00050,Nto Obo,status changed,draft -> supported
-NG-AK-00052,Nto Otong,status changed,draft -> supported
-NG-AK-00054,Ntukuk,status changed,draft -> supported
-NG-AK-00057,Ukana,status changed,draft -> supported
-NG-AK-00058,Ukanafun,status changed,draft -> supported
-NG-AK-00059,Ukpom,status changed,draft -> supported
-NG-AK-00061,Uruk Uso,status changed,draft -> supported
-NG-AK-00064,Amadaka,status changed,draft -> supported
-NG-AK-00066,Eastern Obolo,status changed,draft -> supported
-NG-AK-00067,Elekpon,status changed,draft -> supported
-NG-AK-00068,Elile,status changed,draft -> supported
-NG-AK-00069,Emeroke,status changed,draft -> supported
-NG-AK-00071,Okoroete,status changed,draft -> supported
-NG-AK-00072,Okorombokho,status changed,draft -> supported
-NG-AK-00073,Afaha Atai,status changed,draft -> supported
-NG-AK-00074,Afaha Eket,status changed,draft -> supported
-NG-AK-00076,Afia Nsit,status changed,draft -> supported
-NG-AK-00077,Atabong,status changed,draft -> supported
-NG-AK-00078,Ebana,status changed,draft -> supported
-NG-AK-00079,Ede Urua,status changed,draft -> supported
-NG-AK-00083,Esit Urua,status changed,draft -> supported
-NG-AK-00085,Idung Imo,status changed,draft -> supported
-NG-AK-00086,Iko Eket,status changed,draft -> supported
-NG-AK-00087,Ikot Abasi,status changed,draft -> supported
-NG-AK-00088,Ikot Abia,status changed,draft -> supported
-NG-AK-00089,Ikot Ibiok,status changed,draft -> supported
-NG-AK-00090,Ikot Nsidibe,status changed,draft -> supported
-NG-AK-00091,Ikot Okudom,status changed,draft -> supported
-NG-AK-00092,Ikot Udoma,status changed,draft -> supported
-NG-AK-00094,Nditia,status changed,draft -> supported
-NG-AK-00095,Odoro Enen,status changed,draft -> supported
-NG-AK-00096,Ofriyo,status changed,draft -> supported
-NG-AK-00097,Okon,status changed,draft -> supported
-NG-AK-00101,Akpa Utong,status changed,draft -> supported
-NG-AK-00102,Edor,status changed,draft -> supported
-NG-AK-00104,Ekpene Obo,status changed,draft -> supported
-NG-AK-00106,Etebi,status changed,draft -> supported
-NG-AK-00107,Etebi Idung Ita,status changed,draft -> supported
-NG-AK-00108,Ikpa,status changed,draft -> supported
-NG-AK-00109,Mbak Uyo,status changed,draft -> supported
-NG-AK-00110,Ntak Iyang,status changed,draft -> supported
-NG-AK-00113,Uquo,status changed,draft -> supported
-NG-AK-00114,Urua Okok,status changed,draft -> supported
-NG-AK-00116,Adiasim,status changed,draft -> supported
-NG-AK-00117,Adiasim,status changed,draft -> supported
-NG-AK-00118,Afaha Ikot Ebak,status changed,draft -> supported
-NG-AK-00120,Ebe Ikpe,status changed,draft -> supported
-NG-AK-00124,Ekpenyong Ufum,status changed,draft -> supported
-NG-AK-00130,Idung Esimuk,status changed,draft -> supported
-NG-AK-00131,Ifa Okon,status changed,draft -> supported
-NG-AK-00134,Ikot Abia,status changed,draft -> supported
-NG-AK-00135,Ikot Abiat,status changed,draft -> supported
-NG-AK-00137,Ikot Ada Utor,status changed,draft -> supported
-NG-AK-00138,Ikot Akpabio,status changed,draft -> supported
-NG-AK-00139,Ikot Akpan,status changed,draft -> supported
-NG-AK-00140,Ikot Akpan,status changed,draft -> supported
-NG-AK-00141,Ikot Akpan Essiet,status changed,draft -> supported
-NG-AK-00143,Ikot Ama,status changed,draft -> supported
-NG-AK-00144,Ikot Andem,status changed,draft -> supported
-NG-AK-00146,Ikot Ebak,status changed,draft -> supported
-NG-AK-00147,Ikot Ebok,status changed,draft -> supported
-NG-AK-00148,Ikot Eda,status changed,draft -> supported
-NG-AK-00152,Ikot Ekpenyong,status changed,draft -> supported
-NG-AK-00157,Ikot Ibanga,status changed,draft -> supported
-NG-AK-00158,Ikot-Idem,status changed,draft -> supported
-NG-AK-00159,Ikot Igwe,status changed,draft -> supported
-NG-AK-00160,Ikot Ineme,status changed,draft -> supported
-NG-AK-00161,Ikot Inyang,status changed,draft -> supported
-NG-AK-00162,Ikot Inyang Udo,status changed,draft -> supported
-NG-AK-00165,Ikot Ntuen,status changed,draft -> supported
-NG-AK-00167,Ikot Obiokon,status changed,draft -> supported
-NG-AK-00168,Ikot Obong,status changed,draft -> supported
-NG-AK-00169,Ikot Offiong,status changed,draft -> supported
-NG-AK-00170,Ikot Okon,status changed,draft -> supported
-NG-AK-00171,Ikot Okon,status changed,draft -> supported
-NG-AK-00172,Ikot Otu,status changed,draft -> supported
-NG-AK-00174,Ikot Udo Okure,status changed,draft -> supported
-NG-AK-00175,Ikot Udom,status changed,draft -> supported
-NG-AK-00176,Ikot Udu,status changed,draft -> supported
-NG-AK-00177,Ikot Uko,status changed,draft -> supported
-NG-AK-00181,Ikot Ukpong,status changed,draft -> supported
-NG-AK-00184,Ikpe Anang,status changed,draft -> supported
-NG-AK-00185,Ikpe Ikot Akpan,status changed,draft -> supported
-NG-AK-00187,Ikpe Nung Inyang,status changed,draft -> supported
-NG-AK-00188,Ikpe Udok,status changed,draft -> supported
-NG-AK-00190,Mkpatak,status changed,draft -> supported
-NG-AK-00191,Nsasak,status changed,draft -> supported
-NG-AK-00192,Nsasak,status changed,draft -> supported
-NG-AK-00194,Nto Abia,status changed,draft -> supported
-NG-AK-00196,Nto Okpo,status changed,draft -> supported
-NG-AK-00197,Nto Ubiam,status changed,draft -> supported
-NG-AK-00201,Okon,status changed,draft -> supported
-NG-AK-00203,Ufuku,status changed,draft -> supported
-NG-AK-00204,Ukana,status changed,draft -> supported
-NG-AK-00210,Urua Akpan,status changed,draft -> supported
-NG-AK-00217,Etim Ekpo,status changed,draft -> supported
-NG-AK-00219,Ikot Awak,status changed,draft -> supported
-NG-AK-00220,Ikot Ebo,status changed,draft -> supported
-NG-AK-00221,Ikot Edet,status changed,draft -> supported
-NG-AK-00223,Ikot Imonte,status changed,draft -> supported
-NG-AK-00224,Ikot Isemin,status changed,draft -> supported
-NG-AK-00225,Ikot Mboho,status changed,draft -> supported
-NG-AK-00233,Nkwot Ikono,status changed,draft -> supported
-NG-AK-00235,Nto Obo,status changed,draft -> supported
-NG-AK-00236,Nto Obo,status changed,draft -> supported
-NG-AK-00237,Nto Obo,status changed,draft -> supported
-NG-AK-00238,Nto Unang,status changed,draft -> supported
-NG-AK-00239,Obon Ebot,status changed,draft -> supported
-NG-AK-00240,Obong Ntak,status changed,draft -> supported
-NG-AK-00248,Uruk Ata,status changed,draft -> supported
-NG-AK-00249,Uruk Ata,status changed,draft -> supported
-NG-AK-00250,Uruk Ata,status changed,draft -> supported
-NG-AK-00254,Utu Etim Ekpo,status changed,draft -> supported
-NG-AK-00256,Utu Nsekhe,status changed,draft -> supported
-NG-AK-00259,Etinan,status changed,draft -> supported
-NG-AK-00262,Ikot Eba,status changed,draft -> supported
-NG-AK-00263,Ikot Ekan,status changed,draft -> supported
-NG-AK-00264,Ikot Ekot,status changed,draft -> supported
-NG-AK-00265,Ikot Esen Oku,status changed,draft -> supported
-NG-AK-00267,Ikot Ibok,status changed,draft -> supported
-NG-AK-00269,Ikot Mfon,status changed,draft -> supported
-NG-AK-00273,Ikot Ukpong,status changed,draft -> supported
-NG-AK-00277,Ndon Utim,status changed,draft -> supported
-NG-AK-00278,Nkana,status changed,draft -> supported
-NG-AK-00280,Oniong,status changed,draft -> supported
-NG-AK-00281,Akata,status changed,draft -> supported
-NG-AK-00283,Ibeno,status changed,draft -> supported
-NG-AK-00286,Mkpanak,status changed,draft -> supported
-NG-AK-00287,Okobo,status changed,draft -> supported
-NG-AK-00289,Okposo,status changed,draft -> supported
-NG-AK-00292,Upenekang,status changed,draft -> supported
-NG-AK-00293,Aba Ukpo,status changed,draft -> supported
-NG-AK-00296,Akpa Utong,status changed,draft -> supported
-NG-AK-00299,Ikot Abasi,status changed,draft -> supported
-NG-AK-00301,Ikot Akpa Etok,status changed,draft -> supported
-NG-AK-00302,Ikot Akpan Abia,status changed,draft -> supported
-NG-AK-00303,Ikot Akpaso,status changed,draft -> supported
-NG-AK-00304,Ikot Essien,status changed,draft -> supported
-NG-AK-00305,Ikot Eto,status changed,draft -> supported
-NG-AK-00306,Ikot Iyan,status changed,draft -> supported
-NG-AK-00307,Ikot Nkim,status changed,draft -> supported
-NG-AK-00309,Ikot Oku Akpan,status changed,draft -> supported
-NG-AK-00310,Ikot Oku Ubo,status changed,draft -> supported
-NG-AK-00312,Ikot Osom,status changed,draft -> supported
-NG-AK-00313,Ikot Udo,status changed,draft -> supported
-NG-AK-00314,Ikot Udo Nkan,status changed,draft -> supported
-NG-AK-00315,Itoko,status changed,draft -> supported
-NG-AK-00317,Mbikpong Atai,status changed,draft -> supported
-NG-AK-00319,Ntuk Otong,status changed,draft -> supported
-NG-AK-00321,Nung Oku,status changed,draft -> supported
-NG-AK-00322,Nung Udoe,status changed,draft -> supported
-NG-AK-00323,Nung Ukana,status changed,draft -> supported
-NG-AK-00324,Aburu,status changed,draft -> supported
-NG-AK-00325,Afaha,status changed,draft -> supported
-NG-AK-00327,Afaha-Ise,status changed,draft -> supported
-NG-AK-00328,Afaha Itiat,status changed,draft -> supported
-NG-AK-00329,Afaha-Nsai,status changed,draft -> supported
-NG-AK-00331,Aka-Ikot Udo-Eno,status changed,draft -> supported
-NG-AK-00332,Akani-Obio,status changed,draft -> supported
-NG-AK-00338,Awat Nkang,status changed,draft -> supported
-NG-AK-00339,Edem Urua,status changed,draft -> supported
-NG-AK-00342,Ibiaku,status changed,draft -> supported
-NG-AK-00344,Ibiaku Ikot Oku,status changed,draft -> supported
-NG-AK-00345,Ibiaku Ikot Ukpong,status changed,draft -> supported
-NG-AK-00347,Ibiatuk,status changed,draft -> supported
-NG-AK-00349,Ididep Usuk,status changed,draft -> supported
-NG-AK-00351,Idoro,status changed,draft -> supported
-NG-AK-00353,Ikot-Abia,status changed,draft -> supported
-NG-AK-00354,Ikot Ada Idem,status changed,draft -> supported
-NG-AK-00357,Ikot Akpabio,status changed,draft -> supported
-NG-AK-00358,Ikot Akpan,status changed,draft -> supported
-NG-AK-00359,Ikot Akpan,status changed,draft -> supported
-NG-AK-00360,Ikot Akpan Obong,status changed,draft -> supported
-NG-AK-00363,Ikot Antia,status changed,draft -> supported
-NG-AK-00364,Ikot Antia,status changed,draft -> supported
-NG-AK-00365,Ikot Antia,status changed,draft -> supported
-NG-AK-00366,Ikot Antia,status changed,draft -> supported
-NG-AK-00371,Ikot Edung,status changed,draft -> supported
-NG-AK-00373,Ikot Efum,status changed,draft -> supported
-NG-AK-00374,Ikot Ekop,status changed,draft -> supported
-NG-AK-00375,Ikot Ekpe,status changed,draft -> supported
-NG-AK-00376,Ikot Ekpene,status changed,draft -> supported
-NG-AK-00379,Ikot Ekpot,status changed,draft -> supported
-NG-AK-00380,Ikot Ekwere,status changed,draft -> supported
-NG-AK-00383,Ikot Essien,status changed,draft -> supported
-NG-AK-00384,Ikot Etim,status changed,draft -> supported
-NG-AK-00385,Ikot Idaha,status changed,draft -> supported
-NG-AK-00386,Ikot Ifot,status changed,draft -> supported
-NG-AK-00388,Ikot Inagha,status changed,draft -> merged
-NG-AK-00389,Ikot Inyang,status changed,draft -> supported
-NG-AK-00390,Ikot Inyang,status changed,draft -> supported
-NG-AK-00391,Ikot Inyang Ekpe,status changed,draft -> supported
-NG-AK-00396,Ikot Nkit,status changed,draft -> supported
-NG-AK-00397,Ikot Ntung,status changed,draft -> supported
-NG-AK-00398,Ikot Nya Ono,status changed,draft -> supported
-NG-AK-00399,Ikot Obio Akpan,status changed,draft -> supported
-NG-AK-00400,Ikot Obio Asa,status changed,draft -> supported
-NG-AK-00401,Ikot Obio Okon,status changed,draft -> supported
-NG-AK-00403,Ikot Obo,status changed,draft -> supported
-NG-AK-00404,Ikot-Obo,status changed,draft -> supported
-NG-AK-00405,Ikot-Obom,status changed,draft -> supported
-NG-AK-00406,Ikot Obong,status changed,draft -> supported
-NG-AK-00408,Ikot Odiong,status changed,draft -> supported
-NG-AK-00409,Ikot Odube,status changed,draft -> supported
-NG-AK-00414,Ikot Osukpong,status changed,draft -> supported
-NG-AK-00415,Ikot Uba,status changed,draft -> supported
-NG-AK-00417,Ikot Udo,status changed,draft -> supported
-NG-AK-00418,Ikot Udo Ibiono,status changed,draft -> supported
-NG-AK-00419,Ikot-Udom,status changed,draft -> supported
-NG-AK-00420,Ikot Ukana,status changed,draft -> supported
-NG-AK-00421,Ikot-Ukpong,status changed,draft -> supported
-NG-AK-00423,Ikot Usen,status changed,draft -> supported
-NG-AK-00424,Ikot-Uwa,status changed,draft -> supported
-NG-AK-00428,Ikpanya,status changed,draft -> supported
-NG-AK-00429,Inwun-Use,status changed,draft -> supported
-NG-AK-00430,Inyang Isong,status changed,draft -> supported
-NG-AK-00434,Itukho,status changed,draft -> supported
-NG-AK-00439,Mbiabam,status changed,draft -> supported
-NG-AK-00440,Mbiabam,status changed,draft -> supported
-NG-AK-00444,Mbiakpan,status changed,draft -> supported
-NG-AK-00445,Mbiakpan,status changed,draft -> supported
-NG-AK-00446,Mbiakpan,status changed,draft -> supported
-NG-AK-00453,Nta-Ikut,status changed,draft -> supported
-NG-AK-00454,Ntan Mbat,status changed,draft -> supported
-NG-AK-00459,Obot-Oko,status changed,draft -> supported
-NG-AK-00460,Obot-Ukim,status changed,draft -> supported
-NG-AK-00461,Oko Ita,status changed,draft -> supported
-NG-AK-00462,Okobo,status changed,draft -> supported
-NG-AK-00463,Okpoto,status changed,draft -> supported
-NG-AK-00464,Omu-Ekene,status changed,draft -> supported
-NG-AK-00471,Use Abat,status changed,draft -> supported
-NG-AK-00473,Use Ndon,status changed,draft -> supported
-NG-AK-00474,Use Nten,status changed,draft -> supported
-NG-AK-00477,Utuat,status changed,draft -> supported
-NG-AK-00479,Achan Ika,status changed,draft -> supported
-NG-AK-00487,Ikot Eseden,status changed,draft -> supported
-NG-AK-00489,Ikot Idomo,status changed,draft -> supported
-NG-AK-00490,Ikot-Ikara,status changed,draft -> supported
-NG-AK-00495,Ikot Osukpong,status changed,draft -> supported
-NG-AK-00499,Itung,status changed,draft -> supported
-NG-AK-00505,Nto Ukara,status changed,draft -> supported
-NG-AK-00508,Urua Inyang,status changed,draft -> supported
-NG-AK-00510,Afaha,status changed,draft -> supported
-NG-AK-00512,Aka Ekpeme,status changed,draft -> supported
-NG-AK-00513,Aka Ekpeme,status changed,draft -> supported
-NG-AK-00517,Ediene,status changed,draft -> supported
-NG-AK-00518,Ekpemiong,status changed,draft -> supported
-NG-AK-00520,Ekpene Ediene,status changed,draft -> supported
-NG-AK-00522,Etip Ediene,status changed,draft -> supported
-NG-AK-00524,Ibakesi,status changed,draft -> supported
-NG-AK-00525,Ibiaku,status changed,draft -> supported
-NG-AK-00526,Ibiaku Ntok Okpo,status changed,draft -> supported
-NG-AK-00527,Ibianang,status changed,draft -> supported
-NG-AK-00529,Ibok Ndiya,status changed,draft -> supported
-NG-AK-00531,Ikot Akpa Ayara,status changed,draft -> supported
-NG-AK-00532,Ikot Akpa Edet,status changed,draft -> supported
-NG-AK-00534,Ikot Akpa Ekpuk,status changed,draft -> supported
-NG-AK-00535,Ikot Akpa-Isiak,status changed,draft -> supported
-NG-AK-00540,Ikot Ayan,status changed,draft -> supported
-NG-AK-00541,Ikot Ayan Ndiya,status changed,draft -> supported
-NG-AK-00542,Ikot Edem Udo,status changed,draft -> supported
-NG-AK-00543,Ikot Enua,status changed,draft -> supported
-NG-AK-00545,Ikot Idaha,status changed,draft -> supported
-NG-AK-00546,Ikot Nya,status changed,draft -> supported
-NG-AK-00547,Ikot Nyoho,status changed,draft -> supported
-NG-AK-00550,Ikot Onwon,status changed,draft -> supported
-NG-AK-00553,Itak-Ikot,status changed,draft -> supported
-NG-AK-00554,Itak-Ikot-Akap,status changed,draft -> supported
-NG-AK-00557,Mbiabong,status changed,draft -> supported
-NG-AK-00558,Mbiabong,status changed,draft -> supported
-NG-AK-00562,Mbiafun Nkwono,status changed,draft -> supported
-NG-AK-00564,Mbioku-Ikot Abasi,status changed,draft -> supported
-NG-AK-00572,Nkara-Obio,status changed,draft -> supported
-NG-AK-00581,Nung Udoe Itak,status changed,draft -> supported
-NG-AK-00582,Nung Ukim,status changed,draft -> supported
-NG-AK-00583,Obio-Itak,status changed,draft -> supported
-NG-AK-00585,Osuk-Ediene,status changed,draft -> supported
-NG-AK-00587,Ukpom Anwana,status changed,draft -> supported
-NG-AK-00588,Ukpom Ikot Ntuen,status changed,draft -> supported
-NG-AK-00593,Uyo Afaha Nkan,status changed,draft -> supported
-NG-AK-00594,Uyo Obio,status changed,draft -> supported
-NG-AK-00596,Atan Ikpe,status changed,draft -> supported
-NG-AK-00598,Ediduo,status changed,draft -> supported
-NG-AK-00601,Ikot Aba,status changed,draft -> supported
-NG-AK-00602,Ikot Ada Udo,status changed,draft -> supported
-NG-AK-00604,Ikot Akan,status changed,draft -> supported
-NG-AK-00605,Ikot Akpan,status changed,draft -> supported
-NG-AK-00606,Ikot Akpan-Ata,status changed,draft -> supported
-NG-AK-00608,Ikot Ata Udo,status changed,draft -> supported
-NG-AK-00611,Ikot Enini,status changed,draft -> supported
-NG-AK-00612,Ikot Etefia,status changed,draft -> supported
-NG-AK-00614,Ikot Etetuk,status changed,draft -> supported
-NG-AK-00617,Ikot Iyire,status changed,draft -> supported
-NG-AK-00618,Ikot Ndien,status changed,draft -> supported
-NG-AK-00619,Ikot Obio Akpan,status changed,draft -> supported
-NG-AK-00620,Ikot Obioko,status changed,draft -> supported
-NG-AK-00621,Ikot Ubo Akama,status changed,draft -> supported
-NG-AK-00623,Ikot Ukpo Inua,status changed,draft -> supported
-NG-AK-00625,Ikot Umiang Okon,status changed,draft -> supported
-NG-AK-00626,Ikot Usop,status changed,draft -> supported
-NG-AK-00627,Ikpetim,status changed,draft -> supported
-NG-AK-00637,Abak Oko,status changed,draft -> supported
-NG-AK-00638,Abiakpo,status changed,draft -> supported
-NG-AK-00639,Abiakpo Ikot Essien,status changed,draft -> supported
-NG-AK-00640,Abiakpo Ikot Ntuen,status changed,draft -> supported
-NG-AK-00645,Ibiakpan,status changed,draft -> supported
-NG-AK-00646,Ibiakpan,status changed,draft -> supported
-NG-AK-00648,Ibong Ikot Akan,status changed,draft -> supported
-NG-AK-00649,Ifuho,status changed,draft -> supported
-NG-AK-00650,Ikot Abia,status changed,draft -> supported
-NG-AK-00651,Ikot Akpan Abia,status changed,draft -> supported
-NG-AK-00653,Ikot Ediet,status changed,draft -> supported
-NG-AK-00654,Ikot Ekpene,status changed,draft -> supported
-NG-AK-00655,Ikot Enwang,status changed,draft -> supported
-NG-AK-00656,Ikot Idem,status changed,draft -> supported
-NG-AK-00657,Ikot Inyang,status changed,draft -> supported
-NG-AK-00660,Ikot Oto,status changed,draft -> supported
-NG-AK-00661,Ikot Otu,status changed,draft -> supported
-NG-AK-00662,Ikot Ubo,status changed,draft -> supported
-NG-AK-00666,Itak Ikot,status changed,draft -> supported
-NG-AK-00668,Mbiaso,status changed,draft -> supported
-NG-AK-00670,Nsiak,status changed,draft -> supported
-NG-AK-00675,Utu Edem Usung,status changed,draft -> supported
-NG-AK-00676,Utu Ikot Ekpenyong,status changed,draft -> supported
-NG-AK-00677,Utu Ikpe,status changed,draft -> supported
-NG-AK-00678,Akpayak,status changed,draft -> supported
-NG-AK-00679,Akpayak,status changed,draft -> supported
-NG-AK-00681,Asanting,status changed,draft -> supported
-NG-AK-00686,Edem-Idim,status changed,draft -> supported
-NG-AK-00692,Eyehedia,status changed,draft -> supported
-NG-AK-00693,Ibam-Edet,status changed,draft -> supported
-NG-AK-00695,Ibesikpo,status changed,draft -> supported
-NG-AK-00698,Ibono-Usuk,status changed,draft -> supported
-NG-AK-00700,Ikot Abasi,status changed,draft -> supported
-NG-AK-00701,Ikot Abia,status changed,draft -> supported
-NG-AK-00705,Ikot Etim,status changed,draft -> supported
-NG-AK-00708,Ikot-Otok,status changed,draft -> supported
-NG-AK-00710,Ikot Udo,status changed,draft -> supported
-NG-AK-00711,Ikot-Udo Asan,status changed,draft -> supported
-NG-AK-00713,Ikot-Udofia,status changed,draft -> supported
-NG-AK-00715,Ikot Ukpong,status changed,draft -> supported
-NG-AK-00716,Ikpe-Ikot Nkon,status changed,draft -> supported
-NG-AK-00717,Ikporom,status changed,draft -> supported
-NG-AK-00721,Itie-Ikpe,status changed,draft -> supported
-NG-AK-00725,Mbente,status changed,draft -> supported
-NG-AK-00726,Mbente,status changed,draft -> supported
-NG-AK-00727,Mbiabet-Ikot-Efa,status changed,draft -> supported
-NG-AK-00728,Mbiabong,status changed,draft -> supported
-NG-AK-00732,Mbiafun,status changed,draft -> supported
-NG-AK-00733,Mbiakpa Ibakesi,status changed,draft -> supported
-NG-AK-00738,Ndot-Ikpe,status changed,draft -> supported
-NG-AK-00740,Nkana,status changed,draft -> supported
-NG-AK-00743,Nsit-Ikpe,status changed,draft -> supported
-NG-AK-00744,Nturi,status changed,draft -> supported
-NG-AK-00747,Obotme,status changed,draft -> supported
-NG-AK-00748,Odoro Ikpe,status changed,draft -> supported
-NG-AK-00754,Okpoto,status changed,draft -> supported
-NG-AK-00757,Otung,status changed,draft -> supported
-NG-AK-00759,Usuk Ibakesi,status changed,draft -> supported
-NG-AK-00763,Afaha Itam,status changed,draft -> supported
-NG-AK-00769,Ekit-Itam,status changed,draft -> supported
-NG-AK-00770,Enen Atai,status changed,draft -> supported
-NG-AK-00771,Ika Oku,status changed,draft -> supported
-NG-AK-00772,Ikot Abiyak,status changed,draft -> supported
-NG-AK-00773,Ikot Adakpan,status changed,draft -> supported
-NG-AK-00775,Ikot Akpan,status changed,draft -> supported
-NG-AK-00776,Ikot Andem Itam,status changed,draft -> supported
-NG-AK-00777,Ikot Ayan,status changed,draft -> supported
-NG-AK-00778,Ikot Ebom,status changed,draft -> supported
-NG-AK-00779,Ikot Ekpuk,status changed,draft -> supported
-NG-AK-00780,Ikot Emien,status changed,draft -> supported
-NG-AK-00782,Ikot Esia,status changed,draft -> supported
-NG-AK-00784,Ikot Essien,status changed,draft -> supported
-NG-AK-00785,Ikot Mbonde,status changed,draft -> supported
-NG-AK-00786,Ikot Ntu,status changed,draft -> supported
-NG-AK-00788,Ikot Nya,status changed,draft -> supported
-NG-AK-00789,Ikot Nya,status changed,draft -> supported
-NG-AK-00790,Ikot Obong,status changed,draft -> supported
-NG-AK-00791,Ikot Obong,status changed,draft -> supported
-NG-AK-00792,Ikot-Offiong,status changed,draft -> supported
-NG-AK-00794,Ikot Ukap,status changed,draft -> supported
-NG-AK-00795,Ikot Ukono,status changed,draft -> supported
-NG-AK-00796,Ikot Uso Akpan,status changed,draft -> supported
-NG-AK-00800,Mbiatok,status changed,draft -> supported
-NG-AK-00803,Ntiat,status changed,draft -> supported
-NG-AK-00804,Nung Ukot,status changed,draft -> supported
-NG-AK-00806,Obong,status changed,draft -> supported
-NG-AK-00808,Obot Etim,status changed,draft -> supported
-NG-AK-00809,Odiok,status changed,draft -> supported
-NG-AK-00813,Uyo Itam,status changed,draft -> supported
-NG-AK-00815,Akai Udo,status changed,draft -> supported
-NG-AK-00818,Ebughu,status changed,draft -> supported
-NG-AK-00819,Efiat,status changed,draft -> supported
-NG-AK-00820,Enwang,status changed,draft -> supported
-NG-AK-00821,Esuk Enwang,status changed,draft -> supported
-NG-AK-00824,Ibaka,status changed,draft -> supported
-NG-AK-00827,Ibuot Utan,status changed,draft -> supported
-NG-AK-00828,James Town,status changed,draft -> supported
-NG-AK-00829,Obio Iyata,status changed,draft -> supported
-NG-AK-00832,Offi Uda,status changed,draft -> supported
-NG-AK-00833,Okobo Ebughu,status changed,draft -> supported
-NG-AK-00834,Orukim,status changed,draft -> supported
-NG-AK-00841,Asong,status changed,draft -> supported
-NG-AK-00842,Atanuk,status changed,draft -> supported
-NG-AK-00843,Eka Nung Ukim,status changed,draft -> supported
-NG-AK-00846,Ibiaku Esa Ekpo,status changed,draft -> supported
-NG-AK-00852,Ikot Abia,status changed,draft -> supported
-NG-AK-00853,Ikot Abia Enin,status changed,draft -> supported
-NG-AK-00854,Ikot Aka,status changed,draft -> supported
-NG-AK-00855,Ikot Akata,status changed,draft -> supported
-NG-AK-00856,Ikot Akpaden,status changed,draft -> supported
-NG-AK-00857,Ikot Akpan Ukam,status changed,draft -> supported
-NG-AK-00859,Ikot Ebak,status changed,draft -> supported
-NG-AK-00860,Ikot Edim,status changed,draft -> supported
-NG-AK-00861,Ikot Ekong,status changed,draft -> supported
-NG-AK-00862,Ikot Ekop,status changed,draft -> supported
-NG-AK-00864,Ikot Ekpuk,status changed,draft -> supported
-NG-AK-00865,Ikot Essen,status changed,draft -> supported
-NG-AK-00866,Ikot Etefia,status changed,draft -> supported
-NG-AK-00867,Ikot Etefia,status changed,draft -> supported
-NG-AK-00869,Ikot Ntot,status changed,draft -> supported
-NG-AK-00870,Ikot Obio Akwa,status changed,draft -> supported
-NG-AK-00871,Ikot Obio Ekpong,status changed,draft -> supported
-NG-AK-00875,Ikot Obong Ukam,status changed,draft -> supported
-NG-AK-00876,Ikot Oyoro,status changed,draft -> supported
-NG-AK-00877,Ikot Udo,status changed,draft -> supported
-NG-AK-00879,Ikot Unya,status changed,draft -> supported
-NG-AK-00882,Minya,status changed,draft -> supported
-NG-AK-00883,Mkpat Enin,status changed,draft -> supported
-NG-AK-00885,Nung Ukim,status changed,draft -> supported
-NG-AK-00890,Etobodom,status changed,draft -> supported
-NG-AK-00891,Idifa,status changed,draft -> supported
-NG-AK-00893,Ikot Ebiyan,status changed,draft -> supported
-NG-AK-00895,Ikot Ekpot,status changed,draft -> supported
-NG-AK-00896,Ikot Essien,status changed,draft -> supported
-NG-AK-00897,Ikot Inyang,status changed,draft -> supported
-NG-AK-00898,Ikot Mkpo,status changed,draft -> supported
-NG-AK-00901,Nda Nsit,status changed,draft -> supported
-NG-AK-00904,Afaha Abia,status changed,draft -> supported
-NG-AK-00905,Afaha Ikot,status changed,draft -> supported
-NG-AK-00906,Afaha Offiong,status changed,draft -> supported
-NG-AK-00907,Afia Nsit,status changed,draft -> supported
-NG-AK-00908,Asang,status changed,draft -> supported
-NG-AK-00912,Ikot Iwud,status changed,draft -> supported
-NG-AK-00914,Ikot Obok,status changed,draft -> supported
-NG-AK-00915,Mbiaso,status changed,draft -> supported
-NG-AK-00916,Mbiokporo,status changed,draft -> supported
-NG-AK-00917,Obo Etok,status changed,draft -> supported
-NG-AK-00918,Obo Ntong,status changed,draft -> supported
-NG-AK-00919,Okukuk,status changed,draft -> supported
-NG-AK-00922,Edebom,status changed,draft -> supported
-NG-AK-00923,Ekpene Ukim,status changed,draft -> supported
-NG-AK-00926,Ikot Akpabin,status changed,draft -> supported
-NG-AK-00927,Ikot Akpan,status changed,draft -> supported
-NG-AK-00929,Ikot Edibon,status changed,draft -> supported
-NG-AK-00930,Ikot Edikpe,status changed,draft -> supported
-NG-AK-00931,Ikot Edok,status changed,draft -> supported
-NG-AK-00932,Ikot Ekpan,status changed,draft -> supported
-NG-AK-00933,Ikot Ekpene Udo,status changed,draft -> supported
-NG-AK-00934,Ikot Ekwere,status changed,draft -> supported
-NG-AK-00935,Ikot Etobo,status changed,draft -> supported
-NG-AK-00938,Ikot Ntung,status changed,draft -> supported
-NG-AK-00941,Ikot Okpudo,status changed,draft -> supported
-NG-AK-00942,Ikot Osom,status changed,draft -> supported
-NG-AK-00943,Ikot Ubo,status changed,draft -> supported
-NG-AK-00944,Ikot Ukobo,status changed,draft -> supported
-NG-AK-00946,Ndiya,status changed,draft -> supported
-NG-AK-00948,Ntit Oton,status changed,draft -> supported
-NG-AK-00949,Nung Obong,status changed,draft -> supported
-NG-AK-00952,Ukat Aran,status changed,draft -> supported
-NG-AK-00954,Abama,status changed,draft -> supported
-NG-AK-00956,Abiakpo,status changed,draft -> supported
-NG-AK-00958,Abiakpo-Ibo,status changed,draft -> supported
-NG-AK-00959,Abiakpo Idiaha,status changed,draft -> supported
-NG-AK-00960,Atan Ibong,status changed,draft -> supported
-NG-AK-00963,Ibiakpan,status changed,draft -> supported
-NG-AK-00966,Ibong Uruk,status changed,draft -> supported
-NG-AK-00967,Ibong Uruk,status changed,draft -> merged
-NG-AK-00968,Idem Udo,status changed,draft -> supported
-NG-AK-00969,Ikot Abasi Eyop,status changed,draft -> supported
-NG-AK-00970,Ikot Abia,status changed,draft -> supported
-NG-AK-00971,Ikot Abia,status changed,draft -> supported
-NG-AK-00972,Ikot-Akpan,status changed,draft -> supported
-NG-AK-00973,Ikot Ide,status changed,draft -> supported
-NG-AK-00974,Ikot Ikok,status changed,draft -> supported
-NG-AK-00977,Ikot Mboho,status changed,draft -> supported
-NG-AK-00978,Ikot-Mem,status changed,draft -> supported
-NG-AK-00981,Ikot Osom,status changed,draft -> supported
-NG-AK-00982,Ikot Udo,status changed,draft -> supported
-NG-AK-00983,Ikot-Ukana,status changed,draft -> supported
-NG-AK-00984,Ikot Ukpong,status changed,draft -> supported
-NG-AK-00986,Ikpe Usung Ita,status changed,draft -> supported
-NG-AK-00987,Ikwen,status changed,draft -> supported
-NG-AK-00988,Imama,status changed,draft -> supported
-NG-AK-00990,Mbat Esifon,status changed,draft -> supported
-NG-AK-00994,Nto Edino,status changed,draft -> supported
-NG-AK-00995,Nto Edino,status changed,draft -> supported
-NG-AK-00996,Nto Ekpe,status changed,draft -> supported
-NG-AK-00997,Nto-Ekpu,status changed,draft -> supported
-NG-AK-00999,Nto-Esu,status changed,draft -> supported
-NG-AK-01000,Nto Eton,status changed,draft -> supported
-NG-AK-01001,Nto Ide,status changed,draft -> supported
-NG-AK-01004,Ntong Uno,status changed,draft -> supported
-NG-AK-01007,Obot-Akara,status changed,draft -> supported
-NG-AK-01011,Oku-Obom,status changed,draft -> supported
-NG-AK-01015,Uruk Uso,status changed,draft -> supported
-NG-AK-01020,Ebighi Anwa,status changed,draft -> supported
-NG-AK-01021,Ebighi Edu,status changed,draft -> supported
-NG-AK-01022,Ebighi Eta,status changed,draft -> supported
-NG-AK-01025,Eweme,status changed,draft -> supported
-NG-AK-01026,Eyo Nku,status changed,draft -> supported
-NG-AK-01027,Idibi Enen Ekeya,status changed,draft -> supported
-NG-AK-01029,Ikono,status changed,draft -> supported
-NG-AK-01035,Nung Atai,status changed,draft -> supported
-NG-AK-01036,Obufi,status changed,draft -> supported
-NG-AK-01037,Odobo,status changed,draft -> supported
-NG-AK-01039,Okopedi,status changed,draft -> supported
-NG-AK-01041,Oyoku Asang,status changed,draft -> supported
-NG-AK-01044,Utine,status changed,draft -> supported
-NG-AK-01047,Afaha Atai,status changed,draft -> supported
-NG-AK-01049,Atiamkpat,status changed,draft -> supported
-NG-AK-01051,Awa Ndon,status changed,draft -> supported
-NG-AK-01052,Edem Idim,status changed,draft -> supported
-NG-AK-01055,Ikot Abasi,status changed,draft -> supported
-NG-AK-01058,Ikot Akpan Nkpe,status changed,draft -> supported
-NG-AK-01062,Ikot Ebidang,status changed,draft -> supported
-NG-AK-01063,Ikot Ebiere,status changed,draft -> supported
-NG-AK-01064,Ikot Edor,status changed,draft -> supported
-NG-AK-01068,Ikot Nkan,status changed,draft -> supported
-NG-AK-01069,Ikot Nkan,status changed,draft -> supported
-NG-AK-01070,Ikot Obio Eket,status changed,draft -> supported
-NG-AK-01071,Ikot Obong,status changed,draft -> supported
-NG-AK-01074,Mkpok,status changed,draft -> supported
-NG-AK-01075,Ndon Eyo,status changed,draft -> supported
-NG-AK-01077,Nung Oku,status changed,draft -> supported
-NG-AK-01081,Ukpana,status changed,draft -> supported
-NG-AK-01083,Esuk Oron,status changed,draft -> supported
-NG-AK-01084,Eyo Abasi,status changed,draft -> supported
-NG-AK-01085,Eyotong,status changed,draft -> supported
-NG-AK-01086,Iquita,status changed,draft -> supported
-NG-AK-01089,Uya Oron,status changed,draft -> supported
-NG-AK-01092,Asanga,status changed,draft -> supported
-NG-AK-01093,Ediene,status changed,draft -> supported
-NG-AK-01094,Ediene,status changed,draft -> supported
-NG-AK-01097,Ekparakwa,status changed,draft -> supported
-NG-AK-01100,Eteben,status changed,draft -> supported
-NG-AK-01101,Ibesit,status changed,draft -> supported
-NG-AK-01102,Ibesit,status changed,draft -> supported
-NG-AK-01106,Ikot Afanga,status changed,draft -> supported
-NG-AK-01107,Ikot Akam,status changed,draft -> supported
-NG-AK-01108,Ikot Akama,status changed,draft -> supported
-NG-AK-01109,Ikot Akpan,status changed,draft -> supported
-NG-AK-01110,Ikot Akpan Essien,status changed,draft -> supported
-NG-AK-01111,Ikot Akpan Nsek,status changed,draft -> supported
-NG-AK-01113,Ikot Akpan Udo,status changed,draft -> supported
-NG-AK-01114,Ikot Akpan Udo,status changed,draft -> supported
-NG-AK-01116,Ikot Eda,status changed,draft -> supported
-NG-AK-01117,Ikot Ekpuk,status changed,draft -> supported
-NG-AK-01118,Ikot Esenam,status changed,draft -> supported
-NG-AK-01119,Ikot Ibritam,status changed,draft -> supported
-NG-AK-01121,Ikot Ikpene,status changed,draft -> supported
-NG-AK-01122,Ikot Inuen,status changed,draft -> supported
-NG-AK-01123,Ikot Inyang,status changed,draft -> supported
-NG-AK-01125,Ikot Mbong,status changed,draft -> supported
-NG-AK-01126,Ikot Ntuk,status changed,draft -> supported
-NG-AK-01128,Ikot Obio Enin,status changed,draft -> supported
-NG-AK-01130,Ikot Obiom,status changed,draft -> supported
-NG-AK-01131,Ikot Obong Akan,status changed,draft -> supported
-NG-AK-01132,Ikot Offiong,status changed,draft -> supported
-NG-AK-01133,Ikot Oko,status changed,draft -> supported
-NG-AK-01134,Ikot Okoro,status changed,draft -> supported
-NG-AK-01135,Ikot Okpong,status changed,draft -> supported
-NG-AK-01136,Ikot Owobo,status changed,draft -> supported
-NG-AK-01140,Ikot Utiat,status changed,draft -> supported
-NG-AK-01141,Itung,status changed,draft -> supported
-NG-AK-01142,Mbiaso,status changed,draft -> supported
-NG-AK-01143,Mbon Ebre,status changed,draft -> supported
-NG-AK-01148,Ntak Ibesit,status changed,draft -> supported
-NG-AK-01150,Nung Ikot,status changed,draft -> supported
-NG-AK-01151,Nung Ikot,status changed,draft -> supported
-NG-AK-01152,Nung Ikot,status changed,draft -> supported
-NG-AK-01156,Offot,status changed,draft -> supported
-NG-AK-01157,Ukpom,status changed,draft -> supported
-NG-AK-01158,Ukpom,status changed,draft -> supported
-NG-AK-01159,Uruk Otong,status changed,draft -> supported
-NG-AK-01160,Ute Etok,status changed,draft -> supported
-NG-AK-01163,Utu Ikot Obio Ekpe,status changed,draft -> supported
-NG-AK-01167,Eyofin,status changed,draft -> supported
-NG-AK-01169,Uboro Isong Inyang,status changed,draft -> supported
-NG-AK-01171,Udung Uko,status changed,draft -> supported
-NG-AK-01172,Afaha Ikot,status changed,draft -> supported
-NG-AK-01178,Ikot Akpa Nkuk,status changed,draft -> supported
-NG-AK-01180,Ikot Akpan,status changed,draft -> supported
-NG-AK-01181,Ikot Arankere,status changed,draft -> supported
-NG-AK-01184,Ikot Ebok,status changed,draft -> supported
-NG-AK-01186,Ikot Etim,status changed,draft -> supported
-NG-AK-01187,Ikot Ibekwe,status changed,draft -> supported
-NG-AK-01192,Ikot Oku Usung,status changed,draft -> supported
-NG-AK-01193,Ikot Udo Mbang,status changed,draft -> supported
-NG-AK-01205,Obong,status changed,draft -> supported
-NG-AK-01208,Ukanafun,status changed,draft -> supported
-NG-AK-01209,Uko Udo,status changed,draft -> supported
-NG-AK-01213,Adadia,status changed,draft -> supported
-NG-AK-01214,Anakpa,status changed,draft -> supported
-NG-AK-01215,Anakpa,status changed,draft -> supported
-NG-AK-01216,Ekim Enen,status changed,draft -> supported
-NG-AK-01218,Ekpene Ukim,status changed,draft -> supported
-NG-AK-01220,Eman Ikot-Ebo,status changed,draft -> supported
-NG-AK-01221,Eman Uruan,status changed,draft -> supported
-NG-AK-01222,Esuk Inwang,status changed,draft -> supported
-NG-AK-01223,Ibiaku,status changed,draft -> supported
-NG-AK-01227,Ifiayong,status changed,draft -> supported
-NG-AK-01228,Ifiayong Obot,status changed,draft -> supported
-NG-AK-01232,Ikot Udo,status changed,draft -> supported
-NG-AK-01234,Issiet,status changed,draft -> supported
-NG-AK-01237,Ituk Mbang,status changed,draft -> supported
-NG-AK-01238,Mbiakong,status changed,draft -> supported
-NG-AK-01239,Mbiaya,status changed,draft -> supported
-NG-AK-01240,Mbiaya,status changed,draft -> supported
-NG-AK-01241,Ndon Ebom,status changed,draft -> supported
-NG-AK-01242,Ntrukpum,status changed,draft -> supported
-NG-AK-01244,Nung Ikono Obio,status changed,draft -> supported
-NG-AK-01245,Nung Ikono Ufok,status changed,draft -> supported
-NG-AK-01246,Nung Oku,status changed,draft -> supported
-NG-AK-01247,Nwaniba,status changed,draft -> supported
-NG-AK-01248,Obio Ndobo,status changed,draft -> supported
-NG-AK-01251,Uruan,status changed,draft -> supported
-NG-AK-01257,Eyulor,status changed,draft -> supported
-NG-AK-01262,Oruko,status changed,draft -> supported
-NG-AK-01264,Oyubia,status changed,draft -> supported
-NG-AK-01266,Ubodung,status changed,draft -> supported
-NG-AK-01272,Ukuko,status changed,draft -> supported
-NG-AK-01273,Urue Offong,status changed,draft -> supported
-NG-AK-01275,Afaha Offot,status changed,draft -> supported
-NG-AK-01276,Afaha Oku,status changed,draft -> supported
-NG-AK-01283,Ediene,status changed,draft -> supported
-NG-AK-01287,Eniong,status changed,draft -> supported
-NG-AK-01290,Etoi,status changed,draft -> supported
-NG-AK-01293,Four Towns,status changed,draft -> supported
-NG-AK-01294,Iba-Oku,status changed,draft -> supported
-NG-AK-01295,Ibiaku Offot,status changed,draft -> supported
-NG-AK-01296,Iboko Offot,status changed,draft -> supported
-NG-AK-01297,Idoro,status changed,draft -> supported
-NG-AK-01299,Ikono,status changed,draft -> supported
-NG-AK-01301,Ikot Akpan,status changed,draft -> supported
-NG-AK-01304,Ikot Eboro,status changed,draft -> supported
-NG-AK-01305,Ikot Ekpe,status changed,draft -> supported
-NG-AK-01306,Ikot Inyang Idung,status changed,draft -> supported
-NG-AK-01308,Ikot Nsung,status changed,draft -> supported
-NG-AK-01309,Ikot Ntuen,status changed,draft -> supported
-NG-AK-01312,Ikot Oku Ikono,status changed,draft -> supported
-NG-AK-01315,Itiam Ikot Ebia,status changed,draft -> supported
-NG-AK-01317,Mbak Ikot Abasi,status changed,draft -> supported
-NG-AK-01318,Mbak Ikot Ebo,status changed,draft -> supported
-NG-AK-01319,Mbiabong,status changed,draft -> supported
-NG-AK-01320,Mbiabong Etoi,status changed,draft -> supported
-NG-AK-01323,Nduetong,status changed,draft -> supported
-NG-AK-01324,Nsukara-Offot,status changed,draft -> supported
-NG-AK-01326,Obio Offot,status changed,draft -> supported
-NG-AK-01327,Obot Obom,status changed,draft -> supported
-NG-AK-01330,Use Ikot Ebio,status changed,draft -> supported
-NG-AK-01331,Use Offot,status changed,draft -> supported
-NG-AK-01335,Ghfc,added,"neighbourhood, Uruan"
+NG-AK-01336,Abak Itenge,added,"village, Abak"
+NG-AK-01337,Abak Usung Atai,added,"village, Abak"
+NG-AK-01338,Abak Usung Idim,added,"village, Abak"
+NG-AK-01339,Akpayak Ikpe,added,"village, Abak"
+NG-AK-01340,Ata Ediene,added,"village, Abak"
+NG-AK-01341,Atai Otoro,added,"village, Abak"
+NG-AK-01342,Edem Anwa,added,"village, Abak"
+NG-AK-01343,Ekpat Iduot,added,"village, Abak"
+NG-AK-01344,Eriam,added,"village, Abak"
+NG-AK-01345,Ibagwa,added,"village, Abak"
+NG-AK-01346,Ibanang Ediene,added,"village, Abak"
+NG-AK-01347,Ibong Ikot Abasi,added,"village, Abak"
+NG-AK-01348,Ibong Ikot Akpan Abasi,added,"village, Abak"
+NG-AK-01349,Ibong Otoro,added,"village, Abak"
+NG-AK-01350,Ikot Akpa Inyang,added,"village, Abak"
+NG-AK-01351,Ikot Akpan Adia Ukpom,added,"village, Abak"
+NG-AK-01352,Ikot Akpan Idim,added,"village, Abak"
+NG-AK-01353,Ikot Akwa Ebom,added,"village, Abak"
+NG-AK-01354,Ikot Anyankana,added,"village, Abak"
+NG-AK-01355,Ikot Edede,added,"village, Abak"
+NG-AK-01356,Ikot Edong,added,"village, Abak"
+NG-AK-01357,Ikot Ekiduk,added,"village, Abak"
+NG-AK-01358,Ikot Ekon,added,"village, Abak"
+NG-AK-01359,Ikot Ifang,added,"village, Abak"
+NG-AK-01360,Ikot Ikpe,added,"village, Abak"
+NG-AK-01361,Ikot Inyang Ediene,added,"village, Abak"
+NG-AK-01362,Ikot Ndue,added,"village, Abak"
+NG-AK-01363,Ikot Oku Ubara,added,"village, Abak"
+NG-AK-01364,Ikot Osom Ikpe,added,"village, Abak"
+NG-AK-01365,Ikot Udo Usung-Ukpom,added,"village, Abak"
+NG-AK-01366,Ikot Ukop,added,"village, Abak"
+NG-AK-01367,Ikot Ukpong Etor,added,"village, Abak"
+NG-AK-01368,Ikot Ukpong Obiokpong,added,"village, Abak"
+NG-AK-01369,Kot Iyire Ukpom,added,"village, Abak"
+NG-AK-01370,Manta Edem Idim,added,"village, Abak"
+NG-AK-01371,Mbiaso Ikot Uso-udo,added,"village, Abak"
+NG-AK-01372,Midim Abak,added,"village, Abak"
+NG-AK-01373,Nna-Enin,added,"village, Abak"
+NG-AK-01374,Nto Utom Ukpom,added,"village, Abak"
+NG-AK-01375,Obio Ndot,added,"village, Abak"
+NG-AK-01376,Okon Abak,added,"village, Abak"
+NG-AK-01377,Oku Abak,added,"village, Abak"
+NG-AK-01378,Onik Obong,added,"village, Abak"
+NG-AK-01379,Ukukwak,added,"village, Abak"
+NG-AK-01380,Usung Itiat Ubor,added,"village, Abak"
+NG-AK-01381,Utu Edem Akai,added,"village, Abak"
+NG-AK-01382,Utu midim,added,"village, Abak"
+NG-AK-01383,Akpabom,added,"village, Eastern Obolo"
+NG-AK-01384,Ama Nglass,added,"village, Eastern Obolo"
+NG-AK-01385,Ayama,added,"village, Eastern Obolo"
+NG-AK-01386,Egweenwe,added,"village, Eastern Obolo"
+NG-AK-01387,Emeremen,added,"village, Eastern Obolo"
+NG-AK-01388,Emeroeke,added,"village, Eastern Obolo"
+NG-AK-01389,Kampa,added,"village, Eastern Obolo"
+NG-AK-01390,Okorobilom,added,"village, Eastern Obolo"
+NG-AK-01391,Okoroiti,added,"village, Eastern Obolo"
+NG-AK-01392,Okoromboko,added,"village, Eastern Obolo"
+NG-AK-01393,Okwon Obolo,added,"village, Eastern Obolo"
+NG-AK-01394,Otuwene,added,"village, Eastern Obolo"
+NG-AK-01395,Ozugbo,added,"village, Eastern Obolo"
+NG-AK-01396,Umauka,added,"village, Eastern Obolo"
+NG-AK-01397,Afaha Uqua Obokidim,added,"village, Eket"
+NG-AK-01398,Anana,added,"village, Eket"
+NG-AK-01399,Assang Ikot Uso Ekong,added,"village, Eket"
+NG-AK-01400,Ata Idong Afaha Eket,added,"village, Eket"
+NG-AK-01401,Ata Idong Inyang Uso Ekong,added,"village, Eket"
+NG-AK-01402,Ata Idung Afaha Ekid,added,"village, Eket"
+NG-AK-01403,Atai Ndon,added,"village, Eket"
+NG-AK-01404,Atibe Afaha Eket,added,"village, Eket"
+NG-AK-01405,Edebok,added,"village, Eket"
+NG-AK-01406,Ekpene Afaha Eket,added,"village, Eket"
+NG-AK-01407,Ekpene Ukpa,added,"village, Eket"
+NG-AK-01408,Etebi Idong Akpaisang,added,"village, Eket"
+NG-AK-01409,Etebi Idong Iwak,added,"village, Eket"
+NG-AK-01410,Etebi Ikot Uso Ekong,added,"village, Eket"
+NG-AK-01411,Idim Afia,added,"village, Eket"
+NG-AK-01412,Idong Enen Uso Ekong,added,"village, Eket"
+NG-AK-01413,Idong Offiong,added,"village, Eket"
+NG-AK-01414,Idong Udo,added,"village, Eket"
+NG-AK-01415,Idong Udofa,added,"village, Eket"
+NG-AK-01416,Idung Enen Uso,added,"village, Eket"
+NG-AK-01417,Iko Ekwa,added,"village, Eket"
+NG-AK-01418,Ikot Akpa Enang,added,"village, Eket"
+NG-AK-01419,Ikot Akpa Ikpo,added,"village, Eket"
+NG-AK-01420,Ikot Akpandem,added,"village, Eket"
+NG-AK-01421,Ikot Akpatek,added,"village, Eket"
+NG-AK-01422,Ikot Ataku,added,"village, Eket"
+NG-AK-01423,Ikot Ebekpo,added,"village, Eket"
+NG-AK-01424,Ikot Ekid,added,"village, Eket"
+NG-AK-01425,Ikot Ekpo Okon,added,"village, Eket"
+NG-AK-01426,Ikot Ikpa,added,"village, Eket"
+NG-AK-01427,Ikot Obioro,added,"village, Eket"
+NG-AK-01428,Ikot Oso,added,"village, Eket"
+NG-AK-01429,Ikot Udota,added,"village, Eket"
+NG-AK-01430,Ikot ukpang,added,"village, Eket"
+NG-AK-01431,Iseyit Idua,added,"village, Eket"
+NG-AK-01432,Odio,added,"village, Eket"
+NG-AK-01433,Usung Inyang,added,"village, Eket"
+NG-AK-01434,Abighi Adahaukim,added,"village, Esit Eket"
+NG-AK-01435,Abighi Anwang,added,"village, Esit Eket"
+NG-AK-01436,Abighi Assang,added,"village, Esit Eket"
+NG-AK-01437,Abighi Okpono,added,"village, Esit Eket"
+NG-AK-01438,Afaha Idong Eyo Abidua,added,"village, Esit Eket"
+NG-AK-01439,Afaha Ikot Eyo,added,"village, Esit Eket"
+NG-AK-01440,Afaha Ubabong,added,"village, Esit Eket"
+NG-AK-01441,Akomo Ita,added,"village, Esit Eket"
+NG-AK-01442,Ebe Ekpi,added,"village, Esit Eket"
+NG-AK-01443,Edida Edo,added,"village, Esit Eket"
+NG-AK-01444,Edo Atai,added,"village, Esit Eket"
+NG-AK-01445,Esogh Ikim Ekeme,added,"village, Esit Eket"
+NG-AK-01446,Esok Udua Assan,added,"village, Esit Eket"
+NG-AK-01447,Etebi Akwa Ata,added,"village, Esit Eket"
+NG-AK-01448,Etebi Idong Assan,added,"village, Esit Eket"
+NG-AK-01449,Etebi Idung Eyinam,added,"village, Esit Eket"
+NG-AK-01450,Etebi Mbak Uyo,added,"village, Esit Eket"
+NG-AK-01451,Etok Esagh,added,"village, Esit Eket"
+NG-AK-01452,Ibeti,added,"village, Esit Eket"
+NG-AK-01453,Idong Akpe Ntuen,added,"village, Esit Eket"
+NG-AK-01454,Idong Akpekwa,added,"village, Esit Eket"
+NG-AK-01455,Idong Asua,added,"village, Esit Eket"
+NG-AK-01456,Idong Ayiang,added,"village, Esit Eket"
+NG-AK-01457,Idong Ekpene,added,"village, Esit Eket"
+NG-AK-01458,Idung Enyedok,added,"village, Esit Eket"
+NG-AK-01459,Idung Obio-Ekong,added,"village, Esit Eket"
+NG-AK-01460,Idung Obio-Offiong,added,"village, Esit Eket"
+NG-AK-01461,Iko Akpemenun,added,"village, Esit Eket"
+NG-AK-01462,Iko Ekong,added,"village, Esit Eket"
+NG-AK-01463,Ine Akpautong,added,"village, Esit Eket"
+NG-AK-01464,Ine Etteudo,added,"village, Esit Eket"
+NG-AK-01465,Ine Idong Isangedighi,added,"village, Esit Eket"
+NG-AK-01466,Ine Nne Ntete,added,"village, Esit Eket"
+NG-AK-01467,Itagh Ibang,added,"village, Esit Eket"
+NG-AK-01468,Itagh Idim Nno Ekpi,added,"village, Esit Eket"
+NG-AK-01469,Itagh Idim Ukpa,added,"village, Esit Eket"
+NG-AK-01470,Itagh Mansang,added,"village, Esit Eket"
+NG-AK-01471,Ndito Ekie Iba,added,"village, Esit Eket"
+NG-AK-01472,Nne Ntete,added,"village, Esit Eket"
+NG-AK-01473,Nta Ikang,added,"village, Esit Eket"
+NG-AK-01474,Odoro Akuku,added,"village, Esit Eket"
+NG-AK-01475,Oniogh Edo,added,"village, Esit Eket"
+NG-AK-01476,Uqua Isi Edoho,added,"village, Esit Eket"
+NG-AK-01477,Adiasim Ambat,added,"village, Essien Udim"
+NG-AK-01478,Adiasim Ikot Ekon,added,"village, Essien Udim"
+NG-AK-01479,Adiasim Ikot Essiendot,added,"village, Essien Udim"
+NG-AK-01480,Afaha Obo - Ikot Ito,added,"village, Essien Udim"
+NG-AK-01481,Akpa Ufong,added,"village, Essien Udim"
+NG-AK-01482,Ata Essien-Mkpatak,added,"village, Essien Udim"
+NG-AK-01483,Ekoi Ikpe,added,"village, Essien Udim"
+NG-AK-01484,Ekpo,added,"village, Essien Udim"
+NG-AK-01485,Esen Owo,added,"village, Essien Udim"
+NG-AK-01486,Ibam Ikpe,added,"village, Essien Udim"
+NG-AK-01487,Iboho,added,"village, Essien Udim"
+NG-AK-01488,Ikot Ada Uto,added,"village, Essien Udim"
+NG-AK-01489,Ikot Akpan Eka,added,"village, Essien Udim"
+NG-AK-01490,Ikot Akpan Esang,added,"village, Essien Udim"
+NG-AK-01491,Ikot Akpan Ifia,added,"village, Essien Udim"
+NG-AK-01492,Ikot Akpan Inyang,added,"village, Essien Udim"
+NG-AK-01493,Ikot Akpan Ntiia,added,"village, Essien Udim"
+NG-AK-01494,Ikot Ambut,added,"town, Essien Udim"
+NG-AK-01495,Ikot Ata Enim,added,"village, Essien Udim"
+NG-AK-01496,Ikot Atang Esen,added,"village, Essien Udim"
+NG-AK-01497,Ikot Esidomo,added,"village, Essien Udim"
+NG-AK-01498,Ikot Esifon,added,"village, Essien Udim"
+NG-AK-01499,Ikot Eta,added,"village, Essien Udim"
+NG-AK-01500,Ikot Nkwa,added,"village, Essien Udim"
+NG-AK-01501,Ikot Obio Odok,added,"village, Essien Udim"
+NG-AK-01502,Ikot Ofiong Nsit,added,"village, Essien Udim"
+NG-AK-01503,Ikot Okom,added,"village, Essien Udim"
+NG-AK-01504,Ikot Okuo Onuk,added,"village, Essien Udim"
+NG-AK-01505,Ikot Osung,added,"village, Essien Udim"
+NG-AK-01506,Ikot Out,added,"village, Essien Udim"
+NG-AK-01507,Ikot Ude-Idim,added,"village, Essien Udim"
+NG-AK-01508,Ikot Udo Esenowo,added,"village, Essien Udim"
+NG-AK-01509,Ikot Udo Etim,added,"village, Essien Udim"
+NG-AK-01510,Ikot Udo-Inam,added,"village, Essien Udim"
+NG-AK-01511,Ikot Udom Obet,added,"village, Essien Udim"
+NG-AK-01512,Ikot Udom Obot,added,"village, Essien Udim"
+NG-AK-01513,Ikot Ukot Etor,added,"village, Essien Udim"
+NG-AK-01514,Ikot Ukpong-Offiong,added,"village, Essien Udim"
+NG-AK-01515,Ikot ofok,added,"village, Essien Udim"
+NG-AK-01516,Ikpe Ikot Ntuen,added,"village, Essien Udim"
+NG-AK-01517,Ikpe Okon,added,"village, Essien Udim"
+NG-AK-01518,Mbiabet ikpe,added,"village, Essien Udim"
+NG-AK-01519,Midim Atan,added,"village, Essien Udim"
+NG-AK-01520,Nta Ubiem,added,"village, Essien Udim"
+NG-AK-01521,Ntak Ikot Akpan,added,"village, Essien Udim"
+NG-AK-01522,Nto Akpan Oko,added,"village, Essien Udim"
+NG-AK-01523,Nto Osung,added,"village, Essien Udim"
+NG-AK-01524,Nto Udo,added,"village, Essien Udim"
+NG-AK-01525,Nyi Okon,added,"village, Essien Udim"
+NG-AK-01526,Odoro,added,"village, Essien Udim"
+NG-AK-01527,Oku Abak,added,"village, Essien Udim"
+NG-AK-01528,Onuk,added,"village, Essien Udim"
+NG-AK-01529,Onuk Ikot-Abia,added,"village, Essien Udim"
+NG-AK-01530,Udo Ikpe,added,"village, Essien Udim"
+NG-AK-01531,Ufuku Ikot Ama,added,"village, Essien Udim"
+NG-AK-01532,Ukana Ikot Ide,added,"village, Essien Udim"
+NG-AK-01533,Ukana Ikot Ntuen,added,"village, Essien Udim"
+NG-AK-01534,Ukana Nsasak,added,"village, Essien Udim"
+NG-AK-01535,Ukana Uwa West,added,"village, Essien Udim"
+NG-AK-01536,Umon Okon,added,"village, Essien Udim"
+NG-AK-01537,Uruk Obong,added,"village, Essien Udim"
+NG-AK-01538,Abak Obong,added,"village, Etim Ekpo"
+NG-AK-01539,Esa Obong,added,"village, Etim Ekpo"
+NG-AK-01540,Ete Edet,added,"village, Etim Ekpo"
+NG-AK-01541,General Post Office Azumini,added,"village, Etim Ekpo"
+NG-AK-01542,Ikot Akpan Odomo,added,"village, Etim Ekpo"
+NG-AK-01543,Ikot Iya,added,"village, Etim Ekpo"
+NG-AK-01544,Ikot Obiowo,added,"village, Etim Ekpo"
+NG-AK-01545,Ikot Uko Annang,added,"village, Etim Ekpo"
+NG-AK-01546,Ikot Umo Ebat,added,"village, Etim Ekpo"
+NG-AK-01547,Ikpe Ekpene Oton,added,"village, Etim Ekpo"
+NG-AK-01548,Inen ikot okpo,added,"village, Etim Ekpo"
+NG-AK-01549,Ndot Ikot Eda,added,"village, Etim Ekpo"
+NG-AK-01550,Otoro Obong,added,"village, Etim Ekpo"
+NG-AK-01551,Udianga Enem,added,"village, Etim Ekpo"
+NG-AK-01552,Uruk Ata Ikot,added,"village, Etim Ekpo"
+NG-AK-01553,Uruk Ata Ikot Ebo,added,"village, Etim Ekpo"
+NG-AK-01554,Uruk Ata Ikot Isemin,added,"village, Etim Ekpo"
+NG-AK-01555,Uruk Ata Ikot Udedia,added,"village, Etim Ekpo"
+NG-AK-01556,Utu Ikot Ekpo,added,"village, Etim Ekpo"
+NG-AK-01557,Utu Ikot Nsekhe,added,"village, Etim Ekpo"
+NG-AK-01558,Aba Itiat,added,"village, Etinan"
+NG-AK-01559,Adiasim Ikot Udo,added,"village, Etinan"
+NG-AK-01560,Afaha Akpan Ekpo,added,"village, Etinan"
+NG-AK-01561,Afaha Efiat,added,"village, Etinan"
+NG-AK-01562,Afaha Iman,added,"village, Etinan"
+NG-AK-01563,Afaha Urua Essien,added,"village, Etinan"
+NG-AK-01564,Anyam Efa,added,"village, Etinan"
+NG-AK-01565,Anyan Nsit,added,"village, Etinan"
+NG-AK-01566,Asanting Obot Obom,added,"village, Etinan"
+NG-AK-01567,Ata Efa,added,"village, Etinan"
+NG-AK-01568,Awa Ntong,added,"village, Etinan"
+NG-AK-01569,Edem Ekpat,added,"village, Etinan"
+NG-AK-01570,Ekoi Eben Obom,added,"village, Etinan"
+NG-AK-01571,Ekpene Obom,added,"village, Etinan"
+NG-AK-01572,Ekpene Ukpa,added,"village, Etinan"
+NG-AK-01573,Eso-Efa,added,"village, Etinan"
+NG-AK-01574,Ikot Akpa Esa,added,"village, Etinan"
+NG-AK-01575,Ikot Akpan Obio Eket,added,"village, Etinan"
+NG-AK-01576,Ikot Ananga,added,"village, Etinan"
+NG-AK-01577,Ikot Ebiyak,added,"village, Etinan"
+NG-AK-01578,Ikot Esua,added,"village, Etinan"
+NG-AK-01579,Ikot Etakpo,added,"village, Etinan"
+NG-AK-01580,Ikot Etor,added,"village, Etinan"
+NG-AK-01581,Ikot Ikpuho,added,"village, Etinan"
+NG-AK-01582,Ikot Itina,added,"village, Etinan"
+NG-AK-01583,Ikot Nte,added,"village, Etinan"
+NG-AK-01584,Ikot Obio,added,"village, Etinan"
+NG-AK-01585,Ikot Obio Eka,added,"village, Etinan"
+NG-AK-01586,Ikot Obio Inyang,added,"village, Etinan"
+NG-AK-01587,Ikot Obong Ikot Inyang,added,"village, Etinan"
+NG-AK-01588,Ikot Udo Oto,added,"village, Etinan"
+NG-AK-01589,Ishiet Erong,added,"village, Etinan"
+NG-AK-01590,Iwo Etor,added,"village, Etinan"
+NG-AK-01591,Mbioto,added,"village, Etinan"
+NG-AK-01592,Oto Akpan,added,"village, Etinan"
+NG-AK-01593,Unkor,added,"town, Etinan"
+NG-AK-01594,Akoiyak,added,"village, Ibeno"
+NG-AK-01595,Akposo,added,"village, Ibeno"
+NG-AK-01596,Atabrikang,added,"village, Ibeno"
+NG-AK-01597,Atia,added,"village, Ibeno"
+NG-AK-01598,Bluff Point,added,"village, Ibeno"
+NG-AK-01599,Esuk Ikim Akwaha,added,"village, Ibeno"
+NG-AK-01600,Idung Abasi Ekuere,added,"village, Ibeno"
+NG-AK-01601,Ikot inwang,added,"village, Ibeno"
+NG-AK-01602,Inua Eyet Ikot,added,"village, Ibeno"
+NG-AK-01603,Inyang Itor,added,"village, Ibeno"
+NG-AK-01604,Itak Abasi,added,"village, Ibeno"
+NG-AK-01605,Itak Idim Ekpe,added,"village, Ibeno"
+NG-AK-01606,Itak Idim Ukpa,added,"village, Ibeno"
+NG-AK-01607,Itak Ifa,added,"village, Ibeno"
+NG-AK-01608,Itio Esek,added,"village, Ibeno"
+NG-AK-01609,Iwuo Okpom,added,"village, Ibeno"
+NG-AK-01610,Iwuo Okpom Opolom,added,"village, Ibeno"
+NG-AK-01611,Iwuoachang,added,"village, Ibeno"
+NG-AK-01612,Odoro Nkit,added,"village, Ibeno"
+NG-AK-01613,Okom Ita,added,"village, Ibeno"
+NG-AK-01614,Okoritak,added,"village, Ibeno"
+NG-AK-01615,Opolom,added,"village, Ibeno"
+NG-AK-01616,Afaha Etok,added,"village, Ibesikpo Asutan"
+NG-AK-01617,Afaha Idoro,added,"village, Ibesikpo Asutan"
+NG-AK-01618,Afaha Ikot Akpan-Edu,added,"village, Ibesikpo Asutan"
+NG-AK-01619,Afaha Ikot Obio Nkan,added,"village, Ibesikpo Asutan"
+NG-AK-01620,Afaha Ikot Osom,added,"village, Ibesikpo Asutan"
+NG-AK-01621,Anua Obio Offot,added,"village, Ibesikpo Asutan"
+NG-AK-01622,Ebere Otu,added,"village, Ibesikpo Asutan"
+NG-AK-01623,Ekimbuk,added,"village, Ibesikpo Asutan"
+NG-AK-01624,Ewet Offot,added,"village, Ibesikpo Asutan"
+NG-AK-01625,Ibesikpo Ikot Udo,added,"village, Ibesikpo Asutan"
+NG-AK-01626,Ifa Atai,added,"village, Ibesikpo Asutan"
+NG-AK-01627,Ifa Ikot Abia Ntuen,added,"village, Ibesikpo Asutan"
+NG-AK-01628,Ifa Ikot Akpan,added,"village, Ibesikpo Asutan"
+NG-AK-01629,Ifa Ikot Idang,added,"village, Ibesikpo Asutan"
+NG-AK-01630,Ifa Ikot Obong,added,"village, Ibesikpo Asutan"
+NG-AK-01631,Ifa Ikot Ubo,added,"village, Ibesikpo Asutan"
+NG-AK-01632,Ifa Ikot-Akpabio,added,"village, Ibesikpo Asutan"
+NG-AK-01633,Ikot Abasi Ebirn,added,"village, Ibesikpo Asutan"
+NG-AK-01634,Ikot Akpan Ediene,added,"village, Ibesikpo Asutan"
+NG-AK-01635,Ikot Ambon,added,"village, Ibesikpo Asutan"
+NG-AK-01636,Ikot Ekpeyak,added,"village, Ibesikpo Asutan"
+NG-AK-01637,Ikot Enyienge,added,"village, Ibesikpo Asutan"
+NG-AK-01638,Ikot Ide Akpakpan,added,"village, Ibesikpo Asutan"
+NG-AK-01639,Ikot Iko,added,"village, Ibesikpo Asutan"
+NG-AK-01640,Ikot Mbride,added,"village, Ibesikpo Asutan"
+NG-AK-01641,Ikot Ntuen-Oku,added,"village, Ibesikpo Asutan"
+NG-AK-01642,Ikot Obio Mkpon,added,"village, Ibesikpo Asutan"
+NG-AK-01643,Ikot Obio Offong,added,"village, Ibesikpo Asutan"
+NG-AK-01644,Ikot Oduot,added,"village, Ibesikpo Asutan"
+NG-AK-01645,Ikot Ofong,added,"village, Ibesikpo Asutan"
+NG-AK-01646,Ikot Okubo,added,"village, Ibesikpo Asutan"
+NG-AK-01647,Ikot Osom Ikpe,added,"village, Ibesikpo Asutan"
+NG-AK-01648,Ikot Udo Ekop,added,"village, Ibesikpo Asutan"
+NG-AK-01649,Ikot Udoro,added,"village, Ibesikpo Asutan"
+NG-AK-01650,Kampa,added,"village, Ibesikpo Asutan"
+NG-AK-01651,Mbak Akpan Ekpenyong,added,"village, Ibesikpo Asutan"
+NG-AK-01652,Mbiabong Ikot Abasi,added,"village, Ibesikpo Asutan"
+NG-AK-01653,Mbiabong Ikot-Antem,added,"village, Ibesikpo Asutan"
+NG-AK-01654,Mbierebe Akpawat,added,"village, Ibesikpo Asutan"
+NG-AK-01655,Mbierebe Obio,added,"village, Ibesikpo Asutan"
+NG-AK-01656,Mbikpong Ikot Edim,added,"village, Ibesikpo Asutan"
+NG-AK-01657,Minya Ikono,added,"village, Ibesikpo Asutan"
+NG-AK-01658,Nduetong Oku,added,"village, Ibesikpo Asutan"
+NG-AK-01659,Nna Enin,added,"village, Ibesikpo Asutan"
+NG-AK-01660,Ntuk Otong Ibiaku,added,"village, Ibesikpo Asutan"
+NG-AK-01661,Nung Asang,added,"village, Ibesikpo Asutan"
+NG-AK-01662,Nung Edong Ediene,added,"village, Ibesikpo Asutan"
+NG-AK-01663,Nung Ette,added,"village, Ibesikpo Asutan"
+NG-AK-01664,Nung Obio Enang Idoro,added,"village, Ibesikpo Asutan"
+NG-AK-01665,Nung Udoe Ediene,added,"village, Ibesikpo Asutan"
+NG-AK-01666,Nung Uyo Idoro,added,"village, Ibesikpo Asutan"
+NG-AK-01667,Obio Etoi,added,"village, Ibesikpo Asutan"
+NG-AK-01668,Obiokpok,added,"village, Ibesikpo Asutan"
+NG-AK-01669,Obot Obom Etoi,added,"village, Ibesikpo Asutan"
+NG-AK-01670,Use Atai,added,"village, Ibesikpo Asutan"
+NG-AK-01671,Abat Use Abat,added,"village, Ibiono Ibom"
+NG-AK-01672,Adang Itam,added,"village, Ibiono Ibom"
+NG-AK-01673,Afaha Ise Ono,added,"village, Ibiono Ibom"
+NG-AK-01674,Afaha Obio Eno,added,"village, Ibiono Ibom"
+NG-AK-01675,Aka Ikot Abasi,added,"village, Ibiono Ibom"
+NG-AK-01676,Akpa,added,"village, Ibiono Ibom"
+NG-AK-01677,Akpan Ikot Udu,added,"village, Ibiono Ibom"
+NG-AK-01678,Ananammong,added,"village, Ibiono Ibom"
+NG-AK-01679,Asangting,added,"village, Ibiono Ibom"
+NG-AK-01680,Asating,added,"village, Ibiono Ibom"
+NG-AK-01681,Atna Aya,added,"village, Ibiono Ibom"
+NG-AK-01682,Edem Edin,added,"village, Ibiono Ibom"
+NG-AK-01683,Ekim Ibiaku Omu,added,"village, Ibiono Ibom"
+NG-AK-01684,Ekio Idoro,added,"village, Ibiono Ibom"
+NG-AK-01685,Ekpuk,added,"village, Ibiono Ibom"
+NG-AK-01686,Ekput,added,"village, Ibiono Ibom"
+NG-AK-01687,Esit Ikpanya,added,"village, Ibiono Ibom"
+NG-AK-01688,Essen,added,"village, Ibiono Ibom"
+NG-AK-01689,Ibaiku Ikot-Oku Ekim,added,"village, Ibiono Ibom"
+NG-AK-01690,Ibiaku Ikot Udom,added,"village, Ibiono Ibom"
+NG-AK-01691,Ibiaku Inyang Isong,added,"village, Ibiono Ibom"
+NG-AK-01692,Ididep,added,"village, Ibiono Ibom"
+NG-AK-01693,Ikidip,added,"village, Ibiono Ibom"
+NG-AK-01694,Ikot Abasi Inyang,added,"village, Ibiono Ibom"
+NG-AK-01695,Ikot Abia Aka,added,"village, Ibiono Ibom"
+NG-AK-01696,Ikot Abia Idoro,added,"village, Ibiono Ibom"
+NG-AK-01697,Ikot Akpa Nsek,added,"village, Ibiono Ibom"
+NG-AK-01698,Ikot Akpa-Idang,added,"village, Ibiono Ibom"
+NG-AK-01699,Ikot Akpabio Ididep,added,"village, Ibiono Ibom"
+NG-AK-01700,Ikot Akpan Abasi,added,"village, Ibiono Ibom"
+NG-AK-01701,Ikot Akpan Nya,added,"village, Ibiono Ibom"
+NG-AK-01702,Ikot Akpan Uso Ono,added,"village, Ibiono Ibom"
+NG-AK-01703,Ikot Akpan-Atai,added,"village, Ibiono Ibom"
+NG-AK-01704,Ikot Akpan-Okpon Ono,added,"village, Ibiono Ibom"
+NG-AK-01705,Ikot Anan,added,"village, Ibiono Ibom"
+NG-AK-01706,Ikot Andia,added,"village, Ibiono Ibom"
+NG-AK-01707,Ikot Antia Idoro,added,"village, Ibiono Ibom"
+NG-AK-01708,Ikot Atim,added,"village, Ibiono Ibom"
+NG-AK-01709,Ikot Ebom Itam,added,"village, Ibiono Ibom"
+NG-AK-01710,Ikot Ekoi Idoro,added,"village, Ibiono Ibom"
+NG-AK-01711,Ikot Ekop Obio,added,"village, Ibiono Ibom"
+NG-AK-01712,Ikot Ekpo Obio,added,"village, Ibiono Ibom"
+NG-AK-01713,Ikot Ekwere Itam,added,"village, Ibiono Ibom"
+NG-AK-01714,Ikot Ekwo,added,"village, Ibiono Ibom"
+NG-AK-01715,Ikot Enyen,added,"village, Ibiono Ibom"
+NG-AK-01716,Ikot Enyin,added,"village, Ibiono Ibom"
+NG-AK-01717,Ikot Esifa,added,"village, Ibiono Ibom"
+NG-AK-01718,Ikot Eso,added,"village, Ibiono Ibom"
+NG-AK-01719,Ikot Essien Ididep,added,"village, Ibiono Ibom"
+NG-AK-01720,Ikot Essiet,added,"village, Ibiono Ibom"
+NG-AK-01721,Ikot Inyang Ekpene,added,"village, Ibiono Ibom"
+NG-AK-01722,Ikot Inyang Ididep,added,"village, Ibiono Ibom"
+NG-AK-01723,Ikot Iso,added,"village, Ibiono Ibom"
+NG-AK-01724,Ikot Obio Edep,added,"village, Ibiono Ibom"
+NG-AK-01725,Ikot Obo Afaha,added,"village, Ibiono Ibom"
+NG-AK-01726,Ikot Obom Idere,added,"village, Ibiono Ibom"
+NG-AK-01727,Ikot Onwen,added,"village, Ibiono Ibom"
+NG-AK-01728,Ikot Ubo Mbiabong,added,"village, Ibiono Ibom"
+NG-AK-01729,Ikot Ubo Ono,added,"village, Ibiono Ibom"
+NG-AK-01730,Ikot Udo Effum,added,"village, Ibiono Ibom"
+NG-AK-01731,Ikot Udo Efum,added,"village, Ibiono Ibom"
+NG-AK-01732,Ikot Udo Obuk,added,"village, Ibiono Ibom"
+NG-AK-01733,Ikot Udo Ukana,added,"village, Ibiono Ibom"
+NG-AK-01734,Ikot Uneke,added,"village, Ibiono Ibom"
+NG-AK-01735,Ikot Utiat Ono,added,"village, Ibiono Ibom"
+NG-AK-01736,Ikpa Ibiono,added,"village, Ibiono Ibom"
+NG-AK-01737,Ikpa Ikot Ubo,added,"village, Ibiono Ibom"
+NG-AK-01738,Ikpa Ikot Uneke,added,"village, Ibiono Ibom"
+NG-AK-01739,Mbak Uno,added,"village, Ibiono Ibom"
+NG-AK-01740,Mbiabong Ekoi,added,"village, Ibiono Ibom"
+NG-AK-01741,Mbiakpan Atan,added,"village, Ibiono Ibom"
+NG-AK-01742,Mbiakpan Ididep,added,"village, Ibiono Ibom"
+NG-AK-01743,Miakpan Ikot Edem,added,"village, Ibiono Ibom"
+NG-AK-01744,Nditung,added,"village, Ibiono Ibom"
+NG-AK-01745,Nkin Ibiono,added,"village, Ibiono Ibom"
+NG-AK-01746,Nkwa Ikot Ekwong,added,"village, Ibiono Ibom"
+NG-AK-01747,Nsai Use,added,"village, Ibiono Ibom"
+NG-AK-01748,Obio Aduang,added,"village, Ibiono Ibom"
+NG-AK-01749,Obot Enang Ntan Mbat,added,"village, Ibiono Ibom"
+NG-AK-01750,Obot Ukana,added,"village, Ibiono Ibom"
+NG-AK-01751,Odoro Aka,added,"village, Ibiono Ibom"
+NG-AK-01752,Odung Etem,added,"village, Ibiono Ibom"
+NG-AK-01753,Okobo Aka,added,"village, Ibiono Ibom"
+NG-AK-01754,Okpot-Idoro,added,"village, Ibiono Ibom"
+NG-AK-01755,Osuk Ntan,added,"village, Ibiono Ibom"
+NG-AK-01756,Udioho Ntan Ekere,added,"village, Ibiono Ibom"
+NG-AK-01757,Use Ikot Amama,added,"village, Ibiono Ibom"
+NG-AK-01758,Usuk Aka,added,"village, Ibiono Ibom"
+NG-AK-01759,Usuk Ibiaku,added,"village, Ibiono Ibom"
+NG-AK-01760,Usuk Ntan Ekere,added,"village, Ibiono Ibom"
+NG-AK-01761,Utong-Idoro,added,"village, Ibiono Ibom"
+NG-AK-01762,Achan,added,"village, Ika"
+NG-AK-01763,Afen Ikot Okoro,added,"village, Ika"
+NG-AK-01764,Afen Ikot Udonja,added,"village, Ika"
+NG-AK-01765,Ama Ngba Uzi,added,"village, Ika"
+NG-AK-01766,Edem Akai,added,"village, Ika"
+NG-AK-01767,Ekwet Ikot Ebo,added,"village, Ika"
+NG-AK-01768,Ikot Abai Udo,added,"village, Ika"
+NG-AK-01769,Ikot Abara,added,"village, Ika"
+NG-AK-01770,Ikot Akpa Idiong,added,"village, Ika"
+NG-AK-01771,Ikot Akpan Anwa,added,"village, Ika"
+NG-AK-01772,Ikot Akpan Ifang,added,"village, Ika"
+NG-AK-01773,Ikot Akpan Offiong,added,"village, Ika"
+NG-AK-01774,Ikot Akpan Okure,added,"village, Ika"
+NG-AK-01775,Ikot Ebenwong,added,"village, Ika"
+NG-AK-01776,Ikot Edem Inyang,added,"village, Ika"
+NG-AK-01777,Ikot Esien Eshiet,added,"village, Ika"
+NG-AK-01778,Ikot Esu,added,"village, Ika"
+NG-AK-01779,Ikot Idiong Etor,added,"village, Ika"
+NG-AK-01780,Ikot Inwang,added,"village, Ika"
+NG-AK-01781,Ikot Inyang Ika,added,"village, Ika"
+NG-AK-01782,Ikot Otong,added,"village, Ika"
+NG-AK-01783,Ikot Otuko,added,"village, Ika"
+NG-AK-01784,Ikot Oyo,added,"village, Ika"
+NG-AK-01785,Ikot Ukang,added,"village, Ika"
+NG-AK-01786,Ikot Urom,added,"village, Ika"
+NG-AK-01787,Imaman,added,"village, Ika"
+NG-AK-01788,Itak Ikot Onono,added,"village, Ika"
+NG-AK-01789,Ito Ika,added,"village, Ika"
+NG-AK-01790,Itung Achan,added,"village, Ika"
+NG-AK-01791,Nto Akan,added,"village, Ika"
+NG-AK-01792,Nto Akpan Etim,added,"village, Ika"
+NG-AK-01793,Nto Mbadum,added,"village, Ika"
+NG-AK-01794,Nto Mfang,added,"village, Ika"
+NG-AK-01795,Nto Udoete,added,"village, Ika"
+NG-AK-01796,Nto Udofa,added,"village, Ika"
+NG-AK-01797,Nto Ukong,added,"village, Ika"
+NG-AK-01798,Nto Ukpong-Otong,added,"village, Ika"
+NG-AK-01799,Nto Urua Itak,added,"village, Ika"
+NG-AK-01800,Nto Urua Odoro,added,"village, Ika"
+NG-AK-01801,Nto Usoh,added,"village, Ika"
+NG-AK-01802,Odoro Ikot Esedem,added,"village, Ika"
+NG-AK-01803,Abak Ikot Akpan-Oduot,added,"village, Ikono"
+NG-AK-01804,Afaha Ediene,added,"village, Ikono"
+NG-AK-01805,Afaha Itak,added,"village, Ikono"
+NG-AK-01806,Afaha Obio-Enwang,added,"village, Ikono"
+NG-AK-01807,Afaha Utuat,added,"village, Ikono"
+NG-AK-01808,Aka Ekpene-Ikot,added,"village, Ikono"
+NG-AK-01809,Asanga Usung,added,"village, Ikono"
+NG-AK-01810,Edem Edet,added,"village, Ikono"
+NG-AK-01811,Edem Iyere,added,"village, Ikono"
+NG-AK-01812,Ediene Atai,added,"village, Ikono"
+NG-AK-01813,Ekpene Obom,added,"village, Ikono"
+NG-AK-01814,Esem-Udo,added,"village, Ikono"
+NG-AK-01815,Etek Utu Ikot Eboro,added,"village, Ikono"
+NG-AK-01816,Ibakasi Ikot,added,"village, Ikono"
+NG-AK-01817,Ibakesi Ikot Mbiet,added,"village, Ikono"
+NG-AK-01818,Ibiaku Okpo,added,"village, Ikono"
+NG-AK-01819,Ibiannang,added,"village, Ikono"
+NG-AK-01820,Ikot Akpa Idem Ndiya,added,"village, Ikono"
+NG-AK-01821,Ikot Ayara,added,"village, Ikono"
+NG-AK-01822,Ikot Nseyen,added,"village, Ikono"
+NG-AK-01823,Ikot Nto Ndiya,added,"village, Ikono"
+NG-AK-01824,Ikot Obong Ediene,added,"village, Ikono"
+NG-AK-01825,Ikot Offiong Ndiya,added,"village, Ikono"
+NG-AK-01826,Ikot Oku-Ediene,added,"village, Ikono"
+NG-AK-01827,Ikot Omono,added,"village, Ikono"
+NG-AK-01828,Ikot Onwon Ediene,added,"village, Ikono"
+NG-AK-01829,Ikot Udu Ndiya,added,"village, Ikono"
+NG-AK-01830,Nkwot Ikot Akpan,added,"village, Ikono"
+NG-AK-01831,Nung Eyio,added,"village, Ikono"
+NG-AK-01832,Nung Imo,added,"village, Ikono"
+NG-AK-01833,Nung Inuen,added,"village, Ikono"
+NG-AK-01834,Nung Okoro,added,"village, Ikono"
+NG-AK-01835,Obom Nkwongo,added,"village, Ikono"
+NG-AK-01836,Odung Itak,added,"village, Ikono"
+NG-AK-01837,Udek Atai,added,"village, Ikono"
+NG-AK-01838,Ukap Ekpan Itak,added,"village, Ikono"
+NG-AK-01839,Ukopon,added,"village, Ikono"
+NG-AK-01840,Ukpap Ikot Idang,added,"village, Ikono"
+NG-AK-01841,Ukpapa Itak,added,"village, Ikono"
+NG-AK-01842,Ukpim Ikot-Imo,added,"village, Ikono"
+NG-AK-01843,Ukpim Ikot-Inyang,added,"village, Ikono"
+NG-AK-01844,Ukpim Ita,added,"village, Ikono"
+NG-AK-01845,Ukpom Atai Essien,added,"village, Ikono"
+NG-AK-01846,Ukpom Ekpene,added,"village, Ikono"
+NG-AK-01847,Ukpom Ekpene-Inuen,added,"village, Ikono"
+NG-AK-01848,Ukpom Ibakesi-Ikot,added,"village, Ikono"
+NG-AK-01849,Ukpom Ikot Akpakpam,added,"village, Ikono"
+NG-AK-01850,Ukpom Ikot Anwana,added,"village, Ikono"
+NG-AK-01851,Ukpom Ikot Edem Udo,added,"village, Ikono"
+NG-AK-01852,Ukpom Ikot Ekem,added,"village, Ikono"
+NG-AK-01853,Ukpom Ikot Etim,added,"village, Ikono"
+NG-AK-01854,Ukpom Ikot Nya,added,"village, Ikono"
+NG-AK-01855,Ukpom Ikot Nyoho,added,"village, Ikono"
+NG-AK-01856,Ukpom Ikot Odung,added,"village, Ikono"
+NG-AK-01857,Ukpom Ikot Okure,added,"village, Ikono"
+NG-AK-01858,Ukpom Ikot Udo Nke,added,"village, Ikono"
+NG-AK-01859,Ukpom Ita,added,"village, Ikono"
+NG-AK-01860,Ukpom Nung Eduo,added,"village, Ikono"
+NG-AK-01861,Abasute,added,"village, Ikot Abasi"
+NG-AK-01862,Abiaran,added,"village, Ikot Abasi"
+NG-AK-01863,Akpabom,added,"village, Ikot Abasi"
+NG-AK-01864,Ata Udo Usung,added,"village, Ikot Abasi"
+NG-AK-01865,Essene,added,"village, Ikot Abasi"
+NG-AK-01866,Essien Etuk,added,"village, Ikot Abasi"
+NG-AK-01867,Gelekpon Lagos Obianga,added,"village, Ikot Abasi"
+NG-AK-01868,Ibekwe Akpan Anya,added,"village, Ikot Abasi"
+NG-AK-01869,Iboro,added,"village, Ikot Abasi"
+NG-AK-01870,Ikong Ukpo Inua,added,"village, Ikot Abasi"
+NG-AK-01871,Ikonta,added,"village, Ikot Abasi"
+NG-AK-01872,Ikot Aboa Ndia,added,"village, Ikot Abasi"
+NG-AK-01873,Ikot Akpa Eni,added,"village, Ikot Abasi"
+NG-AK-01874,Ikot Akpa Idiang,added,"village, Ikot Abasi"
+NG-AK-01875,Ikot Ataha,added,"village, Ikot Abasi"
+NG-AK-01876,Ikot Eduo,added,"village, Ikot Abasi"
+NG-AK-01877,Ikot Eneni,added,"village, Ikot Abasi"
+NG-AK-01878,Ikot Etenge-Ete,added,"village, Ikot Abasi"
+NG-AK-01879,Ikot Ikwot,added,"village, Ikot Abasi"
+NG-AK-01880,Ikot Obio Ekpe,added,"village, Ikot Abasi"
+NG-AK-01881,Ikot Oboro Enyin,added,"village, Ikot Abasi"
+NG-AK-01882,Ikot Okpor,added,"village, Ikot Abasi"
+NG-AK-01883,Ikot Okwo,added,"village, Ikot Abasi"
+NG-AK-01884,Ikot Osudu,added,"village, Ikot Abasi"
+NG-AK-01885,Ikot Udo Mbon,added,"village, Ikot Abasi"
+NG-AK-01886,Ikot Ukpong Ekere,added,"village, Ikot Abasi"
+NG-AK-01887,Ikot Uso Ide,added,"village, Ikot Abasi"
+NG-AK-01888,Ikwa,added,"village, Ikot Abasi"
+NG-AK-01889,Inang,added,"village, Ikot Abasi"
+NG-AK-01890,Itak Abasi,added,"village, Ikot Abasi"
+NG-AK-01891,Nda Uku,added,"village, Ikot Abasi"
+NG-AK-01892,Nduk,added,"village, Ikot Abasi"
+NG-AK-01893,Nto Obio Akpan,added,"village, Ikot Abasi"
+NG-AK-01894,Obom,added,"village, Ikot Abasi"
+NG-AK-01895,Okpoto Ete,added,"village, Ikot Abasi"
+NG-AK-01896,Ukpum Ete,added,"village, Ikot Abasi"
+NG-AK-01897,Umeneke,added,"village, Ikot Abasi"
+NG-AK-01898,Uta Ewa,added,"village, Ikot Abasi"
+NG-AK-01899,Akanaan,added,"village, Ikot Ekpene"
+NG-AK-01900,Ibiakpan Ikot,added,"village, Ikot Ekpene"
+NG-AK-01901,Ibiakpo Edem Idim,added,"village, Ikot Ekpene"
+NG-AK-01902,Ikot Uboh,added,"village, Ikot Ekpene"
+NG-AK-01903,Ikot Udo Offiong,added,"village, Ikot Ekpene"
+NG-AK-01904,Ikot obong otoro,added,"village, Ikot Ekpene"
+NG-AK-01905,Ikotobio Okpon,added,"village, Ikot Ekpene"
+NG-AK-01906,Mbiaso Nto-Obio Ekong,added,"village, Ikot Ekpene"
+NG-AK-01907,Ndem Ekpot,added,"village, Ikot Ekpene"
+NG-AK-01908,Nkap Ikot Obio Ebok,added,"village, Ikot Ekpene"
+NG-AK-01909,Nto Ekpu Nyanyaha,added,"village, Ikot Ekpene"
+NG-AK-01910,Nyara Enyin-Ntong Uno,added,"village, Ikot Ekpene"
+NG-AK-01911,Obioekere,added,"village, Ikot Ekpene"
+NG-AK-01912,Utu ikot Essien,added,"village, Ikot Ekpene"
+NG-AK-01913,Asanting Utit Ikpe,added,"village, Ini"
+NG-AK-01914,Ekoi Ikot Ofon,added,"village, Ini"
+NG-AK-01915,Eminang,added,"village, Ini"
+NG-AK-01916,Esiyere,added,"village, Ini"
+NG-AK-01917,Etefia,added,"village, Ini"
+NG-AK-01918,Ibam Obot Enen,added,"village, Ini"
+NG-AK-01919,Ibam Ukwot,added,"village, Ini"
+NG-AK-01920,Ibesikpo Edem Idem,added,"village, Ini"
+NG-AK-01921,Ibiaku Ata,added,"village, Ini"
+NG-AK-01922,Ibiaku Ikot-Ukana,added,"village, Ini"
+NG-AK-01923,Ibono Okporo,added,"village, Ini"
+NG-AK-01924,Iden Udo,added,"village, Ini"
+NG-AK-01925,Idoro Ediene,added,"village, Ini"
+NG-AK-01926,Iko Atia,added,"village, Ini"
+NG-AK-01927,Iyiazu oshiri,added,"village, Ini"
+NG-AK-01928,Mbiafun Eyehe Adia,added,"village, Ini"
+NG-AK-01929,Mbiafun Ikot Abasi,added,"village, Ini"
+NG-AK-01930,Mbiafun Mmananu,added,"village, Ini"
+NG-AK-01931,Nditor Eka Ipa,added,"village, Ini"
+NG-AK-01932,Obong Okon Ita,added,"village, Ini"
+NG-AK-01933,Obot Ndom,added,"village, Ini"
+NG-AK-01934,Offufa,added,"village, Ini"
+NG-AK-01935,Okpotuwa,added,"village, Ini"
+NG-AK-01936,Ubie Nkene,added,"village, Ini"
+NG-AK-01937,Ukpa Okon,added,"village, Ini"
+NG-AK-01938,Usuk Idim,added,"village, Ini"
+NG-AK-01939,Adaratak,added,"village, Itu"
+NG-AK-01940,Afaha Ude Oke,added,"village, Itu"
+NG-AK-01941,Akon Itam,added,"village, Itu"
+NG-AK-01942,Akpa-Etok,added,"village, Itu"
+NG-AK-01943,Atuai,added,"village, Itu"
+NG-AK-01944,Efi Itam,added,"village, Itu"
+NG-AK-01945,Ekan,added,"village, Itu"
+NG-AK-01946,Ekim Itam,added,"village, Itu"
+NG-AK-01947,Esuk Itu,added,"village, Itu"
+NG-AK-01948,Ibong Nto,added,"village, Itu"
+NG-AK-01949,Idiaba,added,"village, Itu"
+NG-AK-01950,Ikot Akasor,added,"village, Itu"
+NG-AK-01951,Ikot Akpan Itam,added,"village, Itu"
+NG-AK-01952,Ikot Ediom,added,"village, Itu"
+NG-AK-01953,Ikot Emem,added,"village, Itu"
+NG-AK-01954,Ikot Emien Itam,added,"village, Itu"
+NG-AK-01955,Ikot Ikpa,added,"village, Itu"
+NG-AK-01956,Ikot Obio Asang,added,"village, Itu"
+NG-AK-01957,Ikot Ubam,added,"village, Itu"
+NG-AK-01958,Ikot ukpo itu,added,"village, Itu"
+NG-AK-01959,Mbak Ekpe,added,"village, Itu"
+NG-AK-01960,Mbiatok Itam,added,"village, Itu"
+NG-AK-01961,Mkpa Eto,added,"village, Itu"
+NG-AK-01962,Odu Itu,added,"village, Itu"
+NG-AK-01963,Utu Ekpenyang,added,"village, Itu"
+NG-AK-01964,Akai Ati,added,"village, Mbo"
+NG-AK-01965,Akai Ebughu,added,"village, Mbo"
+NG-AK-01966,Akai owu,added,"village, Mbo"
+NG-AK-01967,Akprang,added,"village, Mbo"
+NG-AK-01968,Asiak Obufa,added,"village, Mbo"
+NG-AK-01969,Effiat Mbioto,added,"village, Mbo"
+NG-AK-01970,Ekiebong,added,"village, Mbo"
+NG-AK-01971,Etok Inen,added,"village, Mbo"
+NG-AK-01972,Eyesin,added,"village, Mbo"
+NG-AK-01973,Eyo Epe,added,"village, Mbo"
+NG-AK-01974,Eyo Udo Mbo,added,"village, Mbo"
+NG-AK-01975,Eyo Ukut,added,"village, Mbo"
+NG-AK-01976,Eyulor Ebughu,added,"village, Mbo"
+NG-AK-01977,Ibete,added,"village, Mbo"
+NG-AK-01978,Idak Ikono,added,"village, Mbo"
+NG-AK-01979,Ine Ekpo,added,"village, Mbo"
+NG-AK-01980,Isong Inyang,added,"village, Mbo"
+NG-AK-01981,Mbe Ndoro,added,"village, Mbo"
+NG-AK-01982,Mkpang Utong,added,"village, Mbo"
+NG-AK-01983,Obong Nim,added,"village, Mbo"
+NG-AK-01984,Oduo Ebughu,added,"village, Mbo"
+NG-AK-01985,Osu Ebughu,added,"village, Mbo"
+NG-AK-01986,Osu Udesi,added,"village, Mbo"
+NG-AK-01987,Ubokpo,added,"village, Mbo"
+NG-AK-01988,Ubotuong,added,"village, Mbo"
+NG-AK-01989,Udinghi,added,"village, Mbo"
+NG-AK-01990,Udini,added,"village, Mbo"
+NG-AK-01991,Udombo,added,"village, Mbo"
+NG-AK-01992,Udung Eyo Adaeba,added,"village, Mbo"
+NG-AK-01993,Udung Eyo Unyenge,added,"village, Mbo"
+NG-AK-01994,Uko Akpan,added,"village, Mbo"
+NG-AK-01995,Uko Nteghe,added,"village, Mbo"
+NG-AK-01996,Utan Antai,added,"village, Mbo"
+NG-AK-01997,Utan Brama,added,"village, Mbo"
+NG-AK-01998,Utan Udombo,added,"village, Mbo"
+NG-AK-01999,Utit Atai Unyenge,added,"village, Mbo"
+NG-AK-02000,Utudim,added,"village, Mbo"
+NG-AK-02001,Ata Minya,added,"village, Mkpat Enin"
+NG-AK-02002,Ibekwe-Akpan Nya,added,"village, Mkpat Enin"
+NG-AK-02003,Ibiaku,added,"village, Mkpat Enin"
+NG-AK-02004,Ibioete,added,"village, Mkpat Enin"
+NG-AK-02005,Ikot Abasi Ufon,added,"village, Mkpat Enin"
+NG-AK-02006,Ikot Akanung Ikono Ekpene Ubium,added,"village, Mkpat Enin"
+NG-AK-02007,Ikot Akapn Nsek,added,"village, Mkpat Enin"
+NG-AK-02008,Ikot Akpa Okop,added,"village, Mkpat Enin"
+NG-AK-02009,Ikot AkpaObong,added,"village, Mkpat Enin"
+NG-AK-02010,Ikot Akpaekop,added,"village, Mkpat Enin"
+NG-AK-02011,Ikot Ediongno,added,"village, Mkpat Enin"
+NG-AK-02012,Ikot EkaIdeh,added,"village, Mkpat Enin"
+NG-AK-02013,Ikot Ekpang,added,"village, Mkpat Enin"
+NG-AK-02014,Ikot Enin,added,"village, Mkpat Enin"
+NG-AK-02015,Ikot Eti,added,"village, Mkpat Enin"
+NG-AK-02016,Ikot Etina,added,"village, Mkpat Enin"
+NG-AK-02017,Ikot Idiong,added,"village, Mkpat Enin"
+NG-AK-02018,Ikot Inyang Okop,added,"village, Mkpat Enin"
+NG-AK-02019,Ikot Isighe,added,"village, Mkpat Enin"
+NG-AK-02020,Ikot Ndua Iman,added,"village, Mkpat Enin"
+NG-AK-02021,Ikot Obio-Akai,added,"village, Mkpat Enin"
+NG-AK-02022,Ikot Obio-Itong,added,"village, Mkpat Enin"
+NG-AK-02023,Ikot Okop Odong,added,"village, Mkpat Enin"
+NG-AK-02024,Ikot Osong Otuk,added,"village, Mkpat Enin"
+NG-AK-02025,Ikot UKwa,added,"village, Mkpat Enin"
+NG-AK-02026,Ikot Udo Eyoho,added,"village, Mkpat Enin"
+NG-AK-02027,Mbiakpan Ikot Edim,added,"village, Mkpat Enin"
+NG-AK-02028,Minya Ntak,added,"village, Mkpat Enin"
+NG-AK-02029,Ndon,added,"village, Mkpat Enin"
+NG-AK-02030,Ndon Obodom,added,"village, Mkpat Enin"
+NG-AK-02031,Ndot Abat,added,"village, Mkpat Enin"
+NG-AK-02032,Use Ikot Ekop,added,"village, Mkpat Enin"
+NG-AK-02033,Adia Nsit,added,"village, Nsit Atai"
+NG-AK-02034,Afia Nsit Atai,added,"village, Nsit Atai"
+NG-AK-02035,Akpang Offop,added,"village, Nsit Atai"
+NG-AK-02036,Ibakang,added,"village, Nsit Atai"
+NG-AK-02037,Idikpa,added,"village, Nsit Atai"
+NG-AK-02038,Idikpa Ikot Ntung,added,"village, Nsit Atai"
+NG-AK-02039,Ikot Abianeyie,added,"village, Nsit Atai"
+NG-AK-02040,Ikot Abiyan,added,"village, Nsit Atai"
+NG-AK-02041,Ikot Akpan Ike,added,"village, Nsit Atai"
+NG-AK-02042,Ikot Asua,added,"village, Nsit Atai"
+NG-AK-02043,Ikot Ebita,added,"village, Nsit Atai"
+NG-AK-02044,Ikot Ebre,added,"village, Nsit Atai"
+NG-AK-02045,Ikot Edong,added,"village, Nsit Atai"
+NG-AK-02046,Ikot Elet,added,"village, Nsit Atai"
+NG-AK-02047,Ikot Esop,added,"village, Nsit Atai"
+NG-AK-02048,Ikot Essien Etok,added,"village, Nsit Atai"
+NG-AK-02049,Ikot Nkpene,added,"village, Nsit Atai"
+NG-AK-02050,Ikot Obon Nsit,added,"village, Nsit Atai"
+NG-AK-02051,Ikot Udo Ideh,added,"village, Nsit Atai"
+NG-AK-02052,Ikot Uyo Nsit,added,"village, Nsit Atai"
+NG-AK-02053,Inen Abasi Atai,added,"village, Nsit Atai"
+NG-AK-02054,Iwok Atai,added,"village, Nsit Atai"
+NG-AK-02055,Ndon Omun,added,"village, Nsit Atai"
+NG-AK-02056,Nturukpum,added,"village, Nsit Atai"
+NG-AK-02057,Odot No.,added,"village, Nsit Atai"
+NG-AK-02058,Ubetim,added,"village, Nsit Atai"
+NG-AK-02059,Abiakpan Ikot Irem,added,"village, Nsit Ibom"
+NG-AK-02060,Abiakpo Ntak-Inyang,added,"village, Nsit Ibom"
+NG-AK-02061,Afaha Ikot Owop,added,"village, Nsit Ibom"
+NG-AK-02062,Afaha Okpo Town,added,"town, Nsit Ibom"
+NG-AK-02063,Afaha nsit,added,"village, Nsit Ibom"
+NG-AK-02064,Afia Nsit ll,added,"village, Nsit Ibom"
+NG-AK-02065,Asantin Nquono,added,"village, Nsit Ibom"
+NG-AK-02066,Asanting Atan,added,"village, Nsit Ibom"
+NG-AK-02067,Asanting Ikot Efredie,added,"village, Nsit Ibom"
+NG-AK-02068,Ediam,added,"village, Nsit Ibom"
+NG-AK-02069,Ekoi Atan Ubom,added,"village, Nsit Ibom"
+NG-AK-02070,Ekoi Ikot Abia,added,"village, Nsit Ibom"
+NG-AK-02071,Ekoi Ikot Ebom,added,"village, Nsit Ibom"
+NG-AK-02072,Ekom,added,"village, Nsit Ibom"
+NG-AK-02073,Eyo Efai,added,"village, Nsit Ibom"
+NG-AK-02074,Ikat nsit,added,"village, Nsit Ibom"
+NG-AK-02075,Ikot Abasi Idem,added,"village, Nsit Ibom"
+NG-AK-02076,Ikot Asat,added,"village, Nsit Ibom"
+NG-AK-02077,Ikot Otong Nsit,added,"village, Nsit Ibom"
+NG-AK-02078,Ikot Ufot,added,"village, Nsit Ibom"
+NG-AK-02079,Ikot ofiok,added,"village, Nsit Ibom"
+NG-AK-02080,Ikot oku nsit,added,"village, Nsit Ibom"
+NG-AK-02081,Mbak nsit,added,"village, Nsit Ibom"
+NG-AK-02082,Mbiokporo Obio nsit,added,"village, Nsit Ibom"
+NG-AK-02083,Nkwot Nsit,added,"village, Nsit Ibom"
+NG-AK-02084,Nung Ukana Ikot Efre,added,"village, Nsit Ibom"
+NG-AK-02085,Ubio,added,"village, Nsit Ibom"
+NG-AK-02086,Upata,added,"village, Nsit Ibom"
+NG-AK-02087,Edem Idim Okpot,added,"village, Nsit Ubium"
+NG-AK-02088,Ikot Abasi-Ufat,added,"village, Nsit Ubium"
+NG-AK-02089,Ikot Adakop,added,"village, Nsit Ubium"
+NG-AK-02090,Ikot Akpaofuk,added,"village, Nsit Ubium"
+NG-AK-02091,Ikot Akpatu,added,"village, Nsit Ubium"
+NG-AK-02092,Ikot Enwana,added,"village, Nsit Ubium"
+NG-AK-02093,Ikot Ntan Nsit,added,"village, Nsit Ubium"
+NG-AK-02094,Ikot Oduatang,added,"village, Nsit Ubium"
+NG-AK-02095,Ikot Ohio Edim,added,"village, Nsit Ubium"
+NG-AK-02096,Ikot Okwot,added,"village, Nsit Ubium"
+NG-AK-02097,Ikot Udo Iton,added,"village, Nsit Ubium"
+NG-AK-02098,Ine Inua Abasi,added,"village, Nsit Ubium"
+NG-AK-02099,Mbat Uno,added,"village, Nsit Ubium"
+NG-AK-02100,Mbiekene,added,"village, Nsit Ubium"
+NG-AK-02101,Ndikpo Atang,added,"village, Nsit Ubium"
+NG-AK-02102,Nditung Nsit,added,"village, Nsit Ubium"
+NG-AK-02103,Nduo Eduo,added,"village, Nsit Ubium"
+NG-AK-02104,Obo Etim,added,"village, Nsit Ubium"
+NG-AK-02105,Obo ikot Ita,added,"village, Nsit Ubium"
+NG-AK-02106,Okwo Nsit,added,"village, Nsit Ubium"
+NG-AK-02107,Ukot nsit,added,"village, Nsit Ubium"
+NG-AK-02108,Abiakpo Ikot Abasi Eduo,added,"village, Obot Akara"
+NG-AK-02109,Abiakpo Ikot Abasi Inyang,added,"village, Obot Akara"
+NG-AK-02110,Abiakpo Ikot Ukam,added,"village, Obot Akara"
+NG-AK-02111,Abiakpo Nkap,added,"village, Obot Akara"
+NG-AK-02112,Atai Ikwen,added,"village, Obot Akara"
+NG-AK-02113,Edem Idim Okpo Eto,added,"village, Obot Akara"
+NG-AK-02114,Esa Ikwen,added,"village, Obot Akara"
+NG-AK-02115,Ibiakpan Nto Akan,added,"village, Obot Akara"
+NG-AK-02116,Ikot Abia Osom,added,"village, Obot Akara"
+NG-AK-02117,Ikot Akpa Enuek,added,"village, Obot Akara"
+NG-AK-02118,Ikot Eyem,added,"village, Obot Akara"
+NG-AK-02119,Ikot Obuk,added,"village, Obot Akara"
+NG-AK-02120,Ikot Udo Nto Ide,added,"village, Obot Akara"
+NG-AK-02121,Ikot Ukpong Ikot Udo Anwa,added,"village, Obot Akara"
+NG-AK-02122,Ikot Utin,added,"village, Obot Akara"
+NG-AK-02123,Ikot Utu,added,"village, Obot Akara"
+NG-AK-02124,Ikwen Ikot Udom,added,"village, Obot Akara"
+NG-AK-02125,Nko Nto Nkoboho,added,"village, Obot Akara"
+NG-AK-02126,Nko Nto Nkono,added,"village, Obot Akara"
+NG-AK-02127,Nto Assiak,added,"village, Obot Akara"
+NG-AK-02128,Nto Edino Obot Idim,added,"village, Obot Akara"
+NG-AK-02129,Nto Ekpu Ikot,added,"village, Obot Akara"
+NG-AK-02130,Nto Ide Anwa Effiat,added,"village, Obot Akara"
+NG-AK-02131,Nto Obio Iwok,added,"village, Obot Akara"
+NG-AK-02132,Nto Omum,added,"village, Obot Akara"
+NG-AK-02133,Okpo Eto Ikot Imo,added,"village, Obot Akara"
+NG-AK-02134,Uruk Osung,added,"village, Obot Akara"
+NG-AK-02135,Usaka Annang,added,"village, Obot Akara"
+NG-AK-02136,Usaka Nto Akan,added,"village, Obot Akara"
+NG-AK-02137,Utu Ikot Inyang,added,"village, Obot Akara"
+NG-AK-02138,Eyo-Orukra-Usuyak,added,"town, Okobo"
+NG-AK-02139,Afaha Ubium,added,"village, Onna"
+NG-AK-02140,Akpabom,added,"village, Onna"
+NG-AK-02141,Awa Iman,added,"village, Onna"
+NG-AK-02142,Awa Nkop,added,"village, Onna"
+NG-AK-02143,Edem Idim Ibesit,added,"village, Onna"
+NG-AK-02144,Ikot Ikom Ibom,added,"village, Onna"
+NG-AK-02145,Ikot Obong Ishiet,added,"village, Onna"
+NG-AK-02146,Ikot Udo Esang,added,"village, Onna"
+NG-AK-02147,Mbak Ishiet,added,"village, Onna"
+NG-AK-02148,Ntan Ide,added,"village, Onna"
+NG-AK-02149,Nung Oku Ekanem,added,"village, Onna"
+NG-AK-02150,Okat,added,"village, Onna"
+NG-AK-02151,Afaha Okpo,added,"village, Oron"
+NG-AK-02152,Akwa Edung,added,"village, Oron"
+NG-AK-02153,Andiyo,added,"village, Oron"
+NG-AK-02154,Edik Ekpu,added,"village, Oron"
+NG-AK-02155,Esin Ufot,added,"town, Oron"
+NG-AK-02156,Esuk Mbiam,added,"village, Oron"
+NG-AK-02157,Eyo-Uya,added,"town, Oron"
+NG-AK-02158,Idua Esit Edik,added,"village, Oron"
+NG-AK-02159,Idua Ukpata,added,"village, Oron"
+NG-AK-02160,Ikwita,added,"town, Oron"
+NG-AK-02161,Ine Eman,added,"village, Oron"
+NG-AK-02162,Ntar,added,"village, Oron"
+NG-AK-02163,Odoro,added,"village, Oron"
+NG-AK-02164,Udung Okung,added,"village, Oron"
+NG-AK-02165,Udung Usatai,added,"village, Oron"
+NG-AK-02166,Uko Okwong,added,"village, Oron"
+NG-AK-02167,Uko Uyukim,added,"village, Oron"
+NG-AK-02168,Uso Ating,added,"village, Oron"
+NG-AK-02169,Afaha Obio Iton,added,"village, Oruk Anam"
+NG-AK-02170,Anwa Udo,added,"village, Oruk Anam"
+NG-AK-02171,Asakpa,added,"village, Oruk Anam"
+NG-AK-02172,Asana,added,"village, Oruk Anam"
+NG-AK-02173,Ata Essien Mbiaso,added,"village, Oruk Anam"
+NG-AK-02174,Ata Essien Obio,added,"village, Oruk Anam"
+NG-AK-02175,Ata Essien Obio Akpa,added,"village, Oruk Anam"
+NG-AK-02176,Ata Ntak,added,"village, Oruk Anam"
+NG-AK-02177,Ata Obio Akapn,added,"village, Oruk Anam"
+NG-AK-02178,Ata Obio Akpa,added,"village, Oruk Anam"
+NG-AK-02179,Bethlehem,added,"village, Oruk Anam"
+NG-AK-02180,Edem Inyang,added,"village, Oruk Anam"
+NG-AK-02181,Ediene Atai,added,"village, Oruk Anam"
+NG-AK-02182,Ediene Ikot Ebom,added,"village, Oruk Anam"
+NG-AK-02183,Ediene Ikot Inyang,added,"village, Oruk Anam"
+NG-AK-02184,Eka Ediene,added,"village, Oruk Anam"
+NG-AK-02185,Eka Nung Ikot,added,"village, Oruk Anam"
+NG-AK-02186,Ekefe,added,"village, Oruk Anam"
+NG-AK-02187,Ekpuk,added,"village, Oruk Anam"
+NG-AK-02188,Emeh,added,"village, Oruk Anam"
+NG-AK-02189,Esala,added,"village, Oruk Anam"
+NG-AK-02190,Esuk Ikim Akeme,added,"village, Oruk Anam"
+NG-AK-02191,Etok Nkow,added,"village, Oruk Anam"
+NG-AK-02192,Ibakesi Ukpom Unya,added,"village, Oruk Anam"
+NG-AK-02193,Ibanag Ediene,added,"village, Oruk Anam"
+NG-AK-02194,Ibesit Ekoi,added,"village, Oruk Anam"
+NG-AK-02195,Ibianga,added,"village, Oruk Anam"
+NG-AK-02196,Ika Annang,added,"village, Oruk Anam"
+NG-AK-02197,Ikot Abasi Ndiya,added,"village, Oruk Anam"
+NG-AK-02198,Ikot Abasi Obio Nkan,added,"village, Oruk Anam"
+NG-AK-02199,Ikot Abia Utok,added,"village, Oruk Anam"
+NG-AK-02200,Ikot Adia,added,"village, Oruk Anam"
+NG-AK-02201,Ikot Afang,added,"village, Oruk Anam"
+NG-AK-02202,Ikot Akpakpan,added,"village, Oruk Anam"
+NG-AK-02203,Ikot Akpan Eteduo,added,"village, Oruk Anam"
+NG-AK-02204,Ikot Akpan Mbure,added,"village, Oruk Anam"
+NG-AK-02205,Ikot Akpan Otuk,added,"village, Oruk Anam"
+NG-AK-02206,Ikot Akpayara Ndiya,added,"village, Oruk Anam"
+NG-AK-02207,Ikot Edah,added,"village, Oruk Anam"
+NG-AK-02208,Ikot Eduep,added,"village, Oruk Anam"
+NG-AK-02209,Ikot Eka Ideh,added,"village, Oruk Anam"
+NG-AK-02210,Ikot Ekon,added,"village, Oruk Anam"
+NG-AK-02211,Ikot Ekpaw,added,"village, Oruk Anam"
+NG-AK-02212,Ikot Enyiene Obio Nkan,added,"village, Oruk Anam"
+NG-AK-02213,Ikot Esen Akpan Ntuen,added,"village, Oruk Anam"
+NG-AK-02214,Ikot Eshiet,added,"village, Oruk Anam"
+NG-AK-02215,Ikot Esikan,added,"village, Oruk Anam"
+NG-AK-02216,Ikot Eteye,added,"village, Oruk Anam"
+NG-AK-02217,Ikot Etim-Ibesit,added,"village, Oruk Anam"
+NG-AK-02218,Ikot Ibram,added,"village, Oruk Anam"
+NG-AK-02219,Ikot Inyang Osom,added,"village, Oruk Anam"
+NG-AK-02220,Ikot Mkpeye,added,"village, Oruk Anam"
+NG-AK-02221,Ikot Ndo,added,"village, Oruk Anam"
+NG-AK-02222,Ikot Nto Ndiya,added,"village, Oruk Anam"
+NG-AK-02223,Ikot Obio Aduak,added,"village, Oruk Anam"
+NG-AK-02224,Ikot Obio Atara,added,"village, Oruk Anam"
+NG-AK-02225,Ikot Obio Enin Ata,added,"village, Oruk Anam"
+NG-AK-02226,Ikot Obio Enin Udobia,added,"village, Oruk Anam"
+NG-AK-02227,Ikot Obio Idang,added,"village, Oruk Anam"
+NG-AK-02228,Ikot Obio Nkan,added,"village, Oruk Anam"
+NG-AK-02229,Ikot Obio Uruk,added,"village, Oruk Anam"
+NG-AK-02230,Ikot Oko Etok,added,"village, Oruk Anam"
+NG-AK-02231,Ikot Osute,added,"village, Oruk Anam"
+NG-AK-02232,Ikot Owok,added,"village, Oruk Anam"
+NG-AK-02233,Ikot Udo Aduak,added,"village, Oruk Anam"
+NG-AK-02234,Ikot Udoffiong,added,"village, Oruk Anam"
+NG-AK-02235,Ikot Udoro,added,"village, Oruk Anam"
+NG-AK-02236,Ikot Ukpo,added,"village, Oruk Anam"
+NG-AK-02237,Ikot Ukpong Eren,added,"village, Oruk Anam"
+NG-AK-02238,Ikot Ukpong Obio,added,"village, Oruk Anam"
+NG-AK-02239,Ikot Umiang Obio Nkan,added,"village, Oruk Anam"
+NG-AK-02240,Ikot Uso Etok,added,"village, Oruk Anam"
+NG-AK-02241,Ikot idiaha,added,"village, Oruk Anam"
+NG-AK-02242,Ikpe Akpa Ewe,added,"village, Oruk Anam"
+NG-AK-02243,Inen Atan,added,"village, Oruk Anam"
+NG-AK-02244,Inen Ikot Obiom,added,"village, Oruk Anam"
+NG-AK-02245,Isama,added,"village, Oruk Anam"
+NG-AK-02246,Itung Ekpip,added,"village, Oruk Anam"
+NG-AK-02247,Itung Ikot Ndem,added,"village, Oruk Anam"
+NG-AK-02248,Mbiabong Ikot Akpan,added,"village, Oruk Anam"
+NG-AK-02249,Mbiabong Ikot Eminang,added,"village, Oruk Anam"
+NG-AK-02250,Ndisiak,added,"village, Oruk Anam"
+NG-AK-02251,Ndon Ekpe,added,"village, Oruk Anam"
+NG-AK-02252,Ndon Ikot -Umo-Iden,added,"village, Oruk Anam"
+NG-AK-02253,Ndon Ikot Imoiden,added,"village, Oruk Anam"
+NG-AK-02254,Ndon ikot itie- udung,added,"village, Oruk Anam"
+NG-AK-02255,Ndot Ikot Obiom,added,"village, Oruk Anam"
+NG-AK-02256,Ndot Usung Idim,added,"village, Oruk Anam"
+NG-AK-02257,Ntak Obio Akpa,added,"village, Oruk Anam"
+NG-AK-02258,Ntenge Akana,added,"village, Oruk Anam"
+NG-AK-02259,Nto Adua,added,"village, Oruk Anam"
+NG-AK-02260,Nto Udo Akapn,added,"village, Oruk Anam"
+NG-AK-02261,Nung Ikot Asanga,added,"village, Oruk Anam"
+NG-AK-02262,Nung Ikot Obiodo,added,"village, Oruk Anam"
+NG-AK-02263,Nung Ikot Urua Ekpo,added,"village, Oruk Anam"
+NG-AK-02264,Obaranyi,added,"village, Oruk Anam"
+NG-AK-02265,Obio Akama,added,"village, Oruk Anam"
+NG-AK-02266,Obio Akpa,added,"village, Oruk Anam"
+NG-AK-02267,Obio Ibiet Esa,added,"village, Oruk Anam"
+NG-AK-02268,Obio Ibiet Nkarika,added,"village, Oruk Anam"
+NG-AK-02269,Odoro Atai,added,"village, Oruk Anam"
+NG-AK-02270,Oghora,added,"village, Oruk Anam"
+NG-AK-02271,Okoro Nsit,added,"village, Oruk Anam"
+NG-AK-02272,Okpotoro,added,"village, Oruk Anam"
+NG-AK-02273,Oku Oruk,added,"village, Oruk Anam"
+NG-AK-02274,Oku Uruk,added,"village, Oruk Anam"
+NG-AK-02275,Orochiri,added,"village, Oruk Anam"
+NG-AK-02276,Otobha,added,"village, Oruk Anam"
+NG-AK-02277,Otung Aya,added,"village, Oruk Anam"
+NG-AK-02278,Ukpom Edem Inyang,added,"village, Oruk Anam"
+NG-AK-02279,Uruk Enung,added,"village, Oruk Anam"
+NG-AK-02280,Uruk Obong,added,"village, Oruk Anam"
+NG-AK-02281,Usung Atiat Ubo,added,"village, Oruk Anam"
+NG-AK-02282,Utang Efiong,added,"village, Oruk Anam"
+NG-AK-02283,Utu Ikot Iwara,added,"village, Oruk Anam"
+NG-AK-02284,Warife,added,"village, Oruk Anam"
+NG-AK-02285,Warite,added,"village, Oruk Anam"
+NG-AK-02286,Edikor Eyobiosio,added,"village, Udung Uko"
+NG-AK-02287,Enino,added,"village, Udung Uko"
+NG-AK-02288,Eniongo,added,"neighbourhood, Udung Uko"
+NG-AK-02289,Udung Esio,added,"village, Udung Uko"
+NG-AK-02290,Udung Ikang,added,"village, Udung Uko"
+NG-AK-02291,Afaha Idung Akpan Uko,added,"village, Ukanafun"
+NG-AK-02292,Afaha Ikot Akpa Idem,added,"village, Ukanafun"
+NG-AK-02293,Afaha Ikot Akwa,added,"village, Ukanafun"
+NG-AK-02294,Afaha Ikot Inyang,added,"village, Ukanafun"
+NG-AK-02295,Afaha Obo Ata Essien,added,"village, Ukanafun"
+NG-AK-02296,Afaha Obo Ikot Uko,added,"village, Ukanafun"
+NG-AK-02297,Afaha Odon,added,"village, Ukanafun"
+NG-AK-02298,Akap Akpa Ewe,added,"village, Ukanafun"
+NG-AK-02299,Ata Essien,added,"village, Ukanafun"
+NG-AK-02300,Edong,added,"village, Ukanafun"
+NG-AK-02301,Idung Eka Uyo,added,"village, Ukanafun"
+NG-AK-02302,Idung Idem Udo,added,"village, Ukanafun"
+NG-AK-02303,Idung Nneke,added,"village, Ukanafun"
+NG-AK-02304,Idung Uko Udo,added,"village, Ukanafun"
+NG-AK-02305,Ikot Akai,added,"village, Ukanafun"
+NG-AK-02306,Ikot Akpa Ntuen,added,"village, Ukanafun"
+NG-AK-02307,Ikot AkpaAkataAkata Nkuk,added,"village, Ukanafun"
+NG-AK-02308,Ikot Akpan Afaha,added,"village, Ukanafun"
+NG-AK-02309,Ikot Akpan Ebo,added,"village, Ukanafun"
+NG-AK-02310,Ikot Akpan Eyara,added,"village, Ukanafun"
+NG-AK-02311,Ikot Akpan Eyo,added,"village, Ukanafun"
+NG-AK-02312,Ikot Akpan Inyang,added,"village, Ukanafun"
+NG-AK-02313,Ikot Anta,added,"village, Ukanafun"
+NG-AK-02314,Ikot Anuwo,added,"village, Ukanafun"
+NG-AK-02315,Ikot Edem Awa,added,"village, Ukanafun"
+NG-AK-02316,Ikot Effiong,added,"village, Ukanafun"
+NG-AK-02317,Ikot Eka Ide,added,"village, Ukanafun"
+NG-AK-02318,Ikot Ekpankpe,added,"village, Ukanafun"
+NG-AK-02319,Ikot Enang,added,"village, Ukanafun"
+NG-AK-02320,Ikot Esop,added,"village, Ukanafun"
+NG-AK-02321,Ikot Ikpe,added,"village, Ukanafun"
+NG-AK-02322,Ikot Inyang Abia,added,"village, Ukanafun"
+NG-AK-02323,Ikot Iwara,added,"village, Ukanafun"
+NG-AK-02324,Ikot Ndot,added,"village, Ukanafun"
+NG-AK-02325,Ikot Obio Ema,added,"village, Ukanafun"
+NG-AK-02326,Ikot Obio Nta,added,"village, Ukanafun"
+NG-AK-02327,Ikot Obio Okpoho,added,"village, Ukanafun"
+NG-AK-02328,Ikot Odong,added,"village, Ukanafun"
+NG-AK-02329,Ikot Okume,added,"village, Ukanafun"
+NG-AK-02330,Ikot Oto-Iwuo,added,"village, Ukanafun"
+NG-AK-02331,Ikot Owure,added,"village, Ukanafun"
+NG-AK-02332,Ikot Udo Etor,added,"village, Ukanafun"
+NG-AK-02333,Ikot Udo Iyak,added,"village, Ukanafun"
+NG-AK-02334,Ikot Udo Obobo,added,"village, Ukanafun"
+NG-AK-02335,Ikot Udo Obong,added,"village, Ukanafun"
+NG-AK-02336,Ikot Udo Ossiom,added,"village, Ukanafun"
+NG-AK-02337,Ikot Udobia,added,"village, Ukanafun"
+NG-AK-02338,Ikot Urom,added,"village, Ukanafun"
+NG-AK-02339,Ikot Uttiat,added,"village, Ukanafun"
+NG-AK-02340,Ikpe Atai,added,"village, Ukanafun"
+NG-AK-02341,Inen Ikot Essien,added,"village, Ukanafun"
+NG-AK-02342,Ndot Ikot Akwa,added,"village, Ukanafun"
+NG-AK-02343,Ndot Obong,added,"village, Ukanafun"
+NG-AK-02344,Nkek Abak,added,"village, Ukanafun"
+NG-AK-02345,Nkek Idim,added,"village, Ukanafun"
+NG-AK-02346,Nung Oko Ikot,added,"village, Ukanafun"
+NG-AK-02347,Okpokoro,added,"village, Ukanafun"
+NG-AK-02348,Uruk Ata Ikot Otok,added,"village, Ukanafun"
+NG-AK-02349,Akani Obio Uruan,added,"village, Uruan"
+NG-AK-02350,Akpa Mfri Ukim,added,"village, Uruan"
+NG-AK-02351,Edik Ikpa,added,"village, Uruan"
+NG-AK-02352,Ekpene Ibia,added,"village, Uruan"
+NG-AK-02353,Eman Ukpa,added,"village, Uruan"
+NG-AK-02354,Ibiaku Ikot Ese,added,"village, Uruan"
+NG-AK-02355,Ibikpe Uruan,added,"village, Uruan"
+NG-AK-02356,Ibuno Issiet,added,"village, Uruan"
+NG-AK-02357,Ifiayong Esuk,added,"village, Uruan"
+NG-AK-02358,Ikpa Uruan,added,"village, Uruan"
+NG-AK-02359,Issiet Inua Akpa,added,"village, Uruan"
+NG-AK-02360,Ita Uruan,added,"village, Uruan"
+NG-AK-02361,Nung Oku Ubo,added,"village, Uruan"
+NG-AK-02362,Osong,added,"village, Uruan"
+NG-AK-02363,Ufak Effiong,added,"village, Uruan"
+NG-AK-02364,Use Uruan,added,"village, Uruan"
+NG-AK-02365,Utit Uruan,added,"village, Uruan"
+NG-AK-02366,Abiak Elibi,added,"village, Urue Offong/Oruko"
+NG-AK-02367,Edok,added,"village, Urue Offong/Oruko"
+NG-AK-02368,Oduonim Oro,added,"village, Urue Offong/Oruko"
+NG-AK-02369,Ukoitak Eyekpo,added,"village, Urue Offong/Oruko"
+NG-AK-02370,Ukoitak Eyulor,added,"village, Urue Offong/Oruko"
+NG-AK-02371,Ukuda,added,"village, Urue Offong/Oruko"
+NG-AK-02372,Abiakpo Edem Idim,added,"village, Uyo"
+NG-AK-02373,Afaha Iman,added,"village, Uyo"
+NG-AK-02374,Akapasak Efa,added,"village, Uyo"
+NG-AK-02375,Anan Ikono,added,"village, Uyo"
+NG-AK-02376,Anua Offot,added,"village, Uyo"
+NG-AK-02377,Anwa Urua,added,"village, Uyo"
+NG-AK-02378,Anwafia,added,"village, Uyo"
+NG-AK-02379,Atan Offot,added,"village, Uyo"
+NG-AK-02380,Ebam Edek,added,"village, Uyo"
+NG-AK-02381,Edem Akai,added,"village, Uyo"
+NG-AK-02382,Edem Idim Ibakesi,added,"village, Uyo"
+NG-AK-02383,Eniong Offot,added,"village, Uyo"
+NG-AK-02384,General Post Office Uyo,added,"village, Uyo"
+NG-AK-02385,Ibio Edem Urua,added,"village, Uyo"
+NG-AK-02386,Ibio Nung Achat,added,"village, Uyo"
+NG-AK-02387,Ibio Nung Iba,added,"village, Uyo"
+NG-AK-02388,Iboko,added,"village, Uyo"
+NG-AK-02389,Ikot Abasi Nkpo,added,"village, Uyo"
+NG-AK-02390,Ikot Akpakpan,added,"village, Uyo"
+NG-AK-02391,Ikot Akpan Ese,added,"village, Uyo"
+NG-AK-02392,Ikot Ebido,added,"village, Uyo"
+NG-AK-02393,Ikot Ede,added,"village, Uyo"
+NG-AK-02394,Ikot Ekpe Offot,added,"village, Uyo"
+NG-AK-02395,Ikot Isong,added,"village, Uyo"
+NG-AK-02396,Ikot Ntuen Offot,added,"village, Uyo"
+NG-AK-02397,Ikot Oku Idio Offot,added,"village, Uyo"
+NG-AK-02398,Ikot Owuk,added,"village, Uyo"
+NG-AK-02399,Ikot Udo Ata,added,"village, Uyo"
+NG-AK-02400,Ikot Udo Eboho,added,"village, Uyo"
+NG-AK-02401,Itak Ifa,added,"village, Uyo"
+NG-AK-02402,Itiam Edem Akai,added,"village, Uyo"
+NG-AK-02403,Iton Ikono,added,"village, Uyo"
+NG-AK-02404,Iworfe,added,"village, Uyo"
+NG-AK-02405,Mbiabong Anyanya,added,"village, Uyo"
+NG-AK-02406,Mbiabong Ikono,added,"village, Uyo"
+NG-AK-02407,Mbiabong Mbat,added,"village, Uyo"
+NG-AK-02408,Nto onio Idang,added,"village, Uyo"
+NG-AK-02409,Obio Atai,added,"village, Uyo"
+NG-AK-02410,Ukim-Idoro,added,"village, Uyo"
+NG-AK-02411,Uyo Offot,added,"village, Uyo"

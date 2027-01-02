@@ -2,3 +2,13 @@ name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_sou
 Sabon Kaura,Bauchi,10.289636,9.782903,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
 Barkeji,Katagum,11.748659,10.29189,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
 Makara Huta,Katagum,11.685649,10.193919,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Farin Dadi,Alkaleri,10.05005,10.247,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q142406170,CC0-1.0 (Wikidata),,draft,Check pin,
+Dutsen Tanshi,Bauchi,10.2945,9.8345,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q125797404,CC0-1.0 (Wikidata),,draft,Check pin,
+Radio Nigeria Globe fm Bauchi,Bauchi,10.309101,9.789436,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q131681376,CC0-1.0 (Wikidata),,draft,Check pin,
+Sir Abubakar Tafawa Balewa Tomb,Bauchi,10.317618,9.819608,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q120500478,CC0-1.0 (Wikidata),,draft,Check pin,
+Takandan Giwa,Bauchi,10.4286,9.7712,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q16889980,CC0-1.0 (Wikidata),,draft,Check pin,
+Jemma,Jama'Are,11.6675,9.929722,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q15043595,CC0-1.0 (Wikidata),,draft,Check pin,
+Bage,Kirfi,10.356167,10.529611,Settlement in open data,Source comparison (not staff-checked),2027-01-02,town,,wikidata Q123759498,CC0-1.0 (Wikidata),,draft,Check pin,
+Darajiya,Shira,11.461556,10.045583,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q123524279,CC0-1.0 (Wikidata),,draft,Check pin,
+Ranga,Warji,11.160278,9.756944,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q94750993,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 05/19/07
+Tiyin,Warji,11.111944,9.84,Settlement in open data,Source comparison (not staff-checked),2027-01-02,neighbourhood,,wikidata Q94750950,CC0-1.0 (Wikidata),,supported,Check pin,INEC ward 05/19/08

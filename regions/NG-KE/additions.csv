@@ -1,0 +1,4 @@
+name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
+Tunga-Adoka,Arewa Dandi,12.833,4.333,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q139076795,CC0-1.0 (Wikidata),,draft,Check pin,
+Tungan Giwa village Abuja,Shanga,10.967,4.733,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q140184772,CC0-1.0 (Wikidata),,draft,Check pin,
+Korama Wukin,Wasagu-Danko,11.7,5.383333,Settlement in open data,Source comparison (not staff-checked),2027-01-02,village,,wikidata Q109910105,CC0-1.0 (Wikidata),,draft,Check pin,

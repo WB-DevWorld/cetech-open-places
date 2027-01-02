@@ -1,222 +1,64 @@
 place_id,name,change,detail
-NG-AB-00012,Aba-Isu,status changed,draft -> supported
-NG-AB-00016,Abuma,status changed,draft -> supported
-NG-AB-00017,Achara,status changed,draft -> supported
-NG-AB-00018,Ahuma,status changed,draft -> supported
-NG-AB-00023,Amachi,status changed,draft -> supported
-NG-AB-00026,Amaetiti,status changed,draft -> supported
-NG-AB-00027,Amakofia,status changed,draft -> supported
-NG-AB-00031,Amangwu,status changed,draft -> supported
-NG-AB-00033,Amankwu,status changed,draft -> supported
-NG-AB-00034,Amasa,status changed,draft -> supported
-NG-AB-00035,Amasu,status changed,draft -> supported
-NG-AB-00040,Amodu,status changed,draft -> supported
-NG-AB-00041,Amukabi,status changed,draft -> supported
-NG-AB-00042,Amuvi,status changed,draft -> supported
-NG-AB-00044,Arochukwu,status changed,draft -> supported
-NG-AB-00045,Asaga,status changed,draft -> supported
-NG-AB-00046,Atani,status changed,draft -> supported
-NG-AB-00047,Atani,status changed,draft -> supported
-NG-AB-00049,Eleoha,status changed,draft -> supported
-NG-AB-00051,Eziama,status changed,draft -> supported
-NG-AB-00052,Eziama,status changed,draft -> supported
-NG-AB-00054,Idima,status changed,draft -> supported
-NG-AB-00058,Ndi-Ebe,status changed,draft -> supported
-NG-AB-00060,Ndi-Ekete,status changed,draft -> supported
-NG-AB-00061,Ndi Ememe-Abam,status changed,draft -> supported
-NG-AB-00063,Ndi Oji Abam,status changed,draft -> supported
-NG-AB-00064,Ndi-Okereke,status changed,draft -> supported
-NG-AB-00065,Ndi-Okorie,status changed,draft -> supported
-NG-AB-00066,Ndi-Okwara,status changed,draft -> supported
-NG-AB-00077,Obiagwulu,status changed,draft -> supported
-NG-AB-00080,Obiene,status changed,draft -> supported
-NG-AB-00081,Obieze,status changed,draft -> supported
-NG-AB-00082,Obijoma,status changed,draft -> supported
-NG-AB-00083,Obinkita,status changed,draft -> supported
-NG-AB-00084,Obinto,status changed,draft -> supported
-NG-AB-00093,Onuasu,status changed,draft -> supported
-NG-AB-00094,Onuasu,status changed,draft -> supported
-NG-AB-00096,Ozu-Abam,status changed,draft -> supported
-NG-AB-00097,Ozu-Abam,status changed,draft -> supported
-NG-AB-00099,Uburu,status changed,draft -> supported
-NG-AB-00103,Ujari,status changed,draft -> supported
-NG-AB-00107,Umuye,status changed,draft -> supported
-NG-AB-00108,Umuzomgbo,status changed,draft -> supported
-NG-AB-00109,Utughugwu,status changed,draft -> supported
-NG-AB-00110,Ututu,status changed,draft -> supported
-NG-AB-00117,Akanu,status changed,draft -> supported
-NG-AB-00119,Alayi,status changed,draft -> supported
-NG-AB-00131,Amaeze,status changed,draft -> supported
-NG-AB-00132,Amagbo,status changed,draft -> supported
-NG-AB-00134,Amankalu,status changed,draft -> supported
-NG-AB-00136,Amaokai,status changed,draft -> supported
-NG-AB-00147,Bende,status changed,draft -> supported
-NG-AB-00149,Elugwu Akanu,status changed,draft -> supported
-NG-AB-00150,Elugwumba,status changed,draft -> supported
-NG-AB-00152,Ezeukwu,status changed,draft -> supported
-NG-AB-00154,Ibere,status changed,draft -> supported
-NG-AB-00157,Isiegbu Ozuitem,status changed,draft -> supported
-NG-AB-00158,Isinkpu,status changed,draft -> supported
-NG-AB-00161,Lohum,status changed,draft -> supported
-NG-AB-00163,Mbukwa,status changed,draft -> supported
-NG-AB-00173,Ntalakwu,status changed,draft -> supported
-NG-AB-00180,Ohumola,status changed,draft -> supported
-NG-AB-00182,Okoko,status changed,draft -> supported
-NG-AB-00184,Okopedi,status changed,draft -> supported
-NG-AB-00187,Ozu Akoli,status changed,draft -> supported
-NG-AB-00188,Ozu-Item,status changed,draft -> supported
-NG-AB-00189,Ozuitem,status changed,draft -> supported
-NG-AB-00190,Ubibia,status changed,draft -> supported
-NG-AB-00198,Umuokpe,status changed,draft -> supported
-NG-AB-00199,Umuokpe,status changed,draft -> supported
-NG-AB-00209,Amuro,status changed,draft -> supported
-NG-AB-00210,Ariam,status changed,draft -> supported
-NG-AB-00216,Ekebedi,status changed,draft -> supported
-NG-AB-00217,Ekpiri,status changed,draft -> supported
-NG-AB-00218,Elemaga,status changed,draft -> supported
-NG-AB-00224,Isiala Oboro,status changed,draft -> supported
-NG-AB-00225,Itunta,status changed,draft -> supported
-NG-AB-00233,Ndoro,status changed,draft -> supported
-NG-AB-00238,Nnono,status changed,draft -> supported
-NG-AB-00239,Ntalakwu,status changed,draft -> supported
-NG-AB-00242,Oboni,status changed,draft -> supported
-NG-AB-00244,Obugwu,status changed,draft -> supported
-NG-AB-00246,Obuohia,status changed,draft -> supported
-NG-AB-00247,Ogbuebule,status changed,draft -> supported
-NG-AB-00253,Oloko,status changed,draft -> supported
-NG-AB-00262,Umudike,status changed,draft -> supported
-NG-AB-00263,Umuemenike,status changed,draft -> supported
-NG-AB-00301,Umuagu,status changed,draft -> supported
-NG-AB-00302,Umuaja,status changed,draft -> supported
-NG-AB-00309,Umuohia,status changed,draft -> supported
-NG-AB-00342,Umunkwo,status changed,draft -> supported
-NG-AB-00349,Ahaba,status changed,draft -> supported
-NG-AB-00350,Amaba,status changed,draft -> supported
-NG-AB-00351,Amaibo,status changed,draft -> supported
-NG-AB-00354,Amaokwe,status changed,draft -> supported
-NG-AB-00355,Amiyi,status changed,draft -> supported
-NG-AB-00358,Elugwunta,status changed,draft -> supported
-NG-AB-00359,Ezere,status changed,draft -> supported
-NG-AB-00360,Ezere,status changed,draft -> supported
-NG-AB-00362,Isuikwuato,status changed,draft -> supported
-NG-AB-00367,Obiohia,status changed,draft -> supported
-NG-AB-00370,Oriendu,status changed,draft -> supported
-NG-AB-00371,Otampa,status changed,draft -> supported
-NG-AB-00374,Ozara,status changed,draft -> supported
-NG-AB-00379,Umuanyi,status changed,draft -> supported
-NG-AB-00380,Umuasua,status changed,draft -> supported
-NG-AB-00382,Umunekwu,status changed,draft -> supported
-NG-AB-00383,Umuobiala,status changed,draft -> supported
-NG-AB-00384,Uturu,status changed,draft -> supported
-NG-AB-00386,Abala,status changed,draft -> supported
-NG-AB-00387,Abayi,status changed,draft -> supported
-NG-AB-00388,Abayi Ohanze,status changed,draft -> supported
-NG-AB-00389,Abiaka,status changed,draft -> supported
-NG-AB-00394,Akanu,status changed,draft -> supported
-NG-AB-00396,Akoli,status changed,draft -> supported
-NG-AB-00397,Amapu,status changed,draft -> supported
-NG-AB-00408,Nchina,status changed,draft -> supported
-NG-AB-00409,Nlagu,status changed,draft -> supported
-NG-AB-00412,Ntigha,status changed,draft -> supported
-NG-AB-00414,Obete,status changed,draft -> supported
-NG-AB-00418,Ohanze,status changed,draft -> supported
-NG-AB-00423,Opara,status changed,draft -> supported
-NG-AB-00427,Ukpakiri,status changed,draft -> supported
-NG-AB-00449,Umuagu,status changed,draft -> supported
-NG-AB-00451,Umueke,status changed,draft -> supported
-NG-AB-00454,Umuokoro,status changed,draft -> supported
-NG-AB-00456,Umuoru,status changed,draft -> supported
-NG-AB-00458,Umuotu,status changed,draft -> supported
-NG-AB-00461,Abiriba,status changed,draft -> supported
-NG-AB-00464,Akanu,status changed,draft -> supported
-NG-AB-00471,Amamba,status changed,draft -> supported
-NG-AB-00472,Amanta,status changed,draft -> supported
-NG-AB-00473,Ameke Abiriba,status changed,draft -> supported
-NG-AB-00475,Amurie,status changed,draft -> supported
-NG-AB-00477,Asaga,status changed,draft -> supported
-NG-AB-00485,Ndagbo Nkporo,status changed,draft -> supported
-NG-AB-00486,Ndi-Elu Nkporo,status changed,draft -> supported
-NG-AB-00487,Ndi-Ibe,status changed,draft -> supported
-NG-AB-00488,Ndi-Ogbu,status changed,draft -> supported
-NG-AB-00490,Ndi-Uduma Ukwu,status changed,draft -> supported
-NG-AB-00491,Ndia-Nku,status changed,draft -> supported
-NG-AB-00495,Nkwebi,status changed,draft -> supported
-NG-AB-00497,Obuofia,status changed,draft -> supported
-NG-AB-00501,Ohafia,status changed,draft -> supported
-NG-AB-00504,Okagwe,status changed,draft -> supported
-NG-AB-00506,Onukwu,status changed,draft -> supported
-NG-AB-00509,Abayi,status changed,draft -> supported
-NG-AB-00514,Amavo,status changed,draft -> supported
-NG-AB-00519,Mgboko,status changed,draft -> supported
-NG-AB-00521,Obiekwesu,status changed,draft -> supported
-NG-AB-00523,Okpuala,status changed,draft -> supported
-NG-AB-00527,Oso Okwa,status changed,draft -> supported
-NG-AB-00534,Umuimo,status changed,draft -> supported
-NG-AB-00535,Umumba,status changed,draft -> supported
-NG-AB-00536,Umuobo,status changed,draft -> supported
-NG-AB-00537,Umuode,status changed,draft -> supported
-NG-AB-00538,Umuozuo,status changed,draft -> supported
-NG-AB-00540,Akanu,status changed,draft -> supported
-NG-AB-00548,Obeaja,status changed,draft -> supported
-NG-AB-00553,Umugo,status changed,draft -> supported
-NG-AB-00554,Umuodo,status changed,draft -> supported
-NG-AB-00556,Abaki,status changed,draft -> supported
-NG-AB-00558,Akanu,status changed,draft -> supported
-NG-AB-00559,Akirika Obu,status changed,draft -> supported
-NG-AB-00560,Akwete,status changed,draft -> supported
-NG-AB-00561,Azumini,status changed,draft -> supported
-NG-AB-00567,Obohia,status changed,draft -> supported
-NG-AB-00569,Obunku,status changed,draft -> supported
-NG-AB-00570,Ohambele,status changed,draft -> supported
-NG-AB-00572,Ohanku,status changed,draft -> supported
-NG-AB-00574,Ohuru,status changed,draft -> supported
-NG-AB-00575,Okotoko,status changed,draft -> supported
-NG-AB-00576,Ukebe,status changed,draft -> supported
-NG-AB-00578,Umuibe,status changed,draft -> supported
-NG-AB-00585,Obehie,status changed,draft -> supported
-NG-AB-00587,Obiga,status changed,draft -> supported
-NG-AB-00588,Obokwe,status changed,draft -> supported
-NG-AB-00589,Obuzor,status changed,draft -> supported
-NG-AB-00591,Ogwe,status changed,draft -> supported
-NG-AB-00592,Ogwe,status changed,draft -> supported
-NG-AB-00602,Umuadienwe,status changed,draft -> supported
-NG-AB-00605,Umudobia,status changed,draft -> supported
-NG-AB-00607,Umuelechi,status changed,draft -> supported
-NG-AB-00613,Akawa,status changed,draft -> supported
-NG-AB-00617,Eziama,status changed,draft -> supported
-NG-AB-00623,Mbala,status changed,draft -> supported
-NG-AB-00631,Umuakwu,status changed,draft -> supported
-NG-AB-00634,Ahiaeke Ndume,status changed,draft -> supported
-NG-AB-00635,Ajata-Isieke,status changed,draft -> supported
-NG-AB-00636,Ajata-Okwuru,status changed,draft -> supported
-NG-AB-00639,Ameke,status changed,draft -> supported
-NG-AB-00640,Amuzukwu,status changed,draft -> supported
-NG-AB-00641,Amuzuoro,status changed,draft -> supported
-NG-AB-00643,Avonkwu,status changed,draft -> supported
-NG-AB-00644,Avonkwu,status changed,draft -> supported
-NG-AB-00648,Ihie Ndume,status changed,draft -> supported
-NG-AB-00649,Isiadu,status changed,draft -> supported
-NG-AB-00650,Isieke,status changed,draft -> supported
-NG-AB-00651,Isingwu,status changed,draft -> supported
-NG-AB-00652,Isingwu,status changed,draft -> supported
-NG-AB-00654,Nkata,status changed,draft -> supported
-NG-AB-00659,Okwuta,status changed,draft -> supported
-NG-AB-00660,Ubani,status changed,draft -> supported
-NG-AB-00668,Umuahia,status changed,draft -> supported
-NG-AB-00670,Umuana Ndume,status changed,draft -> supported
-NG-AB-00672,Umuawa,status changed,draft -> supported
-NG-AB-00674,Umuohu Azueke,status changed,draft -> supported
-NG-AB-00677,Ahia Ukwu,status changed,draft -> supported
-NG-AB-00679,Ama-Achara,status changed,draft -> merged
-NG-AB-00680,Ama Akama,status changed,draft -> supported
-NG-AB-00682,Apumiri,status changed,draft -> supported
-NG-AB-00683,Avodim,status changed,draft -> supported
-NG-AB-00684,Ekenobizi,status changed,draft -> supported
-NG-AB-00685,Itaja,status changed,draft -> supported
-NG-AB-00692,Ubakala,status changed,draft -> supported
-NG-AB-00699,Ihite Ude,added,"neighbourhood, Umuahia North"
-NG-AB-00700,Ossah-Ibeku,added,"neighbourhood, Umuahia North"
-NG-AB-00701,Umudiawa Autonomouis Community,added,"neighbourhood, Umuahia North"
-NG-AB-00702,Umuejehie,added,"neighbourhood, Umuahia North"
-NG-AB-00703,Umuezeama,added,"neighbourhood, Umuahia North"
-NG-AB-00704,Umungasi,added,"neighbourhood, Umuahia North"
+NG-AB-00705,General Post Office Aba,added,"village, Aba North"
+NG-AB-00706,General Post Office Umungasi,added,"village, Aba North"
+NG-AB-00707,Umuola-Egbelu,added,"village, Aba North"
+NG-AB-00708,Imo River Post Office Asa,added,"village, Aba South"
+NG-AB-00709,Ngwa Rd Post Office Aba,added,"village, Aba South"
+NG-AB-00710,Ngwa Ukwu,added,"village, Aba South"
+NG-AB-00711,Old Post Office Aba South,added,"village, Aba South"
+NG-AB-00712,Amangwu Arochukwu,added,"village, Arochukwu"
+NG-AB-00713,Amuvi Arochukwu,added,"village, Arochukwu"
+NG-AB-00714,Asaga Arochukwu,added,"village, Arochukwu"
+NG-AB-00715,Atani Arochukwu,added,"village, Arochukwu"
+NG-AB-00716,Eleoha Ihechiowa,added,"neighbourhood, Arochukwu"
+NG-AB-00717,Ihechiowa,added,"village, Arochukwu"
+NG-AB-00718,Ikwun Ihechiowa,added,"neighbourhood, Arochukwu"
+NG-AB-00719,Ohaeke,added,"neighbourhood, Arochukwu"
+NG-AB-00720,Ovukwu,added,"neighbourhood, Arochukwu"
+NG-AB-00721,Amaokwe item,added,"village, Bende"
+NG-AB-00722,Igbere,added,"neighbourhood, Bende"
+NG-AB-00723,Ohuhu people,added,"village, Bende"
+NG-AB-00724,Ozuitem Post Office Ozitem,added,"village, Bende"
+NG-AB-00725,Umuhu Ezechi,added,"village, Bende"
+NG-AB-00726,Umuimenyi,added,"village, Bende"
+NG-AB-00727,Ahaba Oloko,added,"village, Ikwuano"
+NG-AB-00728,Amaoba,added,"village, Ikwuano"
+NG-AB-00729,Ariam Ala-Ala,added,"village, Ikwuano"
+NG-AB-00730,Ekwelu,added,"village, Ikwuano"
+NG-AB-00731,Nchara,added,"village, Ikwuano"
+NG-AB-00732,Nvosi,added,"village, Isiala-Ngwa North"
+NG-AB-00733,Okporo Ahaba,added,"village, Isiala-Ngwa North"
+NG-AB-00734,Omoba Post Office Omoba,added,"village, Isiala-Ngwa North"
+NG-AB-00735,Owerrinta Post Office Owerrinta,added,"village, Isiala-Ngwa North"
+NG-AB-00736,Umevu,added,"village, Isiala-Ngwa North"
+NG-AB-00737,Umunkpeyi Post Office Isiala-Ngwa South,added,"village, Isiala-Ngwa North"
+NG-AB-00738,Nbawsi Post Office Isiala-Ngwa North,added,"village, Isiala-Ngwa South"
+NG-AB-00739,Umuosu Post OfficeUmuosu,added,"village, Isiala-Ngwa South"
+NG-AB-00740,Amaba isuikwuato,added,"neighbourhood, Isuikwuato"
+NG-AB-00741,Eluoma,added,"town, Isuikwuato"
+NG-AB-00742,Ovim Post Office Ovim,added,"village, Isuikwuato"
+NG-AB-00743,Ugwuele Stone Artefacts,added,"village, Isuikwuato"
+NG-AB-00744,Mgboko Ngwa,added,"town, Obi Ngwa"
+NG-AB-00745,Ndiakata,added,"town, Obi Ngwa"
+NG-AB-00746,Ntighuzo Amairi,added,"neighbourhood, Obi Ngwa"
+NG-AB-00747,Obikabia,added,"village, Obi Ngwa"
+NG-AB-00748,Umuogele Ntigha,added,"village, Obi Ngwa"
+NG-AB-00749,Elu Ohafia,added,"village, Ohafia"
+NG-AB-00750,Item,added,"village, Ohafia"
+NG-AB-00751,Item Post Office Item,added,"village, Ohafia"
+NG-AB-00752,Abayi Umuocham,added,"village, Osisioma Ngwa"
+NG-AB-00753,Akpa Nkanua,added,"village, Osisioma Ngwa"
+NG-AB-00754,Obegu,added,"town, Ugwunagbo"
+NG-AB-00755,Akpabu,added,"village, Ukwa East"
+NG-AB-00756,Lokpanta Post Office Lokpanta,added,"village, Umu-Nneochi"
+NG-AB-00757,Ngodo isouchi,added,"village, Umu-Nneochi"
+NG-AB-00758,Ehimiri,added,"village, Umuahia North"
+NG-AB-00759,General Post Office Umuahia,added,"village, Umuahia North"
+NG-AB-00760,Ibeku West,added,"village, Umuahia North"
+NG-AB-00761,Nipost Hdqrts Umuagu,added,"village, Umuahia North"
+NG-AB-00762,Ezeleke,added,"village, Umuahia South"
+NG-AB-00763,Nsirimo,added,"village, Umuahia South"
+NG-AB-00764,Ogbodiukwu,added,"village, Umuahia South"
+NG-AB-00765,Omaegwu,added,"village, Umuahia South"
+NG-AB-00766,Ubakala Post Office Apumiri Ubakala,added,"village, Umuahia South"
+NG-AB-00767,Umuogele,added,"village, Umuahia South"

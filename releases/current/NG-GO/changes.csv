@@ -1,206 +1,35 @@
 place_id,name,change,detail
-NG-GO-00003,Akko,status changed,draft -> supported
-NG-GO-00011,Barri,status changed,draft -> supported
-NG-GO-00012,Birniwa,status changed,draft -> supported
-NG-GO-00026,Gamadadi,status changed,draft -> supported
-NG-GO-00038,Garko,status changed,draft -> supported
-NG-GO-00051,Jalingo,status changed,draft -> supported
-NG-GO-00052,Jalingo,status changed,draft -> supported
-NG-GO-00053,Jamji,status changed,draft -> supported
-NG-GO-00054,Jauro Baba,status changed,draft -> supported
-NG-GO-00055,Jauro Bappa,status changed,draft -> supported
-NG-GO-00060,Kaltanga,status changed,draft -> supported
-NG-GO-00063,Kashere,status changed,draft -> supported
-NG-GO-00064,Kembu,status changed,draft -> supported
-NG-GO-00066,Kilawa,status changed,draft -> supported
-NG-GO-00068,Kolmani Musari,status changed,draft -> supported
-NG-GO-00069,Kombani,status changed,draft -> supported
-NG-GO-00070,Kombani,status changed,draft -> supported
-NG-GO-00071,Kombani,status changed,draft -> supported
-NG-GO-00081,Lawanti,status changed,draft -> supported
-NG-GO-00083,Lembi,status changed,draft -> supported
-NG-GO-00085,Lergo,status changed,draft -> supported
-NG-GO-00088,Marori,status changed,draft -> supported
-NG-GO-00089,Marori,status changed,draft -> supported
-NG-GO-00090,Munda,status changed,draft -> supported
-NG-GO-00092,Nahuta,status changed,draft -> supported
-NG-GO-00095,Panda,status changed,draft -> supported
-NG-GO-00097,Pindiga,status changed,draft -> supported
-NG-GO-00101,Rijiya,status changed,draft -> supported
-NG-GO-00107,Sumbe,status changed,draft -> supported
-NG-GO-00114,Tongo,status changed,draft -> supported
-NG-GO-00116,Tudun Wada,status changed,draft -> supported
-NG-GO-00117,Tudun Wada,status changed,draft -> supported
-NG-GO-00118,Tukulma,status changed,draft -> supported
-NG-GO-00119,Tumfure,status changed,draft -> supported
-NG-GO-00120,Tumu,status changed,draft -> supported
-NG-GO-00121,Tumu,status changed,draft -> supported
-NG-GO-00123,Wudil,status changed,draft -> supported
-NG-GO-00124,Wudil,status changed,draft -> supported
-NG-GO-00125,Wudil,status changed,draft -> supported
-NG-GO-00129,Wuro Biriji,status changed,draft -> supported
-NG-GO-00133,Yelwa,status changed,draft -> supported
-NG-GO-00135,Yoliyol,status changed,draft -> merged
-NG-GO-00136,Zange,status changed,draft -> supported
-NG-GO-00137,Zongo Mari,status changed,draft -> supported
-NG-GO-00139,Balanga,status changed,draft -> supported
-NG-GO-00140,Balanga,status changed,draft -> supported
-NG-GO-00141,Bambam,status changed,draft -> supported
-NG-GO-00142,Bangu,status changed,draft -> supported
-NG-GO-00145,Dadiya,status changed,draft -> supported
-NG-GO-00146,Dala Waja,status changed,draft -> supported
-NG-GO-00147,Degri,status changed,draft -> supported
-NG-GO-00152,Kulani,status changed,draft -> supported
-NG-GO-00153,Kulani,status changed,draft -> supported
-NG-GO-00154,Kutare,status changed,draft -> supported
-NG-GO-00155,Kwarge,status changed,draft -> supported
-NG-GO-00159,Putoki,status changed,draft -> supported
-NG-GO-00164,Talasse,status changed,draft -> supported
-NG-GO-00166,Wala Waja,status changed,draft -> supported
-NG-GO-00170,Bare,status changed,draft -> supported
-NG-GO-00176,Kalmai,status changed,draft -> supported
-NG-GO-00178,Kwaya,status changed,draft -> supported
-NG-GO-00181,Lamugu,status changed,draft -> supported
-NG-GO-00188,Sabon Layi,status changed,draft -> supported
-NG-GO-00189,Sansani,status changed,draft -> supported
-NG-GO-00190,Shela,status changed,draft -> supported
-NG-GO-00194,Todi,status changed,draft -> supported
-NG-GO-00203,Birni,status changed,draft -> supported
-NG-GO-00205,Bokkiru,status changed,draft -> supported
-NG-GO-00206,Bolari,status changed,draft -> supported
-NG-GO-00207,Bomala,status changed,draft -> supported
-NG-GO-00208,Bomala,status changed,draft -> supported
-NG-GO-00209,Bulama,status changed,draft -> supported
-NG-GO-00210,Bulbul,status changed,draft -> supported
-NG-GO-00211,Bulbul,status changed,draft -> supported
-NG-GO-00213,Damba,status changed,draft -> supported
-NG-GO-00216,Dashi,status changed,draft -> supported
-NG-GO-00219,Dokoro,status changed,draft -> supported
-NG-GO-00220,Dukku,status changed,draft -> supported
-NG-GO-00224,Gadum,status changed,draft -> supported
-NG-GO-00226,Gajigala,status changed,draft -> supported
-NG-GO-00228,Gambe,status changed,draft -> supported
-NG-GO-00237,Girtiba,status changed,draft -> supported
-NG-GO-00238,Gombe Aba,status changed,draft -> supported
-NG-GO-00239,Hashidu,status changed,draft -> supported
-NG-GO-00240,Jamari,status changed,draft -> supported
-NG-GO-00241,Jangira,status changed,draft -> supported
-NG-GO-00244,Jombo,status changed,draft -> supported
-NG-GO-00247,Kabade,status changed,draft -> supported
-NG-GO-00249,Kunde,status changed,draft -> supported
-NG-GO-00251,Lafiya,status changed,draft -> supported
-NG-GO-00252,Lafiya,status changed,draft -> supported
-NG-GO-00257,Malaya,status changed,draft -> supported
-NG-GO-00260,Nakuja,status changed,draft -> supported
-NG-GO-00270,Shuwe,status changed,draft -> supported
-NG-GO-00272,Tinda,status changed,draft -> supported
-NG-GO-00277,Walowa,status changed,draft -> supported
-NG-GO-00278,Wangi,status changed,draft -> supported
-NG-GO-00282,Wuro Dama,status changed,draft -> supported
-NG-GO-00284,Wuro Dole,status changed,draft -> supported
-NG-GO-00285,Wuro Tale,status changed,draft -> supported
-NG-GO-00286,Wuro Tara,status changed,draft -> supported
-NG-GO-00294,Zange,status changed,draft -> supported
-NG-GO-00296,Ashaka,status changed,draft -> supported
-NG-GO-00297,Ashaka,status changed,draft -> supported
-NG-GO-00299,Bage,status changed,draft -> supported
-NG-GO-00300,Bajoga,status changed,draft -> supported
-NG-GO-00301,Bodor,status changed,draft -> supported
-NG-GO-00303,Bungum,status changed,draft -> supported
-NG-GO-00304,Busum,status changed,draft -> supported
-NG-GO-00306,Dindi,status changed,draft -> supported
-NG-GO-00307,Dindi,status changed,draft -> supported
-NG-GO-00319,Jangade,status changed,draft -> supported
-NG-GO-00320,Jauro Ali,status changed,draft -> supported
-NG-GO-00321,Jillahi,status changed,draft -> supported
-NG-GO-00324,Kafiwol,status changed,draft -> supported
-NG-GO-00326,Kofar Jauro,status changed,draft -> supported
-NG-GO-00328,Koyaya,status changed,draft -> supported
-NG-GO-00331,Mabani,status changed,draft -> supported
-NG-GO-00334,Manawashi,status changed,draft -> supported
-NG-GO-00338,Ribadu,status changed,draft -> supported
-NG-GO-00340,Saleri,status changed,draft -> supported
-NG-GO-00344,Tilde,status changed,draft -> supported
-NG-GO-00345,Tongo,status changed,draft -> supported
-NG-GO-00350,Yarda,status changed,draft -> supported
-NG-GO-00353,Zadawa,status changed,draft -> supported
-NG-GO-00354,Zagaina,status changed,draft -> supported
-NG-GO-00357,Gabukka,status changed,draft -> supported
-NG-GO-00359,Gombe,status changed,draft -> supported
-NG-GO-00367,Awak,status changed,draft -> supported
-NG-GO-00368,Bambam,status changed,draft -> supported
-NG-GO-00371,Gujuba,status changed,draft -> supported
-NG-GO-00372,Kaltungo,status changed,draft -> supported
-NG-GO-00373,Kamo,status changed,draft -> supported
-NG-GO-00374,Lakweme,status changed,draft -> supported
-NG-GO-00379,Tula Baule,status changed,draft -> supported
-NG-GO-00380,Tula Wange,status changed,draft -> supported
-NG-GO-00381,Tula Yiri,status changed,draft -> supported
-NG-GO-00382,Ture,status changed,draft -> supported
-NG-GO-00383,Ture Balam,status changed,draft -> supported
-NG-GO-00387,Bojude,status changed,draft -> supported
-NG-GO-00388,Bulturi,status changed,draft -> supported
-NG-GO-00389,Busum,status changed,draft -> supported
-NG-GO-00391,Dinawa,status changed,draft -> supported
-NG-GO-00393,Doho,status changed,draft -> supported
-NG-GO-00394,Dukul,status changed,draft -> supported
-NG-GO-00395,Gabuka,status changed,draft -> supported
-NG-GO-00396,Gadam,status changed,draft -> supported
-NG-GO-00398,Gafara,status changed,draft -> supported
-NG-GO-00401,Gombe,status changed,draft -> supported
-NG-GO-00404,Jambalo,status changed,draft -> merged
-NG-GO-00410,Jurara,status changed,draft -> supported
-NG-GO-00413,Kolori,status changed,draft -> supported
-NG-GO-00415,Kurugu,status changed,draft -> supported
-NG-GO-00416,Kwami,status changed,draft -> supported
-NG-GO-00417,Madugu,status changed,draft -> supported
-NG-GO-00418,Maleri,status changed,draft -> supported
-NG-GO-00420,Mallam Ana,status changed,draft -> merged
-NG-GO-00421,Mallam Sidi,status changed,draft -> supported
-NG-GO-00422,Tappi,status changed,draft -> supported
-NG-GO-00424,Wakili,status changed,draft -> supported
-NG-GO-00427,Wuro Dole,status changed,draft -> supported
-NG-GO-00430,Abba Isari,status changed,draft -> supported
-NG-GO-00444,Gadari,status changed,draft -> supported
-NG-GO-00447,Galadima,status changed,draft -> supported
-NG-GO-00461,Jangama,status changed,draft -> supported
-NG-GO-00464,Jigawa,status changed,draft -> supported
-NG-GO-00469,Kiyayo,status changed,draft -> supported
-NG-GO-00474,Lumputi,status changed,draft -> supported
-NG-GO-00476,Madakiri,status changed,draft -> supported
-NG-GO-00479,Mamuda,status changed,draft -> supported
-NG-GO-00480,Mango,status changed,draft -> supported
-NG-GO-00481,Nafada,status changed,draft -> supported
-NG-GO-00490,Takai,status changed,draft -> supported
-NG-GO-00499,Yelwa,status changed,draft -> supported
-NG-GO-00502,Bangunji,status changed,draft -> supported
-NG-GO-00504,Burak,status changed,draft -> supported
-NG-GO-00506,Dwaja,status changed,draft -> supported
-NG-GO-00507,Filiya,status changed,draft -> supported
-NG-GO-00508,Gundale,status changed,draft -> supported
-NG-GO-00510,Gwandum,status changed,draft -> supported
-NG-GO-00514,Kushi,status changed,draft -> supported
-NG-GO-00516,Popandi,status changed,draft -> supported
-NG-GO-00519,Shongom,status changed,draft -> supported
-NG-GO-00525,Danaje,status changed,draft -> supported
-NG-GO-00526,Dangar,status changed,draft -> supported
-NG-GO-00528,Deba,status changed,draft -> supported
-NG-GO-00531,Dumbe,status changed,draft -> supported
-NG-GO-00534,Galadima,status changed,draft -> supported
-NG-GO-00540,Gwani,status changed,draft -> supported
-NG-GO-00542,Hinna,status changed,draft -> supported
-NG-GO-00548,Kanawa,status changed,draft -> supported
-NG-GO-00554,Kwadon,status changed,draft -> supported
-NG-GO-00567,Shinga,status changed,draft -> supported
-NG-GO-00573,Wajari,status changed,draft -> supported
-NG-GO-00574,Wudil,status changed,draft -> supported
-NG-GO-00578,Yelwa,status changed,draft -> supported
-NG-GO-00579,Zambuk,status changed,draft -> supported
-NG-GO-00580,Zamfarawa,status changed,draft -> supported
-NG-GO-00582,Akko,status changed,draft -> supported
-NG-GO-00583,Herwagana,added,"neighbourhood, Gombe"
-NG-GO-00584,Orji Estate,added,"neighbourhood, Gombe"
-NG-GO-00585,Shamaki,added,"neighbourhood, Gombe"
-NG-GO-00586,Pokata,added,"neighbourhood, Kaltungo"
-NG-GO-00587,New Investmet Quaters,added,"neighbourhood, Kwami"
-NG-GO-00588,Wili,added,"neighbourhood, Shongom"
+NG-GO-00589,Auwaru,added,"village, Akko"
+NG-GO-00590,Gokaru,added,"village, Akko"
+NG-GO-00591,Gona,added,"town, Akko"
+NG-GO-00592,Mararraban-Tumu,added,"village, Akko"
+NG-GO-00593,Piyau,added,"village, Akko"
+NG-GO-00594,Shabbal,added,"town, Akko"
+NG-GO-00595,Tulmi,added,"village, Akko"
+NG-GO-00596,Tunfure,added,"village, Akko"
+NG-GO-00597,Dawiya,added,"town, Dukku"
+NG-GO-00598,Anguwa Uku,added,"village, Gombe"
+NG-GO-00599,Garin Garba,added,"town, Gombe"
+NG-GO-00600,Gombe Mega Park,added,"village, Gombe"
+NG-GO-00601,International Conference Center Gombe,added,"village, Gombe"
+NG-GO-00602,Kagarawal,added,"village, Gombe"
+NG-GO-00603,Lafiyawo,added,"village, Gombe"
+NG-GO-00604,Malam Inna,added,"village, Gombe"
+NG-GO-00605,Solok,added,"village, Gombe"
+NG-GO-00606,Zabin Kani,added,"village, Gombe"
+NG-GO-00607,Federal Polytechnic Kaltungo,added,"village, Kaltungo"
+NG-GO-00608,Tula Chiefdom,added,"village, Kaltungo"
+NG-GO-00609,Tungo,added,"neighbourhood, Kaltungo"
+NG-GO-00610,Konfulata,added,"neighbourhood, Kwami"
+NG-GO-00611,Birin Bolewa,added,"neighbourhood, Nafada"
+NG-GO-00612,Birin Fulani East,added,"neighbourhood, Nafada"
+NG-GO-00613,Birin Fulani West,added,"neighbourhood, Nafada"
+NG-GO-00614,Borwo,added,"village, Nafada"
+NG-GO-00615,Gudukku,added,"neighbourhood, Nafada"
+NG-GO-00616,Babanana,added,"village, Yamaltu/Deba"
+NG-GO-00617,Babu,added,"village, Yamaltu/Deba"
+NG-GO-00618,Dabawo,added,"village, Yamaltu/Deba"
+NG-GO-00619,Gbugudu,added,"village, Yamaltu/Deba"
+NG-GO-00620,Hildi,added,"village, Yamaltu/Deba"
+NG-GO-00621,Kwadom village,added,"village, Yamaltu/Deba"
+NG-GO-00622,Zunuruk,added,"village, Yamaltu/Deba"

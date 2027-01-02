@@ -1,402 +1,147 @@
 place_id,name,change,detail
-NG-RI-00001,Abua,status changed,draft -> supported
-NG-RI-00003,Adada,status changed,draft -> supported
-NG-RI-00004,Agada,status changed,draft -> supported
-NG-RI-00007,Akani,status changed,draft -> supported
-NG-RI-00017,Arukwo,status changed,draft -> supported
-NG-RI-00027,Egbolom,status changed,draft -> supported
-NG-RI-00029,Ekunuga,status changed,draft -> supported
-NG-RI-00031,Emago,status changed,draft -> supported
-NG-RI-00034,Emelego,status changed,draft -> supported
-NG-RI-00036,Emesu,status changed,draft -> supported
-NG-RI-00050,Obedum,status changed,draft -> supported
-NG-RI-00051,Odaga,status changed,draft -> supported
-NG-RI-00054,Ogbema,status changed,draft -> supported
-NG-RI-00056,Ogboloma,status changed,draft -> supported
-NG-RI-00059,Ogonokom,status changed,draft -> supported
-NG-RI-00060,Okana,status changed,draft -> supported
-NG-RI-00065,Okolomade,status changed,draft -> supported
-NG-RI-00070,Omokwa,status changed,draft -> supported
-NG-RI-00079,Owerewere,status changed,draft -> supported
-NG-RI-00081,Serebia,status changed,draft -> supported
-NG-RI-00083,Abarikpo,status changed,draft -> supported
-NG-RI-00085,Ahoada,status changed,draft -> supported
-NG-RI-00090,Edeoha,status changed,draft -> supported
-NG-RI-00092,Ekpena,status changed,draft -> supported
-NG-RI-00093,Idoke,status changed,draft -> supported
-NG-RI-00096,Ihuaba,status changed,draft -> supported
-NG-RI-00097,Ihuama,status changed,draft -> supported
-NG-RI-00103,Ochigba,status changed,draft -> supported
-NG-RI-00105,Odiabidi,status changed,draft -> supported
-NG-RI-00111,Okoma,status changed,draft -> supported
-NG-RI-00112,Okoma (II),status changed,draft -> supported
-NG-RI-00114,Okporowo,status changed,draft -> supported
-NG-RI-00115,Oligbo,status changed,draft -> supported
-NG-RI-00118,Ozochi,status changed,draft -> supported
-NG-RI-00125,Unakala,status changed,draft -> supported
-NG-RI-00130,Akinima,status changed,draft -> supported
-NG-RI-00131,Akiogbologbo,status changed,draft -> supported
-NG-RI-00135,Emezi I,status changed,draft -> supported
-NG-RI-00137,Igovia,status changed,draft -> supported
-NG-RI-00138,Ikodu,status changed,draft -> supported
-NG-RI-00142,Kunusha,status changed,draft -> supported
-NG-RI-00143,Mbiama,status changed,draft -> supported
-NG-RI-00152,Odieke,status changed,draft -> supported
-NG-RI-00153,Odiopiti,status changed,draft -> supported
-NG-RI-00154,Ogbede,status changed,draft -> supported
-NG-RI-00156,Ogbedi,status changed,draft -> merged
-NG-RI-00157,Ogbologbolo,status changed,draft -> supported
-NG-RI-00158,Ogoda,status changed,draft -> supported
-NG-RI-00160,Okarki,status changed,draft -> supported
-NG-RI-00161,Okogbe,status changed,draft -> supported
-NG-RI-00170,Ubeta,status changed,draft -> supported
-NG-RI-00179,Abonnema,status changed,draft -> supported
-NG-RI-00190,Akuku Toru,status changed,draft -> supported
-NG-RI-00222,Ekulama,status changed,draft -> supported
-NG-RI-00227,Erisekiri,status changed,draft -> supported
-NG-RI-00228,Erisekiri,status changed,draft -> supported
-NG-RI-00236,Gold Coast,status changed,draft -> supported
-NG-RI-00241,Idama,status changed,draft -> supported
-NG-RI-00258,Kirikakiri,status changed,draft -> supported
-NG-RI-00263,Kula,status changed,draft -> supported
-NG-RI-00266,Lelekiri,status changed,draft -> supported
-NG-RI-00295,Opukiri,status changed,draft -> supported
-NG-RI-00312,Robertkiri,status changed,draft -> supported
-NG-RI-00331,Agwut-Obolo,status changed,draft -> supported
-NG-RI-00332,Ajakajak,status changed,draft -> supported
-NG-RI-00333,Akaradi,status changed,draft -> supported
-NG-RI-00338,Ama-Renner,status changed,draft -> supported
-NG-RI-00346,Asuk-Oyet,status changed,draft -> supported
-NG-RI-00348,Ayama,status changed,draft -> supported
-NG-RI-00349,Ayama-Agana,status changed,draft -> supported
-NG-RI-00350,Ayama-Ekede,status changed,draft -> supported
-NG-RI-00360,Egwede,status changed,draft -> supported
-NG-RI-00361,Ekede,status changed,draft -> supported
-NG-RI-00364,Ibotirem,status changed,draft -> supported
-NG-RI-00368,Ikuru,status changed,draft -> supported
-NG-RI-00371,Isiodum,status changed,draft -> supported
-NG-RI-00373,Iwoma,status changed,draft -> supported
-NG-RI-00380,Nyengala,status changed,draft -> supported
-NG-RI-00382,Okokiri,status changed,draft -> supported
-NG-RI-00383,Okoloile,status changed,draft -> supported
-NG-RI-00386,Otiga,status changed,draft -> supported
-NG-RI-00389,Oyorokoto,status changed,draft -> supported
-NG-RI-00390,Samanga,status changed,draft -> supported
-NG-RI-00391,Abalama,status changed,draft -> supported
-NG-RI-00393,Angulama,status changed,draft -> supported
-NG-RI-00398,Buguma,status changed,draft -> supported
-NG-RI-00402,Ifoko,status changed,draft -> supported
-NG-RI-00403,Ilelema,status changed,draft -> supported
-NG-RI-00405,Kalabari,status changed,draft -> supported
-NG-RI-00407,Minama,status changed,draft -> supported
-NG-RI-00410,Oproama,status changed,draft -> supported
-NG-RI-00416,Sangama,status changed,draft -> supported
-NG-RI-00427,Bonny,status changed,draft -> supported
-NG-RI-00428,Bonny,status changed,draft -> supported
-NG-RI-00438,Finima,status changed,draft -> supported
-NG-RI-00445,Ifoko,status changed,draft -> supported
-NG-RI-00448,Nanabie,status changed,draft -> supported
-NG-RI-00453,Oloma,status changed,draft -> supported
-NG-RI-00460,Peterside,status changed,draft -> supported
-NG-RI-00462,Sobiekiri I,status changed,draft -> supported
-NG-RI-00483,Bakana,status changed,draft -> supported
-NG-RI-00489,Bille,status changed,draft -> supported
-NG-RI-00491,Bukuma,status changed,draft -> supported
-NG-RI-00494,Degema,status changed,draft -> supported
-NG-RI-00495,Degema,status changed,draft -> supported
-NG-RI-00511,Elem-Ifoko,status changed,draft -> merged
-NG-RI-00515,Elem-Tombia,status changed,draft -> supported
-NG-RI-00523,Fouche,status changed,draft -> supported
-NG-RI-00557,Namasibi,status changed,draft -> supported
-NG-RI-00565,Ogaji,status changed,draft -> supported
-NG-RI-00577,Okpuruta,status changed,draft -> supported
-NG-RI-00579,Old Bakana,status changed,draft -> supported
-NG-RI-00602,Tombia,status changed,draft -> supported
-NG-RI-00607,Usokun,status changed,draft -> supported
-NG-RI-00610,Agbonchia,status changed,draft -> supported
-NG-RI-00612,Akpajo,status changed,draft -> supported
-NG-RI-00613,Alesa,status changed,draft -> supported
-NG-RI-00616,Alode,status changed,draft -> supported
-NG-RI-00618,Ebubu,status changed,draft -> supported
-NG-RI-00622,Eteo,status changed,draft -> supported
-NG-RI-00629,Ogale,status changed,draft -> supported
-NG-RI-00634,Onne,status changed,draft -> supported
-NG-RI-00638,Abamesidia,district changed,Emuoha -> Emohua
-NG-RI-00639,Agbar Ndele,district changed,Emuoha -> Emohua
-NG-RI-00640,Ahai,district changed,Emuoha -> Emohua
-NG-RI-00641,Ahia Ahor,district changed,Emuoha -> Emohua
-NG-RI-00642,Ahiaeke,district changed,Emuoha -> Emohua
-NG-RI-00643,Ahiankwo,district changed,Emuoha -> Emohua
-NG-RI-00644,Akukwaterra,district changed,Emuoha -> Emohua
-NG-RI-00645,Alibrada,district changed,Emuoha -> Emohua
-NG-RI-00646,Amangu,district changed,Emuoha -> Emohua
-NG-RI-00647,Egamini,district changed,Emuoha -> Emohua
-NG-RI-00647,Egamini,status changed,draft -> supported
-NG-RI-00648,Egbeda,district changed,Emuoha -> Emohua
-NG-RI-00648,Egbeda,status changed,draft -> supported
-NG-RI-00649,Ekunchara-Egamini,district changed,Emuoha -> Emohua
-NG-RI-00650,Ekunchoro,district changed,Emuoha -> Emohua
-NG-RI-00651,Ekutche,district changed,Emuoha -> Emohua
-NG-RI-00652,Elele Alimini,district changed,Emuoha -> Emohua
-NG-RI-00652,Elele Alimini,status changed,draft -> supported
-NG-RI-00653,Eli Ehia,district changed,Emuoha -> Emohua
-NG-RI-00654,Emohua,district changed,Emuoha -> Emohua
-NG-RI-00654,Emohua,status changed,draft -> supported
-NG-RI-00655,Emohua,district changed,Emuoha -> Emohua
-NG-RI-00655,Emohua,status changed,draft -> supported
-NG-RI-00656,Ibaa,district changed,Emuoha -> Emohua
-NG-RI-00656,Ibaa,status changed,draft -> supported
-NG-RI-00657,Ikukiri,district changed,Emuoha -> Emohua
-NG-RI-00658,Imogu,district changed,Emuoha -> Emohua
-NG-RI-00658,Imogu,status changed,draft -> supported
-NG-RI-00659,Isiodu,district changed,Emuoha -> Emohua
-NG-RI-00659,Isiodu,status changed,draft -> supported
-NG-RI-00660,Mbuosi,district changed,Emuoha -> Emohua
-NG-RI-00661,Mgbu-Olua,district changed,Emuoha -> Emohua
-NG-RI-00662,Mgbueto,district changed,Emuoha -> Emohua
-NG-RI-00663,Mgbuhie,district changed,Emuoha -> Emohua
-NG-RI-00663,Mgbuhie,status changed,draft -> supported
-NG-RI-00664,Mgbuochio,district changed,Emuoha -> Emohua
-NG-RI-00665,Mgbuodo,district changed,Emuoha -> Emohua
-NG-RI-00666,Ndele,district changed,Emuoha -> Emohua
-NG-RI-00666,Ndele,status changed,draft -> supported
-NG-RI-00667,Nsokpo,district changed,Emuoha -> Emohua
-NG-RI-00668,Obele Gorri,district changed,Emuoha -> Emohua
-NG-RI-00669,Obele Nwokoma,district changed,Emuoha -> Emohua
-NG-RI-00670,Obelle,district changed,Emuoha -> Emohua
-NG-RI-00670,Obelle,status changed,draft -> supported
-NG-RI-00671,Obia,district changed,Emuoha -> Emohua
-NG-RI-00672,Obitie,district changed,Emuoha -> Emohua
-NG-RI-00673,Obogo,district changed,Emuoha -> Emohua
-NG-RI-00674,Obokiri,district changed,Emuoha -> Emohua
-NG-RI-00675,Oduoha,district changed,Emuoha -> Emohua
-NG-RI-00675,Oduoha,status changed,draft -> supported
-NG-RI-00676,Oduoha,district changed,Emuoha -> Emohua
-NG-RI-00676,Oduoha,status changed,draft -> supported
-NG-RI-00677,Ogbakiri,district changed,Emuoha -> Emohua
-NG-RI-00677,Ogbakiri,status changed,draft -> supported
-NG-RI-00678,Ogbakiri,district changed,Emuoha -> Emohua
-NG-RI-00678,Ogbakiri,status changed,draft -> supported
-NG-RI-00679,Ogbamafa,district changed,Emuoha -> Emohua
-NG-RI-00680,Ogbokiri,district changed,Emuoha -> Emohua
-NG-RI-00680,Ogbokiri,status changed,draft -> supported
-NG-RI-00681,Okpabo,district changed,Emuoha -> Emohua
-NG-RI-00682,Okpabo,district changed,Emuoha -> Emohua
-NG-RI-00683,Okpoae,district changed,Emuoha -> Emohua
-NG-RI-00684,Okporowo,district changed,Emuoha -> Emohua
-NG-RI-00684,Okporowo,status changed,draft -> supported
-NG-RI-00685,Ola-Rumuodogo,district changed,Emuoha -> Emohua
-NG-RI-00686,Omagwa,district changed,Emuoha -> Emohua
-NG-RI-00687,Omofo,district changed,Emuoha -> Emohua
-NG-RI-00687,Omofo,status changed,draft -> supported
-NG-RI-00688,Omoviri,district changed,Emuoha -> Emohua
-NG-RI-00688,Omoviri,status changed,draft -> supported
-NG-RI-00689,Omucgolo,district changed,Emuoha -> Emohua
-NG-RI-00690,Omuiyoro,district changed,Emuoha -> Emohua
-NG-RI-00690,Omuiyoro,status changed,draft -> supported
-NG-RI-00691,Orotoh,district changed,Emuoha -> Emohua
-NG-RI-00692,Orugbanikiri,district changed,Emuoha -> Emohua
-NG-RI-00693,Orugborkiri,district changed,Emuoha -> Emohua
-NG-RI-00694,Osogu,district changed,Emuoha -> Emohua
-NG-RI-00695,Ovogo,district changed,Emuoha -> Emohua
-NG-RI-00695,Ovogo,status changed,draft -> supported
-NG-RI-00696,Oyeku,district changed,Emuoha -> Emohua
-NG-RI-00697,Rumakunde,district changed,Emuoha -> Emohua
-NG-RI-00698,Rumechie,district changed,Emuoha -> Emohua
-NG-RI-00699,Rumuachara,district changed,Emuoha -> Emohua
-NG-RI-00700,Rumuafo,district changed,Emuoha -> Emohua
-NG-RI-00701,Rumuahi,district changed,Emuoha -> Emohua
-NG-RI-00702,Rumuche,district changed,Emuoha -> Emohua
-NG-RI-00702,Rumuche,status changed,draft -> supported
-NG-RI-00703,Rumuehua,district changed,Emuoha -> Emohua
-NG-RI-00704,Rumuekpe,district changed,Emuoha -> Emohua
-NG-RI-00704,Rumuekpe,status changed,draft -> supported
-NG-RI-00705,Rumuji,district changed,Emuoha -> Emohua
-NG-RI-00705,Rumuji,status changed,draft -> supported
-NG-RI-00706,Rumuodogo,district changed,Emuoha -> Emohua
-NG-RI-00706,Rumuodogo,status changed,draft -> supported
-NG-RI-00707,Rumuokani,district changed,Emuoha -> Emohua
-NG-RI-00707,Rumuokani,status changed,draft -> supported
-NG-RI-00708,Rumuoro,district changed,Emuoha -> Emohua
-NG-RI-00708,Rumuoro,status changed,draft -> supported
-NG-RI-00709,Ubumimi,district changed,Emuoha -> Emohua
-NG-RI-00710,Umo Diogo,district changed,Emuoha -> Emohua
-NG-RI-00712,Afara,status changed,draft -> supported
-NG-RI-00717,Chokocho,status changed,draft -> supported
-NG-RI-00720,Ibodo,status changed,draft -> supported
-NG-RI-00723,Ndarshi,status changed,draft -> supported
-NG-RI-00724,Nini,status changed,draft -> supported
-NG-RI-00727,Obite,status changed,draft -> supported
-NG-RI-00733,Odufor,status changed,draft -> supported
-NG-RI-00734,Ogida,status changed,draft -> supported
-NG-RI-00735,Okehi,status changed,draft -> supported
-NG-RI-00737,Okomoko,status changed,draft -> supported
-NG-RI-00738,Okoroagu,status changed,draft -> supported
-NG-RI-00740,Opiro,status changed,draft -> supported
-NG-RI-00743,Ozuzu,status changed,draft -> supported
-NG-RI-00750,Umuaturu,status changed,draft -> supported
-NG-RI-00753,Barako,status changed,draft -> supported
-NG-RI-00756,Biara,status changed,draft -> supported
-NG-RI-00757,Bodo,status changed,draft -> supported
-NG-RI-00759,Bomu,status changed,draft -> supported
-NG-RI-00760,Deken,status changed,draft -> supported
-NG-RI-00769,Mogho,status changed,draft -> supported
-NG-RI-00771,Yeghe,status changed,draft -> supported
-NG-RI-00773,Agwa,status changed,draft -> supported
-NG-RI-00779,Alimini,status changed,draft -> supported
-NG-RI-00780,Aloa,status changed,draft -> supported
-NG-RI-00781,Apane,status changed,draft -> supported
-NG-RI-00782,Azumini,status changed,draft -> supported
-NG-RI-00784,Elele,status changed,draft -> supported
-NG-RI-00789,Igwuruta,status changed,draft -> supported
-NG-RI-00790,Igwuruto Ali,status changed,draft -> supported
-NG-RI-00795,Isiokpo,status changed,draft -> supported
-NG-RI-00796,Isiokpo,status changed,draft -> supported
-NG-RI-00797,Isiokpo,status changed,draft -> supported
-NG-RI-00798,Isokpo Water Side,status changed,draft -> supported
-NG-RI-00800,Mbodo,status changed,draft -> supported
-NG-RI-00802,Nkarahia,status changed,draft -> supported
-NG-RI-00805,Okparagwa,status changed,draft -> supported
-NG-RI-00806,Omagwa,status changed,draft -> supported
-NG-RI-00813,Omueke,status changed,draft -> supported
-NG-RI-00814,Omuigwe,status changed,draft -> supported
-NG-RI-00817,Omuoko,status changed,draft -> supported
-NG-RI-00818,Ozuaha,status changed,draft -> supported
-NG-RI-00828,Ubima,status changed,draft -> supported
-NG-RI-00829,Uborum,status changed,draft -> supported
-NG-RI-00838,Bane,status changed,draft -> supported
-NG-RI-00843,Bianu,status changed,draft -> supported
-NG-RI-00845,Bori,status changed,draft -> supported
-NG-RI-00847,Bunu Bangha,status changed,draft -> supported
-NG-RI-00850,Gwara,status changed,draft -> supported
-NG-RI-00854,Kalaoko,status changed,draft -> supported
-NG-RI-00863,Kpean,status changed,draft -> supported
-NG-RI-00864,Kpong,status changed,draft -> supported
-NG-RI-00872,Luere,status changed,draft -> supported
-NG-RI-00873,Lumene,status changed,draft -> supported
-NG-RI-00883,Okwale,status changed,draft -> supported
-NG-RI-00884,Opuoko,status changed,draft -> supported
-NG-RI-00896,Alakahia,status changed,draft -> supported
-NG-RI-00904,Atali,status changed,draft -> supported
-NG-RI-00906,Azumini,status changed,draft -> supported
-NG-RI-00907,Choba,status changed,draft -> supported
-NG-RI-00908,Egbelu,status changed,draft -> supported
-NG-RI-00911,Elelenwo,status changed,draft -> supported
-NG-RI-00912,Elieke,status changed,draft -> supported
-NG-RI-00913,Elimgbu,status changed,draft -> supported
-NG-RI-00914,Eliowhani,status changed,draft -> supported
-NG-RI-00915,Eliozu,status changed,draft -> supported
-NG-RI-00917,Eneka,status changed,draft -> supported
-NG-RI-00918,Iriebe,status changed,draft -> supported
-NG-RI-00923,Mgbuoshimini,status changed,draft -> supported
-NG-RI-00932,Ogbogoro,status changed,draft -> supported
-NG-RI-00935,Oginigba,status changed,draft -> supported
-NG-RI-00936,Oginigba,status changed,draft -> merged
-NG-RI-00938,Ozuoba,status changed,draft -> supported
-NG-RI-00940,Rukpoku,status changed,draft -> supported
-NG-RI-00943,Rumu-Eme,status changed,draft -> supported
-NG-RI-00946,Rumu-Olumene,status changed,draft -> supported
-NG-RI-00949,Rumualogu,status changed,draft -> supported
-NG-RI-00951,Rumueme,status changed,draft -> supported
-NG-RI-00952,Rumuepirikom,status changed,draft -> supported
-NG-RI-00953,Rumuigbo,status changed,draft -> supported
-NG-RI-00955,Rumukwachi,status changed,draft -> supported
-NG-RI-00956,Rumunduru,status changed,draft -> supported
-NG-RI-00957,Rumuodara,status changed,draft -> supported
-NG-RI-00958,Rumuodomaya,status changed,draft -> supported
-NG-RI-00959,Rumuodumaya,status changed,draft -> supported
-NG-RI-00962,Rumuokoro,status changed,draft -> supported
-NG-RI-00963,Rumuokwuta,status changed,draft -> supported
-NG-RI-00964,Rumuomasi,status changed,draft -> supported
-NG-RI-00965,Rumuosi,status changed,draft -> supported
-NG-RI-00966,Rumurolu,status changed,draft -> supported
-NG-RI-00980,Akabuka,status changed,draft -> supported
-NG-RI-00986,Ebocha,status changed,draft -> supported
-NG-RI-00987,Ebocha,status changed,draft -> merged
-NG-RI-00990,Egbada,status changed,draft -> supported
-NG-RI-00991,Egita,status changed,draft -> supported
-NG-RI-00996,Elehia,status changed,draft -> supported
-NG-RI-00998,Erema,status changed,draft -> supported
-NG-RI-00999,Erema,status changed,draft -> supported
-NG-RI-01001,Ibewa,status changed,draft -> supported
-NG-RI-01004,Ikiri,status changed,draft -> supported
-NG-RI-01005,Ikiri,status changed,draft -> supported
-NG-RI-01011,Mgbede,status changed,draft -> supported
-NG-RI-01014,Ndoni,status changed,draft -> supported
-NG-RI-01015,Obagi,status changed,draft -> supported
-NG-RI-01019,Obigwe,status changed,draft -> supported
-NG-RI-01020,Obite,status changed,draft -> supported
-NG-RI-01023,Obrikom,status changed,draft -> supported
-NG-RI-01024,Obukegi,status changed,draft -> supported
-NG-RI-01031,Ogbidi,status changed,draft -> supported
-NG-RI-01038,Okansu,status changed,draft -> supported
-NG-RI-01039,Okposi,status changed,draft -> supported
-NG-RI-01043,Okwuzi,status changed,draft -> supported
-NG-RI-01045,Omoku,status changed,draft -> supported
-NG-RI-01051,Osiakpu,status changed,draft -> supported
-NG-RI-01057,Ugbaja,status changed,draft -> supported
-NG-RI-01058,Ugbaja,status changed,draft -> supported
-NG-RI-01061,Umuajie,status changed,draft -> supported
-NG-RI-01069,Utuochi,status changed,draft -> supported
-NG-RI-01073,Bolo,status changed,draft -> supported
-NG-RI-01082,Wakama,status changed,draft -> supported
-NG-RI-01083,Abam Ama,status changed,draft -> supported
-NG-RI-01090,Ibaka,status changed,draft -> supported
-NG-RI-01091,Ibuluya,status changed,draft -> supported
-NG-RI-01093,Isaka,status changed,draft -> supported
-NG-RI-01096,Ogbogbo,status changed,draft -> supported
-NG-RI-01097,Ogoloma,status changed,draft -> supported
-NG-RI-01099,Okrika,status changed,draft -> supported
-NG-RI-01100,Okrika,status changed,draft -> supported
-NG-RI-01107,Egbelu,status changed,draft -> supported
-NG-RI-01118,Umueze,status changed,draft -> supported
-NG-RI-01126,Iloma,status changed,draft -> supported
-NG-RI-01128,Kalasunju,status changed,draft -> supported
-NG-RI-01130,Minima,status changed,draft -> supported
-NG-RI-01131,Nkoro,status changed,draft -> supported
-NG-RI-01134,Opobo Town,status changed,draft -> supported
-NG-RI-01135,Opusunju,status changed,draft -> supported
-NG-RI-01139,Afam,status changed,draft -> merged
-NG-RI-01140,Afam-Nta,status changed,draft -> supported
-NG-RI-01141,Ayama,status changed,draft -> supported
-NG-RI-01142,Azuogu,status changed,draft -> supported
-NG-RI-01144,Egburu,status changed,draft -> supported
-NG-RI-01151,Obakpu,status changed,draft -> supported
-NG-RI-01152,Obete,status changed,draft -> supported
-NG-RI-01154,Okoloma,status changed,draft -> supported
-NG-RI-01155,Okpontu,status changed,draft -> supported
-NG-RI-01156,Oyigbo,status changed,draft -> supported
-NG-RI-01157,Oyigbo,status changed,draft -> supported
-NG-RI-01159,Umu Agbai,status changed,draft -> supported
-NG-RI-01160,Umuosi,status changed,draft -> supported
-NG-RI-01162,Abuloma,status changed,draft -> supported
-NG-RI-01163,Aggrey,status changed,draft -> supported
-NG-RI-01164,Amadi,status changed,draft -> supported
-NG-RI-01167,Baptist,status changed,draft -> supported
-NG-RI-01169,Borokiri,status changed,draft -> supported
-NG-RI-01171,Diobu,status changed,draft -> supported
-NG-RI-01172,Dobu,status changed,draft -> supported
-NG-RI-01174,Elechi,status changed,draft -> supported
-NG-RI-01175,Elekahia,status changed,draft -> supported
-NG-RI-01181,Golf Estate,status changed,draft -> supported
-NG-RI-01183,Marine Base,status changed,draft -> supported
-NG-RI-01190,Orogbum,status changed,draft -> supported
-NG-RI-01191,Oroworokwo,status changed,draft -> supported
-NG-RI-01193,Port Harcourt,status changed,draft -> supported
-NG-RI-01196,Rumukalagbor,status changed,draft -> supported
-NG-RI-01200,Ban Ogoyi,status changed,draft -> supported
-NG-RI-01202,Barayira,status changed,draft -> supported
-NG-RI-01203,Barayira Town Square,status changed,draft -> supported
-NG-RI-01204,Botem,status changed,draft -> supported
-NG-RI-01211,Gbene Ue,status changed,draft -> supported
-NG-RI-01214,Korokoro,status changed,draft -> supported
-NG-RI-01221,Saakpenwa,status changed,draft -> supported
-NG-RI-01224,Ueken,status changed,draft -> supported
-NG-RI-01225,New Workers Village,added,"neighbourhood, Bonny"
-NG-RI-01226,Aleto,added,"neighbourhood, Eleme"
-NG-RI-01227,Choba Park,added,"neighbourhood, Obio/Akpor"
-NG-RI-01228,Delta Park,added,"neighbourhood, Obio/Akpor"
-NG-RI-01229,Oro-Igwe,added,"neighbourhood, Obio/Akpor"
-NG-RI-01230,George Ama,added,"neighbourhood, Okrika"
-NG-RI-01231,Iwo-Kalaibiama,added,"neighbourhood, Opobo/Nkoro"
-NG-RI-01232,Ogbunabali,added,"neighbourhood, Port-Harcourt"
+NG-RI-01233,Abada,added,"village, Abua/Odual"
+NG-RI-01234,Abual,added,"village, Abua/Odual"
+NG-RI-01235,Amalem,added,"village, Abua/Odual"
+NG-RI-01236,Anyu,added,"village, Abua/Odual"
+NG-RI-01237,Elok,added,"village, Abua/Odual"
+NG-RI-01238,Esidia-Ogbema,added,"village, Abua/Odual"
+NG-RI-01239,Opikiri,added,"village, Abua/Odual"
+NG-RI-01240,Better Land,added,"village, Ahoada East"
+NG-RI-01241,Edeeha,added,"village, Ahoada East"
+NG-RI-01242,Ihugbogo,added,"neighbourhood, Ahoada East"
+NG-RI-01243,Ihuike,added,"village, Ahoada East"
+NG-RI-01244,Odiemerenyi,added,"neighbourhood, Ahoada East"
+NG-RI-01245,Ula -Ehuda,added,"village, Ahoada East"
+NG-RI-01246,Ebiro,added,"village, Ahoada West"
+NG-RI-01247,Ibrass,added,"village, Ahoada West"
+NG-RI-01248,Idu Ekpeye,added,"village, Ahoada West"
+NG-RI-01249,Idu-Osobile,added,"village, Ahoada West"
+NG-RI-01250,Igbuduya,added,"village, Ahoada West"
+NG-RI-01251,Ihuechi,added,"village, Ahoada West"
+NG-RI-01252,Ogbogolo,added,"neighbourhood, Ahoada West"
+NG-RI-01253,Okolobiama,added,"village, Ahoada West"
+NG-RI-01254,Oshika,added,"village, Ahoada West"
+NG-RI-01255,Ubie,added,"town, Ahoada West"
+NG-RI-01256,Ukpeliede,added,"village, Ahoada West"
+NG-RI-01257,Ula - Ikata,added,"village, Ahoada West"
+NG-RI-01258,Uyalama,added,"village, Ahoada West"
+NG-RI-01259,Aam-Ekut,added,"village, Andoni"
+NG-RI-01260,Aama-Runner,added,"village, Andoni"
+NG-RI-01261,Afradiki,added,"village, Andoni"
+NG-RI-01262,Aganofor,added,"village, Andoni"
+NG-RI-01263,Agbadem,added,"village, Andoni"
+NG-RI-01264,Agbakoroma,added,"village, Andoni"
+NG-RI-01265,Bethlehem,added,"village, Andoni"
+NG-RI-01266,Uyengala,added,"village, Andoni"
+NG-RI-01267,Weret,added,"village, Andoni"
+NG-RI-01268,Aluka,added,"village, Asari-Toru"
+NG-RI-01269,Dagogakiri,added,"village, Asari-Toru"
+NG-RI-01270,Membe,added,"village, Asari-Toru"
+NG-RI-01271,Omekwe,added,"village, Asari-Toru"
+NG-RI-01272,Omekwe-Tariama,added,"village, Asari-Toru"
+NG-RI-01273,Ula- Ubie,added,"village, Asari-Toru"
+NG-RI-01274,Akiama,added,"village, Bonny"
+NG-RI-01275,Ataba,added,"village, Bonny"
+NG-RI-01276,Bonny Kingdom,added,"town, Bonny"
+NG-RI-01277,Bille tribe,added,"village, Degema"
+NG-RI-01278,New Calabar,added,"town, Degema"
+NG-RI-01279,Obuama,added,"village, Degema"
+NG-RI-01280,Agbeta,added,"village, Eleme"
+NG-RI-01281,Ekporo,added,"neighbourhood, Eleme"
+NG-RI-01282,Okerewa,added,"town, Eleme"
+NG-RI-01283,Ahi Ogbakiri,added,"village, Emohua"
+NG-RI-01284,Ahia Wokoma,added,"town, Emohua"
+NG-RI-01285,Aliagha,added,"village, Emohua"
+NG-RI-01286,Amapa,added,"village, Emohua"
+NG-RI-01287,Joinkprama,added,"village, Emohua"
+NG-RI-01288,Odegu,added,"neighbourhood, Emohua"
+NG-RI-01289,Ododi,added,"village, Emohua"
+NG-RI-01290,Oduoha-Emohua,added,"village, Emohua"
+NG-RI-01291,Omuagi,added,"village, Emohua"
+NG-RI-01292,Wasakiri,added,"village, Emohua"
+NG-RI-01293,Abaro,added,"village, Etche"
+NG-RI-01294,Achara,added,"village, Etche"
+NG-RI-01295,Agbalu,added,"village, Etche"
+NG-RI-01296,Ofeh,added,"neighbourhood, Etche"
+NG-RI-01297,Okobie,added,"village, Etche"
+NG-RI-01298,Ulakwo,added,"neighbourhood, Etche"
+NG-RI-01299,Umuabali,added,"village, Etche"
+NG-RI-01300,Umudik,added,"village, Etche"
+NG-RI-01301,Umudou,added,"village, Etche"
+NG-RI-01302,Umuome,added,"village, Etche"
+NG-RI-01303,Giokoo,added,"neighbourhood, Gokana"
+NG-RI-01304,Lewe,added,"neighbourhood, Gokana"
+NG-RI-01305,Nwe-Biara,added,"village, Gokana"
+NG-RI-01306,Nweol,added,"neighbourhood, Gokana"
+NG-RI-01307,Omademe,added,"neighbourhood, Ikwerre"
+NG-RI-01308,Omerelu,added,"neighbourhood, Ikwerre"
+NG-RI-01309,Omuanwa,added,"neighbourhood, Ikwerre"
+NG-RI-01310,Abak village,added,"village, Khana"
+NG-RI-01311,Betem,added,"neighbourhood, Khana"
+NG-RI-01312,Kono City Walls,added,"village, Khana"
+NG-RI-01313,Luuwa,added,"neighbourhood, Khana"
+NG-RI-01314,Zaakpon,added,"neighbourhood, Khana"
+NG-RI-01315,Agbaoga,added,"village, Obio/Akpor"
+NG-RI-01316,Bunu,added,"neighbourhood, Obio/Akpor"
+NG-RI-01317,Eligbam,added,"neighbourhood, Obio/Akpor"
+NG-RI-01318,Iboloji,added,"village, Obio/Akpor"
+NG-RI-01319,Ihugboko,added,"village, Obio/Akpor"
+NG-RI-01320,Ihuowo,added,"village, Obio/Akpor"
+NG-RI-01321,Ijuaje,added,"village, Obio/Akpor"
+NG-RI-01322,Ikata,added,"village, Obio/Akpor"
+NG-RI-01323,Odiemudie,added,"village, Obio/Akpor"
+NG-RI-01324,Odiemusana,added,"village, Obio/Akpor"
+NG-RI-01325,Odierenguroji,added,"village, Obio/Akpor"
+NG-RI-01326,Odiokwu,added,"village, Obio/Akpor"
+NG-RI-01327,Ogbakuma,added,"village, Obio/Akpor"
+NG-RI-01328,Ogbelle,added,"village, Obio/Akpor"
+NG-RI-01329,Ogua-Akmima,added,"village, Obio/Akpor"
+NG-RI-01330,Ohigbo,added,"village, Obio/Akpor"
+NG-RI-01331,Okebe,added,"village, Obio/Akpor"
+NG-RI-01332,Okpoga-Ulo-Udo,added,"village, Obio/Akpor"
+NG-RI-01333,Okponmini,added,"village, Obio/Akpor"
+NG-RI-01334,Ozuoba Port Harcourt,added,"village, Obio/Akpor"
+NG-RI-01335,Rumuekini,added,"village, Obio/Akpor"
+NG-RI-01336,Rumuekwe,added,"village, Obio/Akpor"
+NG-RI-01337,Rumuobiakani,added,"town, Obio/Akpor"
+NG-RI-01338,Rumuogba,added,"town, Obio/Akpor"
+NG-RI-01339,Rumuoji,added,"town, Obio/Akpor"
+NG-RI-01340,Rumuokparali,added,"town, Obio/Akpor"
+NG-RI-01341,Akili-Ogidi,added,"village, Ogba/Egbema/Ndoni"
+NG-RI-01342,Eziorsu,added,"village, Ogba/Egbema/Ndoni"
+NG-RI-01343,Ubarama,added,"neighbourhood, Ogba/Egbema/Ndoni"
+NG-RI-01344,Abioboama,added,"village, Okrika"
+NG-RI-01345,Agbkien- Ama,added,"village, Okrika"
+NG-RI-01346,Andikiri,added,"village, Okrika"
+NG-RI-01347,Asemeningolike,added,"village, Okrika"
+NG-RI-01348,Dankiri,added,"village, Okrika"
+NG-RI-01349,Dikiboama,added,"village, Okrika"
+NG-RI-01350,Ekerekana,added,"village, Okrika"
+NG-RI-01351,Ibuluy-Dikiboama,added,"village, Okrika"
+NG-RI-01352,Ikirikoama,added,"village, Okrika"
+NG-RI-01353,Ikpokiri - Ama,added,"village, Okrika"
+NG-RI-01354,Kalio -Ama,added,"village, Okrika"
+NG-RI-01355,Kirike Town,added,"town, Okrika"
+NG-RI-01356,Mbikiri,added,"village, Okrika"
+NG-RI-01357,Ndubusiama,added,"village, Okrika"
+NG-RI-01358,Ngbagbebokoama,added,"village, Okrika"
+NG-RI-01359,Ngololo,added,"village, Okrika"
+NG-RI-01360,Oba - Ama,added,"village, Okrika"
+NG-RI-01361,Umuogba,added,"neighbourhood, Omumma"
+NG-RI-01362,Ikot Edibon,added,"village, Opobo/Nkoro"
+NG-RI-01363,Ikot Efre,added,"village, Opobo/Nkoro"
+NG-RI-01364,Ikot Essien,added,"village, Opobo/Nkoro"
+NG-RI-01365,Unyeada Kingdom,added,"village, Opobo/Nkoro"
+NG-RI-01366,Komkom,added,"village, Oyigbo"
+NG-RI-01367,Mgboji,added,"village, Oyigbo"
+NG-RI-01368,Obeama,added,"village, Oyigbo"
+NG-RI-01369,Obeta,added,"village, Oyigbo"
+NG-RI-01370,Okponta,added,"village, Oyigbo"
+NG-RI-01371,Amadi-Ama,added,"village, Port-Harcourt"
+NG-RI-01372,Amadi-Ama Central Square,added,"town, Port-Harcourt"
+NG-RI-01373,D-line,added,"village, Port-Harcourt"
+NG-RI-01374,Elekahia Port Harcourt,added,"town, Port-Harcourt"
+NG-RI-01375,Fimie-ama,added,"village, Port-Harcourt"
+NG-RI-01376,Okuru-Ama,added,"town, Port-Harcourt"
+NG-RI-01377,Rainbow Town,added,"village, Port-Harcourt"
+NG-RI-01378,Trans Amadi,added,"village, Port-Harcourt"

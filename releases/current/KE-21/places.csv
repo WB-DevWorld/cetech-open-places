@@ -21,7 +21,7 @@ KE-21-00019,Mararani,,town,Lamu East,,KE-21,-1.703775,41.300601,osm,"osm,geoname
 KE-21-00020,Mararui,,town,Lamu East,,KE-21,-1.9333,41.3,osm,"osm,geonames",2,,76ad2dc1-99a6-4f07-b7a4-9a229e8cf327,n44929583@3,187696,,Q6754864,,ODbL-1.0 (OpenStreetMap via Overture); CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 KE-21-00021,Matironi,,town,Lamu East,nearest (0.5 km outside boundary),KE-21,-1.95699,41.31064,geonames,geonames,1,,,,187306,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 KE-21-00022,Matironi / Oseni,,village,Lamu East,,KE-21,-1.95,41.3,osm,osm,1,,7951c138-1050-4b90-93b6-d76586ad469b,n44929781@4,,,Q6787598,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
-KE-21-00023,Milimani,,village,Lamu East,,KE-21,-1.793991,40.8083,osm,osm,1,,7bd1f110-ea5a-4630-8ae4-bb935c2eb92a,n44927885@4,,,Q6851871,,ODbL-1.0 (OpenStreetMap via Overture),draft,,,,,,,,,
+KE-21-00023,Milimani,,village,Lamu East,,KE-21,-1.793991,40.8083,osm,osm,1,,7bd1f110-ea5a-4630-8ae4-bb935c2eb92a,n44927885@4,,,Q6851871,,ODbL-1.0 (OpenStreetMap via Overture),supported,,,,,No map alert,Document-supported name,KNBS 2019 vol. II p. 42,,
 KE-21-00024,Milimani,,town,Lamu East,,KE-21,-1.77583,40.8375,geonames,geonames,1,,,,444978,,,,CC-BY-4.0 (GeoNames),merged,KE-21-00023,,Source comparison (not staff-checked),2027-01-02,,,,"Merge into KE-21-00023 Milimani: each map has this name once here, 3.8 km apart, and none has both",
 KE-21-00025,Milimani East,,town,Lamu East,,KE-21,-1.77427,40.82852,geonames,geonames,1,,,,186665,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,
 KE-21-00026,Milimani West,,town,Lamu East,,KE-21,-1.7954,40.80837,geonames,geonames,1,,,,186664,,,,CC-BY-4.0 (GeoNames),draft,,,,,,,,,

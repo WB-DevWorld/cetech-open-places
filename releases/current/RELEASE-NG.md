@@ -1,4 +1,4 @@
-# Release 2027-01-02.2
+# Release 2027-01-02.3
 
 Statuses: confirmed (checked by CETECH staff), supported (a named public record backs it, no staff check yet),
 draft (open sources only), needs_check (a question is open), merged (use merged_into), rejected (not a real place).
@@ -8,40 +8,40 @@ Places with a date in left_sources were not in the map sources of that release. 
 
 | Region | Places | confirmed | supported | draft | needs_check | merged | rejected | Changes since previous |
 |---|---|---|---|---|---|---|---|---|
-| NG-AB | 704 | 0 | 214 | 488 | 0 | 2 | 0 | 6 added, 215 status changed |
-| NG-AD | 4512 | 0 | 518 | 3985 | 0 | 9 | 0 | 133 district changed, 523 status changed |
-| NG-AK | 1335 | 0 | 687 | 643 | 0 | 5 | 0 | 1 added, 689 status changed |
-| NG-AN | 334 | 0 | 136 | 193 | 0 | 5 | 0 | 1 added, 139 status changed |
-| NG-BA | 1493 | 0 | 497 | 977 | 0 | 19 | 0 | 3 added, 512 status changed |
-| NG-BE | 7820 | 0 | 410 | 7407 | 0 | 3 | 0 | 3 added, 411 status changed |
-| NG-BO | 6924 | 0 | 842 | 6057 | 0 | 25 | 0 | 3 added, 863 status changed |
-| NG-BY | 989 | 0 | 126 | 858 | 0 | 5 | 0 | 129 status changed |
-| NG-CR | 1130 | 0 | 317 | 804 | 0 | 9 | 0 | 2 added, 322 status changed |
-| NG-DE | 1677 | 0 | 422 | 1250 | 0 | 5 | 0 | 1 added, 426 status changed |
-| NG-EB | 648 | 0 | 150 | 490 | 0 | 8 | 0 | 1 added, 156 status changed |
-| NG-ED | 1086 | 0 | 289 | 796 | 0 | 1 | 0 | 4 added, 287 status changed |
-| NG-EK | 266 | 0 | 82 | 183 | 0 | 1 | 0 | 4 added, 82 status changed |
-| NG-EN | 413 | 0 | 150 | 260 | 0 | 3 | 0 | 2 added, 152 status changed |
-| NG-FC | 501 | 0 | 98 | 397 | 0 | 6 | 0 | 13 added, 100 status changed |
-| NG-GO | 588 | 0 | 198 | 387 | 0 | 3 | 0 | 6 added, 199 status changed |
-| NG-IM | 509 | 0 | 195 | 310 | 0 | 4 | 0 | 1 added, 7 district changed, 198 status changed |
-| NG-JI | 1242 | 0 | 538 | 668 | 0 | 36 | 0 | 569 status changed |
-| NG-KD | 2352 | 0 | 667 | 1659 | 0 | 26 | 0 | 1 added, 686 status changed |
-| NG-KE | 2374 | 0 | 485 | 1871 | 0 | 18 | 0 | 501 status changed |
-| NG-KN | 3100 | 0 | 1256 | 1794 | 2 | 48 | 0 | 2 added, 1286 status changed |
-| NG-KO | 722 | 0 | 167 | 530 | 0 | 25 | 0 | 191 status changed |
-| NG-KT | 1845 | 0 | 586 | 1213 | 0 | 46 | 0 | 2 added, 14 district changed, 624 status changed |
-| NG-KW | 1989 | 0 | 311 | 1670 | 0 | 8 | 0 | 1 added, 318 status changed |
-| NG-LA | 715 | 0 | 295 | 405 | 0 | 15 | 0 | 61 added, 284 status changed |
-| NG-NA | 1536 | 0 | 196 | 1334 | 0 | 6 | 0 | 199 status changed |
-| NG-NI | 3290 | 0 | 467 | 2810 | 0 | 13 | 0 | 1 added, 478 status changed |
-| NG-OG | 2758 | 0 | 620 | 2133 | 0 | 5 | 0 | 2 added, 621 status changed |
-| NG-ON | 1275 | 0 | 313 | 960 | 0 | 2 | 0 | 1 added, 313 status changed |
-| NG-OS | 2480 | 0 | 372 | 2105 | 1 | 2 | 0 | 2 added, 373 status changed |
-| NG-OY | 4419 | 0 | 665 | 3751 | 0 | 3 | 0 | 3 added, 664 status changed |
-| NG-PL | 966 | 0 | 215 | 749 | 0 | 2 | 0 | 216 status changed |
-| NG-RI | 1232 | 0 | 318 | 906 | 0 | 8 | 0 | 8 added, 73 district changed, 320 status changed |
-| NG-SO | 2097 | 0 | 586 | 1494 | 0 | 17 | 0 | 600 status changed |
-| NG-TA | 3260 | 0 | 347 | 2905 | 0 | 8 | 0 | 353 status changed |
-| NG-YO | 1150 | 0 | 276 | 865 | 0 | 9 | 0 | 2 added, 36 district changed, 285 status changed |
-| NG-ZA | 1143 | 0 | 297 | 839 | 0 | 7 | 0 | 303 status changed |
+| NG-AB | 767 | 0 | 224 | 541 | 0 | 2 | 0 | 63 added |
+| NG-AD | 4558 | 0 | 556 | 3993 | 0 | 9 | 0 | 46 added |
+| NG-AK | 2411 | 0 | 691 | 1715 | 0 | 5 | 0 | 1076 added |
+| NG-AN | 586 | 0 | 147 | 434 | 0 | 5 | 0 | 252 added |
+| NG-BA | 1503 | 0 | 499 | 985 | 0 | 19 | 0 | 10 added |
+| NG-BE | 7872 | 0 | 440 | 7429 | 0 | 3 | 0 | 52 added |
+| NG-BO | 6929 | 0 | 843 | 6061 | 0 | 25 | 0 | 5 added |
+| NG-BY | 993 | 0 | 126 | 862 | 0 | 5 | 0 | 4 added |
+| NG-CR | 1159 | 0 | 319 | 831 | 0 | 9 | 0 | 29 added |
+| NG-DE | 1735 | 0 | 434 | 1296 | 0 | 5 | 0 | 58 added |
+| NG-EB | 667 | 0 | 151 | 508 | 0 | 8 | 0 | 19 added |
+| NG-ED | 1123 | 0 | 290 | 832 | 0 | 1 | 0 | 37 added |
+| NG-EK | 274 | 0 | 82 | 191 | 0 | 1 | 0 | 8 added |
+| NG-EN | 446 | 0 | 155 | 288 | 0 | 3 | 0 | 33 added |
+| NG-FC | 693 | 0 | 99 | 588 | 0 | 6 | 0 | 192 added |
+| NG-GO | 622 | 0 | 203 | 416 | 0 | 3 | 0 | 34 added |
+| NG-IM | 576 | 0 | 198 | 374 | 0 | 4 | 0 | 67 added |
+| NG-JI | 1242 | 0 | 538 | 668 | 0 | 36 | 0 | no changes |
+| NG-KD | 2559 | 0 | 672 | 1861 | 0 | 26 | 0 | 207 added, 1 status changed |
+| NG-KE | 2377 | 0 | 485 | 1874 | 0 | 18 | 0 | 3 added |
+| NG-KN | 3105 | 0 | 1256 | 1799 | 2 | 48 | 0 | 5 added |
+| NG-KO | 740 | 0 | 171 | 544 | 0 | 25 | 0 | 18 added, 1 status changed |
+| NG-KT | 1854 | 0 | 588 | 1220 | 0 | 46 | 0 | 9 added |
+| NG-KW | 2071 | 0 | 318 | 1745 | 0 | 8 | 0 | 82 added |
+| NG-LA | 748 | 0 | 308 | 425 | 0 | 15 | 0 | 33 added |
+| NG-NA | 1570 | 0 | 196 | 1368 | 0 | 6 | 0 | 34 added |
+| NG-NI | 3308 | 0 | 467 | 2828 | 0 | 13 | 0 | 18 added |
+| NG-OG | 2775 | 0 | 621 | 2149 | 0 | 5 | 0 | 17 added |
+| NG-ON | 1290 | 0 | 316 | 972 | 0 | 2 | 0 | 15 added |
+| NG-OS | 2495 | 0 | 372 | 2120 | 1 | 2 | 0 | 15 added |
+| NG-OY | 4429 | 0 | 665 | 3761 | 0 | 3 | 0 | 10 added |
+| NG-PL | 978 | 0 | 216 | 760 | 0 | 2 | 0 | 12 added |
+| NG-RI | 1378 | 0 | 327 | 1043 | 0 | 8 | 0 | 146 added |
+| NG-SO | 2102 | 0 | 586 | 1499 | 0 | 17 | 0 | 5 added |
+| NG-TA | 3276 | 0 | 357 | 2911 | 0 | 8 | 0 | 16 added |
+| NG-YO | 1209 | 0 | 278 | 922 | 0 | 9 | 0 | 59 added |
+| NG-ZA | 1147 | 0 | 298 | 842 | 0 | 7 | 0 | 4 added |
