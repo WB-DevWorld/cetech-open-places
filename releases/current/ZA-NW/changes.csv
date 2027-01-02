@@ -1,0 +1,322 @@
+place_id,name,change,detail
+ZA-NW-00003,Atlanta,status changed,draft -> supported
+ZA-NW-00009,Bapong,status changed,draft -> supported
+ZA-NW-00011,Baraseba,status changed,draft -> supported
+ZA-NW-00014,Beestekraal,status changed,draft -> supported
+ZA-NW-00015,Beestekraal,status changed,draft -> supported
+ZA-NW-00017,Bethanie,status changed,draft -> supported
+ZA-NW-00020,Boitekong,status changed,draft -> supported
+ZA-NW-00023,Bojating,status changed,draft -> supported
+ZA-NW-00025,Boons,status changed,draft -> supported
+ZA-NW-00027,Borolelo,status changed,draft -> supported
+ZA-NW-00029,Boshoek,status changed,draft -> supported
+ZA-NW-00030,Bosplaas,status changed,draft -> supported
+ZA-NW-00036,Brits,status changed,draft -> supported
+ZA-NW-00037,Broederstroom,status changed,draft -> supported
+ZA-NW-00040,Buffelspoort,status changed,draft -> supported
+ZA-NW-00041,Buffelspoort,status changed,draft -> supported
+ZA-NW-00043,Carousel View,status changed,draft -> supported
+ZA-NW-00044,Cashan,status changed,draft -> supported
+ZA-NW-00047,Chaneng,status changed,draft -> supported
+ZA-NW-00053,De Wildt,status changed,draft -> supported
+ZA-NW-00054,Dekameelkuil,status changed,draft -> supported
+ZA-NW-00055,Derby,status changed,draft -> supported
+ZA-NW-00056,Dertig,status changed,draft -> supported
+ZA-NW-00075,Entabeni,status changed,draft -> supported
+ZA-NW-00077,Freedom Park,status changed,draft -> supported
+ZA-NW-00082,Ga-Luka,status changed,draft -> supported
+ZA-NW-00083,Ga-Manamela,status changed,draft -> supported
+ZA-NW-00097,Geelhoutpark,status changed,draft -> supported
+ZA-NW-00101,Hartbeesfontein,status changed,draft -> supported
+ZA-NW-00105,Hebron,status changed,draft -> supported
+ZA-NW-00109,Holfontein,status changed,draft -> supported
+ZA-NW-00110,Ifafi,status changed,draft -> supported
+ZA-NW-00113,Jericho,status changed,draft -> supported
+ZA-NW-00114,Kagiso,status changed,draft -> supported
+ZA-NW-00118,Kayakulu,status changed,draft -> supported
+ZA-NW-00119,Kgabalatsane,status changed,draft -> supported
+ZA-NW-00128,Kgomo-Kgomo,status changed,draft -> supported
+ZA-NW-00131,Klipgat,status changed,draft -> supported
+ZA-NW-00132,Klipgat,status changed,draft -> supported
+ZA-NW-00134,Koffiekraal,status changed,draft -> supported
+ZA-NW-00139,Kosmos,status changed,draft -> supported
+ZA-NW-00140,Koster,status changed,draft -> supported
+ZA-NW-00143,Kromkuil,status changed,draft -> supported
+ZA-NW-00144,Kroondal,status changed,draft -> supported
+ZA-NW-00152,Ledig,status changed,draft -> supported
+ZA-NW-00156,Lefaragatlha,status changed,draft -> supported
+ZA-NW-00160,Legonyane,status changed,draft -> supported
+ZA-NW-00162,Lekgolo,status changed,draft -> supported
+ZA-NW-00171,Lerome,status changed,draft -> supported
+ZA-NW-00173,Lesetlheng,status changed,draft -> supported
+ZA-NW-00177,Lethabong,status changed,draft -> supported
+ZA-NW-00179,Letlhabile,status changed,draft -> supported
+ZA-NW-00180,Letlhabile,status changed,draft -> supported
+ZA-NW-00184,Maanhaarrand,status changed,draft -> supported
+ZA-NW-00185,Mabaalstad,status changed,draft -> supported
+ZA-NW-00190,Maboloka,status changed,draft -> supported
+ZA-NW-00227,Madidi,status changed,draft -> supported
+ZA-NW-00235,Maile,status changed,draft -> supported
+ZA-NW-00236,Maile,status changed,draft -> supported
+ZA-NW-00240,Makapaanstad,status changed,draft -> supported
+ZA-NW-00241,Makekeng,status changed,draft -> supported
+ZA-NW-00243,Makgope,status changed,draft -> supported
+ZA-NW-00265,Marikana,status changed,draft -> supported
+ZA-NW-00271,Mathibestad,status changed,draft -> supported
+ZA-NW-00279,Maubane,status changed,draft -> merged
+ZA-NW-00280,Maumong,status changed,draft -> supported
+ZA-NW-00283,Meerhof,status changed,draft -> supported
+ZA-NW-00284,Melodie,status changed,draft -> supported
+ZA-NW-00289,Mmakau,status changed,draft -> supported
+ZA-NW-00291,Mmakaunyane,status changed,draft -> supported
+ZA-NW-00293,Mmatau,status changed,draft -> supported
+ZA-NW-00295,Mmorogong,status changed,draft -> supported
+ZA-NW-00297,Modderspruit,status changed,draft -> supported
+ZA-NW-00299,Modikwe,status changed,draft -> supported
+ZA-NW-00302,Moedwil,status changed,draft -> supported
+ZA-NW-00303,Moema,status changed,draft -> supported
+ZA-NW-00305,Mogogelo,status changed,draft -> supported
+ZA-NW-00307,Mogono,status changed,draft -> supported
+ZA-NW-00310,Moiletswane,status changed,draft -> supported
+ZA-NW-00318,Mooinooi,status changed,draft -> supported
+ZA-NW-00393,Ngweding,status changed,draft -> supported
+ZA-NW-00404,Oskraal,status changed,draft -> supported
+ZA-NW-00406,Oukasie,status changed,draft -> supported
+ZA-NW-00407,Paardekraal,status changed,draft -> supported
+ZA-NW-00417,Phokeng,status changed,draft -> supported
+ZA-NW-00419,Photsaneng,status changed,draft -> supported
+ZA-NW-00422,Pitsedisulejang,status changed,draft -> supported
+ZA-NW-00424,Proteapark,status changed,draft -> supported
+ZA-NW-00426,Rabokala,status changed,draft -> supported
+ZA-NW-00435,Rankelenyane,status changed,draft -> supported
+ZA-NW-00441,Reagile,status changed,draft -> supported
+ZA-NW-00451,Rustenburg,status changed,draft -> supported
+ZA-NW-00452,Rustenburg North,status changed,draft -> supported
+ZA-NW-00491,Safari Gardens,status changed,draft -> supported
+ZA-NW-00496,Schoemansville,status changed,draft -> supported
+ZA-NW-00500,Segwaelane,status changed,draft -> supported
+ZA-NW-00509,Sesobe,status changed,draft -> supported
+ZA-NW-00511,Shakung,status changed,draft -> supported
+ZA-NW-00512,Silkaatskop,status changed,draft -> supported
+ZA-NW-00514,Silveroaks,status changed,draft -> merged
+ZA-NW-00515,Silwerkrans,status changed,draft -> supported
+ZA-NW-00519,Sonop,status changed,draft -> supported
+ZA-NW-00520,Soshanguve,status changed,draft -> supported
+ZA-NW-00525,Swartbooistad,status changed,draft -> supported
+ZA-NW-00528,Swartruggens,status changed,draft -> supported
+ZA-NW-00532,Thekwane,status changed,draft -> supported
+ZA-NW-00535,Thulwe,status changed,draft -> supported
+ZA-NW-00537,Tlapa,status changed,draft -> supported
+ZA-NW-00540,Tlhabane,status changed,draft -> supported
+ZA-NW-00541,Tlhabane West,status changed,draft -> supported
+ZA-NW-00550,Tsitsing,status changed,draft -> supported
+ZA-NW-00555,Uitkyk,status changed,draft -> supported
+ZA-NW-00558,Vlakfontein,status changed,draft -> supported
+ZA-NW-00559,Vlakfontein,status changed,draft -> supported
+ZA-NW-00566,Welgeval,status changed,draft -> supported
+ZA-NW-00572,Wonderkop,status changed,draft -> supported
+ZA-NW-00575,Zinniaville,status changed,draft -> supported
+ZA-NW-00576,Adamayview,status changed,draft -> supported
+ZA-NW-00577,Alabama,status changed,draft -> supported
+ZA-NW-00579,Baille Park,status changed,draft -> supported
+ZA-NW-00582,Boskop,status changed,draft -> supported
+ZA-NW-00585,Buffelsfontein,status changed,draft -> merged
+ZA-NW-00587,Cachet,status changed,draft -> supported
+ZA-NW-00589,Collerville,status changed,draft -> supported
+ZA-NW-00590,Dassierand,status changed,draft -> supported
+ZA-NW-00592,Dawkinsville,status changed,draft -> supported
+ZA-NW-00595,Dominionville,status changed,draft -> supported
+ZA-NW-00596,Doringkruin,status changed,draft -> supported
+ZA-NW-00600,Elandia,status changed,draft -> supported
+ZA-NW-00601,Elandsheuwel,status changed,draft -> supported
+ZA-NW-00603,Flamwood,status changed,draft -> supported
+ZA-NW-00604,Flimieda,status changed,draft -> supported
+ZA-NW-00605,Freemanville,status changed,draft -> supported
+ZA-NW-00610,Grimbeekpark,status changed,draft -> supported
+ZA-NW-00613,Hartbeesfontein,status changed,draft -> supported
+ZA-NW-00616,Ikageng,status changed,draft -> supported
+ZA-NW-00617,Ikageng,status changed,draft -> merged
+ZA-NW-00618,Irenepark,status changed,draft -> supported
+ZA-NW-00619,Jouberton,status changed,draft -> supported
+ZA-NW-00621,Kanana,status changed,draft -> supported
+ZA-NW-00622,Kgakala,status changed,draft -> supported
+ZA-NW-00623,Khuma,status changed,draft -> supported
+ZA-NW-00624,Klerksdorp,status changed,draft -> supported
+ZA-NW-00630,La Hoff,status changed,draft -> supported
+ZA-NW-00632,Lebaleng,status changed,draft -> supported
+ZA-NW-00633,Leeudoringstad,status changed,draft -> supported
+ZA-NW-00634,Lindequesdrif,status changed,draft -> supported
+ZA-NW-00636,Makokskraal,status changed,draft -> supported
+ZA-NW-00637,Makwassie,status changed,draft -> supported
+ZA-NW-00638,Manzilpark,status changed,draft -> supported
+ZA-NW-00685,Meiringspark,status changed,draft -> supported
+ZA-NW-00688,Mohadin,status changed,draft -> supported
+ZA-NW-00689,Mooibank,status changed,draft -> supported
+ZA-NW-00691,Neserhof,status changed,draft -> supported
+ZA-NW-00693,Nooitgedacht,status changed,draft -> supported
+ZA-NW-00695,Noupoort,status changed,draft -> supported
+ZA-NW-00699,Orkney,status changed,draft -> supported
+ZA-NW-00700,Oudorp,status changed,draft -> supported
+ZA-NW-00701,Pienaarsdorp,status changed,draft -> supported
+ZA-NW-00702,Potchefstroom,status changed,draft -> supported
+ZA-NW-00704,Promosa,status changed,draft -> supported
+ZA-NW-00708,Roosheuwel,status changed,draft -> supported
+ZA-NW-00712,Sakhrol,status changed,draft -> supported
+ZA-NW-00713,Songloed,status changed,draft -> supported
+ZA-NW-00715,Stilfontein,status changed,draft -> supported
+ZA-NW-00718,Tigane,status changed,draft -> supported
+ZA-NW-00747,Tshing,status changed,draft -> supported
+ZA-NW-00748,Tswelelang,status changed,draft -> supported
+ZA-NW-00751,Umzimhle,status changed,draft -> supported
+ZA-NW-00752,Uraniaville,status changed,draft -> supported
+ZA-NW-00753,Vaal Reefs,status changed,draft -> supported
+ZA-NW-00754,Van der Hoffpark,status changed,draft -> supported
+ZA-NW-00755,Ventersdorp,status changed,draft -> supported
+ZA-NW-00764,Wilkeville,status changed,draft -> supported
+ZA-NW-00765,Wilkoppies,status changed,draft -> supported
+ZA-NW-00769,Witpoort,status changed,draft -> supported
+ZA-NW-00770,Wolmaransstad,status changed,draft -> supported
+ZA-NW-00775,Amalia,status changed,draft -> supported
+ZA-NW-00783,Boitumelong,status changed,draft -> supported
+ZA-NW-00792,Christiana,status changed,draft -> supported
+ZA-NW-00794,Colridge,status changed,draft -> supported
+ZA-NW-00822,Geluksoord,status changed,draft -> supported
+ZA-NW-00825,Goodwood,status changed,draft -> supported
+ZA-NW-00855,Huhudi,status changed,draft -> supported
+ZA-NW-00857,Ipelegeng,status changed,draft -> supported
+ZA-NW-00876,Kagiso,status changed,draft -> supported
+ZA-NW-00877,Kagiso,status changed,draft -> supported
+ZA-NW-00884,Kgokgole,status changed,draft -> supported
+ZA-NW-00927,Magogong,status changed,draft -> supported
+ZA-NW-00943,Maphoitsile,status changed,draft -> supported
+ZA-NW-00957,Migdol,status changed,draft -> supported
+ZA-NW-00971,Mokgareng,status changed,draft -> merged
+ZA-NW-01009,Pomfret,status changed,draft -> supported
+ZA-NW-01012,Pudimoe,status changed,draft -> supported
+ZA-NW-01024,Schweizer-Reneke,status changed,draft -> supported
+ZA-NW-01036,Stella,status changed,draft -> supported
+ZA-NW-01037,Stella,status changed,draft -> supported
+ZA-NW-01065,Vryburg,status changed,draft -> supported
+ZA-NW-01073,Agisanang,status changed,draft -> supported
+ZA-NW-01077,Bakerville,status changed,draft -> supported
+ZA-NW-01082,Biesiesvlei,status changed,draft -> supported
+ZA-NW-01083,Blydeville,status changed,draft -> supported
+ZA-NW-01084,Bodenstein,status changed,draft -> supported
+ZA-NW-01085,Bodibe,status changed,draft -> supported
+ZA-NW-01086,Bodibe,status changed,draft -> supported
+ZA-NW-01087,Boikhutso,status changed,draft -> supported
+ZA-NW-01096,Braklaagte,status changed,draft -> supported
+ZA-NW-01098,Burgersdorp,status changed,draft -> supported
+ZA-NW-01100,Coligny,status changed,draft -> supported
+ZA-NW-01102,Danville,status changed,draft -> supported
+ZA-NW-01105,Delareyville,status changed,draft -> supported
+ZA-NW-01110,Disaneng,status changed,draft -> supported
+ZA-NW-01154,Ga-Motlatla,status changed,draft -> supported
+ZA-NW-01166,Gerdau,status changed,draft -> supported
+ZA-NW-01167,Geysdorp,status changed,draft -> supported
+ZA-NW-01169,Golf View,status changed,draft -> supported
+ZA-NW-01178,Gopane,status changed,draft -> supported
+ZA-NW-01182,Groot-Marico,status changed,draft -> supported
+ZA-NW-01188,Ikageleng,status changed,draft -> supported
+ZA-NW-01191,Itekeng,status changed,draft -> supported
+ZA-NW-01192,Itsoseng,status changed,draft -> supported
+ZA-NW-01207,Khunwana,status changed,draft -> supported
+ZA-NW-01208,Kieserville,status changed,draft -> supported
+ZA-NW-01212,Kopela,status changed,draft -> supported
+ZA-NW-01229,Lehurutshe,status changed,draft -> supported
+ZA-NW-01236,Libertas,status changed,draft -> supported
+ZA-NW-01237,Lichtenburg,status changed,draft -> supported
+ZA-NW-01247,Lomanyaneng,status changed,draft -> merged
+ZA-NW-01249,Lotlhakane,status changed,draft -> supported
+ZA-NW-01263,Madibogo,status changed,draft -> merged
+ZA-NW-01267,Magogoe,status changed,draft -> supported
+ZA-NW-01268,Magogoe,status changed,draft -> merged
+ZA-NW-01270,Mahikeng,status changed,draft -> supported
+ZA-NW-01312,Makhubung,status changed,draft -> supported
+ZA-NW-01331,Masibi,status changed,draft -> supported
+ZA-NW-01332,Masutlhe,status changed,draft -> supported
+ZA-NW-01346,Mmabatho,status changed,draft -> supported
+ZA-NW-01350,Modimola,status changed,draft -> supported
+ZA-NW-01364,Moletsamongwe,status changed,draft -> merged
+ZA-NW-01367,Montshiwa,status changed,draft -> supported
+ZA-NW-01375,Motlhabeng,status changed,draft -> supported
+ZA-NW-01377,Motsoseng,status changed,draft -> supported
+ZA-NW-01387,Ntsweletsoku,status changed,draft -> supported
+ZA-NW-01390,Ottosdal,status changed,draft -> supported
+ZA-NW-01391,Ottoshoop,status changed,draft -> supported
+ZA-NW-01403,Ramosadi,status changed,draft -> supported
+ZA-NW-01441,Riviera Park,status changed,draft -> supported
+ZA-NW-01451,Sannieshof,status changed,draft -> supported
+ZA-NW-01464,Setlagole,status changed,draft -> supported
+ZA-NW-01476,Slurry,status changed,draft -> supported
+ZA-NW-01478,Springbokpan,status changed,draft -> supported
+ZA-NW-01488,Thusong,status changed,draft -> supported
+ZA-NW-01491,Tlhabologang,status changed,draft -> supported
+ZA-NW-01498,Tsetse,status changed,draft -> supported
+ZA-NW-01520,Verdwaal,status changed,draft -> supported
+ZA-NW-01521,Verdwaal,status changed,draft -> merged
+ZA-NW-01522,Vermaas,status changed,draft -> supported
+ZA-NW-01533,Zeerust,status changed,draft -> supported
+ZA-NW-01534,Azalea Park,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01535,Birdwood Estate,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01536,Bleskop,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01537,Boitekong Ext 26,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01538,Boitekong Ext 3,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01539,Boschdal,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01540,Bushveld View Estate,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01541,Delela,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01542,Ga-Phiri(Mabalstad),added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01543,Helam Mine Village,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01544,Hex River Village Security Estade,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01545,Hexriver Livestyle Estade,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01546,Ikemeleng,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01547,Kanana,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01548,Karlienpark,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01549,Katnagel(Meretlwana),added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01550,Kgale,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01551,Khalanyoni,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01552,Legkraal Village,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01553,Letlhakaneng,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01554,MabeSkraal(Tlhakong),added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01555,Magareng,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01556,Meriting,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01557,Meriting Unit 3,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01558,Millvate Golf Estate,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01559,Moeka,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01560,Mogwase,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01561,Moreteletsi,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01562,Motlhabe Village,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01563,Ngweding Village,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01564,Obakeng,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01565,Platinum Mall,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01566,Platinum Village,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01567,Ramochana,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01568,Ramoga Section,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01569,Red Chair Cottage,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01570,Roan Ridge Security Estate,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01571,Rustenburg Oos Einde,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01572,Seasons Lifestyle Estate,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01573,Sefikile Village,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01574,Seraleng,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01575,Sunrise Park,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01576,The Coves,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01577,Tlokweng Silwerkrans,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01578,Waterfall Mall,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01579,Waterkloof Hill Estate,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01580,Xanadu,added,"neighbourhood, Bojanala Platinum District Municipality"
+ZA-NW-01581,Boikhutso,added,"neighbourhood, Dr Kenneth Kaunda District Municipality"
+ZA-NW-01582,DeLand Estate,added,"neighbourhood, Dr Kenneth Kaunda District Municipality"
+ZA-NW-01583,Hillside Estate,added,"neighbourhood, Dr Kenneth Kaunda District Municipality"
+ZA-NW-01584,Industria,added,"neighbourhood, Dr Kenneth Kaunda District Municipality"
+ZA-NW-01585,Lesedi,added,"neighbourhood, Dr Kenneth Kaunda District Municipality"
+ZA-NW-01586,Oewersig,added,"neighbourhood, Dr Kenneth Kaunda District Municipality"
+ZA-NW-01587,Riverwalk,added,"neighbourhood, Dr Kenneth Kaunda District Municipality"
+ZA-NW-01588,Tuscany Ridge Estate,added,"neighbourhood, Dr Kenneth Kaunda District Municipality"
+ZA-NW-01589,Ukutula Eco Estate,added,"neighbourhood, Dr Kenneth Kaunda District Municipality"
+ZA-NW-01590,Waterberry Heights,added,"neighbourhood, Dr Kenneth Kaunda District Municipality"
+ZA-NW-01591,Imperial,added,"neighbourhood, Ngaka Modiri Molema District Municipality"
+ZA-NW-01592,Industrial Site,added,"neighbourhood, Ngaka Modiri Molema District Municipality"
+ZA-NW-01593,Lekoko,added,"neighbourhood, Ngaka Modiri Molema District Municipality"
+ZA-NW-01594,Mmabatho Unit 1,added,"neighbourhood, Ngaka Modiri Molema District Municipality"
+ZA-NW-01595,Setlopo Village,added,"neighbourhood, Ngaka Modiri Molema District Municipality"
+ZA-NW-01596,Shalimar Park,added,"neighbourhood, Ngaka Modiri Molema District Municipality"

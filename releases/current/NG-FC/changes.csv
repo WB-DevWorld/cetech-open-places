@@ -1,5 +1,114 @@
 place_id,name,change,detail
-NG-FC-00002,Abaji,status changed,needs_check -> merged
-NG-FC-00047,Bwari,status changed,needs_check -> merged
-NG-FC-00090,Bamburu,status changed,draft -> merged
-NG-FC-00248,Kwali,status changed,draft -> merged
+NG-FC-00001,Abaji,status changed,draft -> supported
+NG-FC-00006,Bassa,status changed,draft -> supported
+NG-FC-00011,Gawu,status changed,draft -> supported
+NG-FC-00016,Kwakwa,status changed,draft -> supported
+NG-FC-00021,Nanda,status changed,draft -> supported
+NG-FC-00022,Nuku,status changed,draft -> supported
+NG-FC-00038,Yaba,status changed,draft -> supported
+NG-FC-00046,Bwari,status changed,draft -> supported
+NG-FC-00051,Durumi,status changed,draft -> supported
+NG-FC-00061,Kaima,status changed,draft -> supported
+NG-FC-00062,Karako,status changed,draft -> supported
+NG-FC-00072,Padan-Gwari,status changed,draft -> supported
+NG-FC-00075,Runji,status changed,draft -> supported
+NG-FC-00077,Sagwari,status changed,draft -> supported
+NG-FC-00079,Share,status changed,draft -> supported
+NG-FC-00087,Anagada,status changed,draft -> supported
+NG-FC-00097,Dobi,status changed,draft -> supported
+NG-FC-00098,Dobi,status changed,draft -> supported
+NG-FC-00110,Gurfata,status changed,draft -> supported
+NG-FC-00118,ikwa,status changed,draft -> supported
+NG-FC-00122,Kaida,status changed,draft -> supported
+NG-FC-00128,Paiko,status changed,draft -> supported
+NG-FC-00135,Tunga Maje,status changed,draft -> supported
+NG-FC-00138,Zuba,status changed,draft -> supported
+NG-FC-00148,Dafara,status changed,draft -> supported
+NG-FC-00156,Gashe,status changed,draft -> supported
+NG-FC-00158,Gaube,status changed,draft -> supported
+NG-FC-00167,Gwargwada,status changed,draft -> supported
+NG-FC-00168,Gwargwada,status changed,draft -> supported
+NG-FC-00169,Gwari,status changed,draft -> supported
+NG-FC-00171,Kabi,status changed,draft -> supported
+NG-FC-00176,Kasada,status changed,draft -> supported
+NG-FC-00177,Kashimoro,status changed,draft -> supported
+NG-FC-00179,Kpako,status changed,draft -> supported
+NG-FC-00180,Kuje,status changed,draft -> supported
+NG-FC-00184,Kusaki,status changed,draft -> supported
+NG-FC-00196,Rubochi,status changed,draft -> supported
+NG-FC-00206,Tukuba,status changed,draft -> supported
+NG-FC-00216,Zagabutu,status changed,draft -> supported
+NG-FC-00219,Zongo,status changed,draft -> supported
+NG-FC-00225,Dafa,status changed,draft -> supported
+NG-FC-00226,Dafa,status changed,draft -> supported
+NG-FC-00237,Gomani,status changed,draft -> supported
+NG-FC-00241,Kamadi,status changed,draft -> supported
+NG-FC-00245,Kundu,status changed,draft -> supported
+NG-FC-00246,Kwaita,status changed,draft -> supported
+NG-FC-00247,Kwakoto,status changed,draft -> supported
+NG-FC-00249,Kwali,status changed,draft -> supported
+NG-FC-00259,Sheda,status changed,draft -> supported
+NG-FC-00260,Sukuku,status changed,draft -> supported
+NG-FC-00261,Sukuku,status changed,draft -> supported
+NG-FC-00264,Tampe,status changed,draft -> supported
+NG-FC-00268,Wako,status changed,draft -> supported
+NG-FC-00271,Yangoji,status changed,draft -> supported
+NG-FC-00272,Yebu,status changed,draft -> supported
+NG-FC-00273,Abuja,status changed,draft -> supported
+NG-FC-00277,Anguwan Bako,status changed,draft -> supported
+NG-FC-00283,Asokoro,status changed,draft -> supported
+NG-FC-00288,Barwa,status changed,draft -> supported
+NG-FC-00289,Bassa,status changed,draft -> supported
+NG-FC-00302,Durumi,status changed,draft -> supported
+NG-FC-00311,Galadimawa,status changed,draft -> supported
+NG-FC-00314,Garki,status changed,draft -> supported
+NG-FC-00315,Garki,status changed,draft -> merged
+NG-FC-00318,Garki II,status changed,draft -> supported
+NG-FC-00337,Guidna,status changed,draft -> supported
+NG-FC-00339,Guzape,status changed,draft -> supported
+NG-FC-00341,Gwagwa,status changed,draft -> supported
+NG-FC-00345,Gwari,status changed,draft -> supported
+NG-FC-00346,Gwarinpa,status changed,draft -> supported
+NG-FC-00363,Jikoyi,status changed,draft -> supported
+NG-FC-00364,Jikwoyi,status changed,draft -> supported
+NG-FC-00370,Kabusa,status changed,draft -> supported
+NG-FC-00373,Kado,status changed,draft -> merged
+NG-FC-00376,Kagini,status changed,draft -> supported
+NG-FC-00377,Karmajiji,status changed,draft -> supported
+NG-FC-00379,Karsana,status changed,draft -> supported
+NG-FC-00380,Karshi,status changed,draft -> supported
+NG-FC-00381,Karshi,status changed,draft -> supported
+NG-FC-00382,Karu,status changed,draft -> supported
+NG-FC-00386,Katampe,status changed,draft -> supported
+NG-FC-00388,Kaura,status changed,draft -> supported
+NG-FC-00391,Ketti,status changed,draft -> supported
+NG-FC-00400,Kugbo,status changed,draft -> supported
+NG-FC-00405,Kurudu,status changed,draft -> supported
+NG-FC-00406,Kurunduma,status changed,draft -> supported
+NG-FC-00412,Lugbe,status changed,draft -> supported
+NG-FC-00414,Mabushi,status changed,draft -> supported
+NG-FC-00416,Maitama,status changed,draft -> supported
+NG-FC-00427,Nyanya,status changed,draft -> supported
+NG-FC-00429,Orozo,status changed,draft -> supported
+NG-FC-00430,Paipe,status changed,draft -> supported
+NG-FC-00433,Pasali,status changed,draft -> supported
+NG-FC-00437,Pyakasa,status changed,draft -> supported
+NG-FC-00459,Tasha,status changed,draft -> supported
+NG-FC-00468,Utako,status changed,draft -> supported
+NG-FC-00473,Wumba,status changed,draft -> supported
+NG-FC-00476,Wuse,status changed,draft -> supported
+NG-FC-00478,Wuse II,status changed,draft -> supported
+NG-FC-00487,Zimbabwe,status changed,draft -> supported
+NG-FC-00489,Alpines,added,"neighbourhood, Municipal Area Council"
+NG-FC-00490,Aso Grove Estate,added,"neighbourhood, Municipal Area Council"
+NG-FC-00491,Basic Estate,added,"neighbourhood, Municipal Area Council"
+NG-FC-00492,Cosgrove Estate,added,"neighbourhood, Municipal Area Council"
+NG-FC-00493,Efab Global Estate,added,"neighbourhood, Municipal Area Council"
+NG-FC-00494,Efab Sun City Estate,added,"neighbourhood, Municipal Area Council"
+NG-FC-00495,FCDA Housing Estate,added,"neighbourhood, Municipal Area Council"
+NG-FC-00496,Julius Berger Lifecamp,added,"neighbourhood, Municipal Area Council"
+NG-FC-00497,Patnasonic Estate,added,"neighbourhood, Municipal Area Council"
+NG-FC-00498,Royal Anchor Estate,added,"neighbourhood, Municipal Area Council"
+NG-FC-00499,Southern Bridge City,added,"neighbourhood, Municipal Area Council"
+NG-FC-00500,Spring Meadows Estate,added,"neighbourhood, Municipal Area Council"
+NG-FC-00501,Trademore Estate,added,"neighbourhood, Municipal Area Council"

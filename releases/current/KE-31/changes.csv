@@ -1,0 +1,203 @@
+place_id,name,change,detail
+KE-31-00012,Bahati,status changed,draft -> supported
+KE-31-00040,Dundori,status changed,draft -> supported
+KE-31-00049,Giachon'ge,status changed,draft -> supported
+KE-31-00057,Heshima,status changed,draft -> supported
+KE-31-00070,Kabatini,status changed,draft -> supported
+KE-31-00101,Kiamaina,status changed,draft -> supported
+KE-31-00102,Kiambiriria,status changed,draft -> supported
+KE-31-00155,Mbaruk,status changed,draft -> supported
+KE-31-00171,Mugumoini,status changed,draft -> supported
+KE-31-00184,Mwaki Mugi,status changed,draft -> supported
+KE-31-00193,Ndege,status changed,draft -> supported
+KE-31-00237,Tabuga,status changed,draft -> supported
+KE-31-00264,Wanyororo A,status changed,draft -> supported
+KE-31-00265,Wanyororo Area,status changed,draft -> supported
+KE-31-00314,Elementaita,status changed,draft -> supported
+KE-31-00335,Gilgil,status changed,draft -> supported
+KE-31-00354,Kabati,status changed,draft -> supported
+KE-31-00385,Karati,status changed,draft -> supported
+KE-31-00391,Kasarani,status changed,draft -> supported
+KE-31-00392,Kasarani,status changed,draft -> supported
+KE-31-00410,Kikopey,status changed,draft -> supported
+KE-31-00412,Kiptangwanyi,status changed,draft -> supported
+KE-31-00443,Malewa,status changed,draft -> merged
+KE-31-00529,Nyondia,status changed,draft -> supported
+KE-31-00535,Olepolos,status changed,draft -> supported
+KE-31-00536,Olesirwa,status changed,draft -> supported
+KE-31-00574,Tangitano,status changed,draft -> supported
+KE-31-00595,Workers,status changed,draft -> supported
+KE-31-00609,Baraget,status changed,draft -> supported
+KE-31-00684,Kabianga,status changed,draft -> supported
+KE-31-00692,Kamara,status changed,draft -> supported
+KE-31-00736,Kerisa,status changed,draft -> merged
+KE-31-00783,Kiptororo,status changed,draft -> supported
+KE-31-00792,Koige,status changed,draft -> supported
+KE-31-00807,Kuresoi,status changed,draft -> supported
+KE-31-00814,Langwenda,status changed,draft -> supported
+KE-31-00821,London,status changed,draft -> supported
+KE-31-00829,Matuiku,status changed,draft -> supported
+KE-31-00831,Mau Summit,status changed,draft -> supported
+KE-31-00834,Mawingu,status changed,draft -> supported
+KE-31-00872,Mutukanio,status changed,draft -> supported
+KE-31-00890,Nyota,status changed,draft -> supported
+KE-31-00916,Setkotes,status changed,draft -> supported
+KE-31-00985,Tinet,status changed,draft -> supported
+KE-31-01018,Amalo,status changed,draft -> supported
+KE-31-01056,Chebotoi,status changed,draft -> supported
+KE-31-01091,Chesoen,status changed,draft -> supported
+KE-31-01102,Emitik,status changed,draft -> supported
+KE-31-01113,Ingobor,status changed,draft -> supported
+KE-31-01114,Irongo,status changed,draft -> supported
+KE-31-01144,Kapchorwa,status changed,draft -> supported
+KE-31-01195,Kapyemit,status changed,draft -> supported
+KE-31-01204,Keringet,status changed,draft -> supported
+KE-31-01205,Keringet,status changed,draft -> supported
+KE-31-01208,Kibirech,status changed,draft -> supported
+KE-31-01246,Kipsonoi,status changed,draft -> supported
+KE-31-01275,Kirobon,status changed,draft -> supported
+KE-31-01278,Koisegut,status changed,draft -> supported
+KE-31-01322,Milimet,status changed,draft -> supported
+KE-31-01325,Mukuki,status changed,draft -> supported
+KE-31-01350,Ribot,status changed,draft -> supported
+KE-31-01458,Arimi,status changed,draft -> supported
+KE-31-01472,chandera,status changed,draft -> supported
+KE-31-01485,Elburgon,status changed,draft -> supported
+KE-31-01538,Kapcholola,status changed,draft -> supported
+KE-31-01587,Kiptunga,status changed,draft -> supported
+KE-31-01600,Lawina,status changed,draft -> supported
+KE-31-01607,mariashoni,status changed,draft -> supported
+KE-31-01612,Matumaini,status changed,draft -> supported
+KE-31-01619,Michina,status changed,draft -> supported
+KE-31-01629,Molo,status changed,draft -> supported
+KE-31-01646,Mukinyai,status changed,draft -> supported
+KE-31-01671,Ndimu,status changed,draft -> supported
+KE-31-01733,Turi,status changed,draft -> supported
+KE-31-01791,Gameview,status changed,draft -> supported
+KE-31-01864,Karagita,status changed,draft -> supported
+KE-31-01894,Kijabe,status changed,draft -> supported
+KE-31-01900,Kinungi,status changed,draft -> supported
+KE-31-01915,Kiwanja Ndege,status changed,draft -> supported
+KE-31-01917,Kongoni,status changed,draft -> supported
+KE-31-01956,Mai Mahiu,status changed,draft -> supported
+KE-31-01963,Mararo,status changed,draft -> supported
+KE-31-01969,Millimani,status changed,draft -> supported
+KE-31-02001,Naivasha,status changed,draft -> supported
+KE-31-02026,Nyamathi,status changed,draft -> supported
+KE-31-02050,Panda,status changed,draft -> supported
+KE-31-02067,Ruiru,status changed,draft -> supported
+KE-31-02077,Satelite,status changed,draft -> supported
+KE-31-02132,Biashara,status changed,draft -> supported
+KE-31-02133,Biashara,status changed,draft -> supported
+KE-31-02164,Flamingo,status changed,draft -> supported
+KE-31-02167,Free Area,status changed,draft -> supported
+KE-31-02183,Kabachia,status changed,draft -> supported
+KE-31-02199,Kiondo,status changed,draft -> supported
+KE-31-02200,Kiratina,status changed,draft -> supported
+KE-31-02204,Kivumbini,status changed,draft -> supported
+KE-31-02215,Lanet,status changed,draft -> supported
+KE-31-02216,Langa Langa,status changed,draft -> supported
+KE-31-02252,Nakuru,status changed,draft -> supported
+KE-31-02302,Barut,status changed,draft -> supported
+KE-31-02334,Kenlands,status changed,draft -> supported
+KE-31-02340,Kipsimbol,status changed,draft -> supported
+KE-31-02367,Mwariki,status changed,draft -> supported
+KE-31-02369,Nakuru West,status changed,draft -> supported
+KE-31-02380,Rhoda,status changed,draft -> supported
+KE-31-02382,Shabab,status changed,draft -> supported
+KE-31-02388,Soko Mjinga,status changed,draft -> supported
+KE-31-02392,Technology,status changed,draft -> supported
+KE-31-02411,Bagaria,status changed,draft -> supported
+KE-31-02437,Chematich,status changed,draft -> supported
+KE-31-02509,Jewathu,status changed,draft -> supported
+KE-31-02542,Kapkembu,status changed,draft -> supported
+KE-31-02560,Kenyatta,status changed,draft -> supported
+KE-31-02567,Kianjoya,status changed,draft -> supported
+KE-31-02596,Kiptulel,status changed,draft -> supported
+KE-31-02601,Kiriri,status changed,draft -> supported
+KE-31-02625,Lare,status changed,draft -> supported
+KE-31-02631,Likia,status changed,draft -> supported
+KE-31-02639,Lusiru,status changed,draft -> supported
+KE-31-02649,Mau Narok,status changed,draft -> supported
+KE-31-02650,Mauche,status changed,draft -> supported
+KE-31-02685,Mununga,status changed,draft -> supported
+KE-31-02718,Nessuiet,status changed,draft -> supported
+KE-31-02729,Njoro,status changed,draft -> supported
+KE-31-02735,Nyandimu,status changed,draft -> supported
+KE-31-02761,Segutiet,status changed,draft -> supported
+KE-31-02768,Siapei,status changed,draft -> supported
+KE-31-02822,Tipis,status changed,draft -> supported
+KE-31-02852,Athinai,status changed,draft -> supported
+KE-31-02855,Banita,status changed,draft -> supported
+KE-31-02863,Barina,status changed,draft -> supported
+KE-31-02867,Bethesda,status changed,draft -> supported
+KE-31-02890,Chemasis,status changed,draft -> supported
+KE-31-02892,Chepseon,status changed,draft -> supported
+KE-31-02913,Gicheha,status changed,draft -> supported
+KE-31-02923,Kabarak,status changed,draft -> supported
+KE-31-02926,Kamonong,status changed,draft -> supported
+KE-31-02929,Kampi Ya Moto,status changed,draft -> supported
+KE-31-02934,Kandutura,status changed,draft -> supported
+KE-31-02962,Kapsetek,status changed,draft -> supported
+KE-31-02976,Kenya,status changed,draft -> supported
+KE-31-02983,Kiamunyi,status changed,draft -> supported
+KE-31-02999,Kimomora,status changed,draft -> supported
+KE-31-03014,Kokwomoi,status changed,draft -> supported
+KE-31-03029,Lomolo,status changed,draft -> supported
+KE-31-03054,Makiki,status changed,draft -> supported
+KE-31-03065,Mercy Njeri,status changed,draft -> supported
+KE-31-03086,Muthiga,status changed,draft -> supported
+KE-31-03089,Mwiteithia,status changed,draft -> supported
+KE-31-03097,Nessuit,status changed,draft -> supported
+KE-31-03099,Ngata,status changed,draft -> supported
+KE-31-03126,Ranjuera,status changed,draft -> supported
+KE-31-03130,Rongai,status changed,draft -> supported
+KE-31-03131,Rongai,status changed,draft -> supported
+KE-31-03136,Ruiyobei,status changed,draft -> supported
+KE-31-03138,Salgaa,status changed,draft -> supported
+KE-31-03157,Solai,status changed,draft -> supported
+KE-31-03162,Sunshine,status changed,draft -> supported
+KE-31-03192,Viwanda,status changed,draft -> supported
+KE-31-03218,Canyon,status changed,draft -> supported
+KE-31-03230,Gaston,status changed,draft -> supported
+KE-31-03254,Gitura,status changed,draft -> supported
+KE-31-03266,Kabazi,status changed,draft -> supported
+KE-31-03304,Kianoe Kirima,status changed,draft -> supported
+KE-31-03321,Kirima,status changed,draft -> supported
+KE-31-03322,Kirima,status changed,draft -> supported
+KE-31-03334,Lasit,status changed,draft -> supported
+KE-31-03342,Makutano,status changed,draft -> supported
+KE-31-03345,Maombi,status changed,draft -> supported
+KE-31-03350,Marana,status changed,draft -> supported
+KE-31-03402,Ndonga,status changed,draft -> supported
+KE-31-03405,Ngamini,status changed,draft -> supported
+KE-31-03412,Nguba,status changed,draft -> supported
+KE-31-03418,Olbonata,status changed,draft -> supported
+KE-31-03419,Olmanyatta,status changed,draft -> supported
+KE-31-03441,Solai,status changed,draft -> supported
+KE-31-03446,Subukia,status changed,draft -> supported
+KE-31-03447,Subukia,status changed,draft -> supported
+KE-31-03448,Subukia,status changed,draft -> merged
+KE-31-03449,Subukia Valley,status changed,draft -> supported
+KE-31-03467,Kongasis,added,"suburb, Gilgil"
+KE-31-03468,Mbaruk,added,"suburb, Gilgil"
+KE-31-03469,Sirikwa,added,"suburb, Kuresoi North"
+KE-31-03470,Amalo,added,"suburb, Kuresoi South"
+KE-31-03471,Kiptagich,added,"suburb, Kuresoi South"
+KE-31-03472,Mariashoni,added,"suburb, Molo"
+KE-31-03473,Hells Gate,added,"suburb, Naivasha"
+KE-31-03474,Mai Mahiu,added,"suburb, Naivasha"
+KE-31-03475,Maiella,added,"suburb, Naivasha"
+KE-31-03476,Naivasha Town,added,"neighbourhood, Naivasha"
+KE-31-03477,Olkaria,added,"suburb, Naivasha"
+KE-31-03478,Viwandani,added,"suburb, Naivasha"
+KE-31-03479,Menengai,added,"suburb, Nakuru East"
+KE-31-03480,Afraha,added,"suburb, Nakuru West"
+KE-31-03481,London,added,"suburb, Nakuru West"
+KE-31-03482,Kihingo,added,"suburb, Njoro"
+KE-31-03483,Mosop,added,"suburb, Rongai"
+KE-31-03484,Olive Inn,added,"neighbourhood, Rongai"
+KE-31-03485,Soin,added,"suburb, Rongai"
+KE-31-03486,Sumeek,added,"suburb, Rongai"
+KE-31-03487,Visoi,added,"suburb, Rongai"
+KE-31-03488,Waseges,added,"suburb, Subukia"

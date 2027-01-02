@@ -1,0 +1,113 @@
+place_id,name,change,detail
+KE-16-00007,Monianku,status changed,draft -> supported
+KE-16-00008,Muma,status changed,draft -> supported
+KE-16-00009,Ndonyo,status changed,draft -> supported
+KE-16-00020,Buyonge,status changed,draft -> supported
+KE-16-00021,Gakero,status changed,draft -> supported
+KE-16-00023,Kebere,status changed,draft -> supported
+KE-16-00024,Misesi,status changed,draft -> supported
+KE-16-00029,Tendere,status changed,draft -> supported
+KE-16-00033,Marongo,status changed,draft -> supported
+KE-16-00035,Nduru,status changed,draft -> supported
+KE-16-00037,Nyakembene,status changed,draft -> supported
+KE-16-00040,Tabaka,status changed,draft -> supported
+KE-16-00044,Kenyenya,status changed,draft -> supported
+KE-16-00045,Kiango,status changed,draft -> supported
+KE-16-00048,Magenche,status changed,draft -> supported
+KE-16-00049,Mogonga,status changed,draft -> supported
+KE-16-00050,Mokubo,status changed,draft -> supported
+KE-16-00052,Nyabitunwa,status changed,draft -> supported
+KE-16-00054,Nyakorere,status changed,draft -> supported
+KE-16-00055,Nyamesocho,status changed,draft -> supported
+KE-16-00057,Sengera,status changed,draft -> supported
+KE-16-00058,Birongo,status changed,draft -> supported
+KE-16-00059,Bobaracho,status changed,draft -> supported
+KE-16-00062,Irondi,status changed,draft -> supported
+KE-16-00065,Kegati,status changed,draft -> supported
+KE-16-00066,Keumbu,status changed,draft -> supported
+KE-16-00067,Kiogoro,status changed,draft -> supported
+KE-16-00068,Kisii,status changed,draft -> supported
+KE-16-00069,Masongo,status changed,draft -> supported
+KE-16-00070,Matunwa,status changed,draft -> supported
+KE-16-00074,Nyaguta,status changed,draft -> supported
+KE-16-00075,Nyalsia,status changed,draft -> supported
+KE-16-00076,Nyamagwa,status changed,draft -> supported
+KE-16-00078,Nyanturago,status changed,draft -> supported
+KE-16-00079,Nyataro,status changed,draft -> supported
+KE-16-00080,Otamba,status changed,draft -> supported
+KE-16-00081,Riondonga,status changed,draft -> supported
+KE-16-00082,Bogiakumu,status changed,draft -> supported
+KE-16-00083,Bogitaa,status changed,draft -> supported
+KE-16-00093,Riana,status changed,draft -> supported
+KE-16-00095,Getare,status changed,draft -> supported
+KE-16-00097,Kanyimbo,status changed,draft -> supported
+KE-16-00099,Matieka,status changed,draft -> supported
+KE-16-00100,Matongo,status changed,draft -> supported
+KE-16-00104,Nyakoe,status changed,draft -> supported
+KE-16-00106,Nyatieko,status changed,draft -> supported
+KE-16-00107,Raganga,status changed,draft -> supported
+KE-16-00113,Gamba,status changed,draft -> supported
+KE-16-00115,Itibo,status changed,draft -> supported
+KE-16-00116,Kegogi,status changed,draft -> supported
+KE-16-00120,Marani,status changed,draft -> supported
+KE-16-00121,Masakwe,status changed,draft -> supported
+KE-16-00122,Ngenyi,status changed,draft -> supported
+KE-16-00123,Ngokoro,status changed,draft -> supported
+KE-16-00125,Nyakeiri,status changed,draft -> supported
+KE-16-00127,Nyakora,status changed,draft -> supported
+KE-16-00130,Rioma,status changed,draft -> supported
+KE-16-00131,Sensi,status changed,draft -> supported
+KE-16-00133,Bongonta,status changed,draft -> supported
+KE-16-00134,Chironge,status changed,draft -> supported
+KE-16-00136,Gesabakwa,status changed,draft -> supported
+KE-16-00137,Gesusu,status changed,draft -> supported
+KE-16-00138,Geteri,status changed,draft -> supported
+KE-16-00139,Ibacho,status changed,draft -> supported
+KE-16-00140,Ichuni,status changed,draft -> supported
+KE-16-00141,Kiamokama,status changed,draft -> supported
+KE-16-00142,Kiomiti,status changed,draft -> supported
+KE-16-00144,Masimba,status changed,draft -> supported
+KE-16-00146,Metembe,status changed,draft -> supported
+KE-16-00147,Mogweko,status changed,draft -> supported
+KE-16-00148,Nyamagesa,status changed,draft -> supported
+KE-16-00149,Nyamasibi,status changed,draft -> supported
+KE-16-00150,Nyangonda,status changed,draft -> supported
+KE-16-00151,Ramasha,status changed,draft -> supported
+KE-16-00152,Chitago,status changed,draft -> supported
+KE-16-00153,Emenwa,status changed,draft -> supported
+KE-16-00154,Getai,status changed,draft -> supported
+KE-16-00155,Gionseri,status changed,draft -> supported
+KE-16-00157,Ikenye,status changed,draft -> supported
+KE-16-00159,Maji-Mazuri,status changed,draft -> supported
+KE-16-00160,Mochengo,status changed,draft -> supported
+KE-16-00161,Mosora,status changed,draft -> supported
+KE-16-00164,Nyacheki,status changed,draft -> supported
+KE-16-00167,Nyangusu,status changed,draft -> supported
+KE-16-00169,Rigena,status changed,draft -> supported
+KE-16-00170,Riomoro,status changed,draft -> supported
+KE-16-00174,Igare,status changed,draft -> supported
+KE-16-00175,Itumbe,status changed,draft -> supported
+KE-16-00178,Nyagiki,status changed,draft -> supported
+KE-16-00181,Borabu Chitago,added,"suburb, Etago"
+KE-16-00182,Getenga,added,"suburb, Etago"
+KE-16-00183,Moticho,added,"suburb, Etago"
+KE-16-00184,Boochi Tendere,added,"suburb, Gucha"
+KE-16-00185,Bosoti Sengera,added,"suburb, Gucha"
+KE-16-00186,Majoge Basi,added,"suburb, Gucha"
+KE-16-00187,Bogetenga,added,"suburb, Gucha South"
+KE-16-00188,Boikanga,added,"suburb, Gucha South"
+KE-16-00189,Bokimonge,added,"suburb, Kenyenya"
+KE-16-00190,Bombaba Borabu,added,"suburb, Kenyenya"
+KE-16-00191,Boochi Borabu,added,"suburb, Kenyenya"
+KE-16-00192,Magena,added,"neighbourhood, Kenyenya"
+KE-16-00193,Ibeno,added,"suburb, Kisii Central"
+KE-16-00194,Bomariba,added,"suburb, Kisii South"
+KE-16-00195,Bomorenda,added,"suburb, Kisii South"
+KE-16-00196,Bogeka,added,"suburb, Kitutu Central"
+KE-16-00197,Bogusero,added,"suburb, Kitutu Central"
+KE-16-00198,Basi Central,added,"suburb, Nyamache"
+KE-16-00199,Masige East,added,"suburb, Nyamache"
+KE-16-00200,Masige West,added,"suburb, Nyamache"
+KE-16-00201,Bobasi Boitangare,added,"suburb, Sameta"
+KE-16-00202,Bobasi Chache,added,"suburb, Sameta"
+KE-16-00203,Sameta Mokwerero,added,"suburb, Sameta"

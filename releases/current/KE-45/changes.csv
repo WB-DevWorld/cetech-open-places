@@ -1,0 +1,73 @@
+place_id,name,change,detail
+KE-45-00003,Demesi,status changed,draft -> supported
+KE-45-00004,Ebukanga,status changed,draft -> supported
+KE-45-00008,Esibuye,status changed,draft -> supported
+KE-45-00009,Esirulo,status changed,draft -> supported
+KE-45-00019,Banja,status changed,draft -> supported
+KE-45-00020,Boyani,status changed,draft -> supported
+KE-45-00026,Gavundunyi,status changed,draft -> supported
+KE-45-00027,Gimarakwa,status changed,draft -> supported
+KE-45-00028,Gisambai,status changed,draft -> supported
+KE-45-00029,Givole,status changed,draft -> supported
+KE-45-00037,Kapsotik,status changed,draft -> supported
+KE-45-00040,Kitagwa,status changed,draft -> supported
+KE-45-00042,Makuchi,status changed,draft -> supported
+KE-45-00044,Muhudu,status changed,draft -> supported
+KE-45-00049,senende,status changed,draft -> supported
+KE-45-00050,Serem,status changed,draft -> supported
+KE-45-00052,Shamakhokho,status changed,draft -> supported
+KE-45-00054,Simbi,status changed,draft -> supported
+KE-45-00055,Tigoi,status changed,draft -> supported
+KE-45-00057,Ebusakami,status changed,draft -> supported
+KE-45-00059,Ebwali,status changed,draft -> supported
+KE-45-00062,Emmaloba,status changed,draft -> supported
+KE-45-00064,Esabalu,status changed,draft -> supported
+KE-45-00065,Esirabe,status changed,draft -> supported
+KE-45-00067,Iboona,status changed,draft -> supported
+KE-45-00070,Luanda,status changed,draft -> supported
+KE-45-00072,Maseno,status changed,draft -> supported
+KE-45-00075,Wemilabi,status changed,draft -> supported
+KE-45-00076,Bugina,status changed,draft -> supported
+KE-45-00078,Chamakanga,status changed,draft -> supported
+KE-45-00079,Chavakali,status changed,draft -> supported
+KE-45-00081,Digula,status changed,draft -> supported
+KE-45-00084,Gavudia,status changed,draft -> supported
+KE-45-00085,Itegero,status changed,draft -> supported
+KE-45-00086,Kegondi,status changed,draft -> supported
+KE-45-00092,Lusiola,status changed,draft -> supported
+KE-45-00095,mambai,status changed,draft -> supported
+KE-45-00097,Mbale,status changed,draft -> supported
+KE-45-00098,Mudete,status changed,draft -> supported
+KE-45-00101,Mukingi,status changed,draft -> supported
+KE-45-00108,Viyalo,status changed,draft -> supported
+KE-45-00112,Chavavo,district changed,Vihiga Subcounty -> Vihiga
+KE-45-00113,Emmatsi,district changed,Vihiga Subcounty -> Vihiga
+KE-45-00114,Idelere,district changed,Vihiga Subcounty -> Vihiga
+KE-45-00114,Idelere,status changed,draft -> supported
+KE-45-00115,Kigadahi,district changed,Vihiga Subcounty -> Vihiga
+KE-45-00116,Kituru,district changed,Vihiga Subcounty -> Vihiga
+KE-45-00117,Magui,district changed,Vihiga Subcounty -> Vihiga
+KE-45-00117,Magui,status changed,draft -> supported
+KE-45-00118,Mahanga,district changed,Vihiga Subcounty -> Vihiga
+KE-45-00119,Majengo,district changed,Vihiga Subcounty -> Vihiga
+KE-45-00120,Masana,district changed,Vihiga Subcounty -> Vihiga
+KE-45-00120,Masana,status changed,draft -> supported
+KE-45-00121,Matsigulu,district changed,Vihiga Subcounty -> Vihiga
+KE-45-00122,Mbihi,district changed,Vihiga Subcounty -> Vihiga
+KE-45-00122,Mbihi,status changed,draft -> supported
+KE-45-00123,Muhanda,district changed,Vihiga Subcounty -> Vihiga
+KE-45-00123,Muhanda,status changed,draft -> supported
+KE-45-00124,Rambara,district changed,Vihiga Subcounty -> Vihiga
+KE-45-00125,Vigina,district changed,Vihiga Subcounty -> Vihiga
+KE-45-00126,Vihiga,district changed,Vihiga Subcounty -> Vihiga
+KE-45-00127,Vihiga Town,district changed,Vihiga Subcounty -> Vihiga
+KE-45-00128,Wangoya,district changed,Vihiga Subcounty -> Vihiga
+KE-45-00129,Jepkoyai,added,"suburb, Hamisi"
+KE-45-00130,Tambua,added,"suburb, Hamisi"
+KE-45-00131,Emabungo,added,"suburb, Luanda"
+KE-45-00132,Mwibona,added,"suburb, Luanda"
+KE-45-00133,Busali,added,"suburb, Sabatia"
+KE-45-00134,Wodanga,added,"suburb, Sabatia"
+KE-45-00135,Lugaga-Wamuluma,added,"suburb, Vihiga"
+KE-45-00136,Mungoma,added,"suburb, Vihiga"
+KE-45-00137,South Maragoli,added,"suburb, Vihiga"

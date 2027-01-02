@@ -1,13 +1,13 @@
-place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
-KE-13-00050,Gatundu,Gatundu South,KE-13-00051,Gatundu,Gatundu South,3.88
-KE-13-00050,Gatundu,Gatundu South,KE-13-00052,Gatundu,Gatundu South,3.65
-KE-13-00349,Magina,Lari,KE-13-00350,Magina,Lari,2.62
-KE-13-00273,Gicharani,Kikuyu,KE-13-00274,Gicharani,Kikuyu,2.55
-KE-13-00324,Kagwe,Lari,KE-13-00325,Kagwe,Lari,4.83
-KE-13-00292,Nachu,Kikuyu,KE-13-00293,Nachu,Kikuyu,3.52
-KE-13-00291,muguga,Kikuyu,KE-13-00195,Muguga,Kabete,3.11
-KE-13-00096,Gathangari,Githunguri,KE-13-00330,Kamahia,Lari,4.8
-KE-13-00051,Gatundu,Gatundu South,KE-13-00052,Gatundu,Gatundu South,5.17
-KE-13-00122,Kamondo,Githunguri,KE-13-00123,Kamondo,Githunguri,4.17
-KE-13-00339,Kereita,Lari,KE-13-00340,Kereita,Lari,3.31
-KE-13-00137,Kiratina,Githunguri,KE-13-00138,Kiratina,Githunguri,2.53
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart,listed_apart_by
+KE-13-00050,Gatundu,Gatundu South,KE-13-00051,Gatundu,Gatundu South,3.88,geonames
+KE-13-00050,Gatundu,Gatundu South,KE-13-00052,Gatundu,Gatundu South,3.65,geonames
+KE-13-00349,Magina,Lari,KE-13-00350,Magina,Lari,2.62,
+KE-13-00273,Gicharani,Kikuyu,KE-13-00274,Gicharani,Kikuyu,2.55,
+KE-13-00324,Kagwe,Lari,KE-13-00325,Kagwe,Lari,4.83,geonames
+KE-13-00292,Nachu,Kikuyu,KE-13-00293,Nachu,Kikuyu,3.52,
+KE-13-00291,muguga,Kikuyu,KE-13-00195,Muguga,Kabete,3.11,
+KE-13-00096,Gathangari,Githunguri,KE-13-00330,Kamahia,Lari,4.8,geonames
+KE-13-00051,Gatundu,Gatundu South,KE-13-00052,Gatundu,Gatundu South,5.17,geonames
+KE-13-00122,Kamondo,Githunguri,KE-13-00123,Kamondo,Githunguri,4.17,geonames
+KE-13-00339,Kereita,Lari,KE-13-00340,Kereita,Lari,3.31,geonames
+KE-13-00137,Kiratina,Githunguri,KE-13-00138,Kiratina,Githunguri,2.53,geonames

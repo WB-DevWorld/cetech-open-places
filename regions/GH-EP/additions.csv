@@ -1,0 +1,7 @@
+name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
+Akokoa,Akuapim North Municipal District,5.948414,-0.186658,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Akyem Manso,Asene Manso Akroso District,5.905302,-0.887443,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Edavorkope,Kwahu Afram Plains North District,6.812745,0.083263,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Kwahu Abetifi,Kwahu East District,6.670072,-0.74464,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Akrusu-Saisi,Upper Manya Krobo District,6.47087,-0.086812,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Otrokper,Upper Manya Krobo District,6.321222,-0.131537,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,

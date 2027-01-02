@@ -1,0 +1,251 @@
+place_id,name,change,detail
+ZA-LP-00023,Annadale,status changed,draft -> supported
+ZA-LP-00026,Bendor Park,status changed,draft -> supported
+ZA-LP-00028,Bergnek,status changed,draft -> supported
+ZA-LP-00030,Blood River,status changed,draft -> supported
+ZA-LP-00056,Bolopa,status changed,draft -> supported
+ZA-LP-00061,Boyne,status changed,draft -> supported
+ZA-LP-00067,Chebeng,status changed,draft -> supported
+ZA-LP-00069,Chuenespoort,status changed,draft -> supported
+ZA-LP-00078,Dikgale,status changed,draft -> supported
+ZA-LP-00079,Dikgale,status changed,draft -> supported
+ZA-LP-00082,Ditenteng,status changed,draft -> supported
+ZA-LP-00086,Doornfontein,status changed,draft -> supported
+ZA-LP-00090,Driekoppies,status changed,draft -> supported
+ZA-LP-00093,Eduanpark,status changed,draft -> supported
+ZA-LP-00095,Eerstegoud,status changed,draft -> supported
+ZA-LP-00102,Faunapark,status changed,draft -> supported
+ZA-LP-00118,Ga-Kolopo,status changed,draft -> supported
+ZA-LP-00132,Ga-Madiba,status changed,draft -> supported
+ZA-LP-00147,Ga-Mamadila,status changed,draft -> supported
+ZA-LP-00170,Ga-Mashashane,status changed,draft -> supported
+ZA-LP-00174,Ga-Matlapa,status changed,draft -> supported
+ZA-LP-00188,Ga-Mokobodi,status changed,draft -> merged
+ZA-LP-00200,Ga-Mothiba,status changed,draft -> supported
+ZA-LP-00201,Ga-Mothiba,status changed,draft -> supported
+ZA-LP-00269,Hwibi,status changed,draft -> supported
+ZA-LP-00271,Industria,status changed,draft -> supported
+ZA-LP-00272,Ivy Park,status changed,draft -> supported
+ZA-LP-00273,Ivydale,status changed,draft -> supported
+ZA-LP-00278,Kanana,status changed,draft -> supported
+ZA-LP-00288,Kgoroshi,status changed,draft -> merged
+ZA-LP-00293,Koloti,status changed,draft -> supported
+ZA-LP-00294,Koloti,status changed,draft -> merged
+ZA-LP-00310,Lekhureng,status changed,draft -> supported
+ZA-LP-00314,Lenting,status changed,draft -> supported
+ZA-LP-00346,Lesetsi,status changed,draft -> supported
+ZA-LP-00348,Leshoane,status changed,draft -> supported
+ZA-LP-00388,Mamatsha,status changed,draft -> supported
+ZA-LP-00396,Mankweng,status changed,draft -> supported
+ZA-LP-00445,Mogwadi,status changed,draft -> supported
+ZA-LP-00472,Monywaneng,status changed,draft -> supported
+ZA-LP-00499,Naledi,status changed,draft -> supported
+ZA-LP-00500,Naledi,status changed,draft -> supported
+ZA-LP-00507,Nirvana,status changed,draft -> supported
+ZA-LP-00515,Ntsima,status changed,draft -> supported
+ZA-LP-00523,Penina Park,status changed,draft -> supported
+ZA-LP-00524,Perskebult,status changed,draft -> supported
+ZA-LP-00529,Polokwane,status changed,draft -> supported
+ZA-LP-00575,Rapitsi,status changed,draft -> supported
+ZA-LP-00584,Sandfontein,status changed,draft -> supported
+ZA-LP-00585,Sebayeng,status changed,draft -> supported
+ZA-LP-00586,Sebayeng,status changed,draft -> supported
+ZA-LP-00600,Sengatane,status changed,draft -> supported
+ZA-LP-00605,Seshego,status changed,draft -> supported
+ZA-LP-00619,Soekmekaar (Morebeng),status changed,draft -> supported
+ZA-LP-00622,Solomondale,status changed,draft -> supported
+ZA-LP-00623,Sterpark,status changed,draft -> supported
+ZA-LP-00630,Thabakgone,status changed,draft -> supported
+ZA-LP-00639,Tholongwe,status changed,draft -> supported
+ZA-LP-00643,Tibanefontein,status changed,draft -> supported
+ZA-LP-00665,Utjane,status changed,draft -> supported
+ZA-LP-00666,Utsane,status changed,draft -> supported
+ZA-LP-00677,Welgelegen,status changed,draft -> supported
+ZA-LP-00678,Westernburg,status changed,draft -> supported
+ZA-LP-00722,Burgersdorp,status changed,draft -> supported
+ZA-LP-00737,Ga-Kgapane,status changed,draft -> supported
+ZA-LP-00748,Ga-Modjadji,status changed,draft -> supported
+ZA-LP-00751,Ga-Mogoboya,status changed,draft -> merged
+ZA-LP-00762,Giyani,status changed,draft -> supported
+ZA-LP-00866,Hoedspruit,status changed,draft -> supported
+ZA-LP-00873,Julesburg,status changed,draft -> supported
+ZA-LP-00896,Ka-Nwamitwa,status changed,draft -> supported
+ZA-LP-00908,Khujwana,status changed,draft -> supported
+ZA-LP-00913,Lenyenye,status changed,draft -> supported
+ZA-LP-00916,Letaba,status changed,draft -> supported
+ZA-LP-00917,Letaba,status changed,draft -> supported
+ZA-LP-00919,Letsitele,status changed,draft -> supported
+ZA-LP-00925,Lulekani,status changed,draft -> supported
+ZA-LP-00929,Maake,status changed,draft -> supported
+ZA-LP-00930,Maake,status changed,draft -> supported
+ZA-LP-00977,Mashishimale,status changed,draft -> supported
+ZA-LP-00994,Mica,status changed,draft -> supported
+ZA-LP-01000,Modjadjiskloof,status changed,draft -> supported
+ZA-LP-01001,Moetladimo,status changed,draft -> supported
+ZA-LP-01006,Mohlahlareng,status changed,draft -> supported
+ZA-LP-01025,Namakgale,status changed,draft -> supported
+ZA-LP-01037,Nkomo,status changed,draft -> supported
+ZA-LP-01038,Nkowankowa,status changed,draft -> supported
+ZA-LP-01046,Ofcolaco,status changed,draft -> supported
+ZA-LP-01054,Phalaborwa,status changed,draft -> supported
+ZA-LP-01056,Pharare,status changed,draft -> supported
+ZA-LP-01076,Senwamokgope,status changed,draft -> supported
+ZA-LP-01083,Shiluvane,status changed,draft -> supported
+ZA-LP-01086,Shiviti,status changed,draft -> supported
+ZA-LP-01095,The Oaks,status changed,draft -> supported
+ZA-LP-01101,Trichardtsdal,status changed,draft -> supported
+ZA-LP-01105,Tzaneen,status changed,draft -> supported
+ZA-LP-01113,Vuhehli,status changed,draft -> supported
+ZA-LP-01116,Worcester,status changed,draft -> supported
+ZA-LP-01117,Worcester,status changed,draft -> supported
+ZA-LP-01138,Dennilton,status changed,draft -> supported
+ZA-LP-01144,Dindela,status changed,draft -> merged
+ZA-LP-01156,Elandsdoorn,status changed,draft -> supported
+ZA-LP-01234,Ga-Maila,status changed,draft -> merged
+ZA-LP-01350,Groblersdal,status changed,draft -> supported
+ZA-LP-01355,Hlogotlou,status changed,draft -> merged
+ZA-LP-01360,Kgobokwane,status changed,draft -> supported
+ZA-LP-01389,Legolaneng,status changed,draft -> supported
+ZA-LP-01414,Mafatle,status changed,draft -> merged
+ZA-LP-01483,Manganeng,status changed,draft -> supported
+ZA-LP-01498,Marapong,status changed,draft -> supported
+ZA-LP-01500,Marble Hall,status changed,draft -> supported
+ZA-LP-01501,Mare,status changed,draft -> supported
+ZA-LP-01518,Mashabela,status changed,draft -> merged
+ZA-LP-01544,Mmotwaneng,status changed,draft -> supported
+ZA-LP-01579,Moroke,status changed,draft -> supported
+ZA-LP-01588,Motetema,status changed,draft -> supported
+ZA-LP-01589,Moteti,status changed,draft -> supported
+ZA-LP-01600,Mpudulle,status changed,draft -> supported
+ZA-LP-01602,Mthenti,status changed,draft -> merged
+ZA-LP-01609,Ngwaritsi,status changed,draft -> supported
+ZA-LP-01625,Penge,status changed,draft -> supported
+ZA-LP-01655,Sehlakwane,status changed,draft -> merged
+ZA-LP-01658,Sekhukhune,status changed,draft -> supported
+ZA-LP-01663,Sekwati,status changed,draft -> supported
+ZA-LP-01682,Steelpoort,status changed,draft -> supported
+ZA-LP-01713,Tsidintsing,status changed,draft -> merged
+ZA-LP-01714,Tsimanyane,status changed,draft -> supported
+ZA-LP-01729,Voorreg,status changed,draft -> supported
+ZA-LP-01731,Walkraal,status changed,draft -> supported
+ZA-LP-01732,Walkraal,status changed,draft -> supported
+ZA-LP-01758,Bungeni,status changed,draft -> supported
+ZA-LP-01777,Dzanani,status changed,draft -> supported
+ZA-LP-01780,Elim,status changed,draft -> supported
+ZA-LP-01782,Folovhodwe,status changed,draft -> supported
+ZA-LP-01783,Fondwe,status changed,draft -> supported
+ZA-LP-01861,Khakhu,status changed,draft -> supported
+ZA-LP-01864,Khavhambe,status changed,draft -> merged
+ZA-LP-01875,Levubu,status changed,draft -> supported
+ZA-LP-01884,Louis Trichardt,status changed,draft -> supported
+ZA-LP-01900,Madaheni,status changed,draft -> merged
+ZA-LP-01951,Makuleke,status changed,draft -> supported
+ZA-LP-01959,Malamulele,status changed,draft -> supported
+ZA-LP-01968,Mara,status changed,draft -> supported
+ZA-LP-01980,Matavhela,status changed,draft -> supported
+ZA-LP-01995,Mbokota,status changed,draft -> supported
+ZA-LP-02007,Mphambo,status changed,draft -> supported
+ZA-LP-02016,Mukula,status changed,draft -> supported
+ZA-LP-02021,Mulenzhe,status changed,draft -> supported
+ZA-LP-02025,Muraleni,status changed,draft -> merged
+ZA-LP-02027,Musina,status changed,draft -> supported
+ZA-LP-02039,Mutale,status changed,draft -> supported
+ZA-LP-02060,Nancefield,status changed,draft -> supported
+ZA-LP-02072,Nzhelele,status changed,draft -> supported
+ZA-LP-02097,Saselamani,status changed,draft -> supported
+ZA-LP-02105,Shayandima,status changed,draft -> supported
+ZA-LP-02113,Sibasa,status changed,draft -> supported
+ZA-LP-02117,Sinthumule,status changed,draft -> supported
+ZA-LP-02129,Thohoyandou,status changed,draft -> supported
+ZA-LP-02177,Tshakhuma,status changed,draft -> supported
+ZA-LP-02181,Tshandama,status changed,draft -> supported
+ZA-LP-02182,Tshandama,status changed,draft -> supported
+ZA-LP-02188,Tshififi,status changed,draft -> supported
+ZA-LP-02189,Tshifudi,status changed,draft -> supported
+ZA-LP-02199,Tshilapfene,status changed,draft -> merged
+ZA-LP-02200,Tshimbupfe,status changed,draft -> supported
+ZA-LP-02223,Tshixwadza,status changed,draft -> supported
+ZA-LP-02230,Valdezia,status changed,draft -> supported
+ZA-LP-02237,Vuwani,status changed,draft -> supported
+ZA-LP-02239,Waterpoort,status changed,draft -> supported
+ZA-LP-02243,Xigalo,status changed,draft -> supported
+ZA-LP-02250,Atoom,status changed,draft -> supported
+ZA-LP-02258,Bela-Bela,status changed,draft -> supported
+ZA-LP-02384,Kokstad,status changed,draft -> supported
+ZA-LP-02397,Lekhureng,status changed,draft -> supported
+ZA-LP-02400,Lephalale,status changed,draft -> supported
+ZA-LP-02415,Limpopodraai,status changed,draft -> supported
+ZA-LP-02423,Mahwelereng,status changed,draft -> supported
+ZA-LP-02428,Mapela,status changed,draft -> supported
+ZA-LP-02435,Masodi,status changed,draft -> supported
+ZA-LP-02448,Modimolle,status changed,draft -> supported
+ZA-LP-02495,Mokopane,status changed,draft -> supported
+ZA-LP-02501,Mookgophong,status changed,draft -> supported
+ZA-LP-02521,Onverwacht,status changed,draft -> supported
+ZA-LP-02530,Pienaarsrivier,status changed,draft -> supported
+ZA-LP-02535,Radium,status changed,draft -> supported
+ZA-LP-02546,Roedtan,status changed,draft -> supported
+ZA-LP-02548,Rooiberg,status changed,draft -> supported
+ZA-LP-02556,Sekgakgapeng,status changed,draft -> supported
+ZA-LP-02560,Sentrum,status changed,draft -> supported
+ZA-LP-02564,Settlers,status changed,draft -> supported
+ZA-LP-02570,Steenbokpan,status changed,draft -> supported
+ZA-LP-02574,Sterkrivier,status changed,draft -> supported
+ZA-LP-02581,Swartklip,status changed,draft -> supported
+ZA-LP-02582,Thabazimbi,status changed,draft -> supported
+ZA-LP-02600,Thusang,status changed,draft -> supported
+ZA-LP-02602,Tinmyne,status changed,draft -> supported
+ZA-LP-02608,Tshamahansi,status changed,draft -> supported
+ZA-LP-02610,Tuinplaas,status changed,draft -> supported
+ZA-LP-02637,Bochum,added,"neighbourhood, Capricorn District Municipality"
+ZA-LP-02638,Cycad Estate,added,"neighbourhood, Capricorn District Municipality"
+ZA-LP-02639,Flora Park,added,"neighbourhood, Capricorn District Municipality"
+ZA-LP-02640,Kopermyn,added,"neighbourhood, Capricorn District Municipality"
+ZA-LP-02641,Ladanna,added,"neighbourhood, Capricorn District Municipality"
+ZA-LP-02642,Ladine,added,"neighbourhood, Capricorn District Municipality"
+ZA-LP-02643,Legae La Batho,added,"neighbourhood, Capricorn District Municipality"
+ZA-LP-02644,Madiba Park,added,"neighbourhood, Capricorn District Municipality"
+ZA-LP-02645,Moregloed,added,"neighbourhood, Capricorn District Municipality"
+ZA-LP-02646,Munnik,added,"neighbourhood, Capricorn District Municipality"
+ZA-LP-02647,Savannah,added,"neighbourhood, Capricorn District Municipality"
+ZA-LP-02648,Superbia,added,"neighbourhood, Capricorn District Municipality"
+ZA-LP-02649,Aqua Park,added,"neighbourhood, Mopani District Municipality"
+ZA-LP-02650,Coblentz,added,"neighbourhood, Mopani District Municipality"
+ZA-LP-02651,Doornhoek Estate,added,"neighbourhood, Mopani District Municipality"
+ZA-LP-02652,Drakensig,added,"neighbourhood, Mopani District Municipality"
+ZA-LP-02653,Erifaro,added,"neighbourhood, Mopani District Municipality"
+ZA-LP-02654,Ka-Xikwambana,added,"neighbourhood, Mopani District Municipality"
+ZA-LP-02655,Kuranta,added,"neighbourhood, Mopani District Municipality"
+ZA-LP-02656,Mdhlaba Cross - A,added,"neighbourhood, Mopani District Municipality"
+ZA-LP-02657,Muyexe,added,"neighbourhood, Mopani District Municipality"
+ZA-LP-02658,Sangoma,added,"neighbourhood, Mopani District Municipality"
+ZA-LP-02659,Schiettocht,added,"neighbourhood, Mopani District Municipality"
+ZA-LP-02660,Shimange,added,"neighbourhood, Mopani District Municipality"
+ZA-LP-02661,Tzaneng Mall,added,"neighbourhood, Mopani District Municipality"
+ZA-LP-02662,Aloe Ridge,added,"neighbourhood, Sekhukhune District Municipality"
+ZA-LP-02663,Banareng,added,"neighbourhood, Sekhukhune District Municipality"
+ZA-LP-02664,Ga-Mohlala,added,"neighbourhood, Sekhukhune District Municipality"
+ZA-LP-02665,Hereford,added,"neighbourhood, Sekhukhune District Municipality"
+ZA-LP-02666,Moshira Village,added,"neighbourhood, Sekhukhune District Municipality"
+ZA-LP-02667,Rostok,added,"neighbourhood, Sekhukhune District Municipality"
+ZA-LP-02668,Royal Palm,added,"neighbourhood, Sekhukhune District Municipality"
+ZA-LP-02669,Welgevonden,added,"neighbourhood, Sekhukhune District Municipality"
+ZA-LP-02670,Braambos,added,"neighbourhood, Vhembe District Municipality"
+ZA-LP-02671,Elti Villas,added,"neighbourhood, Vhembe District Municipality"
+ZA-LP-02672,Magomani,added,"neighbourhood, Vhembe District Municipality"
+ZA-LP-02673,Masingita,added,"neighbourhood, Vhembe District Municipality"
+ZA-LP-02674,Mudabula,added,"neighbourhood, Vhembe District Municipality"
+ZA-LP-02675,Soja Shareblock Village,added,"neighbourhood, Vhembe District Municipality"
+ZA-LP-02676,Tshidimbini,added,"neighbourhood, Vhembe District Municipality"
+ZA-LP-02677,Chroom Park,added,"neighbourhood, Waterberg District Municipality"
+ZA-LP-02678,Eau Montagne,added,"neighbourhood, Waterberg District Municipality"
+ZA-LP-02679,Euphoria Golf Estate and Hydro,added,"neighbourhood, Waterberg District Municipality"
+ZA-LP-02680,Kalkheuwel,added,"neighbourhood, Waterberg District Municipality"
+ZA-LP-02681,Kammaland Estate,added,"neighbourhood, Waterberg District Municipality"
+ZA-LP-02682,Ledibeng Eco Estate,added,"neighbourhood, Waterberg District Municipality"
+ZA-LP-02683,Negester Klein Kariba,added,"neighbourhood, Waterberg District Municipality"
+ZA-LP-02684,Rhenosterkloof,added,"neighbourhood, Waterberg District Municipality"
+ZA-LP-02685,Sediba,added,"neighbourhood, Waterberg District Municipality"
+ZA-LP-02686,Sekala,added,"neighbourhood, Waterberg District Municipality"
+ZA-LP-02687,Setaria,added,"neighbourhood, Waterberg District Municipality"
+ZA-LP-02688,Waterfront Estate (Phase 4),added,"neighbourhood, Waterberg District Municipality"

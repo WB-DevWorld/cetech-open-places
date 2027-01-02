@@ -1,2 +1,2 @@
-place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
-KE-11-00103,Lugari,Lugari,KE-11-00104,Lugari,Lugari,2.97
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart,listed_apart_by
+KE-11-00103,Lugari,Lugari,KE-11-00104,Lugari,Lugari,2.97,geonames

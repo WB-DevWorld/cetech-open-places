@@ -1,0 +1,9 @@
+name,district,lat,lon,staff_notes,reviewed_by,reviewed_at,kind,aliases,coord_source,coord_licence,parent_id,status,pin_action,evidence
+New Workers Village,Bonny,4.409003,7.205538,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Aleto,Eleme,4.795615,7.112996,Position: the middle of 8 businesses whose address names it,Source comparison (not staff-checked),2027-01-02,neighbourhood,,overture places,CDLA-Permissive-2.0 (Overture places),,supported,Check pin,INEC ward 32/09/10
+Choba Park,Obio/Akpor,4.894261,6.908767,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Delta Park,Obio/Akpor,4.901234,6.903868,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Oro-Igwe,Obio/Akpor,4.855685,7.029015,Position: the middle of 4 businesses whose address names it,Source comparison (not staff-checked),2027-01-02,neighbourhood,,overture places,CDLA-Permissive-2.0 (Overture places),,supported,Check pin,INEC ward 32/15/01
+George Ama,Okrika,4.755033,7.075853,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Iwo-Kalaibiama,Opobo/Nkoro,4.521082,7.50848,Named residential area on OpenStreetMap,Source comparison (not staff-checked),2027-01-02,neighbourhood,,osm,ODbL-1.0 (OpenStreetMap via Overture),,draft,Check pin,
+Ogbunabali,Port-Harcourt,4.801145,7.010629,Position: the middle of 28 businesses whose address names it,Source comparison (not staff-checked),2027-01-02,neighbourhood,,overture places,CDLA-Permissive-2.0 (Overture places),,supported,Check pin,INEC ward 32/22/04

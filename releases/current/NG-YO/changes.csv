@@ -1,1 +1,324 @@
 place_id,name,change,detail
+NG-YO-00001,Alagarno,status changed,draft -> supported
+NG-YO-00002,Alagarno,status changed,draft -> supported
+NG-YO-00005,Dagona,status changed,draft -> supported
+NG-YO-00007,Dawayo,status changed,draft -> supported
+NG-YO-00010,Gashua,status changed,draft -> supported
+NG-YO-00011,Gwio-Kura,status changed,draft -> supported
+NG-YO-00012,Gwio Kura,status changed,draft -> supported
+NG-YO-00016,Katuzu,status changed,draft -> supported
+NG-YO-00017,Lawan Fannami,status changed,draft -> supported
+NG-YO-00018,Lawan Musa,status changed,draft -> supported
+NG-YO-00020,Sarkin Hausawa,status changed,draft -> supported
+NG-YO-00021,Tagali,status changed,draft -> supported
+NG-YO-00022,Tagama,status changed,draft -> supported
+NG-YO-00025,Zango,status changed,draft -> supported
+NG-YO-00027,Bayamari,status changed,draft -> supported
+NG-YO-00031,Bursari,status changed,draft -> supported
+NG-YO-00037,Damnawa,status changed,draft -> supported
+NG-YO-00038,Danani,status changed,draft -> supported
+NG-YO-00039,Danani,status changed,draft -> supported
+NG-YO-00040,Dapchi,status changed,draft -> supported
+NG-YO-00047,Guba,status changed,draft -> supported
+NG-YO-00052,Guji Metalari,status changed,draft -> supported
+NG-YO-00056,Kaliyari,status changed,draft -> supported
+NG-YO-00062,Kurnawa,status changed,draft -> supported
+NG-YO-00064,Lawanti,status changed,draft -> supported
+NG-YO-00066,Massaba,status changed,draft -> supported
+NG-YO-00068,Rinukunu,status changed,draft -> supported
+NG-YO-00070,Sunowa,status changed,draft -> supported
+NG-YO-00087,Balde,status changed,draft -> supported
+NG-YO-00096,Bulabulin,status changed,draft -> supported
+NG-YO-00099,Chana,status changed,draft -> supported
+NG-YO-00115,Damazai,status changed,draft -> supported
+NG-YO-00129,Dogon Kuka,status changed,draft -> supported
+NG-YO-00133,Dumbulwa,status changed,draft -> supported
+NG-YO-00139,Fika Anze,status changed,draft -> supported
+NG-YO-00140,Fusami,status changed,draft -> supported
+NG-YO-00143,Gadaka,status changed,draft -> supported
+NG-YO-00144,Gadana,status changed,draft -> supported
+NG-YO-00146,Gamari,status changed,draft -> supported
+NG-YO-00147,Gamji,status changed,draft -> supported
+NG-YO-00150,Gantsa,status changed,draft -> supported
+NG-YO-00152,Garin Aba,status changed,draft -> supported
+NG-YO-00153,Garin Aba,status changed,draft -> merged
+NG-YO-00159,Garin Eji,status changed,draft -> supported
+NG-YO-00169,Garu,status changed,draft -> merged
+NG-YO-00170,Gashaka,status changed,draft -> supported
+NG-YO-00180,Janga,status changed,draft -> supported
+NG-YO-00203,Kukawa,status changed,draft -> supported
+NG-YO-00216,Mai Yanga,status changed,draft -> supported
+NG-YO-00217,Maiduwa,status changed,draft -> supported
+NG-YO-00218,Maiduwa,status changed,draft -> supported
+NG-YO-00229,Ngalda,status changed,draft -> supported
+NG-YO-00230,Ngamdu,status changed,draft -> supported
+NG-YO-00235,Sabon Layi,status changed,draft -> supported
+NG-YO-00247,Tadangara,status changed,draft -> supported
+NG-YO-00254,Tudun Wada,status changed,draft -> supported
+NG-YO-00255,Turmi,status changed,draft -> supported
+NG-YO-00256,Turmi Malori,status changed,draft -> supported
+NG-YO-00261,Yelwa,status changed,draft -> supported
+NG-YO-00264,Zadawa,status changed,draft -> supported
+NG-YO-00265,Zamba,status changed,draft -> supported
+NG-YO-00267,Zangaya Mazawaun,status changed,draft -> supported
+NG-YO-00272,Abakire,status changed,draft -> supported
+NG-YO-00274,Aigada,status changed,draft -> supported
+NG-YO-00275,Alagarno,status changed,draft -> supported
+NG-YO-00279,Allaguerno,status changed,draft -> supported
+NG-YO-00290,Bagana,status changed,draft -> supported
+NG-YO-00295,Bindigi,status changed,draft -> supported
+NG-YO-00296,Borno Kiji,status changed,draft -> supported
+NG-YO-00307,Damagum,status changed,draft -> supported
+NG-YO-00313,Daura,status changed,draft -> supported
+NG-YO-00322,Dogon Kuka,status changed,draft -> supported
+NG-YO-00326,Dumbulwa,status changed,draft -> supported
+NG-YO-00353,Gununu,status changed,draft -> supported
+NG-YO-00369,Kayeri,status changed,draft -> supported
+NG-YO-00370,Kolere,status changed,draft -> supported
+NG-YO-00371,Kollere Kafaje,status changed,draft -> supported
+NG-YO-00397,Mashio,status changed,draft -> supported
+NG-YO-00410,Ningi,status changed,draft -> supported
+NG-YO-00413,Shamka,status changed,draft -> supported
+NG-YO-00432,Balle,status changed,draft -> supported
+NG-YO-00438,Borko,status changed,draft -> supported
+NG-YO-00441,Dagambi,status changed,draft -> supported
+NG-YO-00449,Dilawa,status changed,draft -> supported
+NG-YO-00451,Fukurti,status changed,draft -> supported
+NG-YO-00452,Futchimiram,status changed,draft -> supported
+NG-YO-00457,Geidam,status changed,draft -> supported
+NG-YO-00461,Gumsa,status changed,draft -> supported
+NG-YO-00462,Gumsa,status changed,draft -> merged
+NG-YO-00464,Hausari,status changed,draft -> supported
+NG-YO-00465,Jororo,status changed,draft -> supported
+NG-YO-00466,Kelluri,status changed,draft -> supported
+NG-YO-00470,Kusur,status changed,draft -> supported
+NG-YO-00473,Ma'Anna,status changed,draft -> supported
+NG-YO-00483,Shame Kura,status changed,draft -> supported
+NG-YO-00498,Buni Gari,status changed,draft -> supported
+NG-YO-00500,Dadingel,status changed,draft -> supported
+NG-YO-00501,Dadingel,status changed,draft -> merged
+NG-YO-00506,Goniri,status changed,draft -> supported
+NG-YO-00507,Gotala,status changed,draft -> supported
+NG-YO-00508,Gotala,status changed,draft -> merged
+NG-YO-00509,Gotumba,status changed,draft -> supported
+NG-YO-00510,Gujba,status changed,draft -> supported
+NG-YO-00511,Gujba,status changed,draft -> supported
+NG-YO-00514,Jamtari,status changed,draft -> supported
+NG-YO-00517,Katarko,status changed,draft -> supported
+NG-YO-00524,Manjim,status changed,draft -> supported
+NG-YO-00525,Manjim,status changed,draft -> merged
+NG-YO-00528,Mutai,status changed,draft -> supported
+NG-YO-00529,Mutwe,status changed,draft -> supported
+NG-YO-00532,Ngurbuwa,status changed,draft -> supported
+NG-YO-00535,Wagir,status changed,draft -> supported
+NG-YO-00543,Bara,status changed,draft -> supported
+NG-YO-00544,Bara,status changed,draft -> supported
+NG-YO-00548,Bularafa,status changed,draft -> supported
+NG-YO-00549,Bumsa,status changed,draft -> supported
+NG-YO-00550,Bumsa,status changed,draft -> supported
+NG-YO-00554,Daushi,status changed,draft -> supported
+NG-YO-00556,Dokshi,status changed,draft -> supported
+NG-YO-00557,Gabai,status changed,draft -> supported
+NG-YO-00558,Gabai,status changed,draft -> supported
+NG-YO-00559,Gagure,status changed,draft -> supported
+NG-YO-00561,Garin Tuwo,status changed,draft -> supported
+NG-YO-00563,Gulani,status changed,draft -> supported
+NG-YO-00564,Gulani,status changed,draft -> supported
+NG-YO-00565,Gulani,status changed,draft -> supported
+NG-YO-00574,Kushimaga,status changed,draft -> supported
+NG-YO-00582,Ngurum,status changed,draft -> supported
+NG-YO-00586,Njibulwa,status changed,draft -> supported
+NG-YO-00587,Ruhu,status changed,draft -> supported
+NG-YO-00589,Shishiwaji,status changed,draft -> supported
+NG-YO-00595,Yelwa,status changed,draft -> supported
+NG-YO-00602,Buduwa,status changed,draft -> supported
+NG-YO-00603,Dachia,status changed,draft -> supported
+NG-YO-00605,Dumbari,status changed,draft -> supported
+NG-YO-00606,Dumbari,status changed,draft -> supported
+NG-YO-00612,Gidgid Bayam,status changed,draft -> supported
+NG-YO-00613,Gorgoram,status changed,draft -> supported
+NG-YO-00618,Jaba,status changed,draft -> supported
+NG-YO-00619,Jakusko,status changed,draft -> supported
+NG-YO-00620,Jakusko,status changed,draft -> supported
+NG-YO-00621,Jawur,status changed,draft -> supported
+NG-YO-00622,Jawur Katamma,status changed,draft -> supported
+NG-YO-00630,Lafiya,status changed,draft -> supported
+NG-YO-00631,Lafiya,status changed,draft -> supported
+NG-YO-00632,Lafiya Loi Loi,status changed,draft -> supported
+NG-YO-00634,Muguram,status changed,draft -> supported
+NG-YO-00635,Nasari,status changed,draft -> supported
+NG-YO-00640,Zabudum Dachia,status changed,draft -> supported
+NG-YO-00642,Abaridi,status changed,draft -> supported
+NG-YO-00647,Bukarti,status changed,draft -> supported
+NG-YO-00648,Bukarti,status changed,draft -> supported
+NG-YO-00650,Dalari,status changed,draft -> supported
+NG-YO-00652,Fajiganari,status changed,draft -> supported
+NG-YO-00655,Garin Gawo,status changed,draft -> supported
+NG-YO-00664,Gasma,status changed,draft -> supported
+NG-YO-00669,Jajeri,status changed,draft -> supported
+NG-YO-00670,Jajimaji,status changed,draft -> supported
+NG-YO-00673,Karasuwa,status changed,draft -> supported
+NG-YO-00674,Karasuwa Galu,status changed,draft -> supported
+NG-YO-00675,Karauswa Garu Guna,status changed,draft -> supported
+NG-YO-00683,Wachakal,status changed,draft -> supported
+NG-YO-00684,Waro,status changed,draft -> supported
+NG-YO-00690,Bogo,status changed,draft -> supported
+NG-YO-00694,Damai,status changed,draft -> supported
+NG-YO-00695,Dole,status changed,draft -> supported
+NG-YO-00696,Falimaram,status changed,draft -> supported
+NG-YO-00700,Garun Doile,status changed,draft -> merged
+NG-YO-00713,Kukayasku,status changed,draft -> supported
+NG-YO-00717,Lamisu,status changed,draft -> supported
+NG-YO-00718,Machina,status changed,draft -> supported
+NG-YO-00723,Maskandare,status changed,draft -> supported
+NG-YO-00727,Taganama,status changed,draft -> supported
+NG-YO-00728,Tauna,status changed,draft -> supported
+NG-YO-00741,Chilariye,status changed,draft -> supported
+NG-YO-00745,Dagare,status changed,draft -> supported
+NG-YO-00747,Darin,status changed,draft -> supported
+NG-YO-00748,Dawasa,status changed,draft -> supported
+NG-YO-00750,Dazigau,status changed,draft -> supported
+NG-YO-00751,Dazigau,status changed,draft -> supported
+NG-YO-00752,Degubi,status changed,draft -> supported
+NG-YO-00753,Degubi,status changed,draft -> supported
+NG-YO-00755,Fadawa,status changed,draft -> supported
+NG-YO-00771,Kukuri,status changed,draft -> supported
+NG-YO-00773,Langawa,status changed,draft -> supported
+NG-YO-00774,Langawa,status changed,draft -> supported
+NG-YO-00775,Langawa Darin,status changed,draft -> supported
+NG-YO-00783,Nangere,status changed,draft -> supported
+NG-YO-00784,Nangere,status changed,draft -> supported
+NG-YO-00785,Nangere,status changed,draft -> supported
+NG-YO-00787,Ngabal,status changed,draft -> supported
+NG-YO-00788,Ngawa,status changed,draft -> supported
+NG-YO-00791,Pakarau,status changed,draft -> supported
+NG-YO-00796,Tarajim,status changed,draft -> supported
+NG-YO-00797,Tikau,status changed,draft -> supported
+NG-YO-00798,Tikau,status changed,draft -> supported
+NG-YO-00801,Watinani,status changed,draft -> supported
+NG-YO-00803,Bindigari Pawari,district changed,Ngelzarma -> Damaturu
+NG-YO-00803,Bindigari Pawari,status changed,draft -> supported
+NG-YO-00804,Bulabiri,district changed,Ngelzarma -> Damaturu
+NG-YO-00805,Dabugu,district changed,Ngelzarma -> Damaturu
+NG-YO-00805,Dabugu,status changed,draft -> supported
+NG-YO-00806,Damakasu,district changed,Ngelzarma -> Damaturu
+NG-YO-00806,Damakasu,status changed,draft -> supported
+NG-YO-00807,Damaturu,district changed,Ngelzarma -> Damaturu
+NG-YO-00807,Damaturu,status changed,draft -> supported
+NG-YO-00808,Damaturu Central,district changed,Ngelzarma -> Damaturu
+NG-YO-00808,Damaturu Central,status changed,draft -> supported
+NG-YO-00809,Dankalwa,district changed,Ngelzarma -> Damaturu
+NG-YO-00810,Dasusu,district changed,Ngelzarma -> Damaturu
+NG-YO-00811,Digmari,district changed,Ngelzarma -> Damaturu
+NG-YO-00812,Gabai,district changed,Ngelzarma -> Damaturu
+NG-YO-00813,Gabai Kalama,district changed,Ngelzarma -> Damaturu
+NG-YO-00814,Gambir,district changed,Ngelzarma -> Damaturu
+NG-YO-00814,Gambir,status changed,draft -> supported
+NG-YO-00815,Gambir Moduri,district changed,Ngelzarma -> Damaturu
+NG-YO-00815,Gambir Moduri,status changed,draft -> supported
+NG-YO-00816,Garin Maisaje,district changed,Ngelzarma -> Damaturu
+NG-YO-00817,Kabaru,district changed,Ngelzarma -> Damaturu
+NG-YO-00817,Kabaru,status changed,draft -> supported
+NG-YO-00818,Kabuskum,district changed,Ngelzarma -> Damaturu
+NG-YO-00819,Kalalawa,district changed,Ngelzarma -> Damaturu
+NG-YO-00820,Kalallawa Gabai,district changed,Ngelzarma -> Damaturu
+NG-YO-00820,Kalallawa Gabai,status changed,draft -> supported
+NG-YO-00821,Kanguwol,district changed,Ngelzarma -> Damaturu
+NG-YO-00822,Karuonguwa,district changed,Ngelzarma -> Damaturu
+NG-YO-00823,Kautula,district changed,Ngelzarma -> Damaturu
+NG-YO-00824,Kesawa,district changed,Ngelzarma -> Damaturu
+NG-YO-00825,Kukareta Warsala,district changed,Ngelzarma -> Damaturu
+NG-YO-00825,Kukareta Warsala,status changed,draft -> supported
+NG-YO-00826,Kulugu Tamsuwa,district changed,Ngelzarma -> Damaturu
+NG-YO-00827,Maisandari,district changed,Ngelzarma -> Damaturu
+NG-YO-00827,Maisandari,status changed,draft -> supported
+NG-YO-00828,Maisandari Wi,district changed,Ngelzarma -> Damaturu
+NG-YO-00829,Malmatari,district changed,Ngelzarma -> Damaturu
+NG-YO-00830,Murba,district changed,Ngelzarma -> Damaturu
+NG-YO-00831,Murfakalam,district changed,Ngelzarma -> Damaturu
+NG-YO-00831,Murfakalam,status changed,draft -> supported
+NG-YO-00832,Nayinawa,district changed,Ngelzarma -> Damaturu
+NG-YO-00832,Nayinawa,status changed,draft -> supported
+NG-YO-00833,New Ngabarawa,district changed,Ngelzarma -> Damaturu
+NG-YO-00834,Njiwaji Gwange,district changed,Ngelzarma -> Damaturu
+NG-YO-00834,Njiwaji Gwange,status changed,draft -> supported
+NG-YO-00835,Njolowa,district changed,Ngelzarma -> Damaturu
+NG-YO-00836,Old Ngabarawa,district changed,Ngelzarma -> Damaturu
+NG-YO-00837,Sabon Kasa,district changed,Ngelzarma -> Damaturu
+NG-YO-00838,Sasawa Kabaru,district changed,Ngelzarma -> Damaturu
+NG-YO-00838,Sasawa Kabaru,status changed,draft -> supported
+NG-YO-00839,Afunori,status changed,draft -> supported
+NG-YO-00842,Bulabulin,status changed,draft -> supported
+NG-YO-00844,Bulanguwa,status changed,draft -> supported
+NG-YO-00845,Dabule,status changed,draft -> supported
+NG-YO-00846,Dumsai,status changed,draft -> supported
+NG-YO-00848,Kanuri,status changed,draft -> supported
+NG-YO-00849,Liman,status changed,draft -> supported
+NG-YO-00850,Maja Kura,status changed,draft -> supported
+NG-YO-00856,Yamdugu,status changed,draft -> supported
+NG-YO-00857,Abare,status changed,draft -> supported
+NG-YO-00859,Adaya,status changed,draft -> supported
+NG-YO-00860,Arjali,status changed,draft -> supported
+NG-YO-00863,Badejo,status changed,draft -> supported
+NG-YO-00865,Bataba,status changed,draft -> supported
+NG-YO-00866,Bijik,status changed,draft -> supported
+NG-YO-00871,Dakasku,status changed,draft -> supported
+NG-YO-00872,Danchuwa,status changed,draft -> supported
+NG-YO-00874,Dogo Tebo,status changed,draft -> supported
+NG-YO-00875,Dogon Nini,status changed,draft -> supported
+NG-YO-00878,Farafara,status changed,draft -> supported
+NG-YO-00882,Gamawa,status changed,draft -> supported
+NG-YO-00883,Gamawa,status changed,draft -> supported
+NG-YO-00891,Gishuwa,status changed,draft -> supported
+NG-YO-00900,Mamudo,status changed,draft -> supported
+NG-YO-00901,Mamudo,status changed,draft -> merged
+NG-YO-00905,Ngojin,status changed,draft -> supported
+NG-YO-00906,Ngojin,status changed,draft -> supported
+NG-YO-00907,Potiskum,status changed,draft -> supported
+NG-YO-00912,Yerimaram,status changed,draft -> supported
+NG-YO-00914,Babangida,status changed,draft -> supported
+NG-YO-00915,Babban Gida,status changed,draft -> supported
+NG-YO-00916,Barkami,status changed,draft -> supported
+NG-YO-00917,Biriri,status changed,draft -> supported
+NG-YO-00924,Dumburum,status changed,draft -> merged
+NG-YO-00926,Goduram,status changed,draft -> supported
+NG-YO-00928,Jumbam,status changed,draft -> supported
+NG-YO-00931,Koriyel,status changed,draft -> supported
+NG-YO-00933,Lantaiwa,status changed,draft -> supported
+NG-YO-00935,Mafa,status changed,draft -> supported
+NG-YO-00938,Mandadawa,status changed,draft -> supported
+NG-YO-00940,Meleri,status changed,draft -> supported
+NG-YO-00944,Shekau,status changed,draft -> supported
+NG-YO-00958,Bultuwa,status changed,draft -> supported
+NG-YO-00965,Dekwa,status changed,draft -> supported
+NG-YO-00967,Dilala,status changed,draft -> supported
+NG-YO-00970,Dumbol,status changed,draft -> supported
+NG-YO-00973,Goniri,status changed,draft -> supported
+NG-YO-00977,Kafiya,status changed,draft -> supported
+NG-YO-00991,Mairari,status changed,draft -> supported
+NG-YO-00994,Mozogun,status changed,draft -> supported
+NG-YO-01000,Toshia,status changed,draft -> supported
+NG-YO-01002,Wanganga,status changed,draft -> supported
+NG-YO-01011,Alonjirori,status changed,draft -> supported
+NG-YO-01012,Baku Mallamti,status changed,draft -> supported
+NG-YO-01013,Bamusu,status changed,draft -> supported
+NG-YO-01026,Bulatura,status changed,draft -> supported
+NG-YO-01033,Dunari,status changed,draft -> supported
+NG-YO-01034,Faji Ganari,status changed,draft -> supported
+NG-YO-01058,Gumshi,status changed,draft -> supported
+NG-YO-01061,Guya,status changed,draft -> supported
+NG-YO-01072,Jebuwa,status changed,draft -> supported
+NG-YO-01083,Kaska,status changed,draft -> supported
+NG-YO-01096,Kumagannam,status changed,draft -> supported
+NG-YO-01112,Maimalari,status changed,draft -> supported
+NG-YO-01118,Mayori,status changed,draft -> supported
+NG-YO-01134,Sumbar,status changed,draft -> supported
+NG-YO-01136,Tulotulo,status changed,draft -> supported
+NG-YO-01137,Ulmiri,status changed,draft -> supported
+NG-YO-01142,Yusufari,status changed,draft -> supported
+NG-YO-01143,Yusufari,status changed,draft -> supported
+NG-YO-01144,Yusufari,status changed,draft -> supported
+NG-YO-01147,Zumugu,status changed,draft -> supported
+NG-YO-01148,Gujba,status changed,draft -> supported
+NG-YO-01149,Sabon Fegi,added,"neighbourhood, Damaturu"
+NG-YO-01150,Waziri Ibrahim,added,"neighbourhood, Damaturu"

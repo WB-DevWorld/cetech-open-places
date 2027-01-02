@@ -1,14 +1,14 @@
-place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
-ZA-FS-00391,Botshabelo,Mangaung Metropolitan Municipality,ZA-FS-00392,Botshabelo,Mangaung Metropolitan Municipality,3.95
-ZA-FS-00216,Kutlwanong,Lejweleputswa District Municipality,ZA-FS-00217,Kutlwanong,Lejweleputswa District Municipality,3.32
-ZA-FS-00989,Petrus Steyn,Thabo Mofutsanyana District Municipality,ZA-FS-00926,Mamafubedu,Thabo Mofutsanyana District Municipality,1.8
-ZA-FS-00363,Balaclava,Mangaung Metropolitan Municipality,ZA-FS-00768,Balaclava,Thabo Mofutsanyana District Municipality,3.96
-ZA-FS-00846,Harrismith,Thabo Mofutsanyana District Municipality,ZA-FS-00758,42nd Hill,Thabo Mofutsanyana District Municipality,5.53
-ZA-FS-00481,Heidedal,Mangaung Metropolitan Municipality,ZA-FS-00482,Heidedal,Mangaung Metropolitan Municipality,4.22
-ZA-FS-00652,Rietfontein,Mangaung Metropolitan Municipality,ZA-FS-00653,Rietfontein,Mangaung Metropolitan Municipality,4.77
-ZA-FS-00322,Thabong,Lejweleputswa District Municipality,ZA-FS-00323,Thabong,Lejweleputswa District Municipality,3.72
-ZA-FS-00726,Turflaagte,Mangaung Metropolitan Municipality,ZA-FS-00727,Turflaagte,Mangaung Metropolitan Municipality,2.83
-ZA-FS-00751,Woodbridge,Mangaung Metropolitan Municipality,ZA-FS-00752,Woodbridge,Mangaung Metropolitan Municipality,2.72
-ZA-FS-00754,Yorkford,Mangaung Metropolitan Municipality,ZA-FS-00755,Yorkford,Mangaung Metropolitan Municipality,2.64
-ZA-FS-00939,Marseilles,Thabo Mofutsanyana District Municipality,ZA-FS-00940,Marseilles,Thabo Mofutsanyana District Municipality,3.32
-ZA-FS-00608,Morago,Mangaung Metropolitan Municipality,ZA-FS-00609,Morago,Mangaung Metropolitan Municipality,3.38
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart,listed_apart_by
+ZA-FS-00391,Botshabelo,Mangaung Metropolitan Municipality,ZA-FS-00392,Botshabelo,Mangaung Metropolitan Municipality,3.95,
+ZA-FS-00216,Kutlwanong,Lejweleputswa District Municipality,ZA-FS-00217,Kutlwanong,Lejweleputswa District Municipality,3.32,
+ZA-FS-00989,Petrus Steyn,Thabo Mofutsanyana District Municipality,ZA-FS-00926,Mamafubedu,Thabo Mofutsanyana District Municipality,1.8,osm
+ZA-FS-00363,Balaclava,Mangaung Metropolitan Municipality,ZA-FS-00768,Balaclava,Thabo Mofutsanyana District Municipality,3.96,geonames
+ZA-FS-00846,Harrismith,Thabo Mofutsanyana District Municipality,ZA-FS-00758,42nd Hill,Thabo Mofutsanyana District Municipality,5.53,geonames
+ZA-FS-00481,Heidedal,Mangaung Metropolitan Municipality,ZA-FS-00482,Heidedal,Mangaung Metropolitan Municipality,4.22,osm
+ZA-FS-00652,Rietfontein,Mangaung Metropolitan Municipality,ZA-FS-00653,Rietfontein,Mangaung Metropolitan Municipality,4.77,geonames
+ZA-FS-00322,Thabong,Lejweleputswa District Municipality,ZA-FS-00323,Thabong,Lejweleputswa District Municipality,3.72,
+ZA-FS-00726,Turflaagte,Mangaung Metropolitan Municipality,ZA-FS-00727,Turflaagte,Mangaung Metropolitan Municipality,2.83,
+ZA-FS-00751,Woodbridge,Mangaung Metropolitan Municipality,ZA-FS-00752,Woodbridge,Mangaung Metropolitan Municipality,2.72,geonames
+ZA-FS-00754,Yorkford,Mangaung Metropolitan Municipality,ZA-FS-00755,Yorkford,Mangaung Metropolitan Municipality,2.64,osm
+ZA-FS-00939,Marseilles,Thabo Mofutsanyana District Municipality,ZA-FS-00940,Marseilles,Thabo Mofutsanyana District Municipality,3.32,
+ZA-FS-00608,Morago,Mangaung Metropolitan Municipality,ZA-FS-00609,Morago,Mangaung Metropolitan Municipality,3.38,geonames

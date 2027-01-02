@@ -1,0 +1,46 @@
+place_id,name,change,detail
+KE-41-00002,Chuka,status changed,draft -> supported
+KE-41-00003,Ikuu,status changed,draft -> supported
+KE-41-00004,Karamani,status changed,draft -> supported
+KE-41-00008,Kirege,status changed,draft -> supported
+KE-41-00010,Mariani,status changed,draft -> supported
+KE-41-00011,Mukuuni,status changed,draft -> supported
+KE-41-00013,Ndagani,status changed,draft -> supported
+KE-41-00016,Thuita,status changed,draft -> supported
+KE-41-00017,Igambangombe,status changed,draft -> supported
+KE-41-00018,Itugururu,status changed,draft -> supported
+KE-41-00021,Kajuki,status changed,draft -> supported
+KE-41-00023,Kamaindi,status changed,draft -> supported
+KE-41-00024,Kamutiria,status changed,draft -> supported
+KE-41-00025,Kamwimbi,status changed,draft -> supported
+KE-41-00029,Kithangani,status changed,draft -> supported
+KE-41-00032,Makanyanga,status changed,draft -> supported
+KE-41-00036,Weru,status changed,draft -> supported
+KE-41-00039,Iriga,status changed,draft -> supported
+KE-41-00049,Chogoria,status changed,draft -> supported
+KE-41-00051,Ikumbo,status changed,draft -> supported
+KE-41-00054,Iruma,status changed,draft -> merged
+KE-41-00058,Kariakomo,status changed,draft -> supported
+KE-41-00064,Magutuni,status changed,draft -> supported
+KE-41-00067,Munga,status changed,draft -> supported
+KE-41-00071,Gatunga,status changed,draft -> supported
+KE-41-00075,Kamaguna,status changed,draft -> supported
+KE-41-00076,Kamwathu,status changed,draft -> supported
+KE-41-00077,Kanjoro,status changed,draft -> supported
+KE-41-00087,Maragwa,status changed,draft -> supported
+KE-41-00095,Gakurungu,status changed,draft -> supported
+KE-41-00098,Kamarandi,status changed,draft -> supported
+KE-41-00099,Kamatungu,status changed,draft -> supported
+KE-41-00105,Marimanti,status changed,draft -> supported
+KE-41-00109,Nkarini,status changed,draft -> supported
+KE-41-00110,Nkondi,status changed,draft -> supported
+KE-41-00113,Tunyai,status changed,draft -> supported
+KE-41-00114,Karingani,added,"suburb, Chuka"
+KE-41-00115,Magumoni,added,"suburb, Chuka"
+KE-41-00116,Mugwe,added,"suburb, Chuka"
+KE-41-00117,Mitheru,added,"suburb, Muthambi"
+KE-41-00118,Muthambi,added,"suburb, Muthambi"
+KE-41-00119,Ganga,added,"suburb, Mwimbi"
+KE-41-00120,Mwimbi,added,"suburb, Mwimbi"
+KE-41-00121,Gatunga,added,"suburb, Tharaka North"
+KE-41-00122,Mukothima,added,"suburb, Tharaka North"

@@ -1,0 +1,164 @@
+place_id,name,change,detail
+KE-11-00001,Buchenya,status changed,draft -> supported
+KE-11-00004,Bulanda,status changed,draft -> supported
+KE-11-00005,Butere,status changed,draft -> supported
+KE-11-00014,Inaya,status changed,draft -> supported
+KE-11-00016,Lunza,status changed,draft -> supported
+KE-11-00017,Marenyo,status changed,draft -> supported
+KE-11-00018,Masaba,status changed,draft -> supported
+KE-11-00024,Shiatsala,status changed,draft -> supported
+KE-11-00026,Shiraha,status changed,draft -> supported
+KE-11-00028,Shitsitswi,status changed,draft -> supported
+KE-11-00032,Eregi,status changed,draft -> supported
+KE-11-00034,Iguhu,status changed,draft -> supported
+KE-11-00035,Isulu,status changed,draft -> supported
+KE-11-00036,Ivonda,status changed,draft -> supported
+KE-11-00040,Makhokho,status changed,draft -> supported
+KE-11-00041,Malinya,status changed,draft -> supported
+KE-11-00043,Mbaka,status changed,draft -> supported
+KE-11-00044,Musoli,status changed,draft -> supported
+KE-11-00050,Shikumu,status changed,draft -> supported
+KE-11-00053,Shiseso,status changed,draft -> supported
+KE-11-00054,Shitoli,status changed,draft -> supported
+KE-11-00056,Shiveye,status changed,draft -> supported
+KE-11-00057,Shumanyiro,status changed,draft -> supported
+KE-11-00058,Dudi,status changed,draft -> supported
+KE-11-00062,Emasatsi,status changed,draft -> supported
+KE-11-00067,Khumusalaba,status changed,draft -> supported
+KE-11-00071,Mudaa,status changed,draft -> supported
+KE-11-00073,Mulwanda,status changed,draft -> supported
+KE-11-00074,Mundeku,status changed,draft -> supported
+KE-11-00075,Mundoli,status changed,draft -> supported
+KE-11-00076,Mushiangubu,status changed,draft -> supported
+KE-11-00086,Kongoni,status changed,draft -> supported
+KE-11-00094,Seregeya,status changed,draft -> supported
+KE-11-00099,Chebaiywa,status changed,draft -> supported
+KE-11-00103,Lugari,status changed,draft -> supported
+KE-11-00104,Lugari,status changed,draft -> supported
+KE-11-00107,Lwanda,status changed,draft -> supported
+KE-11-00111,Maturu,status changed,draft -> supported
+KE-11-00112,Mbagara,status changed,draft -> supported
+KE-11-00116,Nzoia,status changed,draft -> supported
+KE-11-00120,Vuyika,status changed,draft -> supported
+KE-11-00123,Eshibeye,status changed,draft -> supported
+KE-11-00124,Eshisiru,status changed,draft -> supported
+KE-11-00130,Kakamega,status changed,draft -> supported
+KE-11-00132,Mahiakato,status changed,draft -> supported
+KE-11-00133,Matende,status changed,draft -> supported
+KE-11-00134,Matioli,status changed,draft -> supported
+KE-11-00137,Shibuli,status changed,draft -> supported
+KE-11-00139,Shimalabandu,status changed,draft -> supported
+KE-11-00142,Butali,status changed,draft -> supported
+KE-11-00144,Chebwai,status changed,draft -> supported
+KE-11-00145,Chegulo,status changed,draft -> supported
+KE-11-00146,Chemuche,status changed,draft -> supported
+KE-11-00149,Ikoli,status changed,draft -> supported
+KE-11-00155,Lubao,status changed,draft -> supported
+KE-11-00156,Lukume,status changed,draft -> supported
+KE-11-00161,Mahira,status changed,draft -> supported
+KE-11-00165,Matsakha,status changed,draft -> supported
+KE-11-00168,Mukhuyu,status changed,draft -> supported
+KE-11-00171,Mutsuma,status changed,draft -> supported
+KE-11-00176,Nguvuli,status changed,draft -> supported
+KE-11-00177,Samitsi,status changed,draft -> supported
+KE-11-00178,Shamberere,status changed,draft -> supported
+KE-11-00179,Shamon,status changed,draft -> supported
+KE-11-00180,Shikutse,status changed,draft -> supported
+KE-11-00181,Shipala,status changed,draft -> supported
+KE-11-00182,Shirugu,status changed,draft -> supported
+KE-11-00183,Shivanga,status changed,draft -> supported
+KE-11-00185,Tande,status changed,draft -> supported
+KE-11-00186,Teressia,status changed,draft -> supported
+KE-11-00189,Bulimbo,status changed,draft -> supported
+KE-11-00194,Khalaba,status changed,draft -> supported
+KE-11-00195,Kholera,status changed,draft -> supported
+KE-11-00197,Koyonzo,status changed,draft -> supported
+KE-11-00199,Lunganyiro,status changed,draft -> supported
+KE-11-00202,Matungu,status changed,draft -> supported
+KE-11-00203,Mayoni,status changed,draft -> supported
+KE-11-00205,Munami,status changed,draft -> supported
+KE-11-00206,Musamba,status changed,draft -> supported
+KE-11-00215,Bumini,status changed,draft -> supported
+KE-11-00216,Eluche,status changed,draft -> supported
+KE-11-00221,Isongo,status changed,draft -> supported
+KE-11-00222,Lubinu,status changed,draft -> supported
+KE-11-00223,Makunga,status changed,draft -> supported
+KE-11-00224,Maraba,status changed,draft -> supported
+KE-11-00226,Munganga,status changed,draft -> supported
+KE-11-00227,Muroni,status changed,draft -> supported
+KE-11-00230,Shianda,status changed,draft -> supported
+KE-11-00236,Buchifu,status changed,draft -> supported
+KE-11-00237,Bukaya,status changed,draft -> supported
+KE-11-00241,Ekero,status changed,draft -> supported
+KE-11-00254,Musanda,status changed,draft -> supported
+KE-11-00263,Esumeyia,status changed,draft -> supported
+KE-11-00264,Ingotse,status changed,draft -> supported
+KE-11-00269,Lutaso,status changed,draft -> supported
+KE-11-00270,Malaha,status changed,draft -> supported
+KE-11-00271,Matiha,status changed,draft -> supported
+KE-11-00272,Muregu,status changed,draft -> supported
+KE-11-00273,Musaga,status changed,draft -> supported
+KE-11-00274,Nambacha,status changed,draft -> supported
+KE-11-00275,Namirama,status changed,draft -> supported
+KE-11-00276,Nanganda,status changed,draft -> supported
+KE-11-00278,Shikomari,status changed,draft -> supported
+KE-11-00279,Shinoyi,status changed,draft -> supported
+KE-11-00280,Sidikho,status changed,draft -> supported
+KE-11-00282,Sipanga,status changed,draft -> supported
+KE-11-00283,Sisokhe,status changed,draft -> supported
+KE-11-00288,Bulovi,status changed,draft -> supported
+KE-11-00295,Ikuywa,status changed,draft -> supported
+KE-11-00298,Itenyi,status changed,draft -> supported
+KE-11-00299,Ivakale,status changed,draft -> supported
+KE-11-00301,Kambiri,status changed,draft -> supported
+KE-11-00302,Khayega,status changed,draft -> supported
+KE-11-00307,Lirhanda,status changed,draft -> supported
+KE-11-00309,Lukala,status changed,draft -> supported
+KE-11-00315,Mugomari,status changed,draft -> supported
+KE-11-00320,Mukumu,status changed,draft -> supported
+KE-11-00322,Murhanda,status changed,draft -> supported
+KE-11-00323,Musingu,status changed,draft -> supported
+KE-11-00324,Shabwali,status changed,draft -> supported
+KE-11-00329,Shibuye,status changed,draft -> supported
+KE-11-00331,Shidodo,status changed,draft -> supported
+KE-11-00334,Shikulu,status changed,draft -> supported
+KE-11-00336,Shinyalu,status changed,draft -> supported
+KE-11-00342,Marama Central,added,"suburb, Butere"
+KE-11-00343,Marama South,added,"suburb, Butere"
+KE-11-00344,Marenyo-Shianda,added,"suburb, Butere"
+KE-11-00345,Idakho Central,added,"suburb, Ikolomani"
+KE-11-00346,Idakho East,added,"suburb, Ikolomani"
+KE-11-00347,Idakho South,added,"suburb, Ikolomani"
+KE-11-00348,Kisa Central,added,"suburb, Khwisero"
+KE-11-00349,Kisa East,added,"suburb, Khwisero"
+KE-11-00350,Kisa North,added,"suburb, Khwisero"
+KE-11-00351,Kisa West,added,"suburb, Khwisero"
+KE-11-00352,Likuyani,added,"suburb, Likuyani"
+KE-11-00353,Nzoia,added,"suburb, Likuyani"
+KE-11-00354,Sango,added,"suburb, Likuyani"
+KE-11-00355,Sinoko,added,"suburb, Likuyani"
+KE-11-00356,Chekalini,added,"suburb, Lugari"
+KE-11-00357,Chevaywa,added,"suburb, Lugari"
+KE-11-00358,Lumakanda,added,"suburb, Lugari"
+KE-11-00359,Mautuma,added,"suburb, Lugari"
+KE-11-00360,Kefinco Estate,added,"neighbourhood, Lurambi"
+KE-11-00361,Sheywe,added,"suburb, Lurambi"
+KE-11-00362,Shirere,added,"suburb, Lurambi"
+KE-11-00363,Butali Chegulo,added,"suburb, Malava"
+KE-11-00364,East Kabras,added,"suburb, Malava"
+KE-11-00365,Manda-Shivanga,added,"suburb, Malava"
+KE-11-00366,South Kabras,added,"suburb, Malava"
+KE-11-00367,West Kabras,added,"suburb, Malava"
+KE-11-00368,Namamali,added,"suburb, Matungu"
+KE-11-00369,East Wanga,added,"suburb, Mumias East"
+KE-11-00370,Malaha Isongo Makunga,added,"suburb, Mumias East"
+KE-11-00371,Artisan Estate,added,"neighbourhood, Mumias West"
+KE-11-00372,Etenje,added,"suburb, Mumias West"
+KE-11-00373,Managerial Estate,added,"neighbourhood, Mumias West"
+KE-11-00374,Mjini,added,"neighbourhood, Mumias West"
+KE-11-00375,Bunyala Central,added,"suburb, Navakholo"
+KE-11-00376,Bunyala West,added,"suburb, Navakholo"
+KE-11-00377,Isukha Central,added,"suburb, Shinyalu"
+KE-11-00378,Isukha East,added,"suburb, Shinyalu"
+KE-11-00379,Isukha North,added,"suburb, Shinyalu"
+KE-11-00380,Isukha South,added,"suburb, Shinyalu"

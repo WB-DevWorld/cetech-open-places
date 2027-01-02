@@ -1,7 +1,7 @@
-place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
-KE-22-00172,Katani,Mavoko,KE-22-00173,KATANI,Mavoko,3.11
-KE-22-00271,Mumbethana,Yatta,KE-22-00272,Mwambathana,Yatta,0.0
-KE-22-00013,Kyevaluki,Kangundo,KE-22-00226,Kyevaluki,Mwala,2.56
-KE-22-00142,Mananja,Masinga,KE-22-00143,Mananja,Masinga,4.36
-KE-22-00160,Matheini,Matungulu,KE-22-00161,Matungulu,Matungulu,2.54
-KE-22-00161,Matungulu,Matungulu,KE-22-00017,Matungulu,Kangundo,4.19
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart,listed_apart_by
+KE-22-00172,Katani,Mavoko,KE-22-00173,KATANI,Mavoko,3.11,osm
+KE-22-00271,Mumbethana,Yatta,KE-22-00272,Mwambathana,Yatta,0.0,osm
+KE-22-00013,Kyevaluki,Kangundo,KE-22-00226,Kyevaluki,Mwala,2.56,geonames
+KE-22-00142,Mananja,Masinga,KE-22-00143,Mananja,Masinga,4.36,geonames
+KE-22-00160,Matheini,Matungulu,KE-22-00161,Matungulu,Matungulu,2.54,geonames
+KE-22-00161,Matungulu,Matungulu,KE-22-00017,Matungulu,Kangundo,4.19,geonames

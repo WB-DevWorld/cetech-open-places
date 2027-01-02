@@ -1,5 +1,325 @@
 place_id,name,change,detail
-NG-CR-00386,Calabar,status changed,draft -> merged
-NG-CR-00476,Ikom,status changed,draft -> merged
-NG-CR-00612,Obubra,status changed,needs_check -> merged
-NG-CR-00663,Obudu,status changed,needs_check -> merged
+NG-CR-00003,Adadama,status changed,draft -> supported
+NG-CR-00008,Anong,status changed,draft -> supported
+NG-CR-00009,Anong,status changed,draft -> supported
+NG-CR-00010,Bazohure,status changed,draft -> supported
+NG-CR-00012,Ebom,status changed,draft -> supported
+NG-CR-00013,Ebom,status changed,draft -> supported
+NG-CR-00014,Ediba,status changed,draft -> supported
+NG-CR-00022,Imina,status changed,draft -> supported
+NG-CR-00023,Itigidi,status changed,draft -> supported
+NG-CR-00024,Ngarabe,status changed,draft -> supported
+NG-CR-00025,Usumutong,status changed,draft -> supported
+NG-CR-00028,Abung,status changed,draft -> supported
+NG-CR-00031,Akamkpa,status changed,draft -> supported
+NG-CR-00033,Aking,status changed,draft -> supported
+NG-CR-00036,Akwa Ibami,status changed,draft -> supported
+NG-CR-00037,Aningeje,status changed,draft -> supported
+NG-CR-00051,Ekang,status changed,draft -> supported
+NG-CR-00052,Ekong,status changed,draft -> supported
+NG-CR-00054,Ekongahaku,status changed,draft -> merged
+NG-CR-00064,Igbofia,status changed,draft -> supported
+NG-CR-00066,Ikpai,status changed,draft -> supported
+NG-CR-00067,Isong Inyang,status changed,draft -> supported
+NG-CR-00070,Mbarakom,status changed,draft -> supported
+NG-CR-00071,Mbarakom,status changed,draft -> supported
+NG-CR-00072,Mbarakom,status changed,draft -> supported
+NG-CR-00073,Mbarakpa,status changed,draft -> supported
+NG-CR-00074,Mbarakpa,status changed,draft -> supported
+NG-CR-00075,Mbeban,status changed,draft -> supported
+NG-CR-00078,Mfamosing,status changed,draft -> supported
+NG-CR-00081,Ndebiji,status changed,draft -> supported
+NG-CR-00082,Ndebiji,status changed,draft -> supported
+NG-CR-00085,New Ndebiji,status changed,draft -> supported
+NG-CR-00090,Ntebachot,status changed,draft -> supported
+NG-CR-00091,Nyaje,status changed,draft -> supported
+NG-CR-00092,Oban,status changed,draft -> supported
+NG-CR-00103,Okarara,status changed,draft -> supported
+NG-CR-00105,Okopedi,status changed,draft -> supported
+NG-CR-00106,Okopedi,status changed,draft -> supported
+NG-CR-00110,Old Netim,status changed,draft -> supported
+NG-CR-00112,Osomba,status changed,draft -> supported
+NG-CR-00116,Akansoko,status changed,draft -> supported
+NG-CR-00119,Akwa Obio,status changed,draft -> supported
+NG-CR-00128,Edik Idim,status changed,draft -> supported
+NG-CR-00129,Edik Okon Idem,status changed,draft -> supported
+NG-CR-00131,Ekpene Esuk,status changed,draft -> supported
+NG-CR-00133,Ekpri Ikang,status changed,draft -> supported
+NG-CR-00136,Esuk Aye,status changed,draft -> supported
+NG-CR-00137,Esuk Mbat,status changed,draft -> supported
+NG-CR-00138,Esuk Mesembe,status changed,draft -> supported
+NG-CR-00139,Esuk Okon,status changed,draft -> supported
+NG-CR-00141,Eto Mkpe Yellow Duke,status changed,draft -> supported
+NG-CR-00142,Idebe Ikot Essien,status changed,draft -> supported
+NG-CR-00143,Idebe Offiong Umo,status changed,draft -> supported
+NG-CR-00144,Idundu,status changed,draft -> supported
+NG-CR-00147,Ifiang Ayong,status changed,draft -> supported
+NG-CR-00148,Ifondo,status changed,draft -> supported
+NG-CR-00149,Ikang,status changed,draft -> supported
+NG-CR-00150,Ikot Anasua,status changed,draft -> supported
+NG-CR-00153,Ikot Edem Odo,status changed,draft -> supported
+NG-CR-00155,Ikot Edet Nsa,status changed,draft -> supported
+NG-CR-00157,Ikot Effiong Essien,status changed,draft -> supported
+NG-CR-00159,Ikot Ekpo Eyo,status changed,draft -> supported
+NG-CR-00163,Ikot Ewa,status changed,draft -> supported
+NG-CR-00164,Ikot Eyo Edem,status changed,draft -> supported
+NG-CR-00166,Ikot Inyang,status changed,draft -> supported
+NG-CR-00168,Ikot Nakanda,status changed,draft -> supported
+NG-CR-00171,Ikot Offiong,status changed,draft -> supported
+NG-CR-00173,Ikot Okon Idem,status changed,draft -> supported
+NG-CR-00179,Okoroba Oyo Ita,status changed,draft -> supported
+NG-CR-00183,Abuochiche,status changed,draft -> supported
+NG-CR-00184,Abuochiche,status changed,draft -> merged
+NG-CR-00187,Akpakpa,status changed,draft -> supported
+NG-CR-00195,Ebegang,status changed,draft -> supported
+NG-CR-00199,Gakem,status changed,draft -> supported
+NG-CR-00201,Ijibor,status changed,draft -> supported
+NG-CR-00202,Ijibor,status changed,draft -> supported
+NG-CR-00204,Nyanya,status changed,draft -> supported
+NG-CR-00208,Ugboro,status changed,draft -> supported
+NG-CR-00209,Ukpada,status changed,draft -> supported
+NG-CR-00210,Ukpah,status changed,draft -> supported
+NG-CR-00211,Ukpah,status changed,draft -> supported
+NG-CR-00213,Abanwan,status changed,draft -> supported
+NG-CR-00217,Adim,status changed,draft -> supported
+NG-CR-00218,Adim,status changed,draft -> supported
+NG-CR-00230,Akpasip,status changed,draft -> supported
+NG-CR-00231,Akpet Central,status changed,draft -> supported
+NG-CR-00237,Ayaba,status changed,draft -> supported
+NG-CR-00238,Bagani,status changed,draft -> supported
+NG-CR-00242,Betem,status changed,draft -> supported
+NG-CR-00244,Biakpan,status changed,draft -> supported
+NG-CR-00253,Etono,status changed,draft -> supported
+NG-CR-00258,Ibini,status changed,draft -> supported
+NG-CR-00263,Ikot Ana,status changed,draft -> supported
+NG-CR-00265,Ikot Ewo,status changed,draft -> supported
+NG-CR-00269,Ikot Okpora,status changed,draft -> supported
+NG-CR-00276,Ipene,status changed,draft -> supported
+NG-CR-00279,Itu Agwagune,status changed,draft -> supported
+NG-CR-00302,Okurike,status changed,draft -> supported
+NG-CR-00313,Ugbem,status changed,draft -> supported
+NG-CR-00317,Utuma,status changed,draft -> supported
+NG-CR-00318,Utuma,status changed,draft -> supported
+NG-CR-00325,Ashishie,status changed,draft -> supported
+NG-CR-00328,Bamba,status changed,draft -> supported
+NG-CR-00330,Bansan,status changed,draft -> supported
+NG-CR-00331,Bashu,status changed,draft -> supported
+NG-CR-00334,Basua,status changed,draft -> merged
+NG-CR-00336,Bawop,status changed,draft -> supported
+NG-CR-00338,Boje,status changed,draft -> supported
+NG-CR-00339,Boje,status changed,draft -> supported
+NG-CR-00340,Bokalum,status changed,draft -> supported
+NG-CR-00343,Butatong,status changed,draft -> supported
+NG-CR-00344,Danare,status changed,draft -> supported
+NG-CR-00346,Ekumba,status changed,draft -> supported
+NG-CR-00351,Kakwe,status changed,draft -> supported
+NG-CR-00366,Okuaro,status changed,draft -> supported
+NG-CR-00369,Okundi,status changed,draft -> supported
+NG-CR-00376,Olum,status changed,draft -> merged
+NG-CR-00380,Ubong,status changed,draft -> supported
+NG-CR-00385,Atimbo,status changed,draft -> supported
+NG-CR-00387,Calabar,status changed,draft -> supported
+NG-CR-00393,Ikot Ansa,status changed,draft -> supported
+NG-CR-00395,Ikot Ekpo,status changed,draft -> supported
+NG-CR-00398,Ikot Omin,status changed,draft -> supported
+NG-CR-00399,Ishie Town,status changed,draft -> supported
+NG-CR-00401,Anantigha,status changed,draft -> supported
+NG-CR-00410,Abia,status changed,draft -> supported
+NG-CR-00411,Abijang,status changed,draft -> supported
+NG-CR-00413,Agrigon,status changed,draft -> supported
+NG-CR-00416,Bendeghe-Ekim,status changed,draft -> supported
+NG-CR-00418,Efferaya,status changed,draft -> supported
+NG-CR-00419,Ekimaya,status changed,draft -> supported
+NG-CR-00421,Etara,status changed,draft -> supported
+NG-CR-00422,Etomi,status changed,draft -> supported
+NG-CR-00423,Etung,status changed,draft -> supported
+NG-CR-00424,Itaka,status changed,draft -> supported
+NG-CR-00430,Mkpot Isong,status changed,draft -> supported
+NG-CR-00433,Nsofang,status changed,draft -> supported
+NG-CR-00435,Okoroba,status changed,draft -> supported
+NG-CR-00436,Abankang,status changed,draft -> supported
+NG-CR-00439,Abilti,status changed,draft -> supported
+NG-CR-00443,Adijinkpor,status changed,draft -> supported
+NG-CR-00447,Akparabong,status changed,draft -> supported
+NG-CR-00452,Balep,status changed,draft -> supported
+NG-CR-00466,Ekpokpa,status changed,draft -> supported
+NG-CR-00467,Ekukunela,status changed,draft -> supported
+NG-CR-00468,Ekukunela,status changed,draft -> supported
+NG-CR-00486,Mgbaka,status changed,draft -> supported
+NG-CR-00499,Nkarasi,status changed,draft -> supported
+NG-CR-00500,Nkarasi,status changed,draft -> supported
+NG-CR-00516,Obioko,status changed,draft -> supported
+NG-CR-00521,Okanga,status changed,draft -> supported
+NG-CR-00523,Okosora,status changed,draft -> supported
+NG-CR-00525,Okuni,status changed,draft -> supported
+NG-CR-00529,Otere,status changed,draft -> supported
+NG-CR-00534,Amunga,status changed,draft -> supported
+NG-CR-00538,Bagga,status changed,draft -> supported
+NG-CR-00547,Bayaga,status changed,draft -> supported
+NG-CR-00548,Bayaluga,status changed,draft -> supported
+NG-CR-00549,Bayasung,status changed,draft -> supported
+NG-CR-00551,Bayayam,status changed,draft -> supported
+NG-CR-00553,Bendi,status changed,draft -> supported
+NG-CR-00559,Bukumanya,status changed,draft -> supported
+NG-CR-00562,Ikwette,status changed,draft -> supported
+NG-CR-00568,Kundeve,status changed,draft -> supported
+NG-CR-00577,Sankwala,status changed,draft -> supported
+NG-CR-00578,Sankwala,status changed,draft -> supported
+NG-CR-00582,Utuhu,status changed,draft -> supported
+NG-CR-00585,Akpatre,status changed,draft -> supported
+NG-CR-00587,Apiapum,status changed,draft -> supported
+NG-CR-00589,Araragha,status changed,draft -> supported
+NG-CR-00590,Arobom,status changed,draft -> supported
+NG-CR-00592,Edondon,status changed,draft -> supported
+NG-CR-00598,Ibine,status changed,draft -> supported
+NG-CR-00600,Imabana,status changed,draft -> supported
+NG-CR-00604,Iyamitet,status changed,draft -> supported
+NG-CR-00605,Iyamoyong,status changed,draft -> supported
+NG-CR-00606,Nkum Akpambe,status changed,draft -> supported
+NG-CR-00610,Obokpa,status changed,draft -> supported
+NG-CR-00611,Obubra,status changed,draft -> supported
+NG-CR-00613,Ochon,status changed,draft -> supported
+NG-CR-00616,Ofat,status changed,draft -> supported
+NG-CR-00617,Ofatura,status changed,draft -> supported
+NG-CR-00618,Ofodua,status changed,draft -> supported
+NG-CR-00622,Ofonekom,status changed,draft -> supported
+NG-CR-00624,Ogada,status changed,draft -> supported
+NG-CR-00625,Ogada,status changed,draft -> supported
+NG-CR-00626,Ogamana,status changed,draft -> supported
+NG-CR-00627,Ogambang,status changed,draft -> supported
+NG-CR-00628,Ogurokpon,status changed,draft -> supported
+NG-CR-00629,Ogurude,status changed,draft -> supported
+NG-CR-00630,Ohana,status changed,draft -> supported
+NG-CR-00631,Okokoma,status changed,draft -> supported
+NG-CR-00632,Okokori,status changed,draft -> supported
+NG-CR-00633,Okpangut,status changed,draft -> supported
+NG-CR-00634,Okpare,status changed,draft -> supported
+NG-CR-00635,Okpechi,status changed,draft -> supported
+NG-CR-00636,Okpechi,status changed,draft -> supported
+NG-CR-00641,Omene,status changed,draft -> supported
+NG-CR-00645,Onyadama,status changed,draft -> supported
+NG-CR-00649,Onyina,status changed,draft -> supported
+NG-CR-00651,Ovonum,status changed,draft -> supported
+NG-CR-00652,Owakande,status changed,draft -> supported
+NG-CR-00653,Owakande,status changed,draft -> supported
+NG-CR-00656,Bedia,status changed,draft -> supported
+NG-CR-00657,Betukwel,status changed,draft -> supported
+NG-CR-00659,Kakum,status changed,draft -> supported
+NG-CR-00660,Kutia,status changed,draft -> supported
+NG-CR-00662,Obudu,status changed,draft -> supported
+NG-CR-00664,Ofambe,status changed,draft -> supported
+NG-CR-00665,Ohong,status changed,draft -> supported
+NG-CR-00674,Afaha,status changed,draft -> supported
+NG-CR-00675,Afia Isong,status changed,draft -> supported
+NG-CR-00679,Akim Akim,status changed,draft -> supported
+NG-CR-00681,Akpabio,status changed,draft -> supported
+NG-CR-00683,Akpap,status changed,draft -> supported
+NG-CR-00686,Akwa-Ekim,status changed,draft -> supported
+NG-CR-00689,Asang,status changed,draft -> supported
+NG-CR-00692,Atan Eki,status changed,draft -> supported
+NG-CR-00693,Atan Odot,status changed,draft -> supported
+NG-CR-00694,Atan Onoyom,status changed,draft -> supported
+NG-CR-00697,Creek Town,status changed,draft -> supported
+NG-CR-00700,Efedem,status changed,draft -> supported
+NG-CR-00701,Ekenge,status changed,draft -> supported
+NG-CR-00704,Ekim Ebebit,status changed,draft -> supported
+NG-CR-00708,Ekpene,status changed,draft -> supported
+NG-CR-00711,Enen-Ito,status changed,draft -> supported
+NG-CR-00713,Esuk Atan Eki,status changed,draft -> supported
+NG-CR-00716,Esuk Odot,status changed,draft -> supported
+NG-CR-00717,Esuk Otu,status changed,draft -> supported
+NG-CR-00725,Iboho Ito,status changed,draft -> supported
+NG-CR-00726,Ibonda,status changed,draft -> supported
+NG-CR-00727,Idere,status changed,draft -> supported
+NG-CR-00730,Idim Ndom,status changed,draft -> supported
+NG-CR-00732,Ifako,status changed,draft -> supported
+NG-CR-00734,Ikoneto,status changed,draft -> supported
+NG-CR-00737,Ikot-Ebiti,status changed,draft -> supported
+NG-CR-00746,Ikot Essien,status changed,draft -> supported
+NG-CR-00748,Ikot Esu,status changed,draft -> supported
+NG-CR-00756,Ikot Offiong,status changed,draft -> supported
+NG-CR-00757,Ikot Offiong Ebe,status changed,draft -> supported
+NG-CR-00758,Ikot-Okon,status changed,draft -> supported
+NG-CR-00759,Ikot Okon Abasi,status changed,draft -> supported
+NG-CR-00760,Ikot Udia,status changed,draft -> supported
+NG-CR-00761,Inua Akpa,status changed,draft -> supported
+NG-CR-00764,Kaifa,status changed,draft -> supported
+NG-CR-00765,Mbiabo,status changed,draft -> supported
+NG-CR-00769,Mbiabong,status changed,draft -> supported
+NG-CR-00771,Mbombori,status changed,draft -> supported
+NG-CR-00772,Mkpara,status changed,draft -> supported
+NG-CR-00773,Mkpatuk,status changed,draft -> supported
+NG-CR-00780,Ndon Nwong,status changed,draft -> supported
+NG-CR-00782,New Netim,status changed,draft -> supported
+NG-CR-00793,Nyakasang,status changed,draft -> supported
+NG-CR-00796,Obio-Usiere,status changed,draft -> supported
+NG-CR-00798,Obodio,status changed,draft -> supported
+NG-CR-00800,Oboroko,status changed,draft -> supported
+NG-CR-00801,Obot Akpabio,status changed,draft -> supported
+NG-CR-00802,Obot Akpang,status changed,draft -> supported
+NG-CR-00803,Obot Ekpene,status changed,draft -> supported
+NG-CR-00808,Odot Uyi,status changed,draft -> supported
+NG-CR-00810,Odukpani,status changed,draft -> supported
+NG-CR-00811,Odukpani,status changed,draft -> supported
+NG-CR-00817,Okpok Ikpa,status changed,draft -> supported
+NG-CR-00819,Okurikang,status changed,draft -> supported
+NG-CR-00830,Ukim Ita,status changed,draft -> supported
+NG-CR-00831,Ukim Ita,status changed,draft -> supported
+NG-CR-00837,Urua Etak Uyo,status changed,draft -> supported
+NG-CR-00838,Usung Esuk,status changed,draft -> supported
+NG-CR-00844,Abuntak,status changed,draft -> supported
+NG-CR-00856,Akumaye,status changed,draft -> supported
+NG-CR-00861,America,status changed,draft -> supported
+NG-CR-00863,Asaba,status changed,draft -> supported
+NG-CR-00868,Bansara,status changed,draft -> supported
+NG-CR-00870,Benkpe,status changed,draft -> supported
+NG-CR-00874,Edide,status changed,draft -> supported
+NG-CR-00886,Ekumtak,status changed,draft -> supported
+NG-CR-00903,Igoli,status changed,draft -> supported
+NG-CR-00923,Mpam Bentem,status changed,draft -> supported
+NG-CR-00930,Ndubi,status changed,draft -> supported
+NG-CR-00934,Ngulya,status changed,draft -> supported
+NG-CR-00947,Ntara,status changed,draft -> supported
+NG-CR-00952,Nwang,status changed,draft -> supported
+NG-CR-00953,Nwang,status changed,draft -> supported
+NG-CR-00957,Odajie,status changed,draft -> supported
+NG-CR-00958,Ogboja,status changed,draft -> supported
+NG-CR-00959,Ogoja,status changed,draft -> supported
+NG-CR-00960,Ogoja,status changed,draft -> supported
+NG-CR-00961,Ojerim,status changed,draft -> supported
+NG-CR-00962,Okende,status changed,draft -> supported
+NG-CR-00966,Ukpagada,status changed,draft -> supported
+NG-CR-00970,Agoi Ekpo,status changed,draft -> supported
+NG-CR-00974,Asiga,status changed,draft -> supported
+NG-CR-00977,Ekom Agoi,status changed,draft -> supported
+NG-CR-00978,Ekori Beach,status changed,draft -> supported
+NG-CR-00981,Idomi,status changed,draft -> supported
+NG-CR-00987,Inyima,status changed,draft -> supported
+NG-CR-00990,Mkpani,status changed,draft -> supported
+NG-CR-00995,Yakurr,status changed,draft -> supported
+NG-CR-00999,Adikpe,status changed,draft -> supported
+NG-CR-01006,Alifokpa,status changed,draft -> supported
+NG-CR-01012,Bitutum,status changed,draft -> supported
+NG-CR-01018,Echumoga,status changed,draft -> supported
+NG-CR-01028,Gabu,status changed,draft -> supported
+NG-CR-01043,Ijegu,status changed,draft -> supported
+NG-CR-01044,Ijegu,status changed,draft -> supported
+NG-CR-01047,Ijiraga,status changed,draft -> supported
+NG-CR-01050,Imaje,status changed,draft -> supported
+NG-CR-01056,Itekpa,status changed,draft -> supported
+NG-CR-01065,Mfuma,status changed,draft -> supported
+NG-CR-01088,Okpame,status changed,draft -> supported
+NG-CR-01090,Okpodon,status changed,draft -> supported
+NG-CR-01091,Okpoma,status changed,draft -> supported
+NG-CR-01093,Okuku,status changed,draft -> supported
+NG-CR-01095,Olachor,status changed,draft -> supported
+NG-CR-01111,Ugaga,status changed,draft -> supported
+NG-CR-01115,Ujisim,status changed,draft -> merged
+NG-CR-01120,Wanikande,status changed,draft -> supported
+NG-CR-01121,Wanishem,status changed,draft -> supported
+NG-CR-01122,Wankom,status changed,draft -> supported
+NG-CR-01124,Wanudu,status changed,draft -> supported
+NG-CR-01125,Wanudu,status changed,draft -> supported
+NG-CR-01127,Wonye,status changed,draft -> supported
+NG-CR-01129,Adagom Site,added,"neighbourhood, Ogoja"
+NG-CR-01130,Okende Site,added,"neighbourhood, Ogoja"

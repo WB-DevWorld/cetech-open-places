@@ -1,42 +1,42 @@
-place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
-ZA-GP-01120,Bronkhorstspruit,City of Tshwane Metropolitan Municipality,ZA-GP-01182,Erasmus,City of Tshwane Metropolitan Municipality,1.07
-ZA-GP-01128,Centurion,City of Tshwane Metropolitan Municipality,ZA-GP-01129,Centurion,City of Tshwane Metropolitan Municipality,2.56
-ZA-GP-01609,De Deur,Sedibeng District Municipality,ZA-GP-01610,De Deur,Sedibeng District Municipality,3.49
-ZA-GP-01191,Ga-Rankuwa,City of Tshwane Metropolitan Municipality,ZA-GP-01192,Ga-Rankuwa,City of Tshwane Metropolitan Municipality,3.42
-ZA-GP-00879,Midrand,City of Johannesburg Metropolitan Municipality,ZA-GP-00880,Midrand,City of Johannesburg Metropolitan Municipality,2.7
-ZA-GP-00998,Sandton,City of Johannesburg Metropolitan Municipality,ZA-GP-00999,Sandton,City of Johannesburg Metropolitan Municipality,4.09
-ZA-GP-01013,Soweto,City of Johannesburg Metropolitan Municipality,ZA-GP-01014,Soweto,City of Johannesburg Metropolitan Municipality,5.91
-ZA-GP-00410,Springs,City of Ekurhuleni Metropolitan Municipality,ZA-GP-00411,Springs,City of Ekurhuleni Metropolitan Municipality,3.45
-ZA-GP-00410,Springs,City of Ekurhuleni Metropolitan Municipality,ZA-GP-00412,Springs,City of Ekurhuleni Metropolitan Municipality,3.76
-ZA-GP-00431,Thembisa,City of Ekurhuleni Metropolitan Municipality,ZA-GP-00432,Thembisa,City of Ekurhuleni Metropolitan Municipality,2.96
-ZA-GP-00572,Dube,City of Johannesburg Metropolitan Municipality,ZA-GP-00573,Dube,City of Johannesburg Metropolitan Municipality,2.7
-ZA-GP-01170,Ekangala,City of Tshwane Metropolitan Municipality,ZA-GP-01171,Ekangala,City of Tshwane Metropolitan Municipality,4.77
-ZA-GP-00587,Emmarentia,City of Johannesburg Metropolitan Municipality,ZA-GP-00588,Emmarentia,City of Johannesburg Metropolitan Municipality,2.62
-ZA-GP-01663,Endicott,Sedibeng District Municipality,ZA-GP-01664,Endicott,Sedibeng District Municipality,3.21
-ZA-GP-00227,Glenmarais,City of Ekurhuleni Metropolitan Municipality,ZA-GP-00228,Glenmarais,City of Ekurhuleni Metropolitan Municipality,3.92
-ZA-GP-00657,Jabavu,City of Johannesburg Metropolitan Municipality,ZA-GP-00658,Jabavu,City of Johannesburg Metropolitan Municipality,4.31
-ZA-GP-01239,Klippan,City of Tshwane Metropolitan Municipality,ZA-GP-01240,Klippan,City of Tshwane Metropolitan Municipality,5.37
-ZA-GP-01274,Mabopane,City of Tshwane Metropolitan Municipality,ZA-GP-01275,Mabopane,City of Tshwane Metropolitan Municipality,3.47
-ZA-GP-00855,Malvern,City of Johannesburg Metropolitan Municipality,ZA-GP-00856,Malvern East,City of Johannesburg Metropolitan Municipality,1.38
-ZA-GP-01290,Menlo Park,City of Tshwane Metropolitan Municipality,ZA-GP-01291,Menlo Park,City of Tshwane Metropolitan Municipality,5.23
-ZA-GP-00896,Moroka,City of Johannesburg Metropolitan Municipality,ZA-GP-00925,Orlando,City of Johannesburg Metropolitan Municipality,5.64
-ZA-GP-00896,Moroka,City of Johannesburg Metropolitan Municipality,ZA-GP-00926,Orlando,City of Johannesburg Metropolitan Municipality,5.21
-ZA-GP-00342,New State Areas,City of Ekurhuleni Metropolitan Municipality,ZA-GP-00343,New State Areas,City of Ekurhuleni Metropolitan Municipality,2.93
-ZA-GP-00925,Orlando,City of Johannesburg Metropolitan Municipality,ZA-GP-00926,Orlando,City of Johannesburg Metropolitan Municipality,3.54
-ZA-GP-00967,Ridgeway,City of Johannesburg Metropolitan Municipality,ZA-GP-00968,Ridgeway,City of Johannesburg Metropolitan Municipality,2.99
-ZA-GP-01747,Riversdale,Sedibeng District Municipality,ZA-GP-01748,Riversdale,Sedibeng District Municipality,3.3
-ZA-GP-00385,Rondebult,City of Ekurhuleni Metropolitan Municipality,ZA-GP-00386,Rondebult,City of Ekurhuleni Metropolitan Municipality,4.37
-ZA-GP-01367,Rooihuiskraal-Noord,City of Tshwane Metropolitan Municipality,ZA-GP-01368,Rooihuiskraal Noord,City of Tshwane Metropolitan Municipality,2.91
-ZA-GP-00991,Rosherville,City of Johannesburg Metropolitan Municipality,ZA-GP-00388,Rosherville,City of Ekurhuleni Metropolitan Municipality,5.65
-ZA-GP-00395,Selcourt,City of Ekurhuleni Metropolitan Municipality,ZA-GP-00396,Selcourt,City of Ekurhuleni Metropolitan Municipality,4.97
-ZA-GP-01391,Soshanguve,City of Tshwane Metropolitan Municipality,ZA-GP-01392,Soshanguve,City of Tshwane Metropolitan Municipality,5.95
-ZA-GP-00422,Sunward Park,City of Ekurhuleni Metropolitan Municipality,ZA-GP-00423,Sunward Park,City of Ekurhuleni Metropolitan Municipality,3.83
-ZA-GP-01541,Voortrekkerhoogte,City of Tshwane Metropolitan Municipality,ZA-GP-01542,Voortrekkerhoogte,City of Tshwane Metropolitan Municipality,2.9
-ZA-GP-01556,West Park,City of Tshwane Metropolitan Municipality,ZA-GP-01557,Westford,City of Tshwane Metropolitan Municipality,4.22
-ZA-GP-02058,Wheatlands,West Rand District Municipality,ZA-GP-02059,Wheatlands,West Rand District Municipality,3.34
-ZA-GP-01085,Witpoortjie,City of Johannesburg Metropolitan Municipality,ZA-GP-01086,Witpoortjie,City of Johannesburg Metropolitan Municipality,2.72
-ZA-GP-01235,Kleinfontein,City of Tshwane Metropolitan Municipality,ZA-GP-01236,Kleinfontein,City of Tshwane Metropolitan Municipality,2.78
-ZA-GP-02037,West Rand Garden estates,West Rand District Municipality,ZA-GP-02036,West Rand Garden Estate,West Rand District Municipality,2.52
-ZA-GP-01113,Boekenhoutfontein,City of Tshwane Metropolitan Municipality,ZA-GP-01114,Boekenhoutfontein,City of Tshwane Metropolitan Municipality,4.58
-ZA-GP-01129,Centurion,City of Tshwane Metropolitan Municipality,ZA-GP-01270,Lyttelton,City of Tshwane Metropolitan Municipality,3.58
-ZA-GP-01543,Wallmannstal,City of Tshwane Metropolitan Municipality,ZA-GP-01544,Wallmannsthal,City of Tshwane Metropolitan Municipality,2.95
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart,listed_apart_by
+ZA-GP-01120,Bronkhorstspruit,City of Tshwane Metropolitan Municipality,ZA-GP-01182,Erasmus,City of Tshwane Metropolitan Municipality,1.07,osm
+ZA-GP-01128,Centurion,City of Tshwane Metropolitan Municipality,ZA-GP-01129,Centurion,City of Tshwane Metropolitan Municipality,2.56,
+ZA-GP-01609,De Deur,Sedibeng District Municipality,ZA-GP-01610,De Deur,Sedibeng District Municipality,3.49,
+ZA-GP-01191,Ga-Rankuwa,City of Tshwane Metropolitan Municipality,ZA-GP-01192,Ga-Rankuwa,City of Tshwane Metropolitan Municipality,3.42,
+ZA-GP-00879,Midrand,City of Johannesburg Metropolitan Municipality,ZA-GP-00880,Midrand,City of Johannesburg Metropolitan Municipality,2.7,
+ZA-GP-00998,Sandton,City of Johannesburg Metropolitan Municipality,ZA-GP-00999,Sandton,City of Johannesburg Metropolitan Municipality,4.09,osm
+ZA-GP-01013,Soweto,City of Johannesburg Metropolitan Municipality,ZA-GP-01014,Soweto,City of Johannesburg Metropolitan Municipality,5.91,
+ZA-GP-00410,Springs,City of Ekurhuleni Metropolitan Municipality,ZA-GP-00411,Springs,City of Ekurhuleni Metropolitan Municipality,3.45,
+ZA-GP-00410,Springs,City of Ekurhuleni Metropolitan Municipality,ZA-GP-00412,Springs,City of Ekurhuleni Metropolitan Municipality,3.76,
+ZA-GP-00431,Thembisa,City of Ekurhuleni Metropolitan Municipality,ZA-GP-00432,Thembisa,City of Ekurhuleni Metropolitan Municipality,2.96,
+ZA-GP-00572,Dube,City of Johannesburg Metropolitan Municipality,ZA-GP-00573,Dube,City of Johannesburg Metropolitan Municipality,2.7,
+ZA-GP-01170,Ekangala,City of Tshwane Metropolitan Municipality,ZA-GP-01171,Ekangala,City of Tshwane Metropolitan Municipality,4.77,osm
+ZA-GP-00587,Emmarentia,City of Johannesburg Metropolitan Municipality,ZA-GP-00588,Emmarentia,City of Johannesburg Metropolitan Municipality,2.62,
+ZA-GP-01663,Endicott,Sedibeng District Municipality,ZA-GP-01664,Endicott,Sedibeng District Municipality,3.21,
+ZA-GP-00227,Glenmarais,City of Ekurhuleni Metropolitan Municipality,ZA-GP-00228,Glenmarais,City of Ekurhuleni Metropolitan Municipality,3.92,
+ZA-GP-00657,Jabavu,City of Johannesburg Metropolitan Municipality,ZA-GP-00658,Jabavu,City of Johannesburg Metropolitan Municipality,4.31,
+ZA-GP-01239,Klippan,City of Tshwane Metropolitan Municipality,ZA-GP-01240,Klippan,City of Tshwane Metropolitan Municipality,5.37,
+ZA-GP-01274,Mabopane,City of Tshwane Metropolitan Municipality,ZA-GP-01275,Mabopane,City of Tshwane Metropolitan Municipality,3.47,
+ZA-GP-00855,Malvern,City of Johannesburg Metropolitan Municipality,ZA-GP-00856,Malvern East,City of Johannesburg Metropolitan Municipality,1.38,osm
+ZA-GP-01290,Menlo Park,City of Tshwane Metropolitan Municipality,ZA-GP-01291,Menlo Park,City of Tshwane Metropolitan Municipality,5.23,
+ZA-GP-00896,Moroka,City of Johannesburg Metropolitan Municipality,ZA-GP-00925,Orlando,City of Johannesburg Metropolitan Municipality,5.64,osm
+ZA-GP-00896,Moroka,City of Johannesburg Metropolitan Municipality,ZA-GP-00926,Orlando,City of Johannesburg Metropolitan Municipality,5.21,geonames
+ZA-GP-00342,New State Areas,City of Ekurhuleni Metropolitan Municipality,ZA-GP-00343,New State Areas,City of Ekurhuleni Metropolitan Municipality,2.93,
+ZA-GP-00925,Orlando,City of Johannesburg Metropolitan Municipality,ZA-GP-00926,Orlando,City of Johannesburg Metropolitan Municipality,3.54,
+ZA-GP-00967,Ridgeway,City of Johannesburg Metropolitan Municipality,ZA-GP-00968,Ridgeway,City of Johannesburg Metropolitan Municipality,2.99,
+ZA-GP-01747,Riversdale,Sedibeng District Municipality,ZA-GP-01748,Riversdale,Sedibeng District Municipality,3.3,
+ZA-GP-00385,Rondebult,City of Ekurhuleni Metropolitan Municipality,ZA-GP-00386,Rondebult,City of Ekurhuleni Metropolitan Municipality,4.37,osm
+ZA-GP-01367,Rooihuiskraal-Noord,City of Tshwane Metropolitan Municipality,ZA-GP-01368,Rooihuiskraal Noord,City of Tshwane Metropolitan Municipality,2.91,
+ZA-GP-00991,Rosherville,City of Johannesburg Metropolitan Municipality,ZA-GP-00388,Rosherville,City of Ekurhuleni Metropolitan Municipality,5.65,
+ZA-GP-00395,Selcourt,City of Ekurhuleni Metropolitan Municipality,ZA-GP-00396,Selcourt,City of Ekurhuleni Metropolitan Municipality,4.97,osm
+ZA-GP-01391,Soshanguve,City of Tshwane Metropolitan Municipality,ZA-GP-01392,Soshanguve,City of Tshwane Metropolitan Municipality,5.95,
+ZA-GP-00422,Sunward Park,City of Ekurhuleni Metropolitan Municipality,ZA-GP-00423,Sunward Park,City of Ekurhuleni Metropolitan Municipality,3.83,
+ZA-GP-01541,Voortrekkerhoogte,City of Tshwane Metropolitan Municipality,ZA-GP-01542,Voortrekkerhoogte,City of Tshwane Metropolitan Municipality,2.9,
+ZA-GP-01556,West Park,City of Tshwane Metropolitan Municipality,ZA-GP-01557,Westford,City of Tshwane Metropolitan Municipality,4.22,geonames
+ZA-GP-02058,Wheatlands,West Rand District Municipality,ZA-GP-02059,Wheatlands,West Rand District Municipality,3.34,
+ZA-GP-01085,Witpoortjie,City of Johannesburg Metropolitan Municipality,ZA-GP-01086,Witpoortjie,City of Johannesburg Metropolitan Municipality,2.72,
+ZA-GP-01235,Kleinfontein,City of Tshwane Metropolitan Municipality,ZA-GP-01236,Kleinfontein,City of Tshwane Metropolitan Municipality,2.78,osm
+ZA-GP-02037,West Rand Garden estates,West Rand District Municipality,ZA-GP-02036,West Rand Garden Estate,West Rand District Municipality,2.52,
+ZA-GP-01113,Boekenhoutfontein,City of Tshwane Metropolitan Municipality,ZA-GP-01114,Boekenhoutfontein,City of Tshwane Metropolitan Municipality,4.58,geonames
+ZA-GP-01129,Centurion,City of Tshwane Metropolitan Municipality,ZA-GP-01270,Lyttelton,City of Tshwane Metropolitan Municipality,3.58,geonames
+ZA-GP-01543,Wallmannstal,City of Tshwane Metropolitan Municipality,ZA-GP-01544,Wallmannsthal,City of Tshwane Metropolitan Municipality,2.95,geonames

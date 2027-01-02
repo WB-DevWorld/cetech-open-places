@@ -1,0 +1,53 @@
+place_id,name,change,detail
+KE-44-00002,Burnt Forest,status changed,draft -> supported
+KE-44-00003,Chepkongony,status changed,draft -> supported
+KE-44-00011,Kapsoya,status changed,draft -> supported
+KE-44-00015,Kipkabus,status changed,draft -> supported
+KE-44-00031,Cheplaskei,status changed,draft -> supported
+KE-44-00034,Kipkaren,status changed,draft -> supported
+KE-44-00035,Kipkenyo,status changed,draft -> supported
+KE-44-00036,Langas,status changed,draft -> supported
+KE-44-00037,Lemook,status changed,draft -> supported
+KE-44-00043,Pioneer,status changed,draft -> supported
+KE-44-00045,Simat,status changed,draft -> supported
+KE-44-00049,Annex,status changed,draft -> supported
+KE-44-00054,Cheptiret,status changed,draft -> supported
+KE-44-00058,Kerita,status changed,draft -> supported
+KE-44-00059,Kesses,status changed,draft -> supported
+KE-44-00061,Kipkurere,status changed,draft -> supported
+KE-44-00068,Ngeria,status changed,draft -> supported
+KE-44-00073,Tarakwa,status changed,draft -> supported
+KE-44-00074,Timboroa,status changed,draft -> supported
+KE-44-00083,Elgeyo Border,status changed,draft -> supported
+KE-44-00088,Kapsubere,status changed,draft -> supported
+KE-44-00090,Karuna,status changed,draft -> merged
+KE-44-00093,Kimumu,status changed,draft -> supported
+KE-44-00097,Moiben,status changed,draft -> supported
+KE-44-00098,Mumetet,status changed,draft -> supported
+KE-44-00099,Sergoit Downs,status changed,draft -> supported
+KE-44-00109,Kuinet,status changed,draft -> merged
+KE-44-00111,Matunda,status changed,draft -> supported
+KE-44-00112,Moi's Bridge,status changed,draft -> supported
+KE-44-00122,Chemalal,status changed,draft -> supported
+KE-44-00123,Eldoret West,status changed,draft -> supported
+KE-44-00125,Huruma,status changed,draft -> supported
+KE-44-00127,Kamagut,status changed,draft -> supported
+KE-44-00130,Kapkong,status changed,draft -> supported
+KE-44-00131,Kapsaos,status changed,draft -> supported
+KE-44-00137,Kiplombe,status changed,draft -> supported
+KE-44-00139,Leseru,status changed,draft -> supported
+KE-44-00153,Sambut,status changed,draft -> supported
+KE-44-00155,Sosiani,status changed,draft -> supported
+KE-44-00156,Sugoi,status changed,draft -> supported
+KE-44-00158,Tapsagoi,status changed,draft -> supported
+KE-44-00159,Turbo,status changed,draft -> supported
+KE-44-00162,Megun,added,"suburb, Kapseret"
+KE-44-00163,Racecourse,added,"suburb, Kesses"
+KE-44-00164,Tarakwa,added,"suburb, Kesses"
+KE-44-00165,Sirikwa,added,"neighbourhood, Moiben"
+KE-44-00166,Tembelio,added,"suburb, Moiben"
+KE-44-00167,Kapkures,added,"suburb, Soy"
+KE-44-00168,Kipsomba,added,"suburb, Soy"
+KE-44-00169,Ziwa,added,"suburb, Soy"
+KE-44-00170,Kapseret,added,"neighbourhood, Turbo"
+KE-44-00171,Ngenyilel,added,"suburb, Turbo"

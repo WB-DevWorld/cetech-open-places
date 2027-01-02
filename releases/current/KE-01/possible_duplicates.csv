@@ -1,11 +1,11 @@
-place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
-KE-01-00028,Barwesa,Baringo North,KE-01-00029,Barwesa,Baringo North,3.96
-KE-01-00087,Chemosusu,Eldama Ravine,KE-01-00088,Chemususu,Eldama Ravine,3.1
-KE-01-00039,Kabartonjo,Baringo North,KE-01-00040,Kabartonjo Mission,Baringo North,0.38
-KE-01-00050,Kapturwo,Baringo North,KE-01-00051,Kapturwo,Baringo North,3.81
-KE-01-00139,Loiminange,Marigat,KE-01-00140,Loiminange,Marigat,2.73
-KE-01-00186,Mugerin,Mogotio,KE-01-00187,Mugurin,Mogotio,0.0
-KE-01-00146,Mukutan,Marigat,KE-01-00217,Ol Mukutan,Tiaty,1.89
-KE-01-00069,Poi,Baringo North,KE-01-00070,Poi,Baringo North,3.41
-KE-01-00073,Sibillo,Baringo North,KE-01-00074,Sibillo,Baringo North,2.72
-KE-01-00023,Timboiwo,Baringo Central,KE-01-00024,Timboywo,Baringo Central,0.0
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart,listed_apart_by
+KE-01-00028,Barwesa,Baringo North,KE-01-00029,Barwesa,Baringo North,3.96,
+KE-01-00087,Chemosusu,Eldama Ravine,KE-01-00088,Chemususu,Eldama Ravine,3.1,
+KE-01-00039,Kabartonjo,Baringo North,KE-01-00040,Kabartonjo Mission,Baringo North,0.38,osm
+KE-01-00050,Kapturwo,Baringo North,KE-01-00051,Kapturwo,Baringo North,3.81,
+KE-01-00139,Loiminange,Marigat,KE-01-00140,Loiminange,Marigat,2.73,
+KE-01-00186,Mugerin,Mogotio,KE-01-00187,Mugurin,Mogotio,0.0,osm
+KE-01-00146,Mukutan,Marigat,KE-01-00217,Ol Mukutan,Tiaty,1.89,osm
+KE-01-00069,Poi,Baringo North,KE-01-00070,Poi,Baringo North,3.41,
+KE-01-00073,Sibillo,Baringo North,KE-01-00074,Sibillo,Baringo North,2.72,
+KE-01-00023,Timboiwo,Baringo Central,KE-01-00024,Timboywo,Baringo Central,0.0,osm

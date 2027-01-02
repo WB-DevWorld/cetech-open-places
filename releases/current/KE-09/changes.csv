@@ -1,0 +1,25 @@
+place_id,name,change,detail
+KE-09-00001,Badana,status changed,draft -> supported
+KE-09-00005,Boji,status changed,draft -> supported
+KE-09-00007,Duse,status changed,draft -> supported
+KE-09-00010,Forosa,status changed,draft -> supported
+KE-09-00011,Gafarsa,status changed,draft -> supported
+KE-09-00014,Kinna,status changed,draft -> supported
+KE-09-00017,Kulamawe,status changed,draft -> supported
+KE-09-00020,Malkadaka,status changed,draft -> supported
+KE-09-00021,Muchuro,status changed,draft -> supported
+KE-09-00022,Rapsu,status changed,draft -> supported
+KE-09-00027,Bulla Pesa,status changed,draft -> supported
+KE-09-00028,Burat,status changed,draft -> supported
+KE-09-00031,Gotu,status changed,draft -> supported
+KE-09-00036,Kipsing,status changed,draft -> supported
+KE-09-00038,Longopito,status changed,draft -> merged
+KE-09-00049,Biliqi,status changed,draft -> supported
+KE-09-00054,Dadacha Basa,status changed,draft -> supported
+KE-09-00057,Duma,status changed,draft -> supported
+KE-09-00058,Goda,status changed,draft -> supported
+KE-09-00067,Malka Galla,status changed,draft -> supported
+KE-09-00070,Mata Arba,status changed,draft -> supported
+KE-09-00073,Saleti,status changed,draft -> supported
+KE-09-00075,Yamicha,status changed,draft -> supported
+KE-09-00076,Kiwanjani,added,"neighbourhood, Isiolo Central"

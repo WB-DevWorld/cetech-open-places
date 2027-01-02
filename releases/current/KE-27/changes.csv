@@ -1,0 +1,76 @@
+place_id,name,change,detail
+KE-27-00004,Awendo,status changed,draft -> supported
+KE-27-00040,Kegonga,status changed,draft -> supported
+KE-27-00045,Maeta,status changed,draft -> supported
+KE-27-00046,Matare,status changed,draft -> supported
+KE-27-00047,Ntimaru,status changed,draft -> supported
+KE-27-00049,Nyabikongori,status changed,draft -> supported
+KE-27-00050,Nyamotambe,status changed,draft -> supported
+KE-27-00055,Ikerege,status changed,draft -> supported
+KE-27-00057,Isibania,status changed,draft -> supported
+KE-27-00060,Komomange,status changed,draft -> supported
+KE-27-00064,Masaba,status changed,draft -> supported
+KE-27-00067,Nyabikaye,status changed,draft -> supported
+KE-27-00068,Nyabohanse,status changed,draft -> supported
+KE-27-00069,Nyamgore,status changed,draft -> supported
+KE-27-00071,Taranganya,status changed,draft -> supported
+KE-27-00072,Agenga,status changed,draft -> supported
+KE-27-00074,Ajengo,status changed,draft -> supported
+KE-27-00076,Alendo,status changed,draft -> supported
+KE-27-00077,Amoyo,status changed,draft -> supported
+KE-27-00079,Aneko,status changed,draft -> merged
+KE-27-00081,Bande,status changed,draft -> supported
+KE-27-00086,Gunga,status changed,draft -> supported
+KE-27-00089,Kanga,status changed,draft -> supported
+KE-27-00094,Kikongo,status changed,draft -> supported
+KE-27-00107,Mikei,status changed,draft -> supported
+KE-27-00110,Muhuru,status changed,draft -> supported
+KE-27-00121,Okenge,status changed,draft -> supported
+KE-27-00122,Ongoche,status changed,draft -> supported
+KE-27-00130,Sori,status changed,draft -> supported
+KE-27-00132,Tagache,status changed,draft -> supported
+KE-27-00133,Thimlich,status changed,draft -> supported
+KE-27-00136,Wath Ong’er,status changed,draft -> merged
+KE-27-00142,Kameji,status changed,draft -> supported
+KE-27-00144,Kanyimach,status changed,draft -> supported
+KE-27-00146,Kitere,status changed,draft -> supported
+KE-27-00148,Koderobara,status changed,draft -> supported
+KE-27-00161,Opapo,status changed,draft -> supported
+KE-27-00164,Rongo,status changed,draft -> supported
+KE-27-00166,God Jope,status changed,draft -> supported
+KE-27-00167,Kakrao,status changed,draft -> supported
+KE-27-00172,Taragai,status changed,draft -> supported
+KE-27-00176,Giribe,status changed,draft -> supported
+KE-27-00181,Kitabayaye,status changed,draft -> supported
+KE-27-00183,Maasara,status changed,draft -> supported
+KE-27-00188,Mukuro,status changed,draft -> supported
+KE-27-00192,Oruba,status changed,draft -> supported
+KE-27-00193,Sagero,status changed,draft -> supported
+KE-27-00196,Arambe,status changed,draft -> supported
+KE-27-00197,Bware,status changed,draft -> supported
+KE-27-00206,Lwala,status changed,draft -> supported
+KE-27-00218,Thimjope,status changed,draft -> supported
+KE-27-00220,Central Sakwa,added,"suburb, Awendo"
+KE-27-00221,North Sakwa,added,"suburb, Awendo"
+KE-27-00222,South Sakwa,added,"suburb, Awendo"
+KE-27-00223,West Sakwa,added,"suburb, Awendo"
+KE-27-00224,Nyabasi East,added,"suburb, Kuria East"
+KE-27-00225,Bukira East,added,"suburb, Kuria West"
+KE-27-00226,Mabera,added,"neighbourhood, Kuria West"
+KE-27-00227,Tagare,added,"suburb, Kuria West"
+KE-27-00228,Got Kachola,added,"suburb, Nyatike"
+KE-27-00229,Kachieng',added,"suburb, Nyatike"
+KE-27-00230,Kanyasa,added,"suburb, Nyatike"
+KE-27-00231,Matoso,added,"neighbourhood, Nyatike"
+KE-27-00232,North Kadem,added,"suburb, Nyatike"
+KE-27-00233,South Kamagambo,added,"suburb, Rongo"
+KE-27-00234,Bondo,added,"neighbourhood, Suna West"
+KE-27-00235,Ragana-Oruba,added,"suburb, Suna West"
+KE-27-00236,Wasimbete,added,"suburb, Suna West"
+KE-27-00237,Wasweta,added,"suburb, Suna West"
+KE-27-00238,Wiga,added,"suburb, Suna West"
+KE-27-00239,Central kanyamkago,added,"suburb, Uriri"
+KE-27-00240,East Kanyamkago,added,"suburb, Uriri"
+KE-27-00241,North Kanyamkago,added,"suburb, Uriri"
+KE-27-00242,South Kanyamkago,added,"suburb, Uriri"
+KE-27-00243,West Kanyamkago,added,"suburb, Uriri"

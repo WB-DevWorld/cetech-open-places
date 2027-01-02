@@ -1,0 +1,57 @@
+place_id,name,change,detail
+KE-28-00004,Chaani,status changed,draft -> supported
+KE-28-00005,Changamwe,status changed,draft -> supported
+KE-28-00013,kaloleni,status changed,draft -> supported
+KE-28-00015,kisumu ndogo,status changed,draft -> supported
+KE-28-00017,Kwa hola,status changed,draft -> supported
+KE-28-00020,lilongwe,status changed,draft -> supported
+KE-28-00038,Port Reitz,status changed,draft -> supported
+KE-28-00050,Birikani,status changed,draft -> supported
+KE-28-00055,Jomvu,status changed,draft -> supported
+KE-28-00056,Jomvu Kuu,status changed,draft -> supported
+KE-28-00060,Kwa Shee,status changed,draft -> supported
+KE-28-00065,Mikindani,status changed,draft -> supported
+KE-28-00066,Miritini,status changed,draft -> supported
+KE-28-00069,Bamburi,status changed,draft -> supported
+KE-28-00071,Barsheba,status changed,draft -> supported
+KE-28-00075,Junda,status changed,draft -> supported
+KE-28-00079,Maunguja,status changed,draft -> supported
+KE-28-00084,Mto Panga,status changed,draft -> supported
+KE-28-00085,Mwakirunge,status changed,draft -> supported
+KE-28-00086,Mwakirunge,status changed,draft -> merged
+KE-28-00088,Mwandoni,status changed,draft -> supported
+KE-28-00089,Mwandoni,status changed,draft -> supported
+KE-28-00090,Shanzu,status changed,draft -> supported
+KE-28-00095,Likoni,status changed,draft -> supported
+KE-28-00098,Mtongwe,status changed,draft -> supported
+KE-28-00099,Bondeni,status changed,draft -> supported
+KE-28-00100,Buxton,status changed,draft -> supported
+KE-28-00101,Ganjoni,status changed,draft -> supported
+KE-28-00106,King'orani,status changed,draft -> supported
+KE-28-00109,Majengo,status changed,draft -> supported
+KE-28-00110,Makande,status changed,draft -> supported
+KE-28-00113,Mombasa,status changed,draft -> supported
+KE-28-00115,Mwembe Tayari,status changed,draft -> supported
+KE-28-00121,Shimanzi,status changed,draft -> supported
+KE-28-00123,Tayari,status changed,draft -> supported
+KE-28-00124,Tononoka,status changed,draft -> supported
+KE-28-00125,Tudor,status changed,draft -> supported
+KE-28-00127,Bombolulu,status changed,draft -> supported
+KE-28-00128,Frere Town,status changed,draft -> supported
+KE-28-00130,Kadzandani,status changed,draft -> supported
+KE-28-00133,Kisauni,status changed,draft -> supported
+KE-28-00136,Kongowea,status changed,draft -> supported
+KE-28-00137,Kwa Karama,status changed,draft -> supported
+KE-28-00139,Maweni,status changed,draft -> supported
+KE-28-00140,Mkomani,status changed,draft -> supported
+KE-28-00141,Mlaleo,status changed,draft -> supported
+KE-28-00144,Nyali,status changed,draft -> supported
+KE-28-00147,Ziwa La Ng'ombe,status changed,draft -> supported
+KE-28-00148,Kipevu,added,"suburb, Changamwe"
+KE-28-00149,Blue Estate,added,"neighbourhood, Kisauni"
+KE-28-00150,Magogoni,added,"suburb, Kisauni"
+KE-28-00151,Mjambere,added,"suburb, Kisauni"
+KE-28-00152,Bofu,added,"suburb, Likoni"
+KE-28-00153,Shika Adabu,added,"suburb, Likoni"
+KE-28-00154,Timbwani,added,"suburb, Likoni"
+KE-28-00155,Mogadishu Estate,added,"neighbourhood, Nyali"

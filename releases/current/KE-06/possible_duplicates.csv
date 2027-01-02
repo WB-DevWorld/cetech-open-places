@@ -1,3 +1,3 @@
-place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
-KE-06-00133,Runyenjes,Runyenjes,KE-06-00134,Runyenjes,Runyenjes,3.5
-KE-06-00116,Kathanjure,Runyenjes,KE-06-00117,Kathanjure,Runyenjes,4.82
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart,listed_apart_by
+KE-06-00133,Runyenjes,Runyenjes,KE-06-00134,Runyenjes,Runyenjes,3.5,
+KE-06-00116,Kathanjure,Runyenjes,KE-06-00117,Kathanjure,Runyenjes,4.82,

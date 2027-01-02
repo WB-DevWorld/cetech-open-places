@@ -1,0 +1,94 @@
+place_id,name,change,detail
+KE-10-00003,Emotoroki,status changed,draft -> supported
+KE-10-00004,Engabol,status changed,draft -> supported
+KE-10-00007,Enkorika,status changed,draft -> supported
+KE-10-00012,Ilpartimaro,status changed,draft -> merged
+KE-10-00015,Kajiado,status changed,draft -> supported
+KE-10-00017,Kumpa,status changed,draft -> supported
+KE-10-00019,Lorngosua,status changed,draft -> supported
+KE-10-00022,Mailua,status changed,draft -> supported
+KE-10-00023,Maparasha,status changed,draft -> supported
+KE-10-00024,Meto,status changed,draft -> supported
+KE-10-00025,Namanga,status changed,draft -> supported
+KE-10-00030,Orinie,status changed,draft -> supported
+KE-10-00031,Pelewa,status changed,draft -> supported
+KE-10-00032,Sajiloni,status changed,draft -> supported
+KE-10-00039,Imaroro,status changed,draft -> supported
+KE-10-00040,Isinya,status changed,draft -> supported
+KE-10-00044,Kitengela,status changed,draft -> supported
+KE-10-00060,Poka,status changed,draft -> supported
+KE-10-00066,Bulbul,status changed,draft -> supported
+KE-10-00067,Embulbul,status changed,draft -> supported
+KE-10-00074,Ngong,status changed,draft -> supported
+KE-10-00075,Ololua,status changed,draft -> supported
+KE-10-00076,Ongata Rongai,status changed,draft -> supported
+KE-10-00081,Elangata Wuas,status changed,draft -> supported
+KE-10-00083,Emparbal,status changed,draft -> supported
+KE-10-00084,Endoinyo Olasho,status changed,draft -> supported
+KE-10-00087,Eremit,status changed,draft -> supported
+KE-10-00089,Esonorua,status changed,draft -> supported
+KE-10-00090,Esonorua,status changed,draft -> supported
+KE-10-00092,Ewuaso,status changed,draft -> supported
+KE-10-00093,Ilparakuo,status changed,draft -> supported
+KE-10-00097,Karero,status changed,draft -> supported
+KE-10-00098,Kerarapon,status changed,draft -> supported
+KE-10-00100,Kimuka,status changed,draft -> supported
+KE-10-00101,Kiserian,status changed,draft -> supported
+KE-10-00103,Magadi,status changed,draft -> supported
+KE-10-00105,Mile 46,status changed,draft -> supported
+KE-10-00106,Mosiro,status changed,draft -> supported
+KE-10-00107,Mosiro,status changed,draft -> merged
+KE-10-00109,Naserian,status changed,draft -> supported
+KE-10-00112,Oldonyo Nyokie,status changed,draft -> supported
+KE-10-00113,Oldorko,status changed,draft -> supported
+KE-10-00114,Oldorko,status changed,draft -> supported
+KE-10-00116,Olepolos,status changed,draft -> supported
+KE-10-00120,Olkirimatian,status changed,draft -> supported
+KE-10-00121,Oloika,status changed,draft -> supported
+KE-10-00125,Oltepesi,status changed,draft -> supported
+KE-10-00127,Pakase,status changed,draft -> supported
+KE-10-00128,Saikeri,status changed,draft -> supported
+KE-10-00129,Shompole,status changed,draft -> supported
+KE-10-00130,Shompole,status changed,draft -> supported
+KE-10-00131,Singiraine,status changed,draft -> supported
+KE-10-00132,Torosei,status changed,draft -> supported
+KE-10-00133,Amboseli Safari Camp,status changed,draft -> supported
+KE-10-00137,Enkutoto,status changed,draft -> supported
+KE-10-00138,Entarara,status changed,draft -> supported
+KE-10-00139,Illasit,status changed,draft -> supported
+KE-10-00140,Inkoisuk,status changed,draft -> supported
+KE-10-00142,Kalesirua,status changed,draft -> supported
+KE-10-00144,Kimana,status changed,draft -> supported
+KE-10-00145,Kuku,status changed,draft -> supported
+KE-10-00149,Loitokitok,status changed,draft -> supported
+KE-10-00154,Matepes,status changed,draft -> supported
+KE-10-00155,Mbirikani,status changed,draft -> supported
+KE-10-00156,Moilo,status changed,draft -> supported
+KE-10-00159,Ngama,status changed,draft -> supported
+KE-10-00160,Njukini,status changed,draft -> supported
+KE-10-00161,Ol Girra,status changed,draft -> supported
+KE-10-00164,Olchorro,status changed,draft -> supported
+KE-10-00165,Olgulului,status changed,draft -> supported
+KE-10-00167,Oloilalei,status changed,draft -> supported
+KE-10-00168,Osoit,status changed,draft -> supported
+KE-10-00170,Rombo,status changed,draft -> supported
+KE-10-00173,Dalalekutuk,added,"suburb, Kajiado Central"
+KE-10-00174,Ildamat,added,"suburb, Kajiado Central"
+KE-10-00175,Matapato North,added,"suburb, Kajiado Central"
+KE-10-00176,Purko,added,"suburb, Kajiado Central"
+KE-10-00177,Chuna Estate,added,"neighbourhood, Kajiado East"
+KE-10-00178,Ilpolosat,added,"suburb, Kajiado East"
+KE-10-00179,Kaputiei North,added,"suburb, Kajiado East"
+KE-10-00180,Kenyawa-Poka,added,"suburb, Kajiado East"
+KE-10-00181,Kisaju,added,"suburb, Kajiado East"
+KE-10-00182,Noonkopir,added,"neighbourhood, Kajiado East"
+KE-10-00183,Olturoto,added,"suburb, Kajiado East"
+KE-10-00184,Kware,added,"neighbourhood, Kajiado North"
+KE-10-00185,Laiser Hill,added,"neighbourhood, Kajiado North"
+KE-10-00186,Mathare B,added,"neighbourhood, Kajiado North"
+KE-10-00187,Nkaimurunya,added,"suburb, Kajiado North"
+KE-10-00188,Olkeri,added,"suburb, Kajiado North"
+KE-10-00189,Ewuaso Kedong,added,"neighbourhood, Kajiado West"
+KE-10-00190,Ewuaso Oonkidong'i,added,"suburb, Kajiado West"
+KE-10-00191,Keekonyokie,added,"suburb, Kajiado West"
+KE-10-00192,Kibiko,added,"suburb, Kajiado West"

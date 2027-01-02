@@ -1,0 +1,773 @@
+place_id,name,change,detail
+ZA-KZN-00002,Amajuba,status changed,draft -> supported
+ZA-KZN-00003,Amajuba Park,status changed,draft -> supported
+ZA-KZN-00005,Annandale,status changed,draft -> supported
+ZA-KZN-00006,Annieville,status changed,draft -> supported
+ZA-KZN-00008,Arbor Park,status changed,draft -> supported
+ZA-KZN-00009,Aviary Hill,status changed,draft -> supported
+ZA-KZN-00010,Ballengeich,status changed,draft -> supported
+ZA-KZN-00011,Barry Hertzog Park,status changed,draft -> supported
+ZA-KZN-00012,Blaaubosch,status changed,draft -> supported
+ZA-KZN-00020,Cloneen,status changed,draft -> supported
+ZA-KZN-00024,Dannhauser,status changed,draft -> supported
+ZA-KZN-00040,Durnacol,status changed,draft -> supported
+ZA-KZN-00046,Emafusini,status changed,draft -> supported
+ZA-KZN-00048,Fairbreeze,status changed,draft -> supported
+ZA-KZN-00049,Fairleigh,status changed,draft -> supported
+ZA-KZN-00050,Fernwood,status changed,draft -> supported
+ZA-KZN-00052,Flint,status changed,draft -> supported
+ZA-KZN-00058,Groot Geluk,status changed,draft -> supported
+ZA-KZN-00060,Hattingspruit,status changed,draft -> supported
+ZA-KZN-00063,Hutten Heights,status changed,draft -> supported
+ZA-KZN-00065,Ingogo,status changed,draft -> supported
+ZA-KZN-00072,Kilbarchan,status changed,draft -> supported
+ZA-KZN-00074,Kingsley,status changed,draft -> supported
+ZA-KZN-00080,Lennoxton,status changed,draft -> supported
+ZA-KZN-00083,Madadeni,status changed,draft -> supported
+ZA-KZN-00086,Manzana,status changed,draft -> supported
+ZA-KZN-00099,Ncandu Park,status changed,draft -> supported
+ZA-KZN-00103,Newcastle,status changed,draft -> supported
+ZA-KZN-00139,Normandien,status changed,draft -> supported
+ZA-KZN-00140,Nyanyadu,status changed,draft -> supported
+ZA-KZN-00141,Osizweni,status changed,draft -> supported
+ZA-KZN-00143,Paradise,status changed,draft -> supported
+ZA-KZN-00146,Pioneer Park,status changed,draft -> supported
+ZA-KZN-00150,Rutland,status changed,draft -> supported
+ZA-KZN-00151,Schuinshoogte,status changed,draft -> supported
+ZA-KZN-00153,Signal Hill,status changed,draft -> supported
+ZA-KZN-00156,Spookmill,status changed,draft -> supported
+ZA-KZN-00157,Springbok Laagte,status changed,draft -> supported
+ZA-KZN-00159,Sunny Ridge,status changed,draft -> supported
+ZA-KZN-00170,Utrecht,status changed,draft -> supported
+ZA-KZN-00171,Verdriet,status changed,draft -> supported
+ZA-KZN-00179,Alton,status changed,draft -> supported
+ZA-KZN-00180,Amatikulu,status changed,draft -> supported
+ZA-KZN-00181,Aquadene,status changed,draft -> supported
+ZA-KZN-00182,Arboretum,status changed,draft -> supported
+ZA-KZN-00185,Birdswood,status changed,draft -> supported
+ZA-KZN-00187,Brackenham,status changed,draft -> supported
+ZA-KZN-00192,Cwaka,status changed,draft -> supported
+ZA-KZN-00205,eMevamhlophe,status changed,draft -> supported
+ZA-KZN-00207,Empangeni,status changed,draft -> supported
+ZA-KZN-00212,Ensingweni,status changed,draft -> supported
+ZA-KZN-00214,eNtumeni,status changed,draft -> supported
+ZA-KZN-00215,Eshowe,status changed,draft -> supported
+ZA-KZN-00216,eSikhawini,status changed,draft -> supported
+ZA-KZN-00219,Fairview,status changed,draft -> supported
+ZA-KZN-00221,Felixton,status changed,draft -> supported
+ZA-KZN-00224,Gezinsila,status changed,draft -> supported
+ZA-KZN-00225,Gingindlovu,status changed,draft -> supported
+ZA-KZN-00227,Grantham Park,status changed,draft -> supported
+ZA-KZN-00230,Heatonville,status changed,draft -> supported
+ZA-KZN-00231,Heatonville,status changed,draft -> supported
+ZA-KZN-00242,Kildare,status changed,draft -> supported
+ZA-KZN-00247,Kuleka,status changed,draft -> supported
+ZA-KZN-00249,KwaMagwaza,status changed,draft -> supported
+ZA-KZN-00258,Mabaleni,status changed,draft -> supported
+ZA-KZN-00264,Mandlankala,status changed,draft -> supported
+ZA-KZN-00286,Meer en See,status changed,draft -> supported
+ZA-KZN-00287,Melmoth,status changed,draft -> supported
+ZA-KZN-00288,Mfolozi,status changed,draft -> supported
+ZA-KZN-00295,Mpushini Park,status changed,draft -> supported
+ZA-KZN-00314,Ngwelezane,status changed,draft -> supported
+ZA-KZN-00317,Nkandla,status changed,draft -> supported
+ZA-KZN-00333,Nkwalini,status changed,draft -> supported
+ZA-KZN-00341,Nseleni,status changed,draft -> supported
+ZA-KZN-00355,Ntuthunga,status changed,draft -> merged
+ZA-KZN-00356,Nyala Park,status changed,draft -> supported
+ZA-KZN-00359,Obanjeni,status changed,draft -> supported
+ZA-KZN-00366,Panorama,status changed,draft -> supported
+ZA-KZN-00370,Qudeni,status changed,draft -> supported
+ZA-KZN-00372,Richards Bay,status changed,draft -> supported
+ZA-KZN-00373,Richem,status changed,draft -> supported
+ZA-KZN-00388,Sunnydale,status changed,draft -> supported
+ZA-KZN-00455,Wild En Weide,status changed,draft -> supported
+ZA-KZN-00513,Franklin,status changed,draft -> supported
+ZA-KZN-00563,Kokstad,status changed,draft -> supported
+ZA-KZN-00634,Rietvlei,status changed,draft -> merged
+ZA-KZN-00658,Swartberg,status changed,draft -> supported
+ZA-KZN-00697,Underberg,status changed,draft -> supported
+ZA-KZN-00707,Amandawe,status changed,draft -> supported
+ZA-KZN-00708,Anerley,status changed,draft -> supported
+ZA-KZN-00716,Boboyi,status changed,draft -> supported
+ZA-KZN-00729,Deemount,status changed,draft -> supported
+ZA-KZN-00734,Dududu,status changed,draft -> supported
+ZA-KZN-00735,Dududu,status changed,draft -> supported
+ZA-KZN-00741,Elysium,status changed,draft -> supported
+ZA-KZN-00752,Faerie Glen,status changed,draft -> supported
+ZA-KZN-00755,Freeland Park,status changed,draft -> supported
+ZA-KZN-00758,Ga-Malakhe,status changed,draft -> supported
+ZA-KZN-00761,Gcilima,status changed,draft -> supported
+ZA-KZN-00766,Glenmore Beach,status changed,draft -> supported
+ZA-KZN-00772,Hazelwood,status changed,draft -> supported
+ZA-KZN-00773,Hibberdene,status changed,draft -> supported
+ZA-KZN-00804,Hluku,status changed,draft -> supported
+ZA-KZN-00806,Ifafa Beach,status changed,draft -> supported
+ZA-KZN-00808,Izingolweni,status changed,draft -> supported
+ZA-KZN-00809,Izotsha,status changed,draft -> supported
+ZA-KZN-00810,Jolivet,status changed,draft -> supported
+ZA-KZN-00811,Kelso,status changed,draft -> supported
+ZA-KZN-00818,KwaDweshula,status changed,draft -> supported
+ZA-KZN-00823,KwaMadlala,status changed,draft -> supported
+ZA-KZN-00830,KwaNzimakwe,status changed,draft -> supported
+ZA-KZN-00838,Leisure Bay,status changed,draft -> supported
+ZA-KZN-00844,Marburg,status changed,draft -> supported
+ZA-KZN-00845,Margate,status changed,draft -> supported
+ZA-KZN-00847,Marina Beach,status changed,draft -> supported
+ZA-KZN-00851,Melville,status changed,draft -> supported
+ZA-KZN-00852,Mfume,status changed,draft -> supported
+ZA-KZN-00857,Morrison,status changed,draft -> supported
+ZA-KZN-00860,Mpunzi Drift,status changed,draft -> supported
+ZA-KZN-00863,Mtamvuna,status changed,draft -> supported
+ZA-KZN-00864,Mtwalume,status changed,draft -> supported
+ZA-KZN-00865,Munster,status changed,draft -> supported
+ZA-KZN-00866,Murchison,status changed,draft -> supported
+ZA-KZN-00879,Nqabeni,status changed,draft -> supported
+ZA-KZN-00885,Odidini,status changed,draft -> supported
+ZA-KZN-00887,Oslo Beach,status changed,draft -> supported
+ZA-KZN-00888,Paddock,status changed,draft -> supported
+ZA-KZN-00889,Palm Beach,status changed,draft -> supported
+ZA-KZN-00890,Park Rynie,status changed,draft -> supported
+ZA-KZN-00893,Pennington,status changed,draft -> supported
+ZA-KZN-00896,Port Edward,status changed,draft -> supported
+ZA-KZN-00897,Port Shepstone,status changed,draft -> supported
+ZA-KZN-00900,Protea Park,status changed,draft -> supported
+ZA-KZN-00904,Ramsgate,status changed,draft -> supported
+ZA-KZN-00907,Renishaw,status changed,draft -> supported
+ZA-KZN-00912,Sanlameer,status changed,draft -> supported
+ZA-KZN-00914,Scottburgh South,status changed,draft -> supported
+ZA-KZN-00918,Sezela,status changed,draft -> supported
+ZA-KZN-00919,Shelly Beach,status changed,draft -> supported
+ZA-KZN-00921,Southbroom,status changed,draft -> supported
+ZA-KZN-00922,Southport,status changed,draft -> supported
+ZA-KZN-00923,St. Michael's On Sea,status changed,draft -> supported
+ZA-KZN-00924,Stafford’s Post,status changed,draft -> supported
+ZA-KZN-00926,Sunwich Port,status changed,draft -> supported
+ZA-KZN-00927,Sutherland,status changed,draft -> supported
+ZA-KZN-00933,Trafalgar,status changed,draft -> supported
+ZA-KZN-00950,Umtentweni,status changed,draft -> supported
+ZA-KZN-00961,Umzinto,status changed,draft -> supported
+ZA-KZN-00962,uMzumbe,status changed,draft -> supported
+ZA-KZN-00963,uMzumbe,status changed,draft -> supported
+ZA-KZN-00983,Uvongo,status changed,draft -> supported
+ZA-KZN-00985,Village of Happiness,status changed,draft -> supported
+ZA-KZN-00997,Weza,status changed,draft -> supported
+ZA-KZN-00998,White City,status changed,draft -> supported
+ZA-KZN-01038,Hluhluwe,status changed,draft -> supported
+ZA-KZN-01041,Jozini,status changed,draft -> supported
+ZA-KZN-01079,KwaMsane,status changed,draft -> supported
+ZA-KZN-01081,KwaMthole,status changed,draft -> supported
+ZA-KZN-01107,Manzibomvu,status changed,draft -> supported
+ZA-KZN-01108,Manzibomvu,status changed,draft -> supported
+ZA-KZN-01123,Mseleni,status changed,draft -> supported
+ZA-KZN-01124,Mseleni,status changed,draft -> merged
+ZA-KZN-01169,Ophansi,status changed,draft -> supported
+ZA-KZN-01172,Phelandaba,status changed,draft -> supported
+ZA-KZN-01190,Somkhele,status changed,draft -> supported
+ZA-KZN-01234,Dundee,status changed,draft -> supported
+ZA-KZN-01250,eNhlalakahle,status changed,draft -> supported
+ZA-KZN-01254,eSibongile,status changed,draft -> supported
+ZA-KZN-01262,Glencoe,status changed,draft -> supported
+ZA-KZN-01268,Helpmekaar,status changed,draft -> supported
+ZA-KZN-01269,Hermannsburg,status changed,draft -> supported
+ZA-KZN-01274,Hlazakazi,status changed,draft -> merged
+ZA-KZN-01277,Jameson’s Drift,status changed,draft -> supported
+ZA-KZN-01279,Keate’s Drift,status changed,draft -> supported
+ZA-KZN-01284,Kranskop,status changed,draft -> supported
+ZA-KZN-01301,Luvisi,status changed,draft -> merged
+ZA-KZN-01314,Maphungu,status changed,draft -> merged
+ZA-KZN-01317,Matimatolo,status changed,draft -> supported
+ZA-KZN-01329,Mkonjane,status changed,draft -> supported
+ZA-KZN-01355,Muden,status changed,draft -> supported
+ZA-KZN-01371,Nocomboshe,status changed,draft -> supported
+ZA-KZN-01372,Nondweni,status changed,draft -> supported
+ZA-KZN-01374,Nquthu,status changed,draft -> supported
+ZA-KZN-01404,Peacevale,status changed,draft -> supported
+ZA-KZN-01411,Rorke's Drift,status changed,draft -> supported
+ZA-KZN-01417,Sevenoaks,status changed,draft -> supported
+ZA-KZN-01421,Silutshana,status changed,draft -> merged
+ZA-KZN-01428,Tugela Ferry,status changed,draft -> supported
+ZA-KZN-01450,Wasbank,status changed,draft -> supported
+ZA-KZN-01455,Acton Homes,status changed,draft -> supported
+ZA-KZN-01472,Besters,status changed,draft -> supported
+ZA-KZN-01476,Burford,status changed,draft -> supported
+ZA-KZN-01481,Colenso,status changed,draft -> supported
+ZA-KZN-01489,Dragon Peaks,status changed,draft -> supported
+ZA-KZN-01491,Dukuza,status changed,draft -> supported
+ZA-KZN-01494,Egerton,status changed,draft -> supported
+ZA-KZN-01495,Ekuvukeni,status changed,draft -> supported
+ZA-KZN-01496,Elandslaagte,status changed,draft -> supported
+ZA-KZN-01497,eMahhukwini,status changed,draft -> supported
+ZA-KZN-01498,eMahhukwini,status changed,draft -> supported
+ZA-KZN-01500,eMangweni,status changed,draft -> supported
+ZA-KZN-01501,eMhlwaneni,status changed,draft -> supported
+ZA-KZN-01503,Emmaus,status changed,draft -> supported
+ZA-KZN-01526,eNkuthu,status changed,draft -> merged
+ZA-KZN-01528,Estcourt,status changed,draft -> supported
+ZA-KZN-01530,eTholeni,status changed,draft -> supported
+ZA-KZN-01531,Ezakheni,status changed,draft -> supported
+ZA-KZN-01532,Ezakheni,status changed,draft -> merged
+ZA-KZN-01533,Ezihlabathini,status changed,draft -> supported
+ZA-KZN-01546,Hillside,status changed,draft -> supported
+ZA-KZN-01550,Hyde Park,status changed,draft -> supported
+ZA-KZN-01578,Jagersrust,status changed,draft -> supported
+ZA-KZN-01587,KwaDlamini,status changed,draft -> supported
+ZA-KZN-01591,KwaNdaba,status changed,draft -> supported
+ZA-KZN-01595,Leonardsville,status changed,draft -> supported
+ZA-KZN-01596,Limehill,status changed,draft -> supported
+ZA-KZN-01600,Mahlutshini,status changed,draft -> supported
+ZA-KZN-01603,Matiwane,status changed,draft -> supported
+ZA-KZN-01606,Model Kloof,status changed,draft -> supported
+ZA-KZN-01619,Observation Hill,status changed,draft -> supported
+ZA-KZN-01644,Rookdale,status changed,draft -> supported
+ZA-KZN-01646,Rose Park,status changed,draft -> supported
+ZA-KZN-01650,Shayamoya,status changed,draft -> supported
+ZA-KZN-01651,Sobabili,status changed,draft -> supported
+ZA-KZN-01655,Steadville,status changed,draft -> supported
+ZA-KZN-01662,Uitval,status changed,draft -> supported
+ZA-KZN-01664,uMnambithi,status changed,draft -> supported
+ZA-KZN-01675,Vaalkop,status changed,draft -> supported
+ZA-KZN-01676,Van Reenen,status changed,draft -> supported
+ZA-KZN-01680,Watersmee,status changed,draft -> supported
+ZA-KZN-01681,Weenen,status changed,draft -> supported
+ZA-KZN-01683,White City,status changed,draft -> supported
+ZA-KZN-01686,Winterton,status changed,draft -> supported
+ZA-KZN-01691,Zunckels,status changed,draft -> supported
+ZA-KZN-01692,Zwelisha,status changed,draft -> supported
+ZA-KZN-01722,Bhekuzulu,status changed,draft -> supported
+ZA-KZN-01725,Bloemendal,status changed,draft -> supported
+ZA-KZN-01731,Buxedeni,status changed,draft -> supported
+ZA-KZN-01734,Coronation,status changed,draft -> supported
+ZA-KZN-01736,Denny Dalton,status changed,draft -> supported
+ZA-KZN-01737,Denny Dalton,status changed,draft -> supported
+ZA-KZN-01738,Dlebe,status changed,draft -> supported
+ZA-KZN-01761,eMondlo,status changed,draft -> supported
+ZA-KZN-01779,Glückstadt,status changed,draft -> supported
+ZA-KZN-01781,Golela,status changed,draft -> supported
+ZA-KZN-01787,Hlambanyathi,status changed,draft -> supported
+ZA-KZN-01788,Hlobane,status changed,draft -> supported
+ZA-KZN-01789,Hlobane,status changed,draft -> supported
+ZA-KZN-01799,KwaCeza,status changed,draft -> supported
+ZA-KZN-01813,Lakeside,status changed,draft -> supported
+ZA-KZN-01815,Langkrans,status changed,draft -> supported
+ZA-KZN-01822,Magudu,status changed,draft -> supported
+ZA-KZN-01825,Mahlabatini,status changed,draft -> supported
+ZA-KZN-01826,Mahlabatini,status changed,draft -> merged
+ZA-KZN-01833,Maphophoma,status changed,draft -> supported
+ZA-KZN-01843,Mkhazane,status changed,draft -> supported
+ZA-KZN-01849,Mpungamhlophe,status changed,draft -> supported
+ZA-KZN-01853,Ncotshane,status changed,draft -> supported
+ZA-KZN-01866,Nkonjeni,status changed,draft -> merged
+ZA-KZN-01892,Ntabebomvu,status changed,draft -> supported
+ZA-KZN-01905,Pongola,status changed,draft -> supported
+ZA-KZN-01906,Protea Park,status changed,draft -> supported
+ZA-KZN-01939,Ulundi,status changed,draft -> supported
+ZA-KZN-01979,Vaalbank,status changed,draft -> supported
+ZA-KZN-01982,Vryheid,status changed,draft -> supported
+ZA-KZN-01986,Warmbaths,status changed,draft -> supported
+ZA-KZN-01987,Warmbaths,status changed,draft -> supported
+ZA-KZN-01998,Adams College,status changed,draft -> supported
+ZA-KZN-01999,Addington,status changed,draft -> supported
+ZA-KZN-02002,Amanzimtoti,status changed,draft -> supported
+ZA-KZN-02004,Amatikwe,status changed,draft -> supported
+ZA-KZN-02005,Arena Park,status changed,draft -> supported
+ZA-KZN-02006,Ashley,status changed,draft -> supported
+ZA-KZN-02007,Assagay,status changed,draft -> supported
+ZA-KZN-02009,Athlone,status changed,draft -> supported
+ZA-KZN-02010,Athlone Park,status changed,draft -> supported
+ZA-KZN-02011,Atholl Heights,status changed,draft -> supported
+ZA-KZN-02012,Austerville,status changed,draft -> supported
+ZA-KZN-02013,Avoca,status changed,draft -> supported
+ZA-KZN-02014,Avoca Hills,status changed,draft -> supported
+ZA-KZN-02015,Bayhead,status changed,draft -> supported
+ZA-KZN-02016,Bayview,status changed,draft -> supported
+ZA-KZN-02017,Beachwood,status changed,draft -> supported
+ZA-KZN-02019,Bellair,status changed,draft -> supported
+ZA-KZN-02021,Belvedere,status changed,draft -> supported
+ZA-KZN-02022,Berea,status changed,draft -> supported
+ZA-KZN-02023,Berea West,status changed,draft -> supported
+ZA-KZN-02024,Berkshire Downs,status changed,draft -> supported
+ZA-KZN-02025,Besters,status changed,draft -> supported
+ZA-KZN-02026,Beverley Hills,status changed,draft -> supported
+ZA-KZN-02027,Bhambayi,status changed,draft -> supported
+ZA-KZN-02028,Bluff,status changed,draft -> supported
+ZA-KZN-02029,Botha's Hill,status changed,draft -> supported
+ZA-KZN-02030,Botha's Hill,status changed,draft -> supported
+ZA-KZN-02031,Bottlebrush,status changed,draft -> supported
+ZA-KZN-02036,Brighton Beach,status changed,draft -> supported
+ZA-KZN-02037,Broadway,status changed,draft -> supported
+ZA-KZN-02038,Brookdale,status changed,draft -> supported
+ZA-KZN-02039,Buena Vista,status changed,draft -> supported
+ZA-KZN-02040,Buffelsdraai,status changed,draft -> supported
+ZA-KZN-02042,Burlington Heights,status changed,draft -> supported
+ZA-KZN-02043,Canelands,status changed,draft -> supported
+ZA-KZN-02044,Caneside,status changed,draft -> supported
+ZA-KZN-02045,Carrington Heights,status changed,draft -> supported
+ZA-KZN-02047,Cato Manor,status changed,draft -> supported
+ZA-KZN-02048,Cato Ridge,status changed,draft -> supported
+ZA-KZN-02049,Caversham Glen,status changed,draft -> supported
+ZA-KZN-02050,Centenary Park,status changed,draft -> supported
+ZA-KZN-02051,Chatsworth,status changed,draft -> supported
+ZA-KZN-02052,Chelmsfordville,status changed,draft -> supported
+ZA-KZN-02053,Chesterville,status changed,draft -> supported
+ZA-KZN-02054,Chiltern Hills,status changed,draft -> supported
+ZA-KZN-02055,Clairwood,status changed,draft -> supported
+ZA-KZN-02056,Clansthal,status changed,draft -> supported
+ZA-KZN-02057,Clare Hills,status changed,draft -> supported
+ZA-KZN-02058,Clayfield,status changed,draft -> supported
+ZA-KZN-02059,Clermont,status changed,draft -> supported
+ZA-KZN-02060,Clifton Park,status changed,draft -> supported
+ZA-KZN-02061,Congella,status changed,draft -> supported
+ZA-KZN-02062,Cowie's Hill,status changed,draft -> supported
+ZA-KZN-02063,Craigieburn,status changed,draft -> supported
+ZA-KZN-02065,Croftdene,status changed,draft -> supported
+ZA-KZN-02066,Crossmoor,status changed,draft -> supported
+ZA-KZN-02069,Dassenhoek,status changed,draft -> supported
+ZA-KZN-02070,Dawn Crest,status changed,draft -> supported
+ZA-KZN-02071,Dawncliffe,status changed,draft -> supported
+ZA-KZN-02072,Desainagar,status changed,draft -> supported
+ZA-KZN-02073,Doon Heights,status changed,draft -> supported
+ZA-KZN-02074,Doonside,status changed,draft -> supported
+ZA-KZN-02075,Drummond,status changed,draft -> supported
+ZA-KZN-02076,Duff's Road,status changed,draft -> supported
+ZA-KZN-02077,Durban,status changed,draft -> supported
+ZA-KZN-02079,Durban North,status changed,draft -> supported
+ZA-KZN-02080,Durban North,status changed,draft -> merged
+ZA-KZN-02083,Eastbury,status changed,draft -> supported
+ZA-KZN-02084,Effingham Heights,status changed,draft -> supported
+ZA-KZN-02089,Emberton,status changed,draft -> supported
+ZA-KZN-02090,eMdloti,status changed,draft -> supported
+ZA-KZN-02092,Emona,status changed,draft -> supported
+ZA-KZN-02095,Escombe,status changed,draft -> supported
+ZA-KZN-02096,Essenwood,status changed,draft -> supported
+ZA-KZN-02201,Everest Heights,status changed,draft -> supported
+ZA-KZN-02202,Everton,status changed,draft -> supported
+ZA-KZN-02203,Ezimbokodweni,status changed,draft -> supported
+ZA-KZN-02205,Farningham Ridge,status changed,draft -> supported
+ZA-KZN-02207,Field's Hill,status changed,draft -> supported
+ZA-KZN-02208,Flamingo Heights,status changed,draft -> supported
+ZA-KZN-02210,Folweni,status changed,draft -> supported
+ZA-KZN-02212,Foresthaven,status changed,draft -> supported
+ZA-KZN-02214,Fynnland,status changed,draft -> supported
+ZA-KZN-02215,Gandhinagar,status changed,draft -> supported
+ZA-KZN-02216,Gandhi's Hill,status changed,draft -> supported
+ZA-KZN-02217,Gillitts,status changed,draft -> supported
+ZA-KZN-02218,Glen Anil,status changed,draft -> supported
+ZA-KZN-02219,Glen Hills,status changed,draft -> supported
+ZA-KZN-02220,Glenashley,status changed,draft -> supported
+ZA-KZN-02221,Glenwood,status changed,draft -> supported
+ZA-KZN-02222,Gologodo,status changed,draft -> supported
+ZA-KZN-02227,Grayleigh,status changed,draft -> supported
+ZA-KZN-02228,Greenbury,status changed,draft -> supported
+ZA-KZN-02229,Greenwood Park,status changed,draft -> supported
+ZA-KZN-02232,Greyville,status changed,draft -> supported
+ZA-KZN-02233,Grosvenor,status changed,draft -> supported
+ZA-KZN-02234,Grove End,status changed,draft -> supported
+ZA-KZN-02236,Hambanati,status changed,draft -> supported
+ZA-KZN-02237,Hammarsdale,status changed,draft -> supported
+ZA-KZN-02240,Havenside,status changed,draft -> supported
+ZA-KZN-02241,Hazelmere,status changed,draft -> supported
+ZA-KZN-02242,Herrwood Park,status changed,draft -> supported
+ZA-KZN-02243,Hillary,status changed,draft -> supported
+ZA-KZN-02244,Hillcrest,status changed,draft -> supported
+ZA-KZN-02245,Hillcrest Park,status changed,draft -> supported
+ZA-KZN-02246,Hilldene,status changed,draft -> supported
+ZA-KZN-02249,Illovo Beach,status changed,draft -> supported
+ZA-KZN-02250,Inanda,status changed,draft -> supported
+ZA-KZN-02251,Inanda,status changed,draft -> supported
+ZA-KZN-02253,Inchanga,status changed,draft -> supported
+ZA-KZN-02255,Isipingo,status changed,draft -> supported
+ZA-KZN-02256,Isipingo Beach,status changed,draft -> supported
+ZA-KZN-02257,Isipingo Rail,status changed,draft -> supported
+ZA-KZN-02260,Jacobs,status changed,draft -> supported
+ZA-KZN-02261,Karridene,status changed,draft -> supported
+ZA-KZN-02263,Kenville,status changed,draft -> supported
+ZA-KZN-02264,Kharwastan,status changed,draft -> supported
+ZA-KZN-02265,Kings Rest,status changed,draft -> supported
+ZA-KZN-02266,Kingsborough,status changed,draft -> supported
+ZA-KZN-02268,Klaarwater,status changed,draft -> supported
+ZA-KZN-02269,Klaarwater,status changed,draft -> merged
+ZA-KZN-02270,Kloof,status changed,draft -> supported
+ZA-KZN-02271,KwaDabeka,status changed,draft -> supported
+ZA-KZN-02273,KwaMashu,status changed,draft -> supported
+ZA-KZN-02275,KwaNdengezi,status changed,draft -> supported
+ZA-KZN-02276,KwaNgcolosi,status changed,draft -> supported
+ZA-KZN-02277,La Lucia,status changed,draft -> supported
+ZA-KZN-02278,La Mercy,status changed,draft -> supported
+ZA-KZN-02279,Lamont,status changed,draft -> supported
+ZA-KZN-02280,Lenham,status changed,draft -> supported
+ZA-KZN-02281,Lindley,status changed,draft -> supported
+ZA-KZN-02282,Longcroft,status changed,draft -> supported
+ZA-KZN-02283,Lotus Park,status changed,draft -> supported
+ZA-KZN-02284,Lotusville,status changed,draft -> supported
+ZA-KZN-02286,Lusaka,status changed,draft -> supported
+ZA-KZN-02287,Magabeni,status changed,draft -> supported
+ZA-KZN-02288,Maidstone,status changed,draft -> supported
+ZA-KZN-02289,Malukazi,status changed,draft -> supported
+ZA-KZN-02290,Malvern,status changed,draft -> supported
+ZA-KZN-02291,Manor Gardens,status changed,draft -> supported
+ZA-KZN-02292,Manors,status changed,draft -> supported
+ZA-KZN-02294,Mariannhill,status changed,draft -> supported
+ZA-KZN-02297,Mayville,status changed,draft -> supported
+ZA-KZN-02298,Merebank,status changed,draft -> supported
+ZA-KZN-02299,Merewent,status changed,draft -> supported
+ZA-KZN-02300,Mobeni,status changed,draft -> supported
+ZA-KZN-02302,Mobeni Heights,status changed,draft -> supported
+ZA-KZN-02304,Montclair,status changed,draft -> supported
+ZA-KZN-02305,Monteseel,status changed,draft -> supported
+ZA-KZN-02306,Montford,status changed,draft -> supported
+ZA-KZN-02307,Moorton,status changed,draft -> supported
+ZA-KZN-02308,Mophela,status changed,draft -> supported
+ZA-KZN-02309,Morningside,status changed,draft -> supported
+ZA-KZN-02310,Moseley,status changed,draft -> supported
+ZA-KZN-02311,Moseley Park,status changed,draft -> supported
+ZA-KZN-02312,Motalabad,status changed,draft -> supported
+ZA-KZN-02313,Mount Edgecombe,status changed,draft -> supported
+ZA-KZN-02316,Mount Moreland,status changed,draft -> supported
+ZA-KZN-02317,Mount Moriah,status changed,draft -> supported
+ZA-KZN-02318,Mount Vernon,status changed,draft -> supported
+ZA-KZN-02319,Mountview,status changed,draft -> supported
+ZA-KZN-02320,Mpumalanga,status changed,draft -> supported
+ZA-KZN-02321,Mshayazafe,status changed,draft -> supported
+ZA-KZN-02323,Musgrave,status changed,draft -> supported
+ZA-KZN-02326,New Germany,status changed,draft -> supported
+ZA-KZN-02332,Newton,status changed,draft -> supported
+ZA-KZN-02335,Northcroft,status changed,draft -> supported
+ZA-KZN-02336,Northdene,status changed,draft -> supported
+ZA-KZN-02337,Ntuzuma,status changed,draft -> supported
+ZA-KZN-02338,Oaklands,status changed,draft -> supported
+ZA-KZN-02339,Ocean Drive-In,status changed,draft -> supported
+ZA-KZN-02340,Ocean View,status changed,draft -> supported
+ZA-KZN-02341,Ohlange,status changed,draft -> supported
+ZA-KZN-02342,oThongathi,status changed,draft -> supported
+ZA-KZN-02343,Ottawa,status changed,draft -> supported
+ZA-KZN-02344,Overport,status changed,draft -> supported
+ZA-KZN-02345,Padfield Park,status changed,draft -> supported
+ZA-KZN-02347,Palmiet,status changed,draft -> supported
+ZA-KZN-02348,Palmview,status changed,draft -> supported
+ZA-KZN-02349,Park Hill,status changed,draft -> supported
+ZA-KZN-02351,Phoenix,status changed,draft -> supported
+ZA-KZN-02352,Phoenix Industrial,status changed,draft -> supported
+ZA-KZN-02353,Pinelands,status changed,draft -> supported
+ZA-KZN-02355,Pinetown,status changed,draft -> supported
+ZA-KZN-02356,Point,status changed,draft -> supported
+ZA-KZN-02357,Prestondale,status changed,draft -> supported
+ZA-KZN-02360,Prospecton,status changed,draft -> supported
+ZA-KZN-02361,Puntans Hill,status changed,draft -> supported
+ZA-KZN-02364,Queensburgh,status changed,draft -> supported
+ZA-KZN-02365,Queensmead,status changed,draft -> supported
+ZA-KZN-02367,Rainham,status changed,draft -> supported
+ZA-KZN-02369,Redcliffe,status changed,draft -> supported
+ZA-KZN-02370,Redfern,status changed,draft -> supported
+ZA-KZN-02371,Reservoir Hills,status changed,draft -> supported
+ZA-KZN-02372,Reunion,status changed,draft -> supported
+ZA-KZN-02373,Richmond,status changed,draft -> supported
+ZA-KZN-02374,Ridgeview,status changed,draft -> supported
+ZA-KZN-02376,Risecliff,status changed,draft -> supported
+ZA-KZN-02377,Riverside,status changed,draft -> supported
+ZA-KZN-02379,Riyadh,status changed,draft -> supported
+ZA-KZN-02380,Rockford,status changed,draft -> supported
+ZA-KZN-02382,Roseneath,status changed,draft -> supported
+ZA-KZN-02383,Rossburgh,status changed,draft -> supported
+ZA-KZN-02384,Rydalvale,status changed,draft -> supported
+ZA-KZN-02388,Sandfields,status changed,draft -> supported
+ZA-KZN-02389,Sarnia,status changed,draft -> supported
+ZA-KZN-02390,Sea-Cow Lake,status changed,draft -> supported
+ZA-KZN-02393,Shallcross,status changed,draft -> supported
+ZA-KZN-02396,Sherwood,status changed,draft -> supported
+ZA-KZN-02397,Shulton Park,status changed,draft -> supported
+ZA-KZN-02398,Silverglen,status changed,draft -> supported
+ZA-KZN-02399,Silverton,status changed,draft -> supported
+ZA-KZN-02402,Somerset Park,status changed,draft -> supported
+ZA-KZN-02404,Southgate,status changed,draft -> supported
+ZA-KZN-02405,Southridge,status changed,draft -> supported
+ZA-KZN-02406,Sparks,status changed,draft -> supported
+ZA-KZN-02407,Springfield,status changed,draft -> supported
+ZA-KZN-02409,St. Helier,status changed,draft -> supported
+ZA-KZN-02410,St. Wendolins,status changed,draft -> supported
+ZA-KZN-02412,St Winifreds,status changed,draft -> supported
+ZA-KZN-02413,Stamford Hill,status changed,draft -> supported
+ZA-KZN-02414,Stanmore,status changed,draft -> supported
+ZA-KZN-02415,Stonebridge,status changed,draft -> supported
+ZA-KZN-02418,Sunford,status changed,draft -> supported
+ZA-KZN-02419,Sunningdale,status changed,draft -> supported
+ZA-KZN-02420,Sydenham,status changed,draft -> supported
+ZA-KZN-02421,Temple Valley,status changed,draft -> supported
+ZA-KZN-02423,Thornwood,status changed,draft -> supported
+ZA-KZN-02426,Treasure Beach,status changed,draft -> supported
+ZA-KZN-02427,Trenance Manor,status changed,draft -> supported
+ZA-KZN-02428,Trenance Park,status changed,draft -> supported
+ZA-KZN-02429,Tshelimnyama,status changed,draft -> supported
+ZA-KZN-02430,Umbilo,status changed,draft -> supported
+ZA-KZN-02431,Umbogintwini,status changed,draft -> supported
+ZA-KZN-02432,Umbumbulu,status changed,draft -> supported
+ZA-KZN-02434,Umgababa,status changed,draft -> supported
+ZA-KZN-02435,Umgeni Park,status changed,draft -> supported
+ZA-KZN-02436,Umhlanga Rocks,status changed,draft -> supported
+ZA-KZN-02438,Umhlatuzana,status changed,draft -> supported
+ZA-KZN-02439,Umkomaas,status changed,draft -> supported
+ZA-KZN-02440,Umkumbaan,status changed,draft -> supported
+ZA-KZN-02441,Umlazi,status changed,draft -> supported
+ZA-KZN-02448,Valdin Heights,status changed,draft -> supported
+ZA-KZN-02449,Verulam,status changed,draft -> supported
+ZA-KZN-02450,Virginia,status changed,draft -> supported
+ZA-KZN-02451,Warner Beach,status changed,draft -> supported
+ZA-KZN-02452,Washington Heights,status changed,draft -> supported
+ZA-KZN-02453,Waterfall,status changed,draft -> supported
+ZA-KZN-02455,Waterloo,status changed,draft -> supported
+ZA-KZN-02456,Welbedacht,status changed,draft -> supported
+ZA-KZN-02457,Wentworth,status changed,draft -> supported
+ZA-KZN-02458,Westbrook,status changed,draft -> supported
+ZA-KZN-02459,Westcliff,status changed,draft -> supported
+ZA-KZN-02460,Westham,status changed,draft -> supported
+ZA-KZN-02461,Westmead,status changed,draft -> supported
+ZA-KZN-02462,Westridge,status changed,draft -> supported
+ZA-KZN-02463,Westridge,status changed,draft -> supported
+ZA-KZN-02464,Westville,status changed,draft -> supported
+ZA-KZN-02466,Whetstone,status changed,draft -> supported
+ZA-KZN-02467,Widenham,status changed,draft -> supported
+ZA-KZN-02468,Wiggins,status changed,draft -> supported
+ZA-KZN-02469,Windermere,status changed,draft -> supported
+ZA-KZN-02470,Winklespruit,status changed,draft -> supported
+ZA-KZN-02471,Winston Park,status changed,draft -> supported
+ZA-KZN-02473,Woodhurst,status changed,draft -> supported
+ZA-KZN-02474,Woodlands,status changed,draft -> supported
+ZA-KZN-02475,Woodside,status changed,draft -> supported
+ZA-KZN-02476,Woodview,status changed,draft -> supported
+ZA-KZN-02477,Yellowwood Park,status changed,draft -> supported
+ZA-KZN-02481,Ballito,status changed,draft -> supported
+ZA-KZN-02483,Blythedale Beach,status changed,draft -> supported
+ZA-KZN-02485,Chakaskraal,status changed,draft -> supported
+ZA-KZN-02488,Darnall,status changed,draft -> supported
+ZA-KZN-02490,Doringkop,status changed,draft -> supported
+ZA-KZN-02492,eDokodweni,status changed,draft -> supported
+ZA-KZN-02493,eMbuyeni,status changed,draft -> supported
+ZA-KZN-02495,Endulinde,status changed,draft -> supported
+ZA-KZN-02497,eNyoni,status changed,draft -> supported
+ZA-KZN-02498,Erasmus Dam,status changed,draft -> supported
+ZA-KZN-02502,Glen Mill,status changed,draft -> supported
+ZA-KZN-02503,Groutville,status changed,draft -> supported
+ZA-KZN-02505,Highridge,status changed,draft -> supported
+ZA-KZN-02508,iLembe,status changed,draft -> supported
+ZA-KZN-02511,KwaDukuza,status changed,draft -> supported
+ZA-KZN-02512,KwaDukuza,status changed,draft -> supported
+ZA-KZN-02549,Larkfield,status changed,draft -> supported
+ZA-KZN-02554,Mandeni,status changed,draft -> supported
+ZA-KZN-02585,Mapumulo,status changed,draft -> supported
+ZA-KZN-02587,Melville,status changed,draft -> supported
+ZA-KZN-02592,Ndwedwe,status changed,draft -> supported
+ZA-KZN-02613,Newark,status changed,draft -> supported
+ZA-KZN-02617,Nsuze,status changed,draft -> supported
+ZA-KZN-02619,Ntunjambili,status changed,draft -> supported
+ZA-KZN-02620,Ocean View,status changed,draft -> supported
+ZA-KZN-02624,Salt Rock,status changed,draft -> supported
+ZA-KZN-02627,Shaka's Head,status changed,draft -> supported
+ZA-KZN-02629,Shakaville,status changed,draft -> supported
+ZA-KZN-02630,Sheffield Beach,status changed,draft -> supported
+ZA-KZN-02634,Stanger Heights,status changed,draft -> supported
+ZA-KZN-02635,Stanger Manor,status changed,draft -> supported
+ZA-KZN-02637,Sundumbili,status changed,draft -> supported
+ZA-KZN-02639,Thrings Post,status changed,draft -> supported
+ZA-KZN-02642,Townview,status changed,draft -> supported
+ZA-KZN-02643,Tugela,status changed,draft -> supported
+ZA-KZN-02644,Tugela Mouth,status changed,draft -> supported
+ZA-KZN-02646,Umhlali,status changed,draft -> supported
+ZA-KZN-02647,Umhlali,status changed,draft -> supported
+ZA-KZN-02652,Upper Tongaat,status changed,draft -> supported
+ZA-KZN-02654,Zimbali Estate,status changed,draft -> supported
+ZA-KZN-02657,Allandale,status changed,draft -> supported
+ZA-KZN-02662,Ashburton,status changed,draft -> supported
+ZA-KZN-02663,Ashdown,status changed,draft -> supported
+ZA-KZN-02667,Athlone,status changed,draft -> supported
+ZA-KZN-02669,Balgowan,status changed,draft -> supported
+ZA-KZN-02670,Baynesfield,status changed,draft -> supported
+ZA-KZN-02671,Bishopstowe,status changed,draft -> supported
+ZA-KZN-02672,Bisley,status changed,draft -> supported
+ZA-KZN-02673,Blackridge,status changed,draft -> supported
+ZA-KZN-02675,Bloemendal,status changed,draft -> supported
+ZA-KZN-02676,Bombay Heights,status changed,draft -> supported
+ZA-KZN-02677,Boston,status changed,draft -> supported
+ZA-KZN-02679,Boughton,status changed,draft -> supported
+ZA-KZN-02684,Bruntville,status changed,draft -> supported
+ZA-KZN-02685,Bruyns Hill,status changed,draft -> supported
+ZA-KZN-02689,Camperdown,status changed,draft -> supported
+ZA-KZN-02691,Chase Valley,status changed,draft -> supported
+ZA-KZN-02692,Chase Valley Downs,status changed,draft -> supported
+ZA-KZN-02693,Chasedene,status changed,draft -> supported
+ZA-KZN-02696,Clarendon,status changed,draft -> supported
+ZA-KZN-02697,Claridge,status changed,draft -> supported
+ZA-KZN-02698,Cleland,status changed,draft -> supported
+ZA-KZN-02699,Cool Air,status changed,draft -> supported
+ZA-KZN-02700,Copesville,status changed,draft -> supported
+ZA-KZN-02702,Cramond,status changed,draft -> supported
+ZA-KZN-02704,Dalton,status changed,draft -> supported
+ZA-KZN-02707,Eastwood,status changed,draft -> supported
+ZA-KZN-02709,Edendale,status changed,draft -> supported
+ZA-KZN-02723,Epworth,status changed,draft -> supported
+ZA-KZN-02731,Glenwood,status changed,draft -> supported
+ZA-KZN-02733,Greendale Park,status changed,draft -> supported
+ZA-KZN-02737,Hayfields,status changed,draft -> supported
+ZA-KZN-02741,Hilton,status changed,draft -> supported
+ZA-KZN-02742,Hilton Gardens,status changed,draft -> supported
+ZA-KZN-02745,Hopewell,status changed,draft -> supported
+ZA-KZN-02746,Howick,status changed,draft -> supported
+ZA-KZN-02747,Howick West,status changed,draft -> supported
+ZA-KZN-02749,iMbali,status changed,draft -> supported
+ZA-KZN-02750,Impendle,status changed,draft -> supported
+ZA-KZN-02758,Kamberg,status changed,draft -> supported
+ZA-KZN-02766,KwaGezubuso,status changed,draft -> supported
+ZA-KZN-02780,Lidgetton,status changed,draft -> supported
+ZA-KZN-02781,Lincoln Meade,status changed,draft -> supported
+ZA-KZN-02782,Lions River,status changed,draft -> supported
+ZA-KZN-02791,Manor,status changed,draft -> supported
+ZA-KZN-02793,Meadows,status changed,draft -> supported
+ZA-KZN-02794,Merrivale,status changed,draft -> supported
+ZA-KZN-02795,Merrivale Heights,status changed,draft -> supported
+ZA-KZN-02796,Mgodi,status changed,draft -> supported
+ZA-KZN-02808,Mkondeni,status changed,draft -> supported
+ZA-KZN-02809,Montrose,status changed,draft -> supported
+ZA-KZN-02810,Mooirivier,status changed,draft -> supported
+ZA-KZN-02815,Mountain Rise,status changed,draft -> supported
+ZA-KZN-02821,Mpolweni,status changed,draft -> supported
+ZA-KZN-02822,Mpophomeni,status changed,draft -> supported
+ZA-KZN-02862,Napierville,status changed,draft -> supported
+ZA-KZN-02864,New Hanover,status changed,draft -> supported
+ZA-KZN-02867,Ngilanyoni,status changed,draft -> supported
+ZA-KZN-02874,Northdale,status changed,draft -> supported
+ZA-KZN-02875,Northern Park,status changed,draft -> supported
+ZA-KZN-02879,Nxamalala,status changed,draft -> supported
+ZA-KZN-02881,Nzinga,status changed,draft -> supported
+ZA-KZN-02883,Odlameni,status changed,draft -> supported
+ZA-KZN-02884,oGagwini,status changed,draft -> supported
+ZA-KZN-02885,Oribi,status changed,draft -> supported
+ZA-KZN-02887,Ozwatini,status changed,draft -> supported
+ZA-KZN-02890,Pelham,status changed,draft -> supported
+ZA-KZN-02891,Pietermaritzburg,status changed,draft -> supported
+ZA-KZN-02892,Plessislaer,status changed,draft -> supported
+ZA-KZN-02894,Prestbury,status changed,draft -> supported
+ZA-KZN-02896,Raisethorpe,status changed,draft -> supported
+ZA-KZN-02899,Richmond,status changed,draft -> supported
+ZA-KZN-02908,Rosetta,status changed,draft -> supported
+ZA-KZN-02912,Schroeders,status changed,draft -> supported
+ZA-KZN-02913,Scottsville,status changed,draft -> supported
+ZA-KZN-02920,Slangspruit,status changed,draft -> supported
+ZA-KZN-02921,Sobantu,status changed,draft -> supported
+ZA-KZN-02923,Sunnyside,status changed,draft -> supported
+ZA-KZN-02926,Sweet Waters,status changed,draft -> supported
+ZA-KZN-02938,Thornville,status changed,draft -> supported
+ZA-KZN-02939,Thornville,status changed,draft -> supported
+ZA-KZN-02941,Town Bush Valley,status changed,draft -> supported
+ZA-KZN-02944,Trust Feed,status changed,draft -> supported
+ZA-KZN-02978,Wembley,status changed,draft -> supported
+ZA-KZN-02979,Westgate,status changed,draft -> supported
+ZA-KZN-02981,Willowton,status changed,draft -> supported
+ZA-KZN-02985,Winterskloof,status changed,draft -> supported
+ZA-KZN-02986,Woodlands,status changed,draft -> supported
+ZA-KZN-02987,World's View,status changed,draft -> supported
+ZA-KZN-02993,Emoyeni,added,"neighbourhood, King Cetswayo District Municipality"
+ZA-KZN-02994,Entumeni Mill Village,added,"neighbourhood, King Cetswayo District Municipality"
+ZA-KZN-02995,Greenhill,added,"neighbourhood, King Cetswayo District Municipality"
+ZA-KZN-02996,Tuzi Gazi,added,"neighbourhood, King Cetswayo District Municipality"
+ZA-KZN-02997,Waterberry Wood,added,"neighbourhood, King Cetswayo District Municipality"
+ZA-KZN-02998,Zini River Estate,added,"neighbourhood, King Cetswayo District Municipality"
+ZA-KZN-02999,Emazabekweni,added,"neighbourhood, Sisonke District Municipality"
+ZA-KZN-03000,Banners Rest,added,"neighbourhood, Ugu District Municipality"
+ZA-KZN-03001,Celebeni,added,"neighbourhood, Ugu District Municipality"
+ZA-KZN-03002,Manaba Beach,added,"neighbourhood, Ugu District Municipality"
+ZA-KZN-03003,Mbango Valley Association,added,"neighbourhood, Ugu District Municipality"
+ZA-KZN-03004,Lindizwe,added,"neighbourhood, Umkhanyakude District Municipality"
+ZA-KZN-03005,Magistrate,added,"neighbourhood, Umkhanyakude District Municipality"
+ZA-KZN-03006,Magugu,added,"neighbourhood, Umkhanyakude District Municipality"
+ZA-KZN-03007,Manhlali,added,"neighbourhood, Umkhanyakude District Municipality"
+ZA-KZN-03008,Mfekayi,added,"neighbourhood, Umkhanyakude District Municipality"
+ZA-KZN-03009,Okhalweni,added,"neighbourhood, Umkhanyakude District Municipality"
+ZA-KZN-03010,Pikinini Nyamanzane,added,"neighbourhood, Umkhanyakude District Municipality"
+ZA-KZN-03011,Isandlwana,added,"neighbourhood, Umzinyathi District Municipality"
+ZA-KZN-03012,Sithembile,added,"neighbourhood, Umzinyathi District Municipality"
+ZA-KZN-03013,Forderville,added,"neighbourhood, Uthukela District Municipality"
+ZA-KZN-03014,Klipbank,added,"neighbourhood, Uthukela District Municipality"
+ZA-KZN-03015,Bilanyoni,added,"neighbourhood, Zululand District Municipality"
+ZA-KZN-03016,Klipwal Mine Village,added,"neighbourhood, Zululand District Municipality"
+ZA-KZN-03017,101 Acutts Estate,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03018,Albany,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03019,Alexander Park,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03020,Asherville,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03021,Botanic Gardens,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03022,Briardene,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03023,Brindhaven,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03024,Broadlands,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03025,Clare Estate,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03026,Congo,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03027,Cotswold Downs Golf & Country Estate,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03028,Cotswold Fenns,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03029,Danganya,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03030,Emachobeni,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03031,Esplanade,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03032,Falcon Park,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03033,Gateway,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03034,Georgedale,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03035,Glebe,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03036,Glenmore,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03037,Glenpark,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03038,Grange,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03039,Hagart Road Industrial,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03040,Hanly Park,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03041,Holwood Park,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03042,Illovo Country Estate,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03043,Inanda Glebe,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03044,Inchanga Park Country Village,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03045,Izinga Ridge,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03046,Kirtlington Park,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03047,La Lucia Ridge,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03048,Larnaco,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03049,Le Domaine,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03050,Lower Molweni,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03051,Luganda,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03052,Marine Parade,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03053,Maxmead,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03054,Motala Heights,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03055,Nazareth,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03056,Newtown C,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03057,Panorama Park,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03058,Paradise Valley,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03059,Parkgate,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03060,Pavilion,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03061,Pencarrow Park,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03062,Philani Valley,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03063,Pineridge NW,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03064,Pineside,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03065,Savannah Park,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03066,Sinembe Park,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03067,Siyanda,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03068,Snell Parade,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03069,Soweto,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03070,Springfield Park,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03071,Starwood,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03072,The Wolds,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03073,Uitsig Caravan Park,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03074,Umhlanga Ridge,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03075,University Of Kwazulu Natal,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03076,West Riding,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03077,Westway Office Park,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03078,Wyebank,added,"neighbourhood, eThekwini Metropolitan Municipality"
+ZA-KZN-03079,Brettenwood Coastal Estate,added,"neighbourhood, iLembe District Municipality"
+ZA-KZN-03080,Dunkirk Estate,added,"neighbourhood, iLembe District Municipality"
+ZA-KZN-03081,Nonoti,added,"neighbourhood, iLembe District Municipality"
+ZA-KZN-03082,Palm Lakes Estate,added,"neighbourhood, iLembe District Municipality"
+ZA-KZN-03083,Prince's Grant Golf Estate,added,"neighbourhood, iLembe District Municipality"
+ZA-KZN-03084,Simbithi Golfing Estate,added,"neighbourhood, iLembe District Municipality"
+ZA-KZN-03085,The Sanctuary,added,"neighbourhood, iLembe District Municipality"
+ZA-KZN-03086,Thembeni,added,"neighbourhood, iLembe District Municipality"
+ZA-KZN-03087,Zinkwazi,added,"neighbourhood, iLembe District Municipality"
+ZA-KZN-03088,Brunfelsia Park,added,"neighbourhood, uMgungundlovu District Municipality"
+ZA-KZN-03089,Cascades,added,"neighbourhood, uMgungundlovu District Municipality"
+ZA-KZN-03090,Cinderella Park,added,"neighbourhood, uMgungundlovu District Municipality"
+ZA-KZN-03091,Craigieburn Country Estate,added,"neighbourhood, uMgungundlovu District Municipality"
+ZA-KZN-03092,Gowrie Village,added,"neighbourhood, uMgungundlovu District Municipality"
+ZA-KZN-03093,Masango,added,"neighbourhood, uMgungundlovu District Municipality"
+ZA-KZN-03094,SAPPI - Clan Village,added,"neighbourhood, uMgungundlovu District Municipality"
+ZA-KZN-03095,Sakabula Estate,added,"neighbourhood, uMgungundlovu District Municipality"
+ZA-KZN-03096,Tamboville,added,"neighbourhood, uMgungundlovu District Municipality"
+ZA-KZN-03097,Thembalihle,added,"neighbourhood, uMgungundlovu District Municipality"
+ZA-KZN-03098,Thokozani,added,"neighbourhood, uMgungundlovu District Municipality"
+ZA-KZN-03099,Waltdorf,added,"neighbourhood, uMgungundlovu District Municipality"

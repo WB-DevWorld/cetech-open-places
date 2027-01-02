@@ -1,9 +1,9 @@
-place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
-KE-15-00069,Gacharu,Kirinyaga West,KE-15-00070,Gacharu,Kirinyaga West,2.62
-KE-15-00069,Gacharu,Kirinyaga West,KE-15-00071,Gacharu,Kirinyaga West,3.05
-KE-15-00070,Gacharu,Kirinyaga West,KE-15-00071,Gacharu,Kirinyaga West,2.82
-KE-15-00015,Kiaga,Kirinyaga Central,KE-15-00016,Kiaga,Kirinyaga Central,4.48
-KE-15-00113,Kilimaini,Mwea East,KE-15-00118,Kirimaine,Mwea East,0.0
-KE-15-00116,Kirigo,Mwea East,KE-15-00119,Kirogo,Mwea East,0.0
-KE-15-00121,Mahigaini,Mwea East,KE-15-00126,Mathigaine,Mwea East,0.0
-KE-15-00132,Ndindiruku,Mwea East,KE-15-00133,Ndindiruku,Mwea East,2.61
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart,listed_apart_by
+KE-15-00069,Gacharu,Kirinyaga West,KE-15-00070,Gacharu,Kirinyaga West,2.62,osm
+KE-15-00069,Gacharu,Kirinyaga West,KE-15-00071,Gacharu,Kirinyaga West,3.05,
+KE-15-00070,Gacharu,Kirinyaga West,KE-15-00071,Gacharu,Kirinyaga West,2.82,geonames
+KE-15-00015,Kiaga,Kirinyaga Central,KE-15-00016,Kiaga,Kirinyaga Central,4.48,geonames
+KE-15-00113,Kilimaini,Mwea East,KE-15-00118,Kirimaine,Mwea East,0.0,osm
+KE-15-00116,Kirigo,Mwea East,KE-15-00119,Kirogo,Mwea East,0.0,osm
+KE-15-00121,Mahigaini,Mwea East,KE-15-00126,Mathigaine,Mwea East,0.0,osm
+KE-15-00132,Ndindiruku,Mwea East,KE-15-00133,Ndindiruku,Mwea East,2.61,

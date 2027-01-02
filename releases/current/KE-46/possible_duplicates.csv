@@ -1,3 +1,3 @@
-place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
-KE-46-00103,Abaqdere,Wajir South,KE-46-00104,Abaqdere,Wajir South,5.58
-KE-46-00122,Burder,Wajir South,KE-46-00123,Burder,Wajir South,5.98
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart,listed_apart_by
+KE-46-00103,Abaqdere,Wajir South,KE-46-00104,Abaqdere,Wajir South,5.58,osm
+KE-46-00122,Burder,Wajir South,KE-46-00123,Burder,Wajir South,5.98,osm

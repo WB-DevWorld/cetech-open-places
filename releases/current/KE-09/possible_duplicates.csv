@@ -1,4 +1,4 @@
-place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
-KE-09-00002,Barata,Garbatulla,KE-09-00019,Mado Yaka,Garbatulla,0.01
-KE-09-00051,Bulesa,Merti,KE-09-00052,Bulesa,Merti,4.52
-KE-09-00037,Longopito,Isiolo Central,KE-09-00038,Longopito,Isiolo Central,3.81
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart,listed_apart_by
+KE-09-00002,Barata,Garbatulla,KE-09-00019,Mado Yaka,Garbatulla,0.01,osm
+KE-09-00051,Bulesa,Merti,KE-09-00052,Bulesa,Merti,4.52,geonames
+KE-09-00037,Longopito,Isiolo Central,KE-09-00038,Longopito,Isiolo Central,3.81,

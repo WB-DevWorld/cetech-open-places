@@ -1,7 +1,7 @@
-place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
-KE-45-00079,Chavakali,Sabatia,KE-45-00080,Chavakali,Sabatia,3.76
-KE-45-00070,Luanda,Luanda,KE-45-00071,Luanda,Luanda,2.65
-KE-45-00050,Serem,Hamisi,KE-45-00051,Serem,Hamisi,3.14
-KE-45-00098,Mudete,Sabatia,KE-45-00099,Mudete,Sabatia,2.9
-KE-45-00123,Muhanda,Vihiga Subcounty,KE-45-00118,Mahanga,Vihiga Subcounty,3.63
-KE-45-00005,Emanyinya,Emuhaya,KE-45-00006,Emanyinya,Emuhaya,3.0
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart,listed_apart_by
+KE-45-00079,Chavakali,Sabatia,KE-45-00080,Chavakali,Sabatia,3.76,
+KE-45-00070,Luanda,Luanda,KE-45-00071,Luanda,Luanda,2.65,
+KE-45-00050,Serem,Hamisi,KE-45-00051,Serem,Hamisi,3.14,
+KE-45-00098,Mudete,Sabatia,KE-45-00099,Mudete,Sabatia,2.9,
+KE-45-00123,Muhanda,Vihiga,KE-45-00118,Mahanga,Vihiga,3.63,geonames
+KE-45-00005,Emanyinya,Emuhaya,KE-45-00006,Emanyinya,Emuhaya,3.0,geonames

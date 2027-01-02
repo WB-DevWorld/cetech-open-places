@@ -1,0 +1,215 @@
+place_id,name,change,detail
+KE-13-00003,Gachege,status changed,draft -> supported
+KE-13-00005,Gakoe,status changed,draft -> supported
+KE-13-00006,Gatei,status changed,draft -> supported
+KE-13-00007,Gatukuyu,status changed,draft -> supported
+KE-13-00010,Gituamba,status changed,draft -> supported
+KE-13-00011,Gituamba,status changed,draft -> supported
+KE-13-00014,Kamunyaka,status changed,draft -> supported
+KE-13-00018,Kanyoni,status changed,draft -> supported
+KE-13-00024,Kieni,status changed,draft -> supported
+KE-13-00027,Makwa,status changed,draft -> supported
+KE-13-00028,Mangu,status changed,draft -> supported
+KE-13-00029,Mataara,status changed,draft -> supported
+KE-13-00035,Ngethu,status changed,draft -> supported
+KE-13-00036,Ngorongo,status changed,draft -> supported
+KE-13-00037,Nguna,status changed,draft -> supported
+KE-13-00038,Nyamangara,status changed,draft -> supported
+KE-13-00041,Gacharage,status changed,draft -> supported
+KE-13-00042,Gachika,status changed,draft -> supported
+KE-13-00044,Gathage,status changed,draft -> supported
+KE-13-00048,Gatitu,status changed,draft -> supported
+KE-13-00056,Githunguchu,status changed,draft -> supported
+KE-13-00058,Githuya,status changed,draft -> supported
+KE-13-00059,Gituru,status changed,draft -> supported
+KE-13-00060,Gitwe,status changed,draft -> supported
+KE-13-00061,Handege,status changed,draft -> supported
+KE-13-00067,Kahuguini,status changed,draft -> supported
+KE-13-00071,Karatu,status changed,draft -> supported
+KE-13-00072,Karembu,status changed,draft -> supported
+KE-13-00075,Kiamwangi,status changed,draft -> supported
+KE-13-00076,Kiamworia,status changed,draft -> supported
+KE-13-00078,Kigaa,status changed,draft -> supported
+KE-13-00079,Kiganjo,status changed,draft -> supported
+KE-13-00080,Kigongo,status changed,draft -> supported
+KE-13-00083,Mundoro,status changed,draft -> supported
+KE-13-00085,Mutati,status changed,draft -> supported
+KE-13-00086,Mutomo,status changed,draft -> supported
+KE-13-00087,Ndundu,status changed,draft -> supported
+KE-13-00088,Nembu,status changed,draft -> supported
+KE-13-00089,Ngenda,status changed,draft -> supported
+KE-13-00090,Ritho,status changed,draft -> supported
+KE-13-00093,Wamwangi,status changed,draft -> supported
+KE-13-00096,Gathangari,status changed,draft -> supported
+KE-13-00102,Gatiiguru,status changed,draft -> supported
+KE-13-00104,Giagithu,status changed,draft -> supported
+KE-13-00105,Giathieko,status changed,draft -> supported
+KE-13-00111,Githunguri,status changed,draft -> supported
+KE-13-00112,Gitiha,status changed,draft -> supported
+KE-13-00118,Ikinu,status changed,draft -> supported
+KE-13-00125,Kanjai,status changed,draft -> supported
+KE-13-00129,Kiambururu,status changed,draft -> supported
+KE-13-00133,Kibichoi,status changed,draft -> supported
+KE-13-00135,Kimathi,status changed,draft -> supported
+KE-13-00139,Komothai,status changed,draft -> supported
+KE-13-00141,Matuguta,status changed,draft -> supported
+KE-13-00142,Mbari-ya-igi,status changed,draft -> supported
+KE-13-00147,Ngemwa,status changed,draft -> supported
+KE-13-00148,Ngewa,status changed,draft -> supported
+KE-13-00150,Nyaga,status changed,draft -> supported
+KE-13-00152,Rioki,status changed,draft -> supported
+KE-13-00155,Thuita,status changed,draft -> supported
+KE-13-00158,Gachororo,status changed,draft -> supported
+KE-13-00159,Juja,status changed,draft -> supported
+KE-13-00160,Juja Farm,status changed,draft -> supported
+KE-13-00161,Kalimoni,status changed,draft -> supported
+KE-13-00164,Kimunyu,status changed,draft -> supported
+KE-13-00168,Chura,status changed,draft -> supported
+KE-13-00170,Gachie,status changed,draft -> supported
+KE-13-00171,Gathiga,status changed,draft -> supported
+KE-13-00177,Gitaru,status changed,draft -> supported
+KE-13-00178,Kabete,status changed,draft -> supported
+KE-13-00180,Kahuho,status changed,draft -> supported
+KE-13-00181,Kaimba,status changed,draft -> supported
+KE-13-00186,Kanyariri,status changed,draft -> supported
+KE-13-00188,Kiahuria,status changed,draft -> supported
+KE-13-00191,Kibichiku,status changed,draft -> supported
+KE-13-00192,Kirangari,status changed,draft -> supported
+KE-13-00193,Lower Kabete,status changed,draft -> supported
+KE-13-00195,Muguga,status changed,draft -> supported
+KE-13-00197,Muthiga,status changed,draft -> supported
+KE-13-00200,Mwimuto,status changed,draft -> supported
+KE-13-00201,Ndumbuini,status changed,draft -> supported
+KE-13-00202,Ndurarua,status changed,draft -> supported
+KE-13-00204,Ngure,status changed,draft -> supported
+KE-13-00205,Nyathuna,status changed,draft -> supported
+KE-13-00206,Ruku,status changed,draft -> supported
+KE-13-00207,Rukubi,status changed,draft -> supported
+KE-13-00208,Rungiri,status changed,draft -> supported
+KE-13-00209,Uthiru,status changed,draft -> supported
+KE-13-00211,Wangige,status changed,draft -> supported
+KE-13-00212,Banana,status changed,draft -> supported
+KE-13-00214,Karura,status changed,draft -> supported
+KE-13-00216,karuri,status changed,draft -> supported
+KE-13-00217,Kawaida,status changed,draft -> supported
+KE-13-00218,Kiambaa,status changed,draft -> supported
+KE-13-00220,Kibubuti,status changed,draft -> supported
+KE-13-00221,Kihara,status changed,draft -> supported
+KE-13-00223,Muchatha,status changed,draft -> supported
+KE-13-00226,Ndenderu,status changed,draft -> supported
+KE-13-00228,Njiku,status changed,draft -> supported
+KE-13-00230,Ruaka,status changed,draft -> supported
+KE-13-00232,Thimbigua,status changed,draft -> supported
+KE-13-00233,Waguthu,status changed,draft -> supported
+KE-13-00239,Gathanga,status changed,draft -> supported
+KE-13-00241,Gichocho,status changed,draft -> supported
+KE-13-00242,Gitamaiyu,status changed,draft -> supported
+KE-13-00243,Ibonia,status changed,draft -> supported
+KE-13-00245,Kagongo,status changed,draft -> supported
+KE-13-00247,Kangoya,status changed,draft -> supported
+KE-13-00248,Kanunga,status changed,draft -> supported
+KE-13-00250,Karunga,status changed,draft -> supported
+KE-13-00251,Kasarini,status changed,draft -> supported
+KE-13-00252,Kiambu,status changed,draft -> supported
+KE-13-00254,Kihingo,status changed,draft -> supported
+KE-13-00255,Kirigiti,status changed,draft -> supported
+KE-13-00261,Ndumberi,status changed,draft -> supported
+KE-13-00262,Ngegu,status changed,draft -> supported
+KE-13-00263,Riabai,status changed,draft -> supported
+KE-13-00268,Thindigua,status changed,draft -> supported
+KE-13-00269,Ting'ang'a,status changed,draft -> supported
+KE-13-00272,Dagoretti,status changed,draft -> supported
+KE-13-00273,Gicharani,status changed,draft -> supported
+KE-13-00274,Gicharani,status changed,draft -> merged
+KE-13-00277,Gikambura,status changed,draft -> supported
+KE-13-00278,Gitiba,status changed,draft -> supported
+KE-13-00279,Kamangu,status changed,draft -> supported
+KE-13-00280,Karai,status changed,draft -> supported
+KE-13-00283,Kidfarmaco,status changed,draft -> supported
+KE-13-00285,Kikuyu,status changed,draft -> supported
+KE-13-00286,Kinoo,status changed,draft -> supported
+KE-13-00288,Lusigetti,status changed,draft -> supported
+KE-13-00289,Mai A Ihii,status changed,draft -> supported
+KE-13-00292,Nachu,status changed,draft -> supported
+KE-13-00293,Nachu,status changed,draft -> merged
+KE-13-00296,Nderi,status changed,draft -> supported
+KE-13-00300,Renguti,status changed,draft -> supported
+KE-13-00301,Sigona,status changed,draft -> supported
+KE-13-00303,Thogoto,status changed,draft -> supported
+KE-13-00306,Bathi,status changed,draft -> supported
+KE-13-00309,Escarpment,status changed,draft -> supported
+KE-13-00311,Gatamaiyu,status changed,draft -> supported
+KE-13-00315,Gichiengo,status changed,draft -> supported
+KE-13-00316,Githirioni,status changed,draft -> supported
+KE-13-00320,Kagaa,status changed,draft -> supported
+KE-13-00328,Kamae,status changed,draft -> supported
+KE-13-00333,Kamburu,status changed,draft -> supported
+KE-13-00334,Kamuchege,status changed,draft -> supported
+KE-13-00341,Kijabe,status changed,draft -> supported
+KE-13-00343,Kimende,status changed,draft -> supported
+KE-13-00346,Kirenga,status changed,draft -> supported
+KE-13-00348,Lari,status changed,draft -> supported
+KE-13-00350,Magina,status changed,draft -> merged
+KE-13-00355,Mbauni,status changed,draft -> supported
+KE-13-00360,Nduriri,status changed,draft -> supported
+KE-13-00361,Ngenya,status changed,draft -> supported
+KE-13-00363,Nyanduma,status changed,draft -> supported
+KE-13-00368,Bibirioni,status changed,draft -> supported
+KE-13-00371,Gatimu,status changed,draft -> supported
+KE-13-00374,Kabuku,status changed,draft -> supported
+KE-13-00376,Kamirithu,status changed,draft -> supported
+KE-13-00379,Kiriri,status changed,draft -> supported
+KE-13-00380,Kiroe,status changed,draft -> supported
+KE-13-00381,Limuru,status changed,draft -> supported
+KE-13-00386,Mirithu,status changed,draft -> supported
+KE-13-00387,Murengeti,status changed,draft -> supported
+KE-13-00389,Nderu,status changed,draft -> supported
+KE-13-00393,Ngarariga,status changed,draft -> supported
+KE-13-00394,Ngecha,status changed,draft -> supported
+KE-13-00395,Redhill,status changed,draft -> supported
+KE-13-00396,Rironi,status changed,draft -> supported
+KE-13-00399,Thigio,status changed,draft -> supported
+KE-13-00400,Tiekunu,status changed,draft -> supported
+KE-13-00401,Tigoni,status changed,draft -> supported
+KE-13-00403,Kahawa Wendani,status changed,draft -> supported
+KE-13-00404,Kihunguro,status changed,draft -> supported
+KE-13-00406,Membley,status changed,draft -> supported
+KE-13-00407,Ruiru,status changed,draft -> supported
+KE-13-00409,Kilima Mbogo,status changed,draft -> supported
+KE-13-00410,Maguguni,status changed,draft -> supported
+KE-13-00411,Munyu,status changed,draft -> supported
+KE-13-00412,Thika,status changed,draft -> supported
+KE-13-00414,Chania,added,"suburb, Gatundu North"
+KE-13-00415,Githobokoni,added,"suburb, Gatundu North"
+KE-13-00416,Ndarugu,added,"suburb, Gatundu South"
+KE-13-00417,Kalimoni,added,"suburb, Juja"
+KE-13-00418,Mhasibu Bustani,added,"neighbourhood, Juja"
+KE-13-00419,Murera,added,"suburb, Juja"
+KE-13-00420,Theta,added,"suburb, Juja"
+KE-13-00421,Wietethie,added,"neighbourhood, Juja"
+KE-13-00422,Nyadhuna,added,"suburb, Kabete"
+KE-13-00423,Cianda,added,"suburb, Kiambaa"
+KE-13-00424,Five Star Meadows,added,"neighbourhood, Kiambu Town"
+KE-13-00425,Kiamumbi,added,"neighbourhood, Kiambu Town"
+KE-13-00426,Muthithi Gardens,added,"neighbourhood, Kiambu Town"
+KE-13-00427,Riverview Estate,added,"neighbourhood, Kiambu Town"
+KE-13-00428,Kinale,added,"suburb, Lari"
+KE-13-00429,gachoire_sublocation,added,"suburb, Lari"
+KE-13-00430,Ndeiya,added,"suburb, Limuru"
+KE-13-00431,Ngecha Tigoni,added,"suburb, Limuru"
+KE-13-00432,Biashara,added,"suburb, Ruiru"
+KE-13-00433,Gatongora,added,"suburb, Ruiru"
+KE-13-00434,Gitothua,added,"suburb, Ruiru"
+KE-13-00435,Kahawa Sukari,added,"suburb, Ruiru"
+KE-13-00436,Kiuu,added,"suburb, Ruiru"
+KE-13-00437,Mwihoko,added,"suburb, Ruiru"
+KE-13-00438,Sunrise Estate,added,"neighbourhood, Ruiru"
+KE-13-00439,Bendor Estate,added,"neighbourhood, Thika Town"
+KE-13-00440,Gatuanyaga,added,"suburb, Thika Town"
+KE-13-00441,Jogoo Estate,added,"neighbourhood, Thika Town"
+KE-13-00442,Kamenu,added,"suburb, Thika Town"
+KE-13-00443,Kiandutu slams,added,"neighbourhood, Thika Town"
+KE-13-00444,Kimathi Estate,added,"neighbourhood, Thika Town"
+KE-13-00445,Makongeni Estate,added,"neighbourhood, Thika Town"
+KE-13-00446,Ngoigwa Estate,added,"neighbourhood, Thika Town"
+KE-13-00447,Ngoliba,added,"suburb, Thika Town"

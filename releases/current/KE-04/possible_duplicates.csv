@@ -1,10 +1,10 @@
-place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
-KE-04-00414,Akites,Teso South,KE-04-00415,Akites,Teso South,3.58
-KE-04-00426,Asing'e,Teso South,KE-04-00427,Asinge,Teso South,2.65
-KE-04-00032,Bujwang'a,Bunyala,KE-04-00033,Bujwanga,Bunyala,4.81
-KE-04-00033,Bujwanga,Bunyala,KE-04-00034,Bujwanga,Bunyala,4.77
-KE-04-00092,Idokho,Bunyala,KE-04-00272,Sidokho,Bunyala,2.95
-KE-04-00441,Kwangamur,Teso South,KE-04-00442,Kwangamur,Teso South,4.66
-KE-04-00317,Lumino,Matayos,KE-04-00318,Lumino,Matayos,2.78
-KE-04-00329,Sikoma,Matayos,KE-04-00330,Sikoma,Matayos,2.53
-KE-04-00367,Nambuku,Samia,KE-04-00368,Nambuku,Samia,2.81
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart,listed_apart_by
+KE-04-00414,Akites,Teso South,KE-04-00415,Akites,Teso South,3.58,osm
+KE-04-00426,Asing'e,Teso South,KE-04-00427,Asinge,Teso South,2.65,
+KE-04-00032,Bujwang'a,Bunyala,KE-04-00033,Bujwanga,Bunyala,4.81,osm
+KE-04-00033,Bujwanga,Bunyala,KE-04-00034,Bujwanga,Bunyala,4.77,osm
+KE-04-00092,Idokho,Bunyala,KE-04-00272,Sidokho,Bunyala,2.95,osm
+KE-04-00441,Kwangamur,Teso South,KE-04-00442,Kwangamur,Teso South,4.66,
+KE-04-00317,Lumino,Matayos,KE-04-00318,Lumino,Matayos,2.78,
+KE-04-00329,Sikoma,Matayos,KE-04-00330,Sikoma,Matayos,2.53,
+KE-04-00367,Nambuku,Samia,KE-04-00368,Nambuku,Samia,2.81,geonames

@@ -1,3 +1,3 @@
-place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
-KE-02-00021,Chemaner,Bomet East,KE-02-00022,Chemaner,Bomet East,2.72
-KE-02-00087,Chebole,Sotik,KE-02-00088,Chebole,Sotik,3.22
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart,listed_apart_by
+KE-02-00021,Chemaner,Bomet East,KE-02-00022,Chemaner,Bomet East,2.72,
+KE-02-00087,Chebole,Sotik,KE-02-00088,Chebole,Sotik,3.22,geonames

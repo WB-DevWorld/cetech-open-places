@@ -1,12 +1,12 @@
 name,region,overture_id,osm_id,wikidata,place_count
 Amajuba District Municipality,ZA-KZN,e9326ae9-f6dc-4dc1-985a-d89b30e989c8,r611069@27,Q452565,129
-King Cetswayo District Municipality,ZA-KZN,81655357-03f1-445b-b429-1c6e8f810f87,r611181@31,Q311668,184
-Sisonke District Municipality,ZA-KZN,dd1d14d8-dc13-455e-8947-bf87c43594ff,r611315@35,Q549746,192
-Ugu District Municipality,ZA-KZN,6bf38d14-dd04-41dd-838c-c6bea414742c,r610723@32,Q2091235,214
-Umkhanyakude District Municipality,ZA-KZN,4a6ae437-e352-4350-a036-640cb577e0a2,r610712@43,Q1654018,154
-Umzinyathi District Municipality,ZA-KZN,2b28721d-70f6-48f6-ba4c-6487e5385da5,r611026@26,Q2226837,182
-Uthukela District Municipality,ZA-KZN,b47c14d6-81dc-4f5c-a854-027f48031136,r611001@26,Q1324549,166
-Zululand District Municipality,ZA-KZN,c25d0432-4300-4e96-82f5-252c272ecde5,r611105@39,Q2309262,216
-eThekwini Metropolitan Municipality,ZA-KZN,3ca1902a-8f68-4ac1-a155-3bcd160cfa4d,r610720@17,Q311544,379
-iLembe District Municipality,ZA-KZN,42d10ebe-4f09-4faf-be07-d81d1f2f0c2b,r611247@30,Q311794,102
-uMgungundlovu District Municipality,ZA-KZN,c15e228e-7821-47ec-b30c-6f464863174f,r610729@28,Q311803,253
+King Cetswayo District Municipality,ZA-KZN,81655357-03f1-445b-b429-1c6e8f810f87,r611181@31,Q311668,190
+Sisonke District Municipality,ZA-KZN,dd1d14d8-dc13-455e-8947-bf87c43594ff,r611315@35,Q549746,193
+Ugu District Municipality,ZA-KZN,6bf38d14-dd04-41dd-838c-c6bea414742c,r610723@32,Q2091235,218
+Umkhanyakude District Municipality,ZA-KZN,4a6ae437-e352-4350-a036-640cb577e0a2,r610712@43,Q1654018,161
+Umzinyathi District Municipality,ZA-KZN,2b28721d-70f6-48f6-ba4c-6487e5385da5,r611026@26,Q2226837,184
+Uthukela District Municipality,ZA-KZN,b47c14d6-81dc-4f5c-a854-027f48031136,r611001@26,Q1324549,168
+Zululand District Municipality,ZA-KZN,c25d0432-4300-4e96-82f5-252c272ecde5,r611105@39,Q2309262,218
+eThekwini Metropolitan Municipality,ZA-KZN,3ca1902a-8f68-4ac1-a155-3bcd160cfa4d,r610720@17,Q311544,441
+iLembe District Municipality,ZA-KZN,42d10ebe-4f09-4faf-be07-d81d1f2f0c2b,r611247@30,Q311794,111
+uMgungundlovu District Municipality,ZA-KZN,c15e228e-7821-47ec-b30c-6f464863174f,r610729@28,Q311803,265

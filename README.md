@@ -4,22 +4,22 @@ An open, cleaned list of places for delivery: countries, regions, districts, tow
 suburbs and neighbourhoods, starting with Ghana (Greater Accra first). Built from open
 sources, checked by CETECH staff, and published so other sellers can use it.
 
-Status: **release 2027-01-02**, in `releases/current/`. Releases are named by build date from now on; the two builds of 21 December 2026 were labelled 2027.01 and 2027.02. 192,781 places in 9 countries:
+Status: **release 2027-01-02.2**, in `releases/current/`. Releases are named by build date from now on; the two builds of 21 December 2026 were labelled 2027.01 and 2027.02. 194,684 places in 9 countries:
 
 | Country | Places | Review |
 |---|---|---|
-| Ghana (16 regions) | 21,257 | Greater Accra reviewed by CETECH staff (450 confirmed, 145 supported); other regions are drafts |
-| Nigeria | 70,737 | open-source draft; 104 doubled records joined by comparing the sources, about 2,100 pairs still open |
-| South Africa (9 provinces) | 18,079 | open-source draft, new on 2 January 2027 |
+| Ghana (16 regions) | 21,309 | 478 confirmed by CETECH staff, almost all in Greater Accra; 5,013 backed by a public record or the owner's approval |
+| Nigeria | 70,874 | 14,308 backed by an official record; 417 doubled records joined, 168 pairs still open |
+| South Africa (9 provinces) | 19,121 | 4,694 backed by an official record; new on 2 January 2027 |
 | Senegal | 16,609 | open-source draft |
 | Benin | 15,871 | open-source draft |
 | Burkina Faso | 15,811 | open-source draft |
-| Kenya (47 counties) | 14,654 | open-source draft, new on 2 January 2027 |
+| Kenya (47 counties) | 15,326 | 4,066 backed by an official record; new on 2 January 2027 |
 | Côte d'Ivoire | 14,510 | open-source draft (Abidjan and Yamoussoukro have no district boundaries in open data) |
 | Togo | 5,253 | open-source draft |
 
-Only Ghana has places that a person checked. A draft list is not a finished list: nobody who knows the
-country has looked at it yet.
+Only Ghana has places that a person checked. In Nigeria, Kenya and South Africa "supported" means that an official
+list has the same name in the same area. It doesn't prove the position, and nobody who knows the country has looked.
 
 | Status | Meaning | Shown at checkout by default |
 |---|---|---|
@@ -41,9 +41,10 @@ or Central and keep their `GH-AA-` IDs.
 | Countries, regions (ISO 3166-2, 16 regions) | dr5hn countries-states-cities | ODbL 1.0 |
 | Districts (29 in Greater Accra) with boundaries | OpenStreetMap via Overture Maps divisions | ODbL 1.0 |
 | Towns, suburbs, neighbourhoods | OpenStreetMap via Overture, GeoNames, dr5hn | ODbL 1.0, CC BY 4.0 |
+| Missing areas, 2 January 2027 | Named residential areas of OpenStreetMap; the middle of businesses whose address names the area (Overture places) | ODbL 1.0, CDLA-Permissive 2.0 |
 | Confirmations, fixes, missing places | CETECH staff and riders | ODbL 1.0 |
 | A few points for staff-added places | Open Admin Data | CC BY 4.0 |
-| Evidence keys (not data) | Electoral Commission polling stations, Ministry of Finance assembly register and budgets, district plans | cited in `regions/*/references.csv` |
+| Evidence keys (not data) | Nigeria: INEC wards and polling units. Kenya: the 2019 census (KNBS) and the wards and polling stations of the IEBC. South Africa: the postcode list of the Post Office. Ghana: Electoral Commission polling stations, Ministry of Finance assembly register and budgets, district plans | cited in `regions/*/references.csv` |
 
 Never used as a data source: Google Maps/Places (its terms forbid storing it),
 classifieds sites or other closed lists (their names are at most a private checklist
@@ -58,10 +59,10 @@ shopper's country).
 - `id_registry_<CC>.csv`: every source ID mapped to its `place_id`, one file per country
 - `<region>/places.csv`, `places.json`: one row per place (`place_id`, name, aliases, kind, district, coordinates,
   status, `merged_into`, `linked_id`, `pin_check`, evidence keys, source IDs, licences)
-- `<region>/districts.csv`, `possible_duplicates.csv`, `stats.json`
+- `<region>/districts.csv`, `possible_duplicates.csv` (`listed_apart_by` names a source that has both, so they are two places), `stats.json`
 - `<region>/changes.csv`: what changed since the previous release
 - `packs/<CC>.zip`: each country's list as one file. The CETECH WooCommerce Delivery Engine installs `GH.zip`. The
-  files of the eight other countries hold drafts only
+  files of the other countries hold no place that a person confirmed
 - `regions.csv`: the code and name of every region, also old ones that must stay readable, such as Brong-Ahafo
 - `old_ids.csv`: every ID that is no longer offered, with the ID to use now. It is empty where no place takes over
 
@@ -73,7 +74,7 @@ without them would be of no use. The columns are described in `pipeline/make_plu
 Accra for Osu. It is empty where nobody has checked it. New columns only ever come at the end.
 
 `regions/<region>/` holds what people decided, applied on every build so no answer is lost:
-`decisions.csv` (staff answers), `aliases.csv`, `placement.csv` (staff put a place in a region or district the boundaries disagree with), `additions.csv` (places staff added),
+`decisions.csv` (staff answers), `aliases.csv`, `placement.csv` (staff put a place in a region or district the boundaries disagree with), `additions.csv` (places staff added, and missing places found in open data, signed "Source comparison (not staff-checked)"),
 `towns.csv` (the town above an area, as people checked it),
 `research.csv` (documentary checks: aliases, evidence keys, pin advice; it never overrides staff
 and never confirms a place on its own; a place named in a current official document in its own assembly
@@ -130,12 +131,41 @@ Doubles that the sources themselves settle are joined by `settle_doubles.py`. It
 python pipeline/settle_doubles.py --release releases/current --regions regions --countries NG KE ZA --date 2027-01-02 --keep-apart ID
 ```
 
-It only joins places with the same display name. Two names for one place, such as Bauchi and Yakubu, are left to a person.
+It joins two records when one map has the place once and another map has it once, at a slightly different point in the
+same district. It only joins places with the same display name. Two names for one place, such as Bauchi and Yakubu, are left to a person.
+
+Official records are compared by `compare_records.py`:
+
+```
+python pipeline/compare_records.py --country NG --data data/NG --records records-NG.csv --texts texts-NG.csv \
+    --release releases/current --regions regions --out out/ --date 2027-01-02
+```
+
+- It needs two more files per country in `data/`: `ov_land_use.parquet` and `ov_place.parquet` (Overture, named residential
+  areas and businesses). The record files are made by hand from the official lists and are not published here.
+- A name counts only in its own district, or near its own town. Names of common words, such as New Market, prove nothing.
+- A missing official name gets a position only when 3 or more businesses close together have it in their address.
+- `regions/district_names.csv` corrects districts that the map names wrongly (Katsina was "Muhammadu Dikko Stadium").
+
+What the official lists have, and how much of it this list has (2 January 2027):
+
+| Official list | Different names in it | In this list |
+|---|---|---|
+| Ghana: metropolitan, municipal and district assemblies | 261 | 261 |
+| Nigeria: local government areas (INEC) | 774 | 773, without Bakassi, which the map doesn't draw |
+| Nigeria: electoral wards (INEC; numbered wards of one name count once) | 7,576 | 3,714 |
+| Kenya: counties / wards (IEBC) | 47 / 1,450 | 47 / 1,015 |
+| Kenya: locations and sub-locations (2019 census) | 10,116 | 3,712 |
+| South Africa: provinces / districts and metros | 9 / 52 | 9 / 52 |
+| South Africa: postcode places (Post Office; extensions count once) | 10,889 | 4,821 |
+
+Most names that are missing are villages or parts of a place that no open source gives a position for.
 
 Kenya and South Africa (`BOUNDARY_ONLY`, `COUNT_NUMBERS` in `build_draft.py`):
 
 - Kenya's districts are its sub-counties; South Africa's are its district and metropolitan municipalities.
-- Wards (also South Africa's numbered electoral wards), locations and sub-locations are areas on a map, not places people name in an address, so they are left out.
+- Wards (also South Africa's numbered electoral wards), locations and sub-locations are areas on a map, not places people name in an address, so they are left out. A Kenyan ward is in the list when an official record
+  has its name as a place too.
 - Numbers, single letters and Roman numerals must agree before similar names are joined: Extension 1 is not Extension 2.
   The older countries keep the older rule, because there it would give existing IDs another meaning.
 - The names were compared with the Kenya and South Africa list that the Matlao team made. The neighbourhoods that no open

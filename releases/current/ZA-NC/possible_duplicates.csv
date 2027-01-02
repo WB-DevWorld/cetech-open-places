@@ -1,31 +1,31 @@
-place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart
-ZA-NC-00597,Aggeneys,Namakwa District Municipality,ZA-NC-00598,Aggeneys,Namakwa District Municipality,3.27
-ZA-NC-00496,Mothibistad,John Taolo Gaetsewe District Municipality,ZA-NC-00497,Mothibistad,John Taolo Gaetsewe District Municipality,2.8
-ZA-NC-00965,Orania,Pixley ka Seme District Municipality,ZA-NC-00966,Orania,Pixley ka Seme District Municipality,2.78
-ZA-NC-00215,Colston,John Taolo Gaetsewe District Municipality,ZA-NC-00216,Colston,John Taolo Gaetsewe District Municipality,3.09
-ZA-NC-00227,Deorham,John Taolo Gaetsewe District Municipality,ZA-NC-00228,Deorham,John Taolo Gaetsewe District Municipality,4.13
-ZA-NC-00227,Deorham,John Taolo Gaetsewe District Municipality,ZA-NC-00229,Deorham,John Taolo Gaetsewe District Municipality,4.6
-ZA-NC-00246,Ditshipeng,John Taolo Gaetsewe District Municipality,ZA-NC-00248,Ditshipeng,John Taolo Gaetsewe District Municipality,3.26
-ZA-NC-00271,Ga-Madubu,John Taolo Gaetsewe District Municipality,ZA-NC-00272,Ga-Madubu,John Taolo Gaetsewe District Municipality,5.48
-ZA-NC-01182,Karos,ZF Mgcawu District Municipality,ZA-NC-01183,Karos,ZF Mgcawu District Municipality,3.16
-ZA-NC-00373,Kelokilwe,John Taolo Gaetsewe District Municipality,ZA-NC-00374,Kelokilwe,John Taolo Gaetsewe District Municipality,5.42
-ZA-NC-00447,Manyeding,John Taolo Gaetsewe District Municipality,ZA-NC-00448,Manyeding,John Taolo Gaetsewe District Municipality,3.63
-ZA-NC-00416,Loopeng,John Taolo Gaetsewe District Municipality,ZA-NC-00417,Loopeng,John Taolo Gaetsewe District Municipality,3.35
-ZA-NC-00178,Ardath,John Taolo Gaetsewe District Municipality,ZA-NC-00179,Ardath,John Taolo Gaetsewe District Municipality,5.35
-ZA-NC-00193,Berwick,John Taolo Gaetsewe District Municipality,ZA-NC-00194,Berwick,John Taolo Gaetsewe District Municipality,3.95
-ZA-NC-00200,Bothetheletsa,John Taolo Gaetsewe District Municipality,ZA-NC-00201,Bothetheletsa,John Taolo Gaetsewe District Municipality,2.92
-ZA-NC-00221,Crayfield,John Taolo Gaetsewe District Municipality,ZA-NC-00222,Crayfield,John Taolo Gaetsewe District Municipality,3.26
-ZA-NC-00229,Deorham,John Taolo Gaetsewe District Municipality,ZA-NC-00230,Deorham,John Taolo Gaetsewe District Municipality,4.67
-ZA-NC-00231,Derwent,John Taolo Gaetsewe District Municipality,ZA-NC-00232,Derwent,John Taolo Gaetsewe District Municipality,5.7
-ZA-NC-00324,Ganap,John Taolo Gaetsewe District Municipality,ZA-NC-00325,Ganap,John Taolo Gaetsewe District Municipality,3.55
-ZA-NC-00324,Ganap,John Taolo Gaetsewe District Municipality,ZA-NC-00326,Ganap,John Taolo Gaetsewe District Municipality,3.54
-ZA-NC-00385,Kikafela,John Taolo Gaetsewe District Municipality,ZA-NC-00386,Kikafela,John Taolo Gaetsewe District Municipality,3.93
-ZA-NC-00401,Kubuge,John Taolo Gaetsewe District Municipality,ZA-NC-00402,Kubuge,John Taolo Gaetsewe District Municipality,5.83
-ZA-NC-00435,Magwagwe,John Taolo Gaetsewe District Municipality,ZA-NC-00436,Magwagwe,John Taolo Gaetsewe District Municipality,4.92
-ZA-NC-00438,Mahukubung,John Taolo Gaetsewe District Municipality,ZA-NC-00439,Mahukubung,John Taolo Gaetsewe District Municipality,4.3
-ZA-NC-00514,Pender,John Taolo Gaetsewe District Municipality,ZA-NC-00515,Pender,John Taolo Gaetsewe District Municipality,5.37
-ZA-NC-00514,Pender,John Taolo Gaetsewe District Municipality,ZA-NC-00516,Pender,John Taolo Gaetsewe District Municipality,3.89
-ZA-NC-00515,Pender,John Taolo Gaetsewe District Municipality,ZA-NC-00516,Pender,John Taolo Gaetsewe District Municipality,3.84
-ZA-NC-00520,Phomolong,John Taolo Gaetsewe District Municipality,ZA-NC-00521,Phomolong,John Taolo Gaetsewe District Municipality,3.59
-ZA-NC-00522,Phomolong,John Taolo Gaetsewe District Municipality,ZA-NC-00523,Phomolong,John Taolo Gaetsewe District Municipality,3.63
-ZA-NC-00101,Pniel Estates,Frances Baard District Municipality,ZA-NC-00102,Pniel Estates,Frances Baard District Municipality,4.88
+place_id_a,name_a,district_a,place_id_b,name_b,district_b,km_apart,listed_apart_by
+ZA-NC-00597,Aggeneys,Namakwa District Municipality,ZA-NC-00598,Aggeneys,Namakwa District Municipality,3.27,
+ZA-NC-00496,Mothibistad,John Taolo Gaetsewe District Municipality,ZA-NC-00497,Mothibistad,John Taolo Gaetsewe District Municipality,2.8,
+ZA-NC-00965,Orania,Pixley ka Seme District Municipality,ZA-NC-00966,Orania,Pixley ka Seme District Municipality,2.78,osm
+ZA-NC-00215,Colston,John Taolo Gaetsewe District Municipality,ZA-NC-00216,Colston,John Taolo Gaetsewe District Municipality,3.09,
+ZA-NC-00227,Deorham,John Taolo Gaetsewe District Municipality,ZA-NC-00228,Deorham,John Taolo Gaetsewe District Municipality,4.13,geonames
+ZA-NC-00227,Deorham,John Taolo Gaetsewe District Municipality,ZA-NC-00229,Deorham,John Taolo Gaetsewe District Municipality,4.6,geonames
+ZA-NC-00246,Ditshipeng,John Taolo Gaetsewe District Municipality,ZA-NC-00248,Ditshipeng,John Taolo Gaetsewe District Municipality,3.26,geonames
+ZA-NC-00271,Ga-Madubu,John Taolo Gaetsewe District Municipality,ZA-NC-00272,Ga-Madubu,John Taolo Gaetsewe District Municipality,5.48,geonames
+ZA-NC-01182,Karos,ZF Mgcawu District Municipality,ZA-NC-01183,Karos,ZF Mgcawu District Municipality,3.16,
+ZA-NC-00373,Kelokilwe,John Taolo Gaetsewe District Municipality,ZA-NC-00374,Kelokilwe,John Taolo Gaetsewe District Municipality,5.42,geonames
+ZA-NC-00447,Manyeding,John Taolo Gaetsewe District Municipality,ZA-NC-00448,Manyeding,John Taolo Gaetsewe District Municipality,3.63,geonames
+ZA-NC-00416,Loopeng,John Taolo Gaetsewe District Municipality,ZA-NC-00417,Loopeng,John Taolo Gaetsewe District Municipality,3.35,
+ZA-NC-00178,Ardath,John Taolo Gaetsewe District Municipality,ZA-NC-00179,Ardath,John Taolo Gaetsewe District Municipality,5.35,geonames
+ZA-NC-00193,Berwick,John Taolo Gaetsewe District Municipality,ZA-NC-00194,Berwick,John Taolo Gaetsewe District Municipality,3.95,geonames
+ZA-NC-00200,Bothetheletsa,John Taolo Gaetsewe District Municipality,ZA-NC-00201,Bothetheletsa,John Taolo Gaetsewe District Municipality,2.92,geonames
+ZA-NC-00221,Crayfield,John Taolo Gaetsewe District Municipality,ZA-NC-00222,Crayfield,John Taolo Gaetsewe District Municipality,3.26,geonames
+ZA-NC-00229,Deorham,John Taolo Gaetsewe District Municipality,ZA-NC-00230,Deorham,John Taolo Gaetsewe District Municipality,4.67,geonames
+ZA-NC-00231,Derwent,John Taolo Gaetsewe District Municipality,ZA-NC-00232,Derwent,John Taolo Gaetsewe District Municipality,5.7,geonames
+ZA-NC-00324,Ganap,John Taolo Gaetsewe District Municipality,ZA-NC-00325,Ganap,John Taolo Gaetsewe District Municipality,3.55,geonames
+ZA-NC-00324,Ganap,John Taolo Gaetsewe District Municipality,ZA-NC-00326,Ganap,John Taolo Gaetsewe District Municipality,3.54,geonames
+ZA-NC-00385,Kikafela,John Taolo Gaetsewe District Municipality,ZA-NC-00386,Kikafela,John Taolo Gaetsewe District Municipality,3.93,geonames
+ZA-NC-00401,Kubuge,John Taolo Gaetsewe District Municipality,ZA-NC-00402,Kubuge,John Taolo Gaetsewe District Municipality,5.83,geonames
+ZA-NC-00435,Magwagwe,John Taolo Gaetsewe District Municipality,ZA-NC-00436,Magwagwe,John Taolo Gaetsewe District Municipality,4.92,geonames
+ZA-NC-00438,Mahukubung,John Taolo Gaetsewe District Municipality,ZA-NC-00439,Mahukubung,John Taolo Gaetsewe District Municipality,4.3,geonames
+ZA-NC-00514,Pender,John Taolo Gaetsewe District Municipality,ZA-NC-00515,Pender,John Taolo Gaetsewe District Municipality,5.37,geonames
+ZA-NC-00514,Pender,John Taolo Gaetsewe District Municipality,ZA-NC-00516,Pender,John Taolo Gaetsewe District Municipality,3.89,geonames
+ZA-NC-00515,Pender,John Taolo Gaetsewe District Municipality,ZA-NC-00516,Pender,John Taolo Gaetsewe District Municipality,3.84,geonames
+ZA-NC-00520,Phomolong,John Taolo Gaetsewe District Municipality,ZA-NC-00521,Phomolong,John Taolo Gaetsewe District Municipality,3.59,geonames
+ZA-NC-00522,Phomolong,John Taolo Gaetsewe District Municipality,ZA-NC-00523,Phomolong,John Taolo Gaetsewe District Municipality,3.63,geonames
+ZA-NC-00101,Pniel Estates,Frances Baard District Municipality,ZA-NC-00102,Pniel Estates,Frances Baard District Municipality,4.88,geonames
